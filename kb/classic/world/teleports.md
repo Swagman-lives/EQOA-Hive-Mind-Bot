@@ -1,0 +1,148 @@
+<!-- license: unspecified -->
+<!-- Generated from the DabDavis/eqoa-server open database open-db-20261210 (eqoaclassic.com content). Game names belong to their owners. -->
+
+# Classic teleports
+
+## Teleport orbs
+- Orb: Highbourne: the wizards' tower orb, down to the hall (Highbourne to Highbourne)
+- Orb: Highbourne: the enchanters' tower orb, down to the hall (Highbourne to Highbourne)
+- Orb: Highbourne: the magicians' (Gate Callers') tower orb, down to the hall (Highbourne to Highbourne)
+- Orb: Highbourne: the hall's orb up to the wizards' tower (Highbourne to Highbourne)
+- Orb: Highbourne: the hall's orb up to the enchanters' tower (Highbourne to Highbourne)
+- Orb: Highbourne: the hall's orb up to the magicians' tower (Highbourne to Highbourne)
+- Orb: Highbourne: the Shimmering Portal of the west cave (Highbourne to Highbourne)
+- Orb: Highbourne: the Shimmering Portal of the east cave (Highbourne to Highbourne)
+- Orb: Saerk's Tower: the orb of light on the ground floor, up to Saerk's floor (Saerk Towers to Saerk Towers)
+- Orb: Saerk's Tower: the orb of light on Saerk's floor, down to the ground floor (Saerk Towers to Saerk Towers)
+- Orb: Cazic Thule: the orb of light inside the pyramid, out to the Feerrott (Cazic-Thule to Cazic-Thule)
+- Orb: Cazic Thule: the deep orb of light, up to the pyramid hall (Cazic-Thule to Cazic-Thule)
+- Orb: Muniel's Tea Garden: the moat, out to the rim 1/16 (Muniel's Tea Garden to Muniel's Tea Garden)
+- Orb: Muniel's Tea Garden: the moat, out to the rim 2/16 (Muniel's Tea Garden to Muniel's Tea Garden)
+- Orb: Muniel's Tea Garden: the moat, out to the rim 3/16 (Muniel's Tea Garden to Muniel's Tea Garden)
+- Orb: Muniel's Tea Garden: the moat, out to the rim 4/16 (Muniel's Tea Garden to Muniel's Tea Garden)
+- Orb: Muniel's Tea Garden: the moat, out to the rim 5/16 (Muniel's Tea Garden to Muniel's Tea Garden)
+- Orb: Muniel's Tea Garden: the moat, out to the rim 6/16 (Muniel's Tea Garden to Muniel's Tea Garden)
+- Orb: Muniel's Tea Garden: the moat, out to the rim 7/16 (Muniel's Tea Garden to Muniel's Tea Garden)
+- Orb: Muniel's Tea Garden: the moat, out to the rim 8/16 (Muniel's Tea Garden to Muniel's Tea Garden)
+- Orb: Muniel's Tea Garden: the moat, out to the rim 9/16 (Muniel's Tea Garden to Muniel's Tea Garden)
+- Orb: Muniel's Tea Garden: the moat, out to the rim 10/16 (Muniel's Tea Garden to Muniel's Tea Garden)
+- Orb: Muniel's Tea Garden: the moat, out to the rim 11/16 (Muniel's Tea Garden to Muniel's Tea Garden)
+- Orb: Muniel's Tea Garden: the moat, out to the rim 12/16 (Muniel's Tea Garden to Muniel's Tea Garden)
+
+- Orb: Muniel's Tea Garden: the moat, out to the rim 13/16 (Muniel's Tea Garden to Muniel's Tea Garden)
+- Orb: Muniel's Tea Garden: the moat, out to the rim 14/16 (Muniel's Tea Garden to Muniel's Tea Garden)
+- Orb: Muniel's Tea Garden: the moat, out to the rim 15/16 (Muniel's Tea Garden to Muniel's Tea Garden)
+- Orb: Muniel's Tea Garden: the moat, out to the rim 16/16 (Muniel's Tea Garden to Muniel's Tea Garden)
+
+## Teleport portals
+- Portal: Island of Wonder in the Plane of Sky goes to the Isle of Wonder
+- Portal: astral essence in the Plane of Sky goes to the main isle
+- Portal: Shimmering Portal in the Rathe Mountains goes to Neriak
+- Portal: Shimmering Portal in Neriak, Nektulos goes to Oggok
+
+## Gate and portal spells
+- Spell astral displacement (group) sends you to the Dead Hills (lizardman ruins)
+- Spell baga gate (self) sends you to Baga Village
+- Spell baga portal (group) sends you to Baga Village
+- Spell barrens coast portal (group) sends you to South Barren Coast
+- Spell cazic thule portal (group) sends you to Cazic Thule
+- Spell champion's gem (self) sends you to Prophet's Third Chamber
+- Spell channeler's gem (self) sends you to Top of the Prophet's Tower
+- Spell circle of barren coast (group) sends you to South Barren Coast
+- Spell circle of rathe (group) sends you to Cyclops Fortress
+- Spell circle of stonebrunt (group) sends you to Stonebrunt Mountains
+- Spell commons escape (self) sends you to the Commons
+- Spell commons gate (self) sends you to the Commons
+- Spell dead hills port (group) sends you to the Dead Hills
+- Spell desert hate portal (group) sends you to Desert Hate
+- Spell earnum's concoction (self) sends you to Professor Earnum
+- Spell enchanters are the best (self) sends you to Lithbot in Klick'Anon
+- Spell envaric acension (group) sends you to the Prophet of Envar's tower
+- Spell eye of the sphynx (self) sends you to the Plane of Sky
+- Spell freeport evacuation (group) sends you to Freeport
+- Spell highpass evacuation (group) sends you to Highpass Hold
+- Spell jaggedpine circle (group) sends you to Surefall Glade
+- Spell kelinar's escape (group) sends you to Kelinar's
+- Spell kelinar's gate (self) sends you to Kelinar
+- Spell khalimet's call (self) sends you to the General's isle in Zaoran Plateau
+- Spell kithacor circle (group) sends you to Saerk Towers
+- Spell kithgrin's talisman (self) sends you to Cazic Thule's Estate
+- Spell kithicor circle (group) sends you to Saerk Towers
+- Spell lotus talisman (self) sends you to Sarek's tower in the water
+- Spell melton evacuation (group) sends you to Melton
+- Spell melton gate (self) sends you to Melton
+- Spell melton portal (group) sends you to Melton
+- Spell nerius escape (group) sends you to Kara Village
+- Spell nerius gate (self) sends you to Kara Village
+- Spell nerius portal (group) sends you to Kara Village
+- Spell noble's gem (self) sends you to Prophet's Second Chamber
+- Spell north ro gate (self) sends you to Northern Ro
+- Spell north ro portal (group) sends you to Northern Ro
+- Spell odus escape (group) sends you to Arcadin
+- Spell odus gate (self) sends you to Arcadin
+
+- Spell odus portal (group) sends you to Arcadin
+- Spell passage to arinox (self) sends you to Arinox
+- Spell passage to athera (self) sends you to Athera
+- Spell passage to corion helsear (self) sends you to Corion Helsear
+- Spell passage to crow darkstride (self) sends you to Crow Darkstride
+- Spell passage to falwyn breen (self) sends you to Falwyn Breen
+- Spell passage to gilderman vanks (self) sends you to Gilderman Vanks
+- Spell passage to harbinger lacra (self) sends you to Harbinger Lacra
+- Spell passage to jenny sweethy (self) sends you to Jenny Sweethy
+- Spell passage to kelin (self) sends you to Kelin
+- Spell passage to kellina (self) sends you to Kellina
+- Spell passage to lancet carroll (self) sends you to Lancet Carroll
+- Spell passage to nefar (self) sends you to Nefar
+- Spell passage to opanheim (self) sends you to Opanheim
+- Spell passage to rathei slaerin (self) sends you to Rathei Slaerin
+- Spell passage to selathan weirdling (self) sends you to Selathan Weirdling
+- Spell passage to sigmor fallbourne (self) sends you to Sigmor Fallbourne
+- Spell passage to sir sturl thornchild (self) sends you to Sir Sturl Thornchild
+- Spell passage to sister falhelm (self) sends you to Sister Falhelm
+- Spell passage to solenia freyar (self) sends you to Solenia Freyar
+- Spell passage to stolfson krieger (self) sends you to Stolfson Krieger
+- Spell passage to togue danvers (self) sends you to Togue Danvers
+- Spell passage to trista (self) sends you to Trista
+- Spell rathe mountains portal (group) sends you to Cyclops Fortress
+- Spell return to blackburrow (self) sends you to Blackburrow
+- Spell return to cazic-thule (self) sends you to Cazic-Thule
+- Spell return to crag (self) sends you to the South Barren Coast
+- Spell return to crossing (self) sends you to Erud's Crossing
+- Spell return to deep (self) sends you to the Vastly Deep
+- Spell return to envar (self) sends you to Envar
+- Spell return to feerrott (self) sends you to West Feerrott
+- Spell return to gerntar (self) sends you to Gerntar Mines
+- Spell return to glades (self) sends you to East Toxxulia
+- Spell return to grove (self) sends you to West Toxxulia
+- Spell return to guk (self) sends you to Guk
+- Spell return to kerra (self) sends you to Kerra Isle
+- Spell return to mayfly (self) sends you to Mayfly Glade
+- Spell return to mossmouth (self) sends you to Moss Mouth Cavern
+
+- Spell return to plateau (self) sends you to West Plateau
+- Spell return to roost (self) sends you to Aviak Village
+- Spell return to sylhilthis (self) sends you to Sylhilthis' Dwell
+- Spell return to thedruk (self) sends you to Thedruk
+- Spell return to thicket (self) sends you to Misty Thicket
+- Spell return to tomb (self) sends you to the Tomb of Kings
+- Spell return to tower (self) sends you to the Twisted Tower
+- Spell return to warrens (self) sends you to the Warrens
+- Spell sanctuary (self) sends you to The Sanctuary
+- Spell santa's coal (self) sends you to Temple of Cazic-Thule
+- Spell sky isle stone (self) sends you to the twins' isle in the Plane of Sky
+- Spell sky portal (group) sends you to the Plane of Sky
+- Spell solusek bridge stone (self) sends you to the bridge in Solusek's Eye
+- Spell sslathis escape (group) sends you to Sslathis
+- Spell sslathis gate (self) sends you to Sslathis
+- Spell sslathis portal (group) sends you to Sslathis
+- Spell stonebrunt portal (group) sends you to Stonebrunt Mountains
+- Spell stonewatcher's portal (group) sends you to Stone Watchers
+- Spell surefall potion (self) sends you to Surefall Glade
+- Spell sycamor circle (group) sends you to Sycamore Joy's Rest
+- Spell sycamore circle (group) sends you to Sycamore Joy's Rest
+- Spell theatre bizarre portal (group) sends you to Theatre Bizarre
+- Spell toxxulia circle (group) sends you to Kerra Isle
+- Spell wymondham portal (group) sends you to Wymondham
+- Spell zek's portal (self) sends you to Vallon Zek's training grounds
+- Spell zentar's keep portal (group) sends you to Zentar's Keep

@@ -1,0 +1,15 @@
+services:
+  eqoa-hive:
+    build: .
+    image: eqoa-hive:latest
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - hive-data:/data          # database + daily backups live here; survives rebuilds
+      - ./kb:/app/kb:ro          # edit KB files on the host, then run /kb reload in Discord
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "3" }
+
+volumes:
+  hive-data:
