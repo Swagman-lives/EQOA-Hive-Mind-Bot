@@ -1734,7 +1734,26 @@ kb_grp = app_commands.Group(name="kb", description="Hive owner tools", guild_onl
                             default_permissions=discord.Permissions(administrator=True))
 
 
+def answer_choices(text, statuses):
+    out = []
+    for r in db.find_answers(text, statuses):
+        name = (f"{r['id']} · {label(r['qserver'])} #{r['uid']} · {r['status']} · {r['question'][:45]} → "
+                f"{' '.join(r['text'].split())[:45]}")
+        out.append(app_commands.Choice(name=name[:100], value=r["id"]))
+    return out
+
+
+async def promotable(interaction: discord.Interaction, current: str):
+    return answer_choices(current, ("pending",)) if interaction.user.id in OWNER_IDS else []
+
+
+async def rejectable(interaction: discord.Interaction, current: str):
+    return answer_choices(current, ("pending", "promoted")) if interaction.user.id in OWNER_IDS else []
+
+
 @kb_grp.command(name="promote", description="Force an answer into the KB (locks it against votes)")
+@app_commands.describe(answer_id="Start typing words from the question or answer, or its id, and pick it")
+@app_commands.autocomplete(answer_id=promotable)
 @is_owner()
 async def kb_promote(interaction: discord.Interaction, answer_id: int):
     ok = db.force_promote(answer_id)
@@ -1747,6 +1766,8 @@ async def kb_promote(interaction: discord.Interaction, answer_id: int):
 
 
 @kb_grp.command(name="reject", description="Reject or pull an answer")
+@app_commands.describe(answer_id="Start typing words from the question or answer, or its id, and pick it")
+@app_commands.autocomplete(answer_id=rejectable)
 @is_owner()
 async def kb_reject(interaction: discord.Interaction, answer_id: int):
     ok = db.force_reject(answer_id)

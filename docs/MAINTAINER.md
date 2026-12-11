@@ -978,6 +978,10 @@ Per-server thresholds aren't in `.env`. They live in the database; use `/kb thre
 | `/kb patch`, `patches`, `unpatch`, `unflag` | owners | Maintainer Discord only | Private |
 | `/kb review`, `reopen`, `clear` | owners | Maintainer Discord only | Private |
 
+`/kb promote` and `/kb reject` autocomplete their `answer_id`: typing words from the question or the answer, the
+answer's id or the question's `#` number lists up to 25 matches (newest first) as "id · server #question · status ·
+question → answer". Promote lists pending answers; reject lists pending and promoted ones. Only owners see the list.
+
 No command works in DMs. The export is a script (`export.py`), on purpose.
 
 ---

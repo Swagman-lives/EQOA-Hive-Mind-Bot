@@ -497,6 +497,17 @@ def answers_for(unknown_id):
     return q("SELECT * FROM answers WHERE unknown_id=? AND status<>'rejected' ORDER BY created_at", (unknown_id,))
 
 
+def find_answers(text, statuses, limit=25):
+    """Answers in the given statuses whose id, question or text matches, newest first (for command autocomplete)."""
+    marks = ",".join("?" * len(statuses))
+    t = (text or "").strip()
+    like = f"%{t}%"
+    return q(f"SELECT a.id, a.status, a.text, u.id AS uid, u.question, u.server AS qserver FROM answers a "
+             f"JOIN unknowns u ON u.id=a.unknown_id WHERE a.status IN ({marks}) AND "
+             f"(?='' OR CAST(a.id AS TEXT)=? OR u.question LIKE ? OR a.text LIKE ? OR CAST(u.id AS TEXT)=?) "
+             f"ORDER BY a.created_at DESC LIMIT ?", (*statuses, t, t, like, like, t.lstrip("#"), limit))
+
+
 def cast_vote(answer_id, voter_id, guild_id, value, allow_own=False):
     a = get_answer(answer_id)
     if not a or a["status"] == "rejected":

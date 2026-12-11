@@ -208,7 +208,7 @@ before production.**
 
 | Command | What |
 |---|---|
-| `/kb promote <answer_id>` · `/kb reject <answer_id>` | Force an answer into the KB (locked) or out |
+| `/kb promote <answer_id>` · `/kb reject <answer_id>` | Force an answer into the KB (locked) or out. Type words from the question or answer (or its id) and pick it from the list |
 | `/kb merge <question_id> <into_id>` | Combine duplicate questions: askers, answers and votes move to the kept one |
 | `/kb grant <user> <server> <title>` · `/kb ungrant` | Seed or remove a minimum title |
 | `/kb thresholds [server score voters]` | Show or change promotion thresholds |
