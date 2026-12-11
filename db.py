@@ -508,16 +508,24 @@ def find_answers(text, statuses, limit=25):
              f"ORDER BY a.created_at DESC LIMIT ?", (*statuses, t, t, like, like, t.lstrip("#"), limit))
 
 
-def cast_vote(answer_id, voter_id, guild_id, value, allow_own=False):
+def cast_vote(answer_id, voter_id, guild_id, value, allow_own=False, toggle=False):
+    """Returns ok (new vote), changed, same (already voted that way), removed (toggle: same vote again takes it
+    back), own or closed."""
     a = get_answer(answer_id)
     if not a or a["status"] == "rejected":
         return "closed"
     if a["author_id"] == voter_id and not allow_own:
         return "own"
+    had = q("SELECT value FROM votes WHERE answer_id=? AND voter_id=?", (answer_id, voter_id), one=True)
+    if had and had["value"] == value:
+        if not toggle:
+            return "same"
+        q("DELETE FROM votes WHERE answer_id=? AND voter_id=?", (answer_id, voter_id), write=True)
+        return "removed"
     q("INSERT INTO votes VALUES(?,?,?,?,?) ON CONFLICT(answer_id,voter_id) "
       "DO UPDATE SET value=excluded.value, guild_id=excluded.guild_id",
       (answer_id, voter_id, guild_id, value, int(time.time())), write=True)
-    return "ok"
+    return "changed" if had else "ok"
 
 
 def tally(answer_id):

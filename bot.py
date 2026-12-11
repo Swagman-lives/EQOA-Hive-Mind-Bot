@@ -1221,7 +1221,7 @@ class VoteButton(ui.DynamicItem[ui.Button], template=r"hive:v:(?P<aid>\d+):(?P<d
         if not ok:
             return await interaction.response.send_message(why, ephemeral=True)
         res = db.cast_vote(self.aid, interaction.user.id, interaction.guild_id or 0, 1 if self.d == "u" else -1,
-                           allow_own=interaction.user.id in OWNER_IDS)
+                           allow_own=interaction.user.id in OWNER_IDS, toggle=True)
         if res == "own":
             return await interaction.response.send_message("You can't vote on your own answer.", ephemeral=True)
         if res == "closed":
@@ -1229,13 +1229,36 @@ class VoteButton(ui.DynamicItem[ui.Button], template=r"hive:v:(?P<aid>\d+):(?P<d
         a = db.get_answer(self.aid)
         events = dict(await evaluate_and_log(self.aid))
         DIRTY.add(a["unknown_id"])
-        t = db.title_for(interaction.user.id, a["qserver"])
-        msg = f"Vote counted: {t.title()} on {label(a['qserver'])}, weight {db.weight_of(t)}."
-        if events.get(self.aid) == "promoted":
-            msg += " That pushed it into the KB ✅"
-        elif events.get(self.aid) in ("pulled", "rejected"):
-            msg += " That answer has been voted out."
+        msg = vote_result(res, self.d, self.aid, interaction.user.id, a, events.get(self.aid))
+        flags = getattr(interaction.message, "flags", None)
+        if flags is not None and flags.ephemeral:
+            embed, view = render(a["unknown_id"], interaction.guild_id)
+            await interaction.response.edit_message(embed=embed, **({"view": view} if view else {"view": None}))
+            return await interaction.followup.send(msg, ephemeral=True)
         await interaction.response.send_message(msg, ephemeral=True)
+
+
+def vote_result(res, d, aid, voter_id, a, event):
+    """The confirmation a voter sees: what happened to their vote, the answer's score now, and what it still needs."""
+    thumb = "👍" if d == "u" else "👎"
+    t = db.title_for(voter_id, a["qserver"])
+    if res == "removed":
+        msg = f"Your {thumb} on that answer is removed."
+    else:
+        msg = (f"{thumb} {'changed' if res == 'changed' else 'counted'} ({t.title()} on {label(a['qserver'])}, "
+               f"weight {db.weight_of(t)}).")
+    if event == "promoted":
+        return msg + " That pushed it into the KB ✅"
+    if event in ("pulled", "rejected"):
+        return msg + " That answer has been voted out."
+    tl = db.tally(aid)
+    now = db.get_answer(aid)
+    if now["status"] == "pending":
+        net, voters = db.needed(aid)
+        msg += f" Score now {tl['net']:+} from {tl['voters']} voter(s); it needs {net:+} from at least {voters}."
+    else:
+        msg += f" Score now {tl['net']:+}."
+    return msg + "\n-# Click the same thumb again to take your vote back."
 
 
 REASONS = {"w": "wrong info", "o": "outdated", "n": "didn't answer the question"}
@@ -1301,7 +1324,7 @@ async def apply_feedback(interaction, rid, value, reason):
             if src["source"] != "community" or not src["answer_id"]:
                 continue
             if db.cast_vote(src["answer_id"], interaction.user.id, interaction.guild_id or 0, value,
-                            allow_own=interaction.user.id in OWNER_IDS) == "ok":
+                            allow_own=interaction.user.id in OWNER_IDS) in ("ok", "changed"):
                 counted += 1
                 ans = db.get_answer(src["answer_id"])
                 await evaluate_and_log(src["answer_id"])

@@ -491,8 +491,13 @@ All of this is in `db.py`: `tally`, `_qualifies` and `resolve`.
 ### 9.1 Who can vote and how
 
 - Same age gates as answering (7-day account, 3 days in that Discord; owners skip).
-- **One vote per person per answer.** Voting again changes it. The queue's 👍/👎 and the ask channel's ratings
-  (section 10) are the same vote.
+- **One vote per person per answer.** The other thumb changes it; the same thumb again takes it back ("removed").
+  Rating a bot reply the same way twice changes nothing (`cast_vote` returns ok, changed, same, removed, own or
+  closed). The queue's 👍/👎 and the ask channel's ratings (section 10) are the same vote.
+- **What the voter sees** (`vote_result`): whether the vote was counted, changed or removed, their title and weight,
+  and the answer's score now with what it still needs ("Score now +2 from 2 voter(s); it needs +4 from at least 2"),
+  or that it went into the KB or was voted out. Voting from a private "See answers" view also refreshes that view in
+  place; public queue posts refresh by themselves within seconds.
 - **You can't vote on your own answer, except the maintainer:** people in `OWNER_IDS` may vote on their own answers.
   Nobody else can.
 - Closed (rejected or pulled) answers can't be voted on.

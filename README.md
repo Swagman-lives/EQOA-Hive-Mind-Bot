@@ -24,7 +24,8 @@ It covers three game servers, **EQOA Classic**, **Sandstorm** and **EQOA EMU**, 
    If someone already asked the same thing, even in different words, it counts as another ask instead of a duplicate.
 4. **Anyone answers** with the button, once per question; you can edit your answer until it's voted on (editing resets
    its votes). People in every Discord vote on each answer with its **👍 Answer 1** /
-   **👎 Answer 1** buttons, weighted by the voter's title.
+   **👎 Answer 1** buttons, weighted by the voter's title. The other thumb changes your vote, the same thumb again
+   takes it back, and the bot tells you the answer's score and what it still needs.
 5. **Enough votes** put the answer into the KB, and the bot uses it from then on.
 6. **Every KB answer can be rated** right where it was posted. 👍/👎 counts as a vote on the community answers it used.
    👎 also lets people flag official info as wrong or outdated for review, or send the question back to the queue.
