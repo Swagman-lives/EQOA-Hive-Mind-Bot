@@ -878,6 +878,10 @@ def posts_for(unknown_id):
              "WHERE p.unknown_id=? AND p.gone=0 AND s.paused IS NULL", (unknown_id,))
 
 
+def live_post_uids():
+    return [r["unknown_id"] for r in q("SELECT DISTINCT unknown_id FROM queue_posts WHERE gone=0")]
+
+
 def post_uids_for_guild(guild_id):
     return [r["unknown_id"] for r in q("SELECT unknown_id FROM queue_posts WHERE guild_id=? AND gone=0", (guild_id,))]
 

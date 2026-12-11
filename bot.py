@@ -826,7 +826,8 @@ def render(uid, guild_id=None):
             status += f", may be outdated (patch: {p['title'] if p else a['outdated_by']})"
         title = db.title_for(a["author_id"], u["server"]).title()
         scope = " · all servers" if a["server"] == "shared" else ""
-        e.add_field(name=f"Answer {i} · from a {title} · reliability score {t['net']:+} · {status}{scope}"[:256],
+        e.add_field(name=f"Answer {i} (id {a['id']}) · from a {title} · reliability score {t['net']:+} · "
+                         f"{status}{scope}"[:256],
                     value=a["text"][:1000], inline=False)
     if len(ans) > 4:
         e.add_field(name="\u200b", value=f"-# +{len(ans) - 4} more answer(s) with fewer votes", inline=False)
@@ -1533,6 +1534,7 @@ async def setup_hook():
         await bot.tree.sync()
     if MAINTAINER_GUILD_ID and MAINTAINER_GUILD_ID not in DEV_GUILD_IDS:
         await bot.tree.sync(guild=discord.Object(MAINTAINER_GUILD_ID))
+    DIRTY.update(db.live_post_uids())
     sync_loop.start()
     sweep_loop.start()
     reconcile_loop.start()

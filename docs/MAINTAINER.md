@@ -366,7 +366,7 @@ A lock per question means a new question and a backfill can't post it twice in o
 - **Title:** the question. Answered questions start with ✅.
 - **Line under it:** server · question number · how many players asked it.
 - **The top 4 answers:** promoted ones first, then by reliability score, then newest. Each is headed "Answer 1", "Answer 2"
-  and so on, then "from a <title>" (the author's **title only**, no names, e.g. "from a Veteran"), its reliability
+  and so on with the answer's id ("Answer 1 (id 12)", for `/kb promote` and `/kb reject`), then "from a <title>" (the author's **title only**, no names, e.g. "from a Veteran"), its reliability
   score, and a status:
   - "✅ in the KB", or "✅ in the KB, contested" / ", disputed" / ", locked"
   - or "pending, needs a score of +3" (the reliability score it needs to get in)
@@ -733,7 +733,8 @@ doesn't run while the hive is paused.
 2. Load `kb/` if `AUTO_INGEST=1`.
 3. Register buttons so they keep working after restarts.
 4. Register slash commands.
-5. Start the loops.
+5. Start the loops, after queuing every live queue post for a re-check: posts whose look changed (after an update
+   to how posts are drawn) are edited, at the usual pace; the rest are left alone.
 6. **Resume unanswered questions** saved before the restart (section 5.1), oldest first.
 7. **Clean up Discords that kicked the bot while it was offline,** but only after Discord confirms the bot really isn't
    a member, so a Discord outage can't trigger a wipe.
