@@ -758,6 +758,38 @@ def reported(kind, all_status=False):
     return [json.loads(r["data"]) for r in q(f"SELECT data FROM review_findings WHERE kind=?{cond}", (kind,))]
 
 
+def clearable_ids(server=None):
+    """Open questions (on one server, or all), plus the duplicates merged into them."""
+    cond, args = ("AND server=?", (server,)) if server else ("", ())
+    ids = [r["id"] for r in q(f"SELECT id FROM unknowns WHERE status='open' {cond}", args)]
+    if ids:
+        marks = ",".join("?" * len(ids))
+        ids += [r["id"] for r in q(f"SELECT id FROM unknowns WHERE status='merged' AND merged_into IN ({marks})", ids)]
+    return ids
+
+
+def clear_questions(ids):
+    """Delete questions with their askers, answers, votes and queue-post records, and dismiss review findings about
+    them. Returns the queue-post records, so their Discord posts can be deleted too."""
+    if not ids:
+        return []
+    marks = ",".join("?" * len(ids))
+    posts = q(f"SELECT * FROM queue_posts WHERE unknown_id IN ({marks})", ids)
+    gone = set(ids)
+    with closing(_con()) as c:
+        c.execute(f"DELETE FROM votes WHERE answer_id IN (SELECT id FROM answers WHERE unknown_id IN ({marks}))", ids)
+        for table, col in (("answers", "unknown_id"), ("unknown_askers", "unknown_id"),
+                           ("queue_posts", "unknown_id"), ("unknowns", "id")):
+            c.execute(f"DELETE FROM {table} WHERE {col} IN ({marks})", ids)
+        for r in c.execute("SELECT id, kind, data FROM review_findings WHERE status='open' "
+                           "AND kind IN ('duplicates','answerable')").fetchall():
+            d = json.loads(r[2])
+            if gone & {d.get("keep"), d.get("question"), *(d.get("merge") or [])}:
+                c.execute("UPDATE review_findings SET status='dismissed' WHERE id=?", (r[0],))
+        c.commit()
+    return posts
+
+
 def close_unknown(unknown_id, note):
     return q("UPDATE unknowns SET status='closed', closed_note=? WHERE id=? AND status='open'",
              (sanitize.clean_text(note, 500), unknown_id), write=True, rowcount=True)
@@ -843,8 +875,16 @@ def mark_post_gone(unknown_id, guild_id):
     q("UPDATE queue_posts SET gone=1 WHERE unknown_id=? AND guild_id=?", (unknown_id, guild_id), write=True)
 
 
-def drop_posts_elsewhere(guild_id, channel_id):
-    q("DELETE FROM queue_posts WHERE guild_id=? AND channel_id!=?", (guild_id, channel_id), write=True)
+def drop_posts_for_guild(guild_id):
+    q("DELETE FROM queue_posts WHERE guild_id=?", (guild_id,), write=True)
+
+
+def guild_posts(guild_id):
+    return q("SELECT * FROM queue_posts WHERE guild_id=? AND gone=0", (guild_id,))
+
+
+def drop_post(unknown_id, guild_id):
+    q("DELETE FROM queue_posts WHERE unknown_id=? AND guild_id=?", (unknown_id, guild_id), write=True)
 
 
 def missing_posts(sub, limit=10):

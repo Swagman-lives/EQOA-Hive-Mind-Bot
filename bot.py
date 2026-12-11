@@ -1609,7 +1609,9 @@ async def channels_queue(interaction: discord.Interaction,
     problem = perm_problem(channel, interaction.guild.me, QUEUE_PERMS, "the queue channel")
     if problem:
         return await interaction.response.send_message(problem, ephemeral=True)
-    db.drop_posts_elsewhere(interaction.guild_id, channel.id)
+    old = db.get_queue_sub(interaction.guild_id)
+    if old and old["channel_id"] != channel.id:
+        db.drop_posts_for_guild(interaction.guild_id)
     db.set_queue_sub(interaction.guild_id, channel.id, servers)
     nxt = "" if db.get_ask_channel(interaction.guild_id) else \
         "\n**Next:** run `/config channels ask` and pick the text channel where people ask."
@@ -1622,7 +1624,30 @@ async def channels_queue(interaction: discord.Interaction,
     await interaction.response.send_message(
         f"Unanswered {', '.join(label(s) for s in servers)} questions will appear in {channel.mention}. "
         f"Backfilling the most-asked ones now.{nxt}{tips}", ephemeral=True)
+    if not old:
+        await keep_posts_in(interaction.guild_id, channel.id)
     await backfill_queue(servers)
+
+
+async def keep_posts_in(guild_id, channel_id):
+    """Setting a queue channel when this Discord had none (after a kick or /config unqueue): keep the records of posts
+    that live in that channel, so they aren't posted again, and drop the rest so it gets its own. A forum post is
+    recorded under its thread, so its forum is looked up; a thread that no longer exists is marked gone, like any
+    deleted post."""
+    for p in db.guild_posts(guild_id):
+        if p["channel_id"] == channel_id:
+            continue
+        if p["thread_id"] and p["thread_id"] == p["channel_id"]:
+            try:
+                th = await get_ch(p["thread_id"])
+            except discord.NotFound:
+                db.mark_post_gone(p["unknown_id"], guild_id)
+                continue
+            except discord.HTTPException:
+                continue
+            if getattr(th, "parent_id", None) == channel_id:
+                continue
+        db.drop_post(p["unknown_id"], guild_id)
 
 
 @config_grp.command(name="unqueue", description="Stop mirroring hive questions into this Discord")
@@ -2250,6 +2275,68 @@ async def kb_reopen(interaction: discord.Interaction, question_id: int):
     DIRTY.add(question_id)
     await interaction.response.send_message(f"Reopened #{question_id}.", ephemeral=True)
     await log_event("Maintainer", f"Reopened question #{question_id}.")
+
+
+class ClearConfirm(ui.View):
+    def __init__(self, server, ids):
+        super().__init__(timeout=120)
+        self.server, self.ids = server, ids
+
+    async def interaction_check(self, interaction):
+        return interaction.user.id in OWNER_IDS
+
+    @ui.button(label="Delete them", style=discord.ButtonStyle.danger)
+    async def go(self, interaction, _button):
+        self.stop()
+        await interaction.response.edit_message(content="Clearing…", view=None)
+        shown = set(self.ids)
+        ids = [i for i in db.clearable_ids(self.server) if i in shown]
+        posts = db.clear_questions(ids)
+        DIRTY.difference_update(ids)
+        failed = 0
+        for p in posts:
+            try:
+                if p["thread_id"] and p["thread_id"] == p["channel_id"]:
+                    await (await get_ch(p["thread_id"])).delete()
+                else:
+                    ch = await get_ch(p["channel_id"])
+                    if p["thread_id"]:
+                        try:
+                            await (await get_ch(p["thread_id"])).delete()
+                        except discord.NotFound:
+                            pass
+                    await ch.get_partial_message(p["message_id"]).delete()
+            except discord.NotFound:
+                pass
+            except discord.HTTPException:
+                failed += 1
+        where = label(self.server) if self.server else "all servers"
+        msg = f"Cleared {len(ids)} open question(s) on {where} and {len(posts) - failed} queue post(s)."
+        if failed:
+            msg += f" {failed} post(s) couldn't be deleted (missing permission); remove those by hand."
+        await interaction.edit_original_response(content=msg)
+        await log_event("Maintainer", f"Cleared the queue: {len(ids)} open question(s) on {where}.")
+
+    @ui.button(label="Cancel", style=discord.ButtonStyle.secondary)
+    async def cancel(self, interaction, _button):
+        self.stop()
+        await interaction.response.edit_message(content="Nothing was cleared.", view=None)
+
+
+@kb_grp.command(name="clear", description="Delete open questions and their queue posts everywhere (asks first)")
+@app_commands.describe(server="Only this server's open questions (leave empty for all)")
+@app_commands.choices(server=SERVER_CHOICES)
+@is_owner()
+async def kb_clear(interaction: discord.Interaction, server: Optional[app_commands.Choice[str]] = None):
+    srv = server.value if server else None
+    ids = db.clearable_ids(srv)
+    if not ids:
+        return await interaction.response.send_message("There are no open questions to clear.", ephemeral=True)
+    n_posts = sum(len(db.q("SELECT 1 FROM queue_posts WHERE unknown_id=?", (i,))) for i in ids)
+    await interaction.response.send_message(
+        f"This deletes **{len(ids)} open question(s)** on {label(srv) if srv else 'all servers'}, with their askers, "
+        f"answers and votes, and their **{n_posts} queue post(s)** in every Discord. Answered and closed questions "
+        f"and the KB aren't touched. This can't be undone.", view=ClearConfirm(srv, ids), ephemeral=True)
 
 
 @kb_grp.command(name="backup", description="Back up the database now")

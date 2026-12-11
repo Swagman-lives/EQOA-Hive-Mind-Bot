@@ -215,6 +215,7 @@ before production.**
 | `/kb reload` · `/kb backup` · `/kb usage` | Reload `kb/` · back up now · today's token usage |
 | `/kb patch <server> <title> [text] [file]` | Load patch notes. Sonnet flags community answers they make outdated, and those questions reopen |
 | `/kb review` · `/kb reopen <id>` | Run the Sonnet review now instead of tonight · reopen a question closed as already in the KB |
+| `/kb clear [server]` | Delete every open question (or one server's) with its answers, votes and queue posts in every Discord, after a confirm button. For clearing test questions; answered and closed questions and the KB aren't touched |
 | `/kb patches` · `/kb unpatch <id>` · `/kb unflag <answer_id>` | List patches · remove one and its flags · clear one wrong flag |
 
 **Exporting the community KB** is a script, on purpose: `docker compose exec eqoa-hive python export.py`, then copy it

@@ -435,7 +435,16 @@ backfilled once, at setup (the top 10 per server). Posts marked gone are never r
 
 ### 7.6 Removing a queue
 
-Only two things remove a queue: an admin running `/config unqueue`, or kicking the bot. Either way the records of
+Only two things remove a queue: an admin running `/config unqueue`, or kicking the bot.
+
+**Clearing questions (`/kb clear [server]`):** deletes every open question, or one server's, for clearing out test
+questions. With them go their askers, any pending or rejected answers and their votes, the duplicates merged into
+them, their queue-post records, and their posts in every Discord's queue (a forum thread is deleted; in a text channel
+the message and its thread). Review findings about them are dismissed. It shows how many questions and posts first
+and only runs after the owner presses **Delete them**, and it deletes only the questions it showed that are still
+open then. Answered and closed questions, promoted answers and the KB are never touched. Posts it can't delete (a
+missing permission) are counted in the reply, to remove by hand. An old "doesn't know yet" reply's buttons then say
+the question no longer exists. Either way the records of
 questions already posted there stay, so setting the same channel again doesn't repost them; setting a different
 channel clears the records for the old one and backfills the new one.
 
@@ -967,7 +976,7 @@ Per-server thresholds aren't in `.env`. They live in the database; use `/kb thre
 | `/kb grant`, `ungrant`, `thresholds` | owners | Maintainer Discord only | Private |
 | `/kb reload`, `backup`, `usage` | owners | Maintainer Discord only | Private |
 | `/kb patch`, `patches`, `unpatch`, `unflag` | owners | Maintainer Discord only | Private |
-| `/kb review`, `reopen` | owners | Maintainer Discord only | Private |
+| `/kb review`, `reopen`, `clear` | owners | Maintainer Discord only | Private |
 
 No command works in DMs. The export is a script (`export.py`), on purpose.
 
