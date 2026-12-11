@@ -1609,9 +1609,7 @@ async def channels_queue(interaction: discord.Interaction,
     problem = perm_problem(channel, interaction.guild.me, QUEUE_PERMS, "the queue channel")
     if problem:
         return await interaction.response.send_message(problem, ephemeral=True)
-    old = db.get_queue_sub(interaction.guild_id)
-    if not old or old["channel_id"] != channel.id:
-        db.drop_posts_for_guild(interaction.guild_id)
+    db.drop_posts_elsewhere(interaction.guild_id, channel.id)
     db.set_queue_sub(interaction.guild_id, channel.id, servers)
     nxt = "" if db.get_ask_channel(interaction.guild_id) else \
         "\n**Next:** run `/config channels ask` and pick the text channel where people ask."
@@ -1630,7 +1628,6 @@ async def channels_queue(interaction: discord.Interaction,
 @config_grp.command(name="unqueue", description="Stop mirroring hive questions into this Discord")
 async def config_unqueue(interaction: discord.Interaction):
     db.remove_queue_sub(interaction.guild_id)
-    db.drop_posts_for_guild(interaction.guild_id)
     await interaction.response.send_message("This Discord's queue is off. Members can still ask and answer.",
                                             ephemeral=True)
 

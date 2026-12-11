@@ -843,8 +843,8 @@ def mark_post_gone(unknown_id, guild_id):
     q("UPDATE queue_posts SET gone=1 WHERE unknown_id=? AND guild_id=?", (unknown_id, guild_id), write=True)
 
 
-def drop_posts_for_guild(guild_id):
-    q("DELETE FROM queue_posts WHERE guild_id=?", (guild_id,), write=True)
+def drop_posts_elsewhere(guild_id, channel_id):
+    q("DELETE FROM queue_posts WHERE guild_id=? AND channel_id!=?", (guild_id, channel_id), write=True)
 
 
 def missing_posts(sub, limit=10):
@@ -925,19 +925,19 @@ def feedback_counts(reply_id):
 
 
 def forget_guild(guild_id):
-    """Wipe one Discord's settings. Learned data stays."""
+    """Wipe one Discord's settings. Learned data stays, and so does the record of the queue threads already posted
+    there (they stay in the Discord), so re-inviting the bot doesn't post them again."""
     with closing(_con()) as c:
         n = 0
         c.execute("INSERT INTO spend_carry SELECT COALESCE(SUM(cost_usd),0) FROM usage WHERE guild_id=?", (guild_id,))
-        for table in ("config", "queue_subs", "queue_posts", "usage", "jobs"):
+        for table in ("config", "queue_subs", "usage", "jobs"):
             n += c.execute(f"DELETE FROM {table} WHERE guild_id=?", (guild_id,)).rowcount
         c.commit()
     return n
 
 
 def known_guild_ids():
-    rows = q("SELECT guild_id FROM config UNION SELECT guild_id FROM queue_subs "
-             "UNION SELECT guild_id FROM queue_posts UNION SELECT guild_id FROM usage")
+    rows = q("SELECT guild_id FROM config UNION SELECT guild_id FROM queue_subs UNION SELECT guild_id FROM usage")
     return {r["guild_id"] for r in rows if r["guild_id"]}
 
 

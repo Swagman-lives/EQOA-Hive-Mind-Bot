@@ -435,7 +435,9 @@ backfilled once, at setup (the top 10 per server). Posts marked gone are never r
 
 ### 7.6 Removing a queue
 
-Only two things remove a queue: an admin running `/config unqueue`, or kicking the bot.
+Only two things remove a queue: an admin running `/config unqueue`, or kicking the bot. Either way the records of
+questions already posted there stay, so setting the same channel again doesn't repost them; setting a different
+channel clears the records for the old one and backfills the new one.
 
 ---
 
@@ -762,10 +764,14 @@ A private Discord with just you (and any co-owners). Set `MAINTAINER_GUILD_ID` t
 ## 16. When a Discord kicks the bot
 
 - **Wiped (that Discord's settings only):** the servers it plays on, its ask channel, its queue subscription, its
-  queue-post records, its usage counters and any of its questions still waiting to be answered (tables `config`,
-  `queue_subs`, `queue_posts`, `usage`, `jobs`). There's nowhere left to answer them. Its dollar spend is
-  carried into the lifetime total first, so the lifetime budget stays honest.
+  usage counters and any of its questions still waiting to be answered (tables `config`, `queue_subs`, `usage`,
+  `jobs`). There's nowhere left to answer them. Its dollar spend is carried into the lifetime total first, so the
+  lifetime budget stays honest.
 - **Kept (hive knowledge):** questions, askers, answers, votes, titles, KB entries and ratings.
+- **Kept (queue-post records, `queue_posts`):** which questions already have a thread in that Discord's queue. The
+  threads stay in the Discord after a kick, so if the bot is invited back and given the same queue channel, it picks
+  those threads up again instead of posting the questions a second time. Records are idle while the Discord has no
+  queue, and they aren't counted as settings for the startup cleanup.
 - If the kick happened while the bot was offline, the wipe happens at the next startup, after confirmation (section 14).
 
 ---

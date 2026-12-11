@@ -134,7 +134,8 @@ The maintainer's activity log only shows hive data that's already public in the 
 titles, backups and warnings. It never shows raw messages, chat context, or which Discord something came from.
 
 **Leaving:** kick the bot and your Discord's **settings** are wiped: servers, ask channel, queue settings and usage
-counters. If it was offline at the time, the wipe happens when it next starts. What the hive learned stays: questions,
+counters. The bot remembers which questions it already posted in your queue, so inviting it back and picking the same
+queue channel doesn't post them twice. If it was offline at the time, the wipe happens when it next starts. What the hive learned stays: questions,
 answers, votes, titles and ratings your members contributed remain in the shared, open KB under ODbL, as the Answer
 form says.
 
