@@ -1534,7 +1534,9 @@ async def setup_hook():
         await bot.tree.sync()
     if MAINTAINER_GUILD_ID and MAINTAINER_GUILD_ID not in DEV_GUILD_IDS:
         await bot.tree.sync(guild=discord.Object(MAINTAINER_GUILD_ID))
-    DIRTY.update(db.live_post_uids())
+    live = db.live_post_uids()
+    DIRTY.update(live)
+    log.info("re-checking %d queued question(s) against their posts", len(live))
     sync_loop.start()
     sweep_loop.start()
     reconcile_loop.start()
