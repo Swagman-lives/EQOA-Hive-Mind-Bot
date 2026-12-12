@@ -56,7 +56,9 @@ The KB has two kinds of entries:
 - **Official:** markdown files you put in `kb/`. Only you change these. Votes can't remove them.
 - **Community:** answers people wrote that won enough votes. Votes put them in, and votes can take them out.
 
-Everything is tagged by **game server**: EQOA Classic, Sandstorm, EQOA EMU, or "shared" (true on all three).
+Everything is tagged by **game server**: EQOA Classic, Sandstorm, EQOA EMU, or "shared" (true on all three). One more
+tag, **live era** (`kb/live/`), holds player guides from the original live game. It isn't a game server: it's searched
+on every server, but only as a fallback (section 5.6).
 
 ---
 
@@ -81,6 +83,7 @@ Everything is tagged by **game server**: EQOA Classic, Sandstorm, EQOA EMU, or "
 | **Title** | Newcomer, Contributor, Veteran or Guru, earned per game server from promoted answers. Sets vote weight. |
 | **Reliability score** | Weighted 👍 minus weighted 👎. Shown on every answer in the queue. (Called `net` in the code and database.) |
 | **Rating** | 👍 / 👎 on the bot's own answer in the ask channel. Becomes real votes on the community entries it used. |
+| **Live era** | Official entries from `kb/live/`: player guides written for the original live game, which closed in 2012. Shown after the normal search results, tagged `[LIVE ERA]`, and used only when nothing current answers the question. |
 | **Patch notes** | A patch you loaded with `/kb patch`. Stored as KB entries tagged `[PATCH]`, the newest information. |
 | **May be outdated** | A community answer Sonnet flagged after a patch. Its question reopens until a current answer is promoted. |
 
@@ -95,7 +98,7 @@ Everything is tagged by **game server**: EQOA Classic, Sandstorm, EQOA EMU, or "
 | `sanitize.py` | Cleans community-written text before storage, and escapes text before the model sees it. |
 | `ingest.py` | Loads `kb/**/*.md` into the database as official entries. |
 | `export.py` | Writes the public ODbL export of community answers. Run on the server; not a Discord command. |
-| `kb/` | Your official knowledge: `shared/`, `classic/`, `sandstorm/`, `emu/`. |
+| `kb/` | Your official knowledge: `shared/`, `classic/`, `sandstorm/`, `emu/`, plus `live/` (live-era guides, a fallback on every server). |
 | `Dockerfile`, `docker-compose.yml` | Production container. Database and backups live in the `hive-data` volume. |
 | `.env.example` | Every setting, with comments. Copy to `.env`. |
 | `LICENSE`, `LICENSE-KB-ODbL.txt` | AGPL-3.0 for code, ODbL 1.0 for the community KB. |
@@ -245,7 +248,11 @@ question**. Typical cases:
   section 21.
 - Filtered to this game server plus shared entries. Compare mode searches everything.
 - Returns up to **6 entries** (12 in compare mode). Titles count 5× more than body text in ranking.
-- Each result is tagged `[OFFICIAL]`, `[PATCH]` or `[COMMUNITY]`, plus `[MAY BE OUTDATED]` / `[DISPUTED]` /
+- **Live-era fallback:** after those, it adds up to **2 live-era entries** (`LIVE_RESULTS`, 0 turns it off) from
+  `kb/live/`, and only ones that contain every word of the query, so stray matches stay out. They never take a slot
+  from current entries, and compare mode leaves them out of its ranking too. They're tagged `[LIVE ERA]`. A few
+  hundred extra tokens on searches that find one, about a tenth of a cent per ten such questions on Haiku.
+- Each result is tagged `[OFFICIAL]`, `[PATCH]`, `[COMMUNITY]` or `[LIVE ERA]`, plus `[MAY BE OUTDATED]` / `[DISPUTED]` /
   `[CONTESTED]`, with an entry number.
 - Also lists up to **3 similar open questions**, so the model can spot duplicates early.
 - An entry already shown earlier in the same question is sent as a one-line "(already shown above)" stub, so repeat
@@ -274,6 +281,10 @@ Rules that make it reliable:
 - Official beats community. If they disagree, give the official answer and mention the community disagrees.
 - Patch notes beat both, since they're newest. Name the patch when relying on one. Say so when using an answer
   marked may be outdated (section 12).
+- **Live-era entries are a last resort.** Use one only when no other entry answers the question, never over an
+  official, patch or community entry. When it does, the bot says the info comes from a live-era guide, may not match
+  this server and may not have been accurate even then, and it calls `report_unknown`, so the question goes to the queue
+  and the hive can confirm or correct it for this server. The asker gets the live-era info plus the usual queue line.
 - Say "per a community answer" for community facts, say when something is disputed, and present each contested version.
 - If the KB doesn't have it, call `report_unknown` once and say in one sentence that the hive doesn't know yet. Don't
   guess, and don't describe the queue (the bot adds that).
@@ -701,6 +712,8 @@ count, so the next one covers that range again.
    keeping the one with the most askers.
 3. **Missed answers.** New queue questions since the last review. Each one is run through the KB search again, and
    Sonnet reports any the found entries clearly answer, with a one- or two-sentence answer taken only from them.
+   This search leaves out live-era entries: a question the bot answered from a live-era guide went to the queue on
+   purpose, to be confirmed for a current server, so a live-era guide never closes it.
 
 **What you get:** one message per finding in the log channel, plus a **Review** line when a nightly review finishes.
 Each finding has buttons (owners only):
@@ -914,7 +927,7 @@ balance), the API refuses requests. Users get "The hive is paused right now…",
 
 | Table | One row is… | Key columns |
 |---|---|---|
-| `chunks` | A KB entry | `server` (or shared), `title`, `body`, `source` (official/community/patch), `ref` (file, `answer:<id>` or `patch:<id>`), `answer_id`, `license`, `disputed`, `contested` |
+| `chunks` | A KB entry | `server` (or shared, or live), `title`, `body`, `source` (official/community/patch), `ref` (file, `answer:<id>` or `patch:<id>`), `answer_id`, `license`, `disputed`, `contested` |
 | `chunks_fts` | Search index over chunks | Kept in sync by triggers on insert/update/delete |
 | `unknowns` | A question the bot couldn't answer | `server`, `question` (clean), `ask_count`, `status` (open/answered/merged), `merged_into`, `created_at` |
 | `unknowns_fts` | Search index over questions | Used for duplicate detection |
@@ -986,6 +999,7 @@ asker's display name is sent to Anthropic with the question, and kept in `jobs` 
 | `PULL_NET` | −3 | Promoted answers at/below this are pulled |
 | `TITLE_CUTOFFS` | 1,3,8 | Promoted answers for Contributor, Veteran, Guru |
 | `HISTORY_MESSAGES` | 8 | Most messages `read_chat` can return (0 = never read chat) |
+| `LIVE_RESULTS` | 2 | Live-era entries added after each search's normal results (0 = off) |
 | `AUTO_INGEST` | 1 | Reload `kb/` at startup |
 | `BACKUP_KEEP` | 14 | Daily backups kept |
 | `EQOA_DB`, `BACKUP_DIR`, `KB_DIR` | set by Docker | Paths; only change for non-Docker runs |
@@ -1057,7 +1071,9 @@ file, as long as you don't rename it.
 build tools, kept separately from this repo, and a rebuild replaces them, so don't edit them by hand. Each file's
 header comment names its source and its license tag. The hand-written files beside them are `kb/classic/about.md`,
 `kb/classic/buff-stacking.md` and `kb/classic/stats-and-mods.md`, and `kb/sandstorm/about.md`, `kb/sandstorm/notes.md`
-and `kb/sandstorm/guides/`. `about.md` is what the bot says when asked what it knows about that server. eqoaclassic.com
+and `kb/sandstorm/guides/`. `kb/live/` is built the same way from the live-era forum EQoA Quest, Lore, & More...
+(eqoa.forumotion.com, written up to 2012): every topic restated as facts in our own words, each file saying it's from
+the live game and unverified even then. `about.md` is what the bot says when asked what it knows about that server. eqoaclassic.com
 tunes damage and resists privately, so the Classic stats entries give the public built-in formulas and say each time
 that the live server may tune them. After the game data changes, `git pull` and `/kb reload`.
 

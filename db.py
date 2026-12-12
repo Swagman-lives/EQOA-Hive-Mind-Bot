@@ -9,7 +9,9 @@ import sanitize
 
 DB_PATH = os.environ.get("EQOA_DB", "eqoa_hive.db")
 SERVERS = ("classic", "sandstorm", "emu")
-SERVER_LABEL = {"classic": "EQOA Classic", "sandstorm": "Sandstorm", "emu": "EQOA EMU", "shared": "All servers"}
+LIVE = "live"   # kb/live/: guides from the original live game, searched as a fallback on every server
+SERVER_LABEL = {"classic": "EQOA Classic", "sandstorm": "Sandstorm", "emu": "EQOA EMU", "shared": "All servers",
+                LIVE: "Live era"}
 
 
 def _env(name, default):
@@ -37,7 +39,7 @@ they he she my your our their me us them there here any some get got have has ha
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS chunks(
   id INTEGER PRIMARY KEY,
-  server TEXT NOT NULL,             -- classic|sandstorm|emu|shared
+  server TEXT NOT NULL,             -- classic|sandstorm|emu|shared|live
   title TEXT, body TEXT NOT NULL,
   source TEXT NOT NULL,             -- official|community|patch
   ref TEXT, answer_id INTEGER,
@@ -274,28 +276,33 @@ def _fts_query(text):
     return " OR ".join(terms)
 
 
-def search(query, server, compare=False, limit=6):
+def search(query, server, compare=False, limit=6, live=0):
+    """Entries for this server plus shared ones (every server in compare mode), then up to `live` live-era entries
+    that contain every word of the query."""
     m = _fts_query(query)
     if not m:
         return []
     toks = [f'"{t}"' for t in _words(query) if t not in STOP and len(t) > 1][:12]
-    if len(toks) > 1:
-        both = _search(" AND ".join(toks), server, compare, limit)
-        if len(both) >= (limit * 2 if compare else limit):
-            return both
-        seen = {r["id"] for r in both}
-        return both + [r for r in _search(m, server, compare, limit) if r["id"] not in seen][:(limit * 2 if compare else limit) - len(both)]
-    return _search(m, server, compare, limit)
+    want = limit * 2 if compare else limit
+    rows = _search(" AND ".join(toks), server, compare, limit) if len(toks) > 1 else []
+    if len(rows) < want:
+        seen = {r["id"] for r in rows}
+        rows += [r for r in _search(m, server, compare, limit) if r["id"] not in seen][:want - len(rows)]
+    if live and toks:
+        rows += q(_BASE + "AND c.server=? ORDER BY r LIMIT ?", (" AND ".join(toks), LIVE, live))
+    return rows
+
+
+_BASE = ("SELECT c.id,c.server,c.title,c.body,c.source,c.disputed,c.contested,c.answer_id,c.ref,"
+         "(SELECT p.title FROM answers a JOIN patches p ON p.id=a.outdated_by WHERE a.id=c.answer_id) AS outdated,"
+         "bm25(chunks_fts,5.0,1.0) AS r "
+         "FROM chunks_fts JOIN chunks c ON c.id=chunks_fts.rowid WHERE chunks_fts MATCH ? ")
 
 
 def _search(m, server, compare, limit):
-    base = ("SELECT c.id,c.server,c.title,c.body,c.source,c.disputed,c.contested,c.answer_id,c.ref,"
-            "(SELECT p.title FROM answers a JOIN patches p ON p.id=a.outdated_by WHERE a.id=c.answer_id) AS outdated,"
-            "bm25(chunks_fts,5.0,1.0) AS r "
-            "FROM chunks_fts JOIN chunks c ON c.id=chunks_fts.rowid WHERE chunks_fts MATCH ? ")
     if compare:
-        return q(base + "ORDER BY r LIMIT ?", (m, limit * 2))
-    return q(base + "AND c.server IN (?, 'shared') ORDER BY r LIMIT ?", (m, server, limit))
+        return q(_BASE + "AND c.server<>? ORDER BY r LIMIT ?", (m, LIVE, limit * 2))
+    return q(_BASE + "AND c.server IN (?, 'shared') ORDER BY r LIMIT ?", (m, server, limit))
 
 
 # ---------------- unknowns ----------------

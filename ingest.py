@@ -72,7 +72,7 @@ def chunk_markdown(text):
 
 def load(kb_dir="kb"):
     rows, groups, digest = [], [], hashlib.sha1()
-    for server in ("shared",) + db.SERVERS:
+    for server in ("shared",) + db.SERVERS + (db.LIVE,):
         d = os.path.join(kb_dir, server)
         if not os.path.isdir(d):
             continue

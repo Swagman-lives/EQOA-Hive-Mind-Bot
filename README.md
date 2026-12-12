@@ -232,6 +232,7 @@ kb/
   classic/     EQOA Classic only
   sandstorm/   Sandstorm only
   emu/         EQOA EMU only
+  live/        guides from the original live game: a fallback on every server
 ```
 
 Every `#`, `##` or `###` heading starts a new searchable entry. Keep one topic per heading and name things explicitly
@@ -240,7 +241,10 @@ Imported wiki text keeps its original license. Files starting with `_` are skipp
 
 `kb/classic/` holds Classic's game data (quests, drops, items, merchants, spells, masteries, recipes, factions, NPC
 locations, fishing, teleports, buff stacking, stats) and `kb/sandstorm/` Sandstorm's (items, NPCs and drops, quests and
-walkthroughs, zones, XP camps, achievements, rare encounters, guides). Most of it is generated; `docs/MAINTAINER.md`
+walkthroughs, zones, XP camps, achievements, rare encounters, guides). `kb/live/` holds the guides of the live-era
+forum EQoA Quest, Lore, & More... restated as facts. The bot uses those only when nothing current answers a question,
+says they're from the live game and may not match the server (or have been right even then), and sends the question
+to the queue so the hive can confirm it. Most of it is generated; `docs/MAINTAINER.md`
 (section 21) says which files are hand-written.
 
 **Slang goes in `kb/shared/glossary.md`**, one line per term, like `- FP, Fport = Freeport`. Every term on a line

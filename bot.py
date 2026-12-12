@@ -51,6 +51,7 @@ USER_COOLDOWN = int(os.environ.get("USER_COOLDOWN", 15))                    # se
 MIN_ACCOUNT_DAYS = int(os.environ.get("MIN_ACCOUNT_DAYS", 7))              # to vote/answer
 MIN_MEMBER_DAYS = int(os.environ.get("MIN_MEMBER_DAYS", 3))                # days in the guild, to vote/answer
 HISTORY_MESSAGES = int(os.environ.get("HISTORY_MESSAGES", 8))
+LIVE_RESULTS = int(os.environ.get("LIVE_RESULTS", 2))
 MAX_TOOL_ROUNDS = 5
 MAX_IMAGES, MAX_IMAGE_BYTES = 3, 5 * 1024 * 1024
 NO_PINGS = discord.AllowedMentions.none()
@@ -72,10 +73,15 @@ answer and mention that community reports differ (official info may be outdated)
 - [PATCH] entries are patch notes and are the newest information: they beat both [OFFICIAL] and [COMMUNITY] entries. \
 When you rely on one, name the patch. A community entry marked [MAY BE OUTDATED] was flagged after a patch; if you \
 use it, say it may no longer be accurate.
+- [LIVE ERA] entries come from player guides written for the original live game, which closed in 2012. They may not \
+match any server today, and some were wrong even then. Use one only when no other entry answers the question, and \
+never over an [OFFICIAL], [PATCH] or [COMMUNITY] entry. When you do, say the info comes from a live-era guide, may not \
+match this server and may not have been accurate even then, then call report_unknown so the hive can confirm it for \
+this server.
 - When a fact comes from a [COMMUNITY] entry, say so briefly ("per a community answer"). If it's marked [DISPUTED], \
 say the community currently disputes it. If entries are marked [CONTESTED], present each version.
 - If the results don't answer the question, call report_unknown once, then tell the user in one sentence that the \
-hive doesn't know this yet. Don't guess, and don't describe the queue: the bot adds that part itself.
+hive doesn't know this yet (or, after live-era info, that the hive hasn't confirmed it for this server yet). Don't guess, and don't describe the queue: the bot adds that part itself.
 - If asked what you know, what you can help with, or what information you have, search_kb for "What the Hive \
 Mind knows" and answer from that entry.
 - Only call read_chat if the question depends on earlier messages in the channel ("same problem as above", \
@@ -304,13 +310,14 @@ def _attr(s):
 
 def format_search(query, server, compare, seen=None):
     parts = []
-    for r in db.search(query, server, compare):
+    for r in db.search(query, server, compare, live=LIVE_RESULTS):
         if seen is not None and r["id"] in seen:
             parts.append(f'<kb_entry entry="{r["id"]}">(already shown above)</kb_entry>')
             continue
         if seen is not None:
             seen[r["id"]] = r
-        tags = [{"official": "OFFICIAL", "patch": "PATCH"}.get(r["source"], "COMMUNITY")]
+        tags = (["LIVE ERA"] if r["server"] == db.LIVE
+                else [{"official": "OFFICIAL", "patch": "PATCH"}.get(r["source"], "COMMUNITY")])
         if r["outdated"]:
             tags.append("MAY BE OUTDATED")
         if r["disputed"]:
