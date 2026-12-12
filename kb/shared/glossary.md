@@ -30,3 +30,5 @@ Run /kb reload after editing. This file is also a normal KB entry, so the bot ca
 - OFF MOD = offensive mod, offensive modifier
 - DEF MOD = defensive mod, defensive modifier
 - HP = hit points, health
+- lycanthropy = were infection, were fever, lycan infection, lycan
+- were form = lycan form, beast form
