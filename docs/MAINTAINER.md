@@ -708,8 +708,9 @@ count, so the next one covers that range again.
 
 **The three checks:**
 1. **Answer accuracy.** Every bot answer that cited KB entries (the bot saves its answer text in `replies`). Sonnet
-   sees the question, the answer and the cited entries, 10 answers per request, and reports answers that state
-   something the entries don't support, or get them wrong. Rewording and "I don't know" are fine.
+   sees the question, the answer and the cited entries whole (as the bot saw them), 10 answers per request, and
+   reports answers that state something the entries don't support, or get them wrong. Rewording and "I don't know"
+   are fine. A finding quotes the whole answer, cut at a word with "..." only when it won't fit one Discord message.
 2. **Missed duplicates.** All open questions on each server, up to 300. Sonnet reports groups that ask the same thing,
    keeping the one with the most askers.
 3. **Missed answers.** New queue questions since the last review. Each one is run through the KB search again, and

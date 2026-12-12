@@ -1901,7 +1901,7 @@ async def review_patch(server, title, body, chunks, guild_id):
     cands = db.patch_candidates(server, [f"{t}\n{b}" for t, b in chunks])
     if not cands:
         return [], 0
-    entries = "\n".join(f'<kb_entry entry="{i}" title="{_attr(r["title"])}">\n{sanitize.for_prompt(r["body"][:1500])}'
+    entries = "\n".join(f'<kb_entry entry="{i}" title="{_attr(r["title"])}">\n{sanitize.for_prompt(r["body"])}'
                         f'\n</kb_entry>' for i, r in enumerate(cands, 1))
     prompt = (f'<patch_notes server="{label(server)}" title="{_attr(title)}">\n{sanitize.for_prompt(body)}\n'
               f'</patch_notes>\n\n{entries}')
@@ -2074,7 +2074,7 @@ def build_review(after_reply, after_unknown, upto_reply, upto_unknown, since):
             for n, s in enumerate(json.loads(r["sources"]), 1):
                 body = db.source_text(s)
                 if body:
-                    srcs.append(f'<entry n="{n}" title="{_attr(s["title"])}">{sanitize.for_prompt(body[:1200])}</entry>')
+                    srcs.append(f'<entry n="{n}" title="{_attr(s["title"])}">{sanitize.for_prompt(body)}</entry>')
             parts.append(f'<reply id="{r["id"]}">\n<question>{sanitize.for_prompt(r["question"])}</question>\n'
                          f'<answer>{sanitize.for_prompt(r["answer"][:2000])}</answer>\n' + "\n".join(srcs)
                          + "\n</reply>")
@@ -2105,7 +2105,7 @@ def answerable_requests(questions):
             for hit in db.search(r["question"], r["server"]):
                 entries.append({"title": hit["title"], "source": hit["source"]})
                 found.append(f'<entry n="{len(entries)}" title="{_attr(hit["title"])}">'
-                             f'{sanitize.for_prompt(hit["body"][:1200])}</entry>')
+                             f'{sanitize.for_prompt(hit["body"])}</entry>')
             if found:
                 parts.append(f'<question id="{r["id"]}">{sanitize.for_prompt(r["question"])}</question>\n'
                              + "\n".join(found))
@@ -2182,11 +2182,22 @@ def review_findings(review_id, meta, resp):
     return made
 
 
+def quoted(text, room):
+    """text as a Discord block quote, every line quoted, cut at a word with "..." to fit room characters."""
+    text = text.strip()
+    if len(text) > room:
+        text = text[:max(room - 3, 0)].rsplit(None, 1)[0].rstrip(",;:") + "..."
+    return "\n".join("> " + line if line.strip() else ">" for line in text.splitlines())
+
+
 def finding_text(f):
     d = f["data"]
     if f["kind"] == "accuracy":
-        return (f"**Answer check** · {d['verdict']} · {label(d['server']) if d['server'] else 'compared servers'}\n"
-                f"> **Q:** {d['question'][:300]}\n> **A:** {(d['answer'] or '')[:600]}\n**Problem:** {d['issue']}")
+        head = (f"**Answer check** · {d['verdict']} · {label(d['server']) if d['server'] else 'compared servers'}\n"
+                f"> **Q:** {d['question'][:300]}\n")
+        tail = f"\n**Problem:** {d['issue']}"
+        room = 1900 - len(head) - len(tail)
+        return head + quoted("**A:** " + (d["answer"] or ""), room - room // 10) + tail
     if f["kind"] == "duplicates":
         keep = db.get_unknown(d["keep"])
         lines = [f"Keep **#{d['keep']}**: {keep['question'] if keep else '(gone)'}"]
