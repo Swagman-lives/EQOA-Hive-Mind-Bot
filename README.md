@@ -209,7 +209,7 @@ before production.**
 
 | Command | What |
 |---|---|
-| `/kb promote <answer_id>` · `/kb reject <answer_id>` | Force an answer into the KB (locked) or out. Your pick decides that question: other answers to it leave the KB and can't get in by votes. Type words from the question or answer (or its id) and pick it from the list |
+| `/kb promote <answer_id>` · `/kb reject <answer_id>` | Force an answer into the KB (locked) or out. Your pick stays; other answers to that question need 2 more points than usual to join it (then both are marked contested), and players voting your pick below 0 mark it disputed. Type words from the question or answer (or its id) and pick it from the list |
 | `/kb merge <question_id> <into_id>` | Combine duplicate questions: askers, answers and votes move to the kept one |
 | `/kb grant <user> <server> <title>` · `/kb ungrant` | Seed or remove a minimum title |
 | `/kb thresholds [server score voters]` | Show or change promotion thresholds |

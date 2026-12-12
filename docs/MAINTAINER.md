@@ -77,7 +77,7 @@ Everything is tagged by **game server**: EQOA Classic, Sandstorm, EQOA EMU, or "
 | **Contested** | Two or more answers to the same question are in the KB because they were close in votes. The bot presents each. |
 | **Pulled** | A promoted answer voted down to −3. Removed from the KB and closed. |
 | **Rejected** | A pending answer voted down to −3 (with 3+ voters). Closed. |
-| **Locked** | You force-promoted it with `/kb promote`. Votes can't demote, dispute or pull it, and while it stands no other answer to that question gets in by votes (section 9.3). |
+| **Locked** | You force-promoted it with `/kb promote`. Votes can't demote or pull it (below 0 it's marked disputed), and while it stands other answers to that question need 2 more points to get in (section 9.3). |
 | **Title** | Newcomer, Contributor, Veteran or Guru, earned per game server from promoted answers. Sets vote weight. |
 | **Reliability score** | Weighted 👍 minus weighted 👎. Shown on every answer in the queue. (Called `net` in the code and database.) |
 | **Rating** | 👍 / 👎 on the bot's own answer in the ask channel. Becomes real votes on the community entries it used. |
@@ -546,10 +546,13 @@ the 30-minute sweep. It recalculates the whole question from scratch:
 
 **Step 3: winner takes it.**
 - **The maintainer's pick comes first:** if the question has a locked answer (one you promoted with `/kb promote`),
-  the locked answers are the only ones kept. Any other answer that had got in by votes is **outvoted** (back to
-  pending, out of the KB), votes can't promote another while your pick stands, and your picks aren't marked
-  contested. Promote a second answer yourself to keep both; `/kb reject` on your pick hands the question back to
-  the votes.
+  it's kept, and other answers stay only on their own votes, with a higher bar: they must qualify (step 2) with the
+  score raised by `CLOSE_MARGIN` (2), so with EMU's +3 they need +5. Being close to your pick isn't enough. An answer
+  that got in by votes before your pick and doesn't clear that bar is **outvoted** (back to pending, out of the KB).
+  The raised bar shows on the post ("pending, needs a score of +5"). If a community answer does clear it, it joins
+  your pick and both are marked contested, so the bot gives both; the **Promoted** line in the activity log tells
+  you. Your own picks alone aren't contested. Votes never remove your pick, but below 0 it's marked **disputed**,
+  so the bot warns it may be wrong. `/kb reject` on your pick hands the question back to the votes.
 - Otherwise, among the candidates, the highest reliability score wins. Answers flagged "may be outdated" by a patch don't count here when a
   fresh candidate exists (section 12): the winner is picked from fresh answers only, and flagged ones are dropped.
 - Any candidate within **2** of the winner (`CLOSE_MARGIN`) is kept too, and **all kept answers are marked contested**.
@@ -559,6 +562,7 @@ the 30-minute sweep. It recalculates the whole question from scratch:
 
 **Step 4: flags.**
 - A kept, unlocked answer with a score of **0 or below** is **disputed**: it stays in the KB, and the bot says it's disputed.
+  A locked answer is disputed only **below 0**, since your picks often have no votes.
 - The question becomes **answered** if a kept answer isn't flagged "may be outdated", or **open** otherwise. A
   question can reopen.
 
