@@ -2,6 +2,11 @@
 
 *Created by Swagman.*
 
+**[Add the Hive Mind to your Discord](https://discord.com/oauth2/authorize?client_id=1580753023343525991&permissions=309237763072&integration_type=0&scope=bot+applications.commands)**
+
+Once it joins, it posts a setup message for the Discord's admins: pick which game server the Discord plays, an ask
+channel and a queue forum ("For Discord admins" below has the details).
+
 A Discord knowledge bot for **EverQuest Online Adventures** communities, powered by Claude: Haiku 5.5 answers questions, and Sonnet 5.5 double-checks its work every night. It answers
 questions from a shared knowledge base (KB). When it doesn't know something, the community teaches it.
 
@@ -153,9 +158,10 @@ The code is AGPL-3.0, so you can read all of it or run your own copy.
 2. **Bot tab:** turn **Message Content Intent** on, and Server Members and Presence off. **Public Bot** should be off
    for a dev bot and on for production. **Requires OAuth2 Code Grant:** off.
 3. **Installation tab:** **Guild Install** only, with scopes `bot` and `applications.commands`, permissions
-   **309237763136** (View Channels, Send Messages, Send Messages in Threads, Create Public Threads, Embed Links, Attach
-   Files, Read Message History, Add Reactions). Manual link:
-   `https://discord.com/oauth2/authorize?client_id=YOUR_APP_ID&scope=bot+applications.commands&permissions=309237763136`
+   **309237763072** (View Channels, Send Messages, Send Messages in Threads, Create Public Threads, Embed Links, Attach
+   Files, Read Message History). Manual link:
+   `https://discord.com/oauth2/authorize?client_id=YOUR_APP_ID&permissions=309237763072&integration_type=0&scope=bot+applications.commands`
+   (the live bot's link is at the top of this README)
 4. **Make a private maintainer Discord** with a text channel for the activity log (any name), and invite the bot there
    too.
 
