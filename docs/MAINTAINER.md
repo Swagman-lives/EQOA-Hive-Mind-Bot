@@ -975,7 +975,7 @@ asker's display name is sent to Anthropic with the question, and kept in `jobs` 
 | `MAINTAINER_GUILD_ID` | empty | Your private Discord, where `/kb` lives |
 | `LOG_CHANNEL_ID` | empty | Activity log channel in that Discord (off if empty) |
 | `SOURCE_URL` | empty | Repo link at the bottom of the join message |
-| `DEV_GUILD_ID` | empty | Test Discords (comma-separated) for instant command registration. **Leave empty in production.** |
+| `DEV_GUILD_ID` | empty | Test Discords (comma-separated) for instant command registration; no global commands while set. **Leave empty in production.** A Discord taken out of it has its copied commands removed at the next start, so they don't show twice. |
 | `MODEL` | `claude-haiku-5-5` | Model for live questions |
 | `REVIEW_MODEL` | `claude-sonnet-5-5` | Model for patch reviews and the nightly review |
 | `REVIEW_HOUR_UTC` | 8 | Hour (UTC) the nightly review starts |

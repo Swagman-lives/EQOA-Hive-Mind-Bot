@@ -1520,6 +1520,20 @@ async def on_guild_remove(guild):
 
 
 @bot.event
+async def drop_old_dev_commands():
+    """A Discord taken out of DEV_GUILD_ID keeps its copied commands, shown twice beside the global ones: empty them
+    once. Before command_guilds was kept, every Discord with settings is treated as having had them."""
+    saved = db.get_meta("command_guilds")
+    old = set(json.loads(saved)) if saved else set(db.known_guild_ids())
+    for gid in old - set(DEV_GUILD_IDS) - {MAINTAINER_GUILD_ID}:
+        try:
+            await bot.tree.sync(guild=discord.Object(gid))
+            log.info("removed test commands from guild %s", gid)
+        except discord.HTTPException as e:
+            log.warning("couldn't remove test commands from guild %s: %s", gid, e)
+    db.set_meta("command_guilds", json.dumps(DEV_GUILD_IDS))
+
+
 async def setup_hook():
     db.init()
     if AUTO_INGEST and os.path.isdir(KB_DIR):
@@ -1541,6 +1555,7 @@ async def setup_hook():
         await bot.tree.sync()
     if MAINTAINER_GUILD_ID and MAINTAINER_GUILD_ID not in DEV_GUILD_IDS:
         await bot.tree.sync(guild=discord.Object(MAINTAINER_GUILD_ID))
+    await drop_old_dev_commands()
     live = db.live_post_uids()
     DIRTY.update(live)
     log.info("re-checking %d queued question(s) against their posts", len(live))
