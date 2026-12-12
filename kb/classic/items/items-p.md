@@ -51,27 +51,27 @@ Packmaster's Band of Darkness: Slot: Ring. Level required: 60. Classes: all clas
 ## padded boots, item
 padded boots: Slot: Feet. Level required: 20. Classes: all classes. Races: all races. Stats: +10 AC. Durability 50. Value 275 tunar.
 
-padded boots is sold by: Hidescraper Yipp (an instance), Merchant Darcy (Halas), Seamster Conan (Odus), Seamsteress Kella (Odus), Seamstress Milas (Odus), Tailor Ciryon Google (Hazinak), Tailor Dunst (Forkwatch), Tailor Eroz (Neriak, Nektulos), Tailor Foderhoffen (Freeport), Tailor Grigrot (Basher's Enclave), Tailor Grunrich (Halas), Tailor Hender (Fayspire), Tailor Hetha (the Rathe Mountains), Tailor Jhal (Highbourne), Tailor Johey (Qeynos), Tailor Kirwick (Surefall Glade), Tailor Nanya (North Kithicor), Tailor Nelsnim (Blakedown), Tailor Plenlip (Klick'Anon), Tailor Unga (Grobb).
+padded boots is sold by: Hidescraper Yipp (the Homelands), Merchant Darcy (Halas), Seamster Conan (Odus), Seamsteress Kella (Odus), Seamstress Milas (Odus), Tailor Ciryon Google (Hazinak), Tailor Dunst (Forkwatch), Tailor Eroz (Neriak, Nektulos), Tailor Foderhoffen (Freeport), Tailor Grigrot (Basher's Enclave), Tailor Grunrich (Halas), Tailor Hender (Fayspire), Tailor Hetha (the Rathe Mountains), Tailor Jhal (Highbourne), Tailor Johey (Qeynos), Tailor Kirwick (Surefall Glade), Tailor Nanya (North Kithicor), Tailor Nelsnim (Blakedown), Tailor Plenlip (Klick'Anon), Tailor Unga (Grobb).
 
 ## padded bracers, item
 padded bracers: Slot: Both forearms (bracers). Level required: 20. Classes: all classes. Races: all races. Stats: +15 AC. Durability 50. Value 317 tunar.
 
-padded bracers is sold by: Hidescraper Yipp (an instance), Merchant Darcy (Halas), Seamster Conan (Odus), Seamsteress Kella (Odus), Seamstress Milas (Odus), Tailor Ciryon Google (Hazinak), Tailor Dunst (Forkwatch), Tailor Eroz (Neriak, Nektulos), Tailor Foderhoffen (Freeport), Tailor Grigrot (Basher's Enclave), Tailor Grunrich (Halas), Tailor Hender (Fayspire), Tailor Hetha (the Rathe Mountains), Tailor Jhal (Highbourne), Tailor Johey (Qeynos), Tailor Kirwick (Surefall Glade), Tailor Nanya (North Kithicor), Tailor Nelsnim (Blakedown), Tailor Plenlip (Klick'Anon), Tailor Unga (Grobb).
+padded bracers is sold by: Hidescraper Yipp (the Homelands), Merchant Darcy (Halas), Seamster Conan (Odus), Seamsteress Kella (Odus), Seamstress Milas (Odus), Tailor Ciryon Google (Hazinak), Tailor Dunst (Forkwatch), Tailor Eroz (Neriak, Nektulos), Tailor Foderhoffen (Freeport), Tailor Grigrot (Basher's Enclave), Tailor Grunrich (Halas), Tailor Hender (Fayspire), Tailor Hetha (the Rathe Mountains), Tailor Jhal (Highbourne), Tailor Johey (Qeynos), Tailor Kirwick (Surefall Glade), Tailor Nanya (North Kithicor), Tailor Nelsnim (Blakedown), Tailor Plenlip (Klick'Anon), Tailor Unga (Grobb).
 
 ## padded gloves, item
 padded gloves: Slot: Hands. Level required: 20. Classes: all classes. Races: all races. Stats: +15 AC. Durability 50. Value 317 tunar.
 
-padded gloves is sold by: Hidescraper Yipp (an instance), Merchant Baine (Qeynos), Merchant Darcy (Halas), Seamster Conan (Odus), Seamsteress Kella (Odus), Seamstress Milas (Odus), Tailor Ciryon Google (Hazinak), Tailor Dunst (Forkwatch), Tailor Eroz (Neriak, Nektulos), Tailor Foderhoffen (Freeport), Tailor Grigrot (Basher's Enclave), Tailor Grunrich (Halas), Tailor Hender (Fayspire), Tailor Hetha (the Rathe Mountains), Tailor Jhal (Highbourne), Tailor Johey (Qeynos), Tailor Kirwick (Surefall Glade), Tailor Nanya (North Kithicor), Tailor Nelsnim (Blakedown), Tailor Plenlip (Klick'Anon), Tailor Unga (Grobb).
+padded gloves is sold by: Hidescraper Yipp (the Homelands), Merchant Baine (Qeynos), Merchant Darcy (Halas), Seamster Conan (Odus), Seamsteress Kella (Odus), Seamstress Milas (Odus), Tailor Ciryon Google (Hazinak), Tailor Dunst (Forkwatch), Tailor Eroz (Neriak, Nektulos), Tailor Foderhoffen (Freeport), Tailor Grigrot (Basher's Enclave), Tailor Grunrich (Halas), Tailor Hender (Fayspire), Tailor Hetha (the Rathe Mountains), Tailor Jhal (Highbourne), Tailor Johey (Qeynos), Tailor Kirwick (Surefall Glade), Tailor Nanya (North Kithicor), Tailor Nelsnim (Blakedown), Tailor Plenlip (Klick'Anon), Tailor Unga (Grobb).
 
 ## padded helm, item
 padded helm: Slot: Head. Level required: 20. Classes: all classes. Races: all races. Stats: +8 AC. Durability 50. Value 289 tunar.
 
-padded helm is sold by: Hidescraper Yipp (an instance), Merchant Darcy (Halas), Seamster Conan (Odus), Seamsteress Kella (Odus), Seamstress Milas (Odus), Tailor Ciryon Google (Hazinak), Tailor Dunst (Forkwatch), Tailor Eroz (Neriak, Nektulos), Tailor Foderhoffen (Freeport), Tailor Grigrot (Basher's Enclave), Tailor Grunrich (Halas), Tailor Hender (Fayspire), Tailor Hetha (the Rathe Mountains), Tailor Jhal (Highbourne), Tailor Johey (Qeynos), Tailor Kirwick (Surefall Glade), Tailor Nanya (North Kithicor), Tailor Nelsnim (Blakedown), Tailor Plenlip (Klick'Anon), Tailor Unga (Grobb).
+padded helm is sold by: Hidescraper Yipp (the Homelands), Merchant Darcy (Halas), Seamster Conan (Odus), Seamsteress Kella (Odus), Seamstress Milas (Odus), Tailor Ciryon Google (Hazinak), Tailor Dunst (Forkwatch), Tailor Eroz (Neriak, Nektulos), Tailor Foderhoffen (Freeport), Tailor Grigrot (Basher's Enclave), Tailor Grunrich (Halas), Tailor Hender (Fayspire), Tailor Hetha (the Rathe Mountains), Tailor Jhal (Highbourne), Tailor Johey (Qeynos), Tailor Kirwick (Surefall Glade), Tailor Nanya (North Kithicor), Tailor Nelsnim (Blakedown), Tailor Plenlip (Klick'Anon), Tailor Unga (Grobb).
 
 ## padded leggings, item
 padded leggings: Slot: Legs. Level required: 20. Classes: all classes. Races: all races. Stats: +20 AC. Durability 50. Value 344 tunar.
 
-padded leggings is sold by: Hidescraper Yipp (an instance), Merchant Darcy (Halas), Seamster Conan (Odus), Seamsteress Kella (Odus), Seamstress Milas (Odus), Tailor Ciryon Google (Hazinak), Tailor Dunst (Forkwatch), Tailor Eroz (Neriak, Nektulos), Tailor Foderhoffen (Freeport), Tailor Grigrot (Basher's Enclave), Tailor Grunrich (Halas), Tailor Hender (Fayspire), Tailor Hetha (the Rathe Mountains), Tailor Jhal (Highbourne), Tailor Johey (Qeynos), Tailor Kirwick (Surefall Glade), Tailor Nanya (North Kithicor), Tailor Nelsnim (Blakedown), Tailor Plenlip (Klick'Anon), Tailor Unga (Grobb).
+padded leggings is sold by: Hidescraper Yipp (the Homelands), Merchant Darcy (Halas), Seamster Conan (Odus), Seamsteress Kella (Odus), Seamstress Milas (Odus), Tailor Ciryon Google (Hazinak), Tailor Dunst (Forkwatch), Tailor Eroz (Neriak, Nektulos), Tailor Foderhoffen (Freeport), Tailor Grigrot (Basher's Enclave), Tailor Grunrich (Halas), Tailor Hender (Fayspire), Tailor Hetha (the Rathe Mountains), Tailor Jhal (Highbourne), Tailor Johey (Qeynos), Tailor Kirwick (Surefall Glade), Tailor Nanya (North Kithicor), Tailor Nelsnim (Blakedown), Tailor Plenlip (Klick'Anon), Tailor Unga (Grobb).
 
 ## Padded Snake Booties, item
 Padded Snake Booties: Slot: Feet. Level required: 28. Classes: Warrior, Ranger, Paladin, Shadow Knight, Cleric. Races: all races. Stats: +5 STR, +5 STA, +5 AGI, +5 DEX, +86 AC. Flags: NO TRADE. Durability 60. Value 2,515 tunar.
@@ -79,7 +79,7 @@ Padded Snake Booties: Slot: Feet. Level required: 28. Classes: Warrior, Ranger, 
 ## padded tunic, item
 padded tunic: Slot: Chest. Level required: 20. Classes: all classes. Races: all races. Stats: +30 AC. Durability 50. Value 405 tunar.
 
-padded tunic is sold by: Hidescraper Yipp (an instance), Merchant Darcy (Halas), Seamster Conan (Odus), Seamsteress Kella (Odus), Seamstress Milas (Odus), Tailor Ciryon Google (Hazinak), Tailor Dunst (Forkwatch), Tailor Eroz (Neriak, Nektulos), Tailor Foderhoffen (Freeport), Tailor Grigrot (Basher's Enclave), Tailor Grunrich (Halas), Tailor Hender (Fayspire), Tailor Hetha (the Rathe Mountains), Tailor Jhal (Highbourne), Tailor Johey (Qeynos), Tailor Kirwick (Surefall Glade), Tailor Nanya (North Kithicor), Tailor Nelsnim (Blakedown), Tailor Plenlip (Klick'Anon), Tailor Unga (Grobb).
+padded tunic is sold by: Hidescraper Yipp (the Homelands), Merchant Darcy (Halas), Seamster Conan (Odus), Seamsteress Kella (Odus), Seamstress Milas (Odus), Tailor Ciryon Google (Hazinak), Tailor Dunst (Forkwatch), Tailor Eroz (Neriak, Nektulos), Tailor Foderhoffen (Freeport), Tailor Grigrot (Basher's Enclave), Tailor Grunrich (Halas), Tailor Hender (Fayspire), Tailor Hetha (the Rathe Mountains), Tailor Jhal (Highbourne), Tailor Johey (Qeynos), Tailor Kirwick (Surefall Glade), Tailor Nanya (North Kithicor), Tailor Nelsnim (Blakedown), Tailor Plenlip (Klick'Anon), Tailor Unga (Grobb).
 
 ## Page of Raining Ashes, item
 Page of Raining Ashes: Level required: 1. Flags: NO TRADE. No vendor value.
@@ -208,12 +208,12 @@ Panther Earrings is a world drop: a random drop in any biome (generic loot table
 ## Panther Form, item
 Panther Form: Level required: 60. Classes: Ranger, Monk, Bard, Rogue, Alchemist. Races: Human, Elf, Dark Elf, Gnome, Dwarf, Barbarian, Halfling, Erudite, Froglok. Value 3,086 tunar.
 
-Panther Form is sold by: Alchemist Fromel (Klick'Anon), Chemist Carla (Freeport), Merchant Bodhi (Qeynos), Merchant Cordon (Freeport), Merchant Laurel (Surefall Glade), Merchant Morian (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Panther Form is sold by: Alchemist Fromel (Klick'Anon), Chemist Carla (Freeport), Merchant Bodhi (Qeynos), Merchant Cordon (Freeport), Merchant Laurel (Surefall Glade), Merchant Morian (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Panther's Alacrity, item
 Panther's Alacrity: Level required: 60. Classes: Ranger, Monk, Bard, Rogue, Alchemist. Races: Human, Elf, Dark Elf, Gnome, Dwarf, Barbarian, Halfling, Erudite, Froglok. Value 3,086 tunar.
 
-Panther's Alacrity is sold by: Alchemist Fromel (Klick'Anon), Chemist Carla (Freeport), Merchant Bodhi (Qeynos), Merchant Cordon (Freeport), Merchant Laurel (Surefall Glade), Merchant Morian (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Panther's Alacrity is sold by: Alchemist Fromel (Klick'Anon), Chemist Carla (Freeport), Merchant Bodhi (Qeynos), Merchant Cordon (Freeport), Merchant Laurel (Surefall Glade), Merchant Morian (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## pants of mischief, item
 pants of mischief: Slot: Legs. Level required: 51. Classes: Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric, Alchemist. Races: all races. Stats: +15 STA, +165 HP, +180 AC. Durability 50. Value 6,553 tunar.
@@ -1722,7 +1722,7 @@ Philosopher's Jerkin is a world drop: a random drop in the Desert biome, from cr
 ## Phoenix Glory, item
 Phoenix Glory: Level required: 50. Classes: Wizard. Value 2,480 tunar.
 
-Phoenix Glory is sold by: Merchant Aldin (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Phoenix Glory is sold by: Merchant Aldin (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Phoenix Reborn, item
 Phoenix Reborn: Level required: 60. Classes: Wizard. Use effect: Target, Decrease Hitpoints by 9999, aoe Decrease Hitpoints by 5000, Decrease Hitpoints by 14999 to Self. Flags: LORE (only one at a time). Value 4,235 tunar.
@@ -1902,7 +1902,9 @@ Pickpocket is sold by: Merchant Conner (Halas), Merchant Donder (Qeynos), Mercha
 ## pie, item
 pie: Level required: 49. Stats: +49 HP regen. Stacks to 50. Value 798 tunar.
 
-pie is sold by: Barkeep Dunk (Grobb), Bartender Grag (Mt. Hatespike), faerie grocer (Twisted Tower), Grocer Appleby (Qeynos), Grocer Bagby (Forkwatch), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Brassnose (an instance), Grocer Briar (Safitzer's House), Grocer Bulgash (an instance), Grocer Bulka (an instance), Grocer Caldwel (Hazinak), Grocer Calinet (Freeport), Grocer Chopo (Merry-by-Water), Grocer Darkcarver (Gerntar Mines), Grocer Delynn (Forkwatch), Grocer Demelza (Trail's End), Grocer Deorda (Highbourne), Grocer Derg (the Rathe Mountains), Grocer Dewberry (an instance), Grocer Dinkin (Misty Thicket), Grocer Donlo Antala (Merry-by-Water), Grocer Downly (Bobble-by-Water), Grocer Droel (Neriak, Nektulos), Grocer Eghis (Kelinar), Grocer Figgs (Darvar Manor), Grocer Flicker (an instance), Grocer Fren (Forkwatch), Grocer G`Zar (Neriak, Nektulos), Grocer Guzzlewugs (Klick'Anon), Grocer Gwynn (Tak 'Xiz South), Grocer Haegermon (Forkwatch), Grocer Hannibal (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Kelpa (an instance), Grocer Kyoko (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lola (Mariel Village), Grocer Lyrrin (an instance), Grocer Marq (Blakedown), Grocer Marrowby (an instance), Grocer Mary (Surefall Glade), Grocer Maxwell (Wymondham), Grocer Miyanne (an instance), Grocer Modeb (Odus), Grocer Mortinson (Temple of Light), Grocer Mudgrub (an instance), Grocer Nethelia (Fayspire), Grocer Nettlewick (an instance), Grocer Nibbla (an instance), Grocer Novak (Oasis), Grocer Peltham (Fayspire), Grocer Pemmi (an instance), Grocer Penelope (Murnf), Grocer Pilsnay (Odus), Grocer Pippkin (an instance), Grocer Pratchett (Highpass Hold), Grocer Puffstool (an instance), Grocer Quilto (Merry-by-Water), Grocer Redders (Rivervale), Grocer Renold (Strag's Rest), Grocer Saelun (an instance), Grocer Skarn (an instance), Grocer Skreel (an instance), Grocer Slimfinger (Merry-by-Water), Grocer Snaggle (an instance), Grocer Snivvet (an instance), Grocer Spitz (Kara Village), Grocer Sskaya (an instance), Grocer Stenson (Anu Village), Grocer Swiggs (Gerntar Mines), Grocer Talie (Bobble-by-Water), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Unydae (Kelinar), Grocer Willowmere (an instance), Grocer Wolin (Moradhim), Grocer Zaranha (Highpass Hold), Grocer Zurt (the Rathe Mountains).
+pie is sold by: Barkeep Dunk (Grobb), Bartender Grag (Mt. Hatespike), faerie grocer (Twisted Tower), Grocer Appleby (Qeynos), Grocer Bagby (Forkwatch), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Brassnose (the Homelands), Grocer Briar (Safitzer's House), Grocer Bulgash (the Homelands), Grocer Bulka (the Homelands), Grocer Caldwel (Hazinak), Grocer Calinet (Freeport), Grocer Chopo (Merry-by-Water), Grocer Darkcarver (Gerntar Mines), Grocer Delynn (Forkwatch), Grocer Demelza (Trail's End), Grocer Deorda (Highbourne), Grocer Derg (the Rathe Mountains), Grocer Dewberry (the Homelands), Grocer Dinkin (Misty Thicket), Grocer Donlo Antala (Merry-by-Water), Grocer Downly (Bobble-by-Water), Grocer Droel (Neriak, Nektulos), Grocer Eghis (Kelinar), Grocer Figgs (Darvar Manor), Grocer Flicker (the Homelands), Grocer Fren (Forkwatch), Grocer G`Zar (Neriak, Nektulos), Grocer Guzzlewugs (Klick'Anon), Grocer Gwynn (Tak 'Xiz South), Grocer Haegermon (Forkwatch), Grocer Hannibal (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Kelpa (the Homelands), Grocer Kyoko (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lola (Mariel Village), Grocer Lyrrin (the Homelands), Grocer Marq (Blakedown), Grocer Marrowby (the Homelands), Grocer Mary (Surefall Glade), Grocer Maxwell (Wymondham), Grocer Miyanne (the Homelands), Grocer Modeb (Odus), Grocer Mortinson (Temple of Light), Grocer Mudgrub (the Homelands), Grocer Nethelia (Fayspire), Grocer Nettlewick (the Homelands), Grocer Nibbla (the Homelands), Grocer Novak (Oasis), Grocer Peltham (Fayspire), Grocer Pemmi (the Homelands), Grocer Penelope (Murnf), Grocer Pilsnay (Odus), Grocer Pippkin (the Homelands), Grocer Pratchett (Highpass Hold), Grocer Puffstool (the Homelands), Grocer Quilto (Merry-by-Water), Grocer Redders (Rivervale), Grocer Renold (Strag's Rest), Grocer Saelun (the Homelands), Grocer Skarn (the Homelands), Grocer Skreel (the Homelands), Grocer Slimfinger (Merry-by-Water), Grocer Snaggle (the Homelands), Grocer Snivvet (the Homelands), Grocer Spitz (Kara Village), Grocer Sskaya (the Homelands), Grocer Stenson (Anu Village), Grocer Swiggs (Gerntar Mines), Grocer Talie (Bobble-by-Water), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Unydae (Kelinar), Grocer Willowmere (the Homelands), Grocer Wolin (Moradhim), Grocer Zaranha (Highpass Hold).
+
+pie is sold by (continued): Grocer Zurt (the Rathe Mountains).
 
 pie is a reward from the quests: "Lioness Pelts".
 
@@ -2142,7 +2144,7 @@ Pillar of Deads: Level required: 49. Classes: Warrior. Flags: LORE (only one at 
 ## Pillar of Flame, item
 Pillar of Flame: Level required: 55. Classes: Wizard. No vendor value.
 
-Pillar of Flame is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Pillar of Flame is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Pillar of Force, item
 Pillar of Force: Level required: 40. Classes: Warrior. Flags: LORE (only one at a time), NO TRADE. No vendor value.
@@ -2569,7 +2571,7 @@ Plain Walking Stick is a reward from the quests: "A Glade Staff".
 ## plains rations, item
 plains rations: Level required: 1. Stacks to 20. No vendor value.
 
-plains rations is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+plains rations is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Plainscry Longblade, item
 Plainscry Longblade: Slot: Secondary. Weapon type: 1H Slash. Damage 561. Level required: 50. Classes: Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue. Races: all races. Stats: +10 STA, +12 AGI, +8 disease resist, +12 fire resist. Durability 75. Value 4,201 tunar.
@@ -3569,12 +3571,12 @@ Pointy Stick is a world drop: a random drop in the Plains biome, from creatures 
 ## Poison Arrow, item
 Poison Arrow: Level required: 55. Classes: Ranger. Races: Human, Elf, Halfling, Froglok. Value 2,593 tunar.
 
-Poison Arrow is sold by: Merchant Laurel (Surefall Glade), Spell Archivist (an instance), Spell Archivist (Freeport).
+Poison Arrow is sold by: Merchant Laurel (Surefall Glade), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Poison Dart, item
 Poison Dart: Level required: 46. Classes: Rogue. Value 1,800 tunar.
 
-Poison Dart is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Poison Dart is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Poison Dart drops from: Himlar, phantom, spirit.
 
@@ -3898,7 +3900,7 @@ Pommel Earring is a reward from the quests: "The Broken Blade's Soul".
 ## port, item
 port: Level required: 42. Stats: +42 Power regen. Stacks to 50. Value 644 tunar.
 
-port is sold by: Barkeep Dithe (Surefall Glade), Barkeep Florga (the Rathe Mountains), Barkeep Maya (the Rathe Mountains), Barkeep Uta (Grobb), Brewer Dunmar Sootbeard (an instance), Chef Tallik (Wyndhaven), faerie grocer (Twisted Tower), Farmer Phenray (Freeport), Gabble Limpett (Qeynos), Grocer Asyln (Neriak, Nektulos), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Caldwel (Hazinak), Grocer Dela (Rivervale), Grocer Delynn (Forkwatch), Grocer Downly (Bobble-by-Water), Grocer Eghis (Kelinar), Grocer Feran (Freeport), Grocer Figgs (Darvar Manor), Grocer Fren (Forkwatch), Grocer Gera (Qeynos), Grocer Greenwater (Fayspire), Grocer Gujan (Highbourne), Grocer Haegermon (Forkwatch), Grocer Holli (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Keith Newbattle (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lillysnaf (Klick'Anon), Grocer Lindora (Tak 'Xiz South), Grocer Lola (Mariel Village), Grocer Lyrrin (an instance), Grocer Maxwell (Wymondham), Grocer Novak (Oasis), Grocer Patch (Safitzer's House), Grocer Peltham (Fayspire), Grocer Penelope (Murnf), Grocer Poldark (Trail's End), Grocer Pratchett (Highpass Hold), Grocer Puffstool (an instance), Grocer Rythen (Fayspire), Grocer Sala (Odus), Grocer Shortbeard (Gerntar Mines), Grocer Sloan (Blakedown), Grocer Sloan (Misty Thicket), Grocer Spitz (Kara Village), Grocer Stenson (Anu Village), Grocer Strag (Strag's Rest), Grocer Stukthum (Moradhim), Grocer Stumbletoe (Merry-by-Water), Grocer Swiggs (Gerntar Mines), Grocer Tad (Forkwatch), Grocer Talie (Bobble-by-Water), Grocer Tesin (Odus), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Twinkletoes (Merry-by-Water), Grocer Unydae (Kelinar), Grocer Vorlas (Neriak, Nektulos), Grocer Warner (Temple of Light), Grocer Zaranha (Highpass Hold), Innkeeper Halfpint (Wyndhaven), Jack Holson (Freeport), Kilgar Twotoes (Freeport), Merchant Gloresa (Freeport), Ronathan Hamslab (Moradhim).
+port is sold by: Barkeep Dithe (Surefall Glade), Barkeep Florga (the Rathe Mountains), Barkeep Maya (the Rathe Mountains), Barkeep Uta (Grobb), Brewer Dunmar Sootbeard (the Homelands), Chef Tallik (Wyndhaven), faerie grocer (Twisted Tower), Farmer Phenray (Freeport), Gabble Limpett (Qeynos), Grocer Asyln (Neriak, Nektulos), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Caldwel (Hazinak), Grocer Dela (Rivervale), Grocer Delynn (Forkwatch), Grocer Downly (Bobble-by-Water), Grocer Eghis (Kelinar), Grocer Feran (Freeport), Grocer Figgs (Darvar Manor), Grocer Fren (Forkwatch), Grocer Gera (Qeynos), Grocer Greenwater (Fayspire), Grocer Gujan (Highbourne), Grocer Haegermon (Forkwatch), Grocer Holli (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Keith Newbattle (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lillysnaf (Klick'Anon), Grocer Lindora (Tak 'Xiz South), Grocer Lola (Mariel Village), Grocer Lyrrin (the Homelands), Grocer Maxwell (Wymondham), Grocer Novak (Oasis), Grocer Patch (Safitzer's House), Grocer Peltham (Fayspire), Grocer Penelope (Murnf), Grocer Poldark (Trail's End), Grocer Pratchett (Highpass Hold), Grocer Puffstool (the Homelands), Grocer Rythen (Fayspire), Grocer Sala (Odus), Grocer Shortbeard (Gerntar Mines), Grocer Sloan (Blakedown), Grocer Sloan (Misty Thicket), Grocer Spitz (Kara Village), Grocer Stenson (Anu Village), Grocer Strag (Strag's Rest), Grocer Stukthum (Moradhim), Grocer Stumbletoe (Merry-by-Water), Grocer Swiggs (Gerntar Mines), Grocer Tad (Forkwatch), Grocer Talie (Bobble-by-Water), Grocer Tesin (Odus), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Twinkletoes (Merry-by-Water), Grocer Unydae (Kelinar), Grocer Vorlas (Neriak, Nektulos), Grocer Warner (Temple of Light), Grocer Zaranha (Highpass Hold), Innkeeper Halfpint (Wyndhaven), Jack Holson (Freeport), Kilgar Twotoes (Freeport), Merchant Gloresa (Freeport), Ronathan Hamslab (Moradhim).
 
 ## portal charge gem, item
 portal charge gem: No level requirement. Flags: LORE (only one at a time), NO TRADE. Value 120 tunar.
@@ -3987,7 +3989,7 @@ Power Dance is a reward from the quests: "A Bounty in Talons", "A Good Neighbor"
 ## Power Flood, item
 Power Flood: Level required: 57. Classes: Enchanter. Value 3,500 tunar.
 
-Power Flood is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Power Flood is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Power Flood drops from: ancient drudge, bloodthirsty harpy, child of Xrag, mithril gargoyle, Overlord Xrag, Overseer Durekar, pariah of Xrag, shiran harpy.
 
@@ -4047,7 +4049,7 @@ Precision is sold by: Merchant Illa (the Rathe Mountains), Merchant Mingus (Grob
 ## Predacious Instinct, item
 Predacious Instinct: Level required: 55. Classes: Ranger. Races: Human, Elf, Halfling, Froglok. Value 3,086 tunar.
 
-Predacious Instinct is sold by: Merchant Laurel (Surefall Glade), Spell Archivist (an instance), Spell Archivist (Freeport).
+Predacious Instinct is sold by: Merchant Laurel (Surefall Glade), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Predatorial Instinct, item
 Predatorial Instinct: Level required: 49. Classes: Ranger. Races: Human, Elf, Halfling, Froglok. Value 2,058 tunar.
@@ -4249,14 +4251,14 @@ Primal Isle Warsword drops from: Dracoliche.
 ## Primal Malady, item
 Primal Malady: Level required: 57. Classes: Shaman. Races: Troll, Barbarian, Ogre, Froglok. Value 3,500 tunar.
 
-Primal Malady is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Primal Malady is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Primal Malady drops from: ancient drudge, bloodthirsty harpy, child of Xrag, mithril gargoyle, Overlord Xrag, Overseer Durekar, pariah of Xrag, shiran harpy.
 
 ## Primal Spirit, item
 Primal Spirit: Level required: 60. Classes: Shaman. Races: Troll, Barbarian, Ogre, Froglok. No vendor value.
 
-Primal Spirit is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Primal Spirit is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## primal stew, item
 primal stew: No level requirement. Flags: LORE (only one at a time), NO TRADE. No vendor value.
@@ -4985,7 +4987,7 @@ Pristine Zombie Bone drops from: accursed zombie, Grum, patron of Bertoxxulous.
 ## Prodigious Thought, item
 Prodigious Thought: Level required: 55. Classes: Alchemist. Races: Human, Elf, Dark Elf, Gnome, Erudite, Froglok. Value 2,593 tunar.
 
-Prodigious Thought is sold by: Alchemist Fromel (Klick'Anon), Chemist Carla (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Prodigious Thought is sold by: Alchemist Fromel (Klick'Anon), Chemist Carla (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Professor Ceryk's note, item
 Professor Ceryk's note: No level requirement. Flags: NO TRADE. No vendor value.
@@ -5278,7 +5280,7 @@ Pure Emerald Longsword: Slot: Secondary. Weapon type: 1H Slash. Damage 586. Leve
 ## Pure Refinement, item
 Pure Refinement: Level required: 54. Classes: Alchemist. Value 2,500 tunar.
 
-Pure Refinement is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Pure Refinement is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Pure Refinement drops from: accursed maggot, accursed rat, accursed zombie, ancient drudge, anointed mummy, anointed skeleton, bloodthirsty harpy, gargoyle, gargoyle soldier, gargoyle watcher, kobold scout, kobold shaman, mithril gargoyle, Overseer Durekar, shiran harpy.
 
@@ -5320,7 +5322,7 @@ Purified Water Canteen drops from: Taksehir crystal runner, Taksehir foreman.
 ## Purifying Winds of Nife, item
 Purifying Winds of Nife: Level required: 60. Classes: Cleric. Races: Human, Elf, Dark Elf, Gnome, Dwarf, Halfling, Erudite, Froglok. Value 3,086 tunar.
 
-Purifying Winds of Nife is sold by: Merchant Acquine (Qeynos), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Utmar (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Purifying Winds of Nife is sold by: Merchant Acquine (Qeynos), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Utmar (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Purist Gloves, item
 Purist Gloves: Slot: Hands. Level required: 43. Classes: Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric, Alchemist. Races: all races. Stats: +50 HP, +85 AC, +15 poison resist, +15 disease resist. Durability 50. Value 3,391 tunar.

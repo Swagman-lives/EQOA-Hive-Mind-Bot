@@ -4,6 +4,8 @@
 # Classic Totemcaller spells
 
 ## Totemcaller spells by level
+The Totemcaller is an extra class on the Heirloom server, for players on the PC client. Totemcallers speak with the spirits of fire, water, earth and air, and plant totems that do their bidding: they burn foes, mend and quicken companions, and slow the enemy. A Totemcaller fights beside its totems, never with a pet.
+
 Totemcaller spells and abilities by the level they are learned.
 
 

@@ -409,7 +409,7 @@ deep mare is found in: Odus. Level 51 to 55.
 deep plains basilisk is found in: Odus. Level 51 to 55.
 
 ## deep road grub, location
-deep road grub is found in: an instance. Level 1 to 3. Not aggressive.
+deep road grub is found in: the Homelands. Level 1 to 3. Not aggressive.
 
 ## deep scarab, location
 deep scarab is found in: Blackburrow. Level 29.
@@ -418,16 +418,16 @@ deep scarab is found in: Blackburrow. Level 29.
 deep sea ghoul is found in: Al Farak Ruins, Bogman Village, Mariel Village, Muniel's Tea Garden. Level 28 to 35. Aggressive, undead.
 
 ## Deepshore sentinel, location
-Deepshore sentinel is found in: an instance. Level 25.
+Deepshore sentinel is found in: the Homelands. Level 25.
 
 ## Deepwarden Korga Ashvein, location
 Deepwarden Korga Ashvein is found in: Moradhim. Level 40.
 
 ## deepway millipede, location
-deepway millipede is found in: an instance. Level 3 to 4. Not aggressive.
+deepway millipede is found in: the Homelands. Level 3 to 4. Not aggressive.
 
 ## deepweb spider, location
-deepweb spider is found in: an instance. Level 3 to 5. Not aggressive.
+deepweb spider is found in: the Homelands. Level 3 to 5. Not aggressive.
 
 ## defeated Cryptographer, location
 defeated Cryptographer is found in: Secrets. Level 63.
@@ -1096,7 +1096,7 @@ Dram Corma is found in: Oasis. Level 40.
 Dravin Slaerin is found in: Freeport. Level 35.
 
 ## Dread Lord Morvek Ashbeard, location
-Dread Lord Morvek Ashbeard is found in: an instance. Level 50.
+Dread Lord Morvek Ashbeard is found in: the Homelands. Level 50.
 
 ## dread rot, location
 dread rot is found in: Isle of Dread, an instance. Level 53 to 60. Undead.
@@ -1138,7 +1138,7 @@ Dresk the Lost is found in: the Rathe Mountains. Level 57.
 Drew Huckert is found in: Hodstock and Temby. Level 30.
 
 ## drift rat, location
-drift rat is found in: an instance. Level 6 to 7. Not aggressive.
+drift rat is found in: the Homelands. Level 6 to 7. Not aggressive.
 
 ## Driftbone, location
 Driftbone is found in: Northern Ro. Level 17. Undead.
@@ -1240,7 +1240,7 @@ Duncan Scott is found in: Diren Village. Level 30.
 dune mummy is found in: Deathfist Forge, Hazinak, Muniel's Tea Garden, Slithtar Hive, Tomb of Kings. Level 26 to 30. Aggressive, undead.
 
 ## dune snake, location
-dune snake is found in: an instance. Level 2 to 3. Not aggressive.
+dune snake is found in: the Homelands. Level 2 to 3. Not aggressive.
 
 ## Dungeon Warden, location
 Dungeon Warden is found in: an instance. Level 60. Not aggressive.
@@ -1258,10 +1258,10 @@ Durinex U`Dedne is found in: Neriak, Nektulos. Level 21.
 Dushaun Anju is found in: Highbourne. Level 30.
 
 ## dusk beetle, location
-dusk beetle is found in: an instance. Level 2 to 3. Not aggressive.
+dusk beetle is found in: the Homelands. Level 2 to 3. Not aggressive.
 
 ## Duskpaw, location
-Duskpaw is found in: an instance. Level 5. Aggressive.
+Duskpaw is found in: the Homelands. Level 5. Aggressive.
 
 ## dusty millipede, location
 dusty millipede is found in: Odus. Level 30 to 35. Not aggressive.
@@ -1297,7 +1297,7 @@ Dwarven miner is found in: Spider Mine. Level 28.
 dwarven thug is found in: the Rathe Mountains. Level 20.
 
 ## Dwell sentinel, location
-Dwell sentinel is found in: an instance. Level 25.
+Dwell sentinel is found in: the Homelands. Level 25.
 
 ## Dynmath the Tyrant, location
 Dynmath the Tyrant is found in: Whale Hill, an instance. Level 60 to 65. Undead.

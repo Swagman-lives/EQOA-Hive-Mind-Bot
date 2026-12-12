@@ -97,16 +97,16 @@ Ward of Dawn Major is found in: Unkempt North. Level 63.
 Ward of Dawn Minor is found in: Unkempt North. Level 60.
 
 ## Warden Halvek, location
-Warden Halvek is found in: an instance. Level 35.
+Warden Halvek is found in: the Homelands. Level 35.
 
 ## Warden Ironhide, location
-Warden Ironhide is found in: an instance. Level 30.
+Warden Ironhide is found in: the Homelands. Level 30.
 
 ## Warden Larkspur, location
-Warden Larkspur is found in: an instance. Level 30.
+Warden Larkspur is found in: the Homelands. Level 30.
 
 ## Warden Morel, location
-Warden Morel is found in: an instance. Level 30.
+Warden Morel is found in: the Homelands. Level 30.
 
 ## Warder Bladecaller, location
 Warder Bladecaller is found in: Fayspire. Level 40.
@@ -130,7 +130,7 @@ Warder Skydancer is found in: Fayspire. Level 40.
 Warder Whitewater is found in: Fayspire. Level 40.
 
 ## Warleader Krugg, location
-Warleader Krugg is found in: an instance. Level 30.
+Warleader Krugg is found in: the Homelands. Level 30.
 
 ## Warlord Blamot, location
 Warlord Blamot is found in: Fayspire. Level 13.
@@ -166,7 +166,7 @@ Warmonger Tuwgma is found in: Secrets. Level 63.
 Warmonger Ugnar is found in: Secrets. Level 62.
 
 ## Warren sentinel, location
-Warren sentinel is found in: an instance. Level 25.
+Warren sentinel is found in: the Homelands. Level 25.
 
 ## Warrior Bruden, location
 Warrior Bruden is found in: Castle Lightwolf. Level 50.
@@ -214,13 +214,13 @@ Watcher Lightbeard is found in: Shon-To Monastery. Level 45.
 Watcher Mironar is found in: Stone Watchers. Level 50.
 
 ## Watcher Vaeris, location
-Watcher Vaeris is found in: an instance. Level 30.
+Watcher Vaeris is found in: the Homelands. Level 30.
 
 ## Watchful Orderly, location
 Watchful Orderly is found in: Secrets. Level 52.
 
 ## Watchlight Gleam, location
-Watchlight Gleam is found in: an instance. Level 30.
+Watchlight Gleam is found in: the Homelands. Level 30.
 
 ## Watchman Bapsad, location
 Watchman Bapsad is found in: Klick'Anon. Level 35.
@@ -511,16 +511,16 @@ weary treant is found in: Sycamore Joy's Rest. Level 37. Charmable.
 Weary Troll Raider is found in: Kerplunk Outpost. Level 16 to 17.
 
 ## Weaver Fernlight, location
-Weaver Fernlight is found in: an instance. Level 25. Merchant.
+Weaver Fernlight is found in: the Homelands. Level 25. Merchant.
 
 ## Weaver Mossbutton, location
-Weaver Mossbutton is found in: an instance. Level 25. Merchant.
+Weaver Mossbutton is found in: the Homelands. Level 25. Merchant.
 
 ## Weaver Shimra, location
-Weaver Shimra is found in: an instance. Level 25. Merchant.
+Weaver Shimra is found in: the Homelands. Level 25. Merchant.
 
 ## Weaver Tikkri, location
-Weaver Tikkri is found in: an instance. Level 25. Merchant.
+Weaver Tikkri is found in: the Homelands. Level 25. Merchant.
 
 ## Weaver, location
 Weaver is found in: Secrets. Level 50.

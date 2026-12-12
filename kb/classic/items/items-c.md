@@ -138,7 +138,7 @@ Call to Combat is sold by: Merchant Axelgard (Klick'Anon), Merchant Barx (the Ra
 ## Call to Victory, item
 Call to Victory: Level required: 55. Classes: Warrior. Races: Human, Elf, Dark Elf, Gnome, Dwarf, Troll, Barbarian, Halfling, Ogre, Froglok. No vendor value.
 
-Call to Victory is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Call to Victory is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Call to War, item
 Call to War: Level required: 44. Classes: Warrior. Races: Human, Dark Elf, Gnome, Dwarf, Troll, Barbarian, Halfling, Ogre, Froglok. Value 1,663 tunar.
@@ -671,7 +671,7 @@ Celestial Gloves: Slot: Hands. Level required: 20. Classes: Magician. Races: all
 ## Celestial Healing, item
 Celestial Healing: Level required: 60. Classes: Shaman, Cleric. No vendor value.
 
-Celestial Healing is sold by: Druid Elafamae (Murnf), Merchant Acquine (Qeynos), Merchant Brezzler (Klick'Anon), Merchant Diziria (Neriak, Nektulos), Merchant Ezzlebip (Rivervale), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Marith (Highbourne), Merchant McDougal (Halas), Merchant Redbarj (Fayspire), Merchant Sandmill (Rivervale), Merchant Utmar (Freeport), Merchant Wenda (the Rathe Mountains), Merchant Yornman (Moradhim), Spell Archivist (an instance), Spell Archivist (Freeport).
+Celestial Healing is sold by: Druid Elafamae (Murnf), Merchant Acquine (Qeynos), Merchant Brezzler (Klick'Anon), Merchant Diziria (Neriak, Nektulos), Merchant Ezzlebip (Rivervale), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Marith (Highbourne), Merchant McDougal (Halas), Merchant Redbarj (Fayspire), Merchant Sandmill (Rivervale), Merchant Utmar (Freeport), Merchant Wenda (the Rathe Mountains), Merchant Yornman (Moradhim), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Celestial Helm, item
 Celestial Helm: Slot: Head. Level required: 25. Classes: Magician. Races: all races. Stats: +5 AGI, +10 INT, +35 Power, +20 AC. Durability 50. Value 2,275 tunar.
@@ -702,7 +702,7 @@ Cemetery Warden's Plate drops from: Necromancer Warpheus.
 ## Censure Death, item
 Censure Death: Level required: 51. Classes: Cleric. Value 2,500 tunar.
 
-Censure Death is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Censure Death is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Censure Death drops from: accursed maggot, accursed rat, accursed zombie, anointed mummy, anointed skeleton, Battlewretched Ghoul, Envaric skeleton, Envaric zombie, Fallen Knight, gargoyle servant, Himlar, Ithwutet, Jal'Raeth champion, Jal'Raeth channeler, Jal'Raeth commoner, Jal'Raeth knight, Jal'Raeth noble, The Ancient One, Warspine Champion, Xinnalanagus.
 
@@ -973,32 +973,32 @@ Chain Tunic Mold is used in the recipes (continued): Rhodizite Brellium Scale Tu
 ## Chainmail Boots, item
 Chainmail Boots: Slot: Feet. Level required: 25. Classes: Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Shaman, Cleric. Races: all races. Stats: +38 AC. Durability 50. Value 768 tunar.
 
-Chainmail Boots is sold by: Armorer Acvin (Klick'Anon), Armorer Clorg (the Rathe Mountains), Armorer Dagwood (Rivervale), Armorer Felgaz (Neriak, Nektulos), Armorer Frederick (Shon-To Monastery), Armorer Grimshaw (Anu Village), Armorer Halinson (Halas), Armorer Higgins (Castle Lightwolf), Armorer Hilnem (Mariel Village), Armorer Juss (Highpass Hold), Armorer Kardin (Moradhim), Armorer Kellows (Fayspire), Armorer Kelmer (Hazinak), Armorer Kilger (Qeynos), Armorer Lina (Odus), Armorer Ludren (Odus), Armorer Nelson (Blackwater), Armorer Nesha (Highbourne), Armorer Onrey (Bobble-by-Water), Armorer Pope (Surefall Glade), Armorer Redforger (Gerntar Mines), Armorer Reilia (Fayspire), Armorer Renold (Muniel's Tea Garden), Armorer Serenai (Odus), Armorer Thelsbin (Forkwatch), Armorer Twoforger (Gerntar Mines), Armorer Wells (Castle Lightwolf), Armorer Yarn (Grobb), Armorsmith Utherun (Odus), Bloodfoot armorer (Mt. Hatespike), Forgewife Hesta Grimhammer (an instance), Merchant Ahkham (Freeport), Smithy Glesh (Highbourne).
+Chainmail Boots is sold by: Armorer Acvin (Klick'Anon), Armorer Clorg (the Rathe Mountains), Armorer Dagwood (Rivervale), Armorer Felgaz (Neriak, Nektulos), Armorer Frederick (Shon-To Monastery), Armorer Grimshaw (Anu Village), Armorer Halinson (Halas), Armorer Higgins (Castle Lightwolf), Armorer Hilnem (Mariel Village), Armorer Juss (Highpass Hold), Armorer Kardin (Moradhim), Armorer Kellows (Fayspire), Armorer Kelmer (Hazinak), Armorer Kilger (Qeynos), Armorer Lina (Odus), Armorer Ludren (Odus), Armorer Nelson (Blackwater), Armorer Nesha (Highbourne), Armorer Onrey (Bobble-by-Water), Armorer Pope (Surefall Glade), Armorer Redforger (Gerntar Mines), Armorer Reilia (Fayspire), Armorer Renold (Muniel's Tea Garden), Armorer Serenai (Odus), Armorer Thelsbin (Forkwatch), Armorer Twoforger (Gerntar Mines), Armorer Wells (Castle Lightwolf), Armorer Yarn (Grobb), Armorsmith Utherun (Odus), Bloodfoot armorer (Mt. Hatespike), Forgewife Hesta Grimhammer (the Homelands), Merchant Ahkham (Freeport), Smithy Glesh (Highbourne).
 
 ## Chainmail Bracers, item
 Chainmail Bracers: Slot: Both forearms (bracers). Level required: 25. Classes: Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Shaman, Cleric. Races: all races. Stats: +56 AC. Durability 50. Value 804 tunar.
 
-Chainmail Bracers is sold by: Armorer Acvin (Klick'Anon), Armorer Clorg (the Rathe Mountains), Armorer Dagwood (Rivervale), Armorer Felgaz (Neriak, Nektulos), Armorer Frederick (Shon-To Monastery), Armorer Grimshaw (Anu Village), Armorer Halinson (Halas), Armorer Higgins (Castle Lightwolf), Armorer Hilnem (Mariel Village), Armorer Juss (Highpass Hold), Armorer Kardin (Moradhim), Armorer Kellows (Fayspire), Armorer Kelmer (Hazinak), Armorer Kilger (Qeynos), Armorer Lina (Odus), Armorer Ludren (Odus), Armorer Nelson (Blackwater), Armorer Nesha (Highbourne), Armorer Onrey (Bobble-by-Water), Armorer Pope (Surefall Glade), Armorer Redforger (Gerntar Mines), Armorer Reilia (Fayspire), Armorer Renold (Muniel's Tea Garden), Armorer Serenai (Odus), Armorer Thelsbin (Forkwatch), Armorer Twoforger (Gerntar Mines), Armorer Wells (Castle Lightwolf), Armorer Yarn (Grobb), Armorsmith Utherun (Odus), Bloodfoot armorer (Mt. Hatespike), Forgewife Hesta Grimhammer (an instance), Merchant Ahkham (Freeport), Smithy Glesh (Highbourne).
+Chainmail Bracers is sold by: Armorer Acvin (Klick'Anon), Armorer Clorg (the Rathe Mountains), Armorer Dagwood (Rivervale), Armorer Felgaz (Neriak, Nektulos), Armorer Frederick (Shon-To Monastery), Armorer Grimshaw (Anu Village), Armorer Halinson (Halas), Armorer Higgins (Castle Lightwolf), Armorer Hilnem (Mariel Village), Armorer Juss (Highpass Hold), Armorer Kardin (Moradhim), Armorer Kellows (Fayspire), Armorer Kelmer (Hazinak), Armorer Kilger (Qeynos), Armorer Lina (Odus), Armorer Ludren (Odus), Armorer Nelson (Blackwater), Armorer Nesha (Highbourne), Armorer Onrey (Bobble-by-Water), Armorer Pope (Surefall Glade), Armorer Redforger (Gerntar Mines), Armorer Reilia (Fayspire), Armorer Renold (Muniel's Tea Garden), Armorer Serenai (Odus), Armorer Thelsbin (Forkwatch), Armorer Twoforger (Gerntar Mines), Armorer Wells (Castle Lightwolf), Armorer Yarn (Grobb), Armorsmith Utherun (Odus), Bloodfoot armorer (Mt. Hatespike), Forgewife Hesta Grimhammer (the Homelands), Merchant Ahkham (Freeport), Smithy Glesh (Highbourne).
 
 ## Chainmail Coat, item
 Chainmail Coat: Slot: Chest. Level required: 25. Classes: Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Shaman, Cleric. Races: all races. Stats: +113 AC. Durability 50. Value 915 tunar.
 
-Chainmail Coat is sold by: Armorer Acvin (Klick'Anon), Armorer Clorg (the Rathe Mountains), Armorer Dagwood (Rivervale), Armorer Felgaz (Neriak, Nektulos), Armorer Frederick (Shon-To Monastery), Armorer Grimshaw (Anu Village), Armorer Halinson (Halas), Armorer Higgins (Castle Lightwolf), Armorer Hilnem (Mariel Village), Armorer Juss (Highpass Hold), Armorer Kardin (Moradhim), Armorer Kellows (Fayspire), Armorer Kelmer (Hazinak), Armorer Kilger (Qeynos), Armorer Lina (Odus), Armorer Ludren (Odus), Armorer Nelson (Blackwater), Armorer Nesha (Highbourne), Armorer Onrey (Bobble-by-Water), Armorer Pope (Surefall Glade), Armorer Redforger (Gerntar Mines), Armorer Reilia (Fayspire), Armorer Renold (Muniel's Tea Garden), Armorer Serenai (Odus), Armorer Thelsbin (Forkwatch), Armorer Twoforger (Gerntar Mines), Armorer Wells (Castle Lightwolf), Armorer Yarn (Grobb), Armorsmith Utherun (Odus), Bloodfoot armorer (Mt. Hatespike), Forgewife Hesta Grimhammer (an instance), Merchant Ahkham (Freeport), Smithy Glesh (Highbourne).
+Chainmail Coat is sold by: Armorer Acvin (Klick'Anon), Armorer Clorg (the Rathe Mountains), Armorer Dagwood (Rivervale), Armorer Felgaz (Neriak, Nektulos), Armorer Frederick (Shon-To Monastery), Armorer Grimshaw (Anu Village), Armorer Halinson (Halas), Armorer Higgins (Castle Lightwolf), Armorer Hilnem (Mariel Village), Armorer Juss (Highpass Hold), Armorer Kardin (Moradhim), Armorer Kellows (Fayspire), Armorer Kelmer (Hazinak), Armorer Kilger (Qeynos), Armorer Lina (Odus), Armorer Ludren (Odus), Armorer Nelson (Blackwater), Armorer Nesha (Highbourne), Armorer Onrey (Bobble-by-Water), Armorer Pope (Surefall Glade), Armorer Redforger (Gerntar Mines), Armorer Reilia (Fayspire), Armorer Renold (Muniel's Tea Garden), Armorer Serenai (Odus), Armorer Thelsbin (Forkwatch), Armorer Twoforger (Gerntar Mines), Armorer Wells (Castle Lightwolf), Armorer Yarn (Grobb), Armorsmith Utherun (Odus), Bloodfoot armorer (Mt. Hatespike), Forgewife Hesta Grimhammer (the Homelands), Merchant Ahkham (Freeport), Smithy Glesh (Highbourne).
 
 ## Chainmail Coif, item
 Chainmail Coif: Slot: Head. Level required: 25. Classes: Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Shaman, Cleric. Races: all races. Stats: +30 AC. Durability 50. Value 753 tunar.
 
-Chainmail Coif is sold by: Armorer Acvin (Klick'Anon), Armorer Clorg (the Rathe Mountains), Armorer Dagwood (Rivervale), Armorer Felgaz (Neriak, Nektulos), Armorer Frederick (Shon-To Monastery), Armorer Grimshaw (Anu Village), Armorer Halinson (Halas), Armorer Higgins (Castle Lightwolf), Armorer Hilnem (Mariel Village), Armorer Juss (Highpass Hold), Armorer Kardin (Moradhim), Armorer Kellows (Fayspire), Armorer Kelmer (Hazinak), Armorer Kilger (Qeynos), Armorer Lina (Odus), Armorer Ludren (Odus), Armorer Nelson (Blackwater), Armorer Nesha (Highbourne), Armorer Onrey (Bobble-by-Water), Armorer Pope (Surefall Glade), Armorer Redforger (Gerntar Mines), Armorer Reilia (Fayspire), Armorer Renold (Muniel's Tea Garden), Armorer Serenai (Odus), Armorer Thelsbin (Forkwatch), Armorer Twoforger (Gerntar Mines), Armorer Wells (Castle Lightwolf), Armorer Yarn (Grobb), Armorsmith Utherun (Odus), Bloodfoot armorer (Mt. Hatespike), Forgewife Hesta Grimhammer (an instance), Merchant Ahkham (Freeport), Smithy Glesh (Highbourne).
+Chainmail Coif is sold by: Armorer Acvin (Klick'Anon), Armorer Clorg (the Rathe Mountains), Armorer Dagwood (Rivervale), Armorer Felgaz (Neriak, Nektulos), Armorer Frederick (Shon-To Monastery), Armorer Grimshaw (Anu Village), Armorer Halinson (Halas), Armorer Higgins (Castle Lightwolf), Armorer Hilnem (Mariel Village), Armorer Juss (Highpass Hold), Armorer Kardin (Moradhim), Armorer Kellows (Fayspire), Armorer Kelmer (Hazinak), Armorer Kilger (Qeynos), Armorer Lina (Odus), Armorer Ludren (Odus), Armorer Nelson (Blackwater), Armorer Nesha (Highbourne), Armorer Onrey (Bobble-by-Water), Armorer Pope (Surefall Glade), Armorer Redforger (Gerntar Mines), Armorer Reilia (Fayspire), Armorer Renold (Muniel's Tea Garden), Armorer Serenai (Odus), Armorer Thelsbin (Forkwatch), Armorer Twoforger (Gerntar Mines), Armorer Wells (Castle Lightwolf), Armorer Yarn (Grobb), Armorsmith Utherun (Odus), Bloodfoot armorer (Mt. Hatespike), Forgewife Hesta Grimhammer (the Homelands), Merchant Ahkham (Freeport), Smithy Glesh (Highbourne).
 
 ## Chainmail Gloves, item
 Chainmail Gloves: Slot: Hands. Level required: 25. Classes: Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Shaman, Cleric. Races: all races. Stats: +56 AC. Durability 50. Value 804 tunar.
 
-Chainmail Gloves is sold by: Armorer Acvin (Klick'Anon), Armorer Clorg (the Rathe Mountains), Armorer Dagwood (Rivervale), Armorer Felgaz (Neriak, Nektulos), Armorer Frederick (Shon-To Monastery), Armorer Grimshaw (Anu Village), Armorer Halinson (Halas), Armorer Higgins (Castle Lightwolf), Armorer Hilnem (Mariel Village), Armorer Juss (Highpass Hold), Armorer Kardin (Moradhim), Armorer Kellows (Fayspire), Armorer Kelmer (Hazinak), Armorer Kilger (Qeynos), Armorer Lina (Odus), Armorer Ludren (Odus), Armorer Nelson (Blackwater), Armorer Nesha (Highbourne), Armorer Onrey (Bobble-by-Water), Armorer Pope (Surefall Glade), Armorer Redforger (Gerntar Mines), Armorer Reilia (Fayspire), Armorer Renold (Muniel's Tea Garden), Armorer Serenai (Odus), Armorer Thelsbin (Forkwatch), Armorer Twoforger (Gerntar Mines), Armorer Wells (Castle Lightwolf), Armorer Yarn (Grobb), Armorsmith Utherun (Odus), Bloodfoot armorer (Mt. Hatespike), Forgewife Hesta Grimhammer (an instance), Merchant Ahkham (Freeport), Smithy Glesh (Highbourne).
+Chainmail Gloves is sold by: Armorer Acvin (Klick'Anon), Armorer Clorg (the Rathe Mountains), Armorer Dagwood (Rivervale), Armorer Felgaz (Neriak, Nektulos), Armorer Frederick (Shon-To Monastery), Armorer Grimshaw (Anu Village), Armorer Halinson (Halas), Armorer Higgins (Castle Lightwolf), Armorer Hilnem (Mariel Village), Armorer Juss (Highpass Hold), Armorer Kardin (Moradhim), Armorer Kellows (Fayspire), Armorer Kelmer (Hazinak), Armorer Kilger (Qeynos), Armorer Lina (Odus), Armorer Ludren (Odus), Armorer Nelson (Blackwater), Armorer Nesha (Highbourne), Armorer Onrey (Bobble-by-Water), Armorer Pope (Surefall Glade), Armorer Redforger (Gerntar Mines), Armorer Reilia (Fayspire), Armorer Renold (Muniel's Tea Garden), Armorer Serenai (Odus), Armorer Thelsbin (Forkwatch), Armorer Twoforger (Gerntar Mines), Armorer Wells (Castle Lightwolf), Armorer Yarn (Grobb), Armorsmith Utherun (Odus), Bloodfoot armorer (Mt. Hatespike), Forgewife Hesta Grimhammer (the Homelands), Merchant Ahkham (Freeport), Smithy Glesh (Highbourne).
 
 ## Chainmail Leggings, item
 Chainmail Leggings: Slot: Legs. Level required: 25. Classes: Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Shaman, Cleric. Races: all races. Stats: +75 AC. Durability 50. Value 843 tunar.
 
-Chainmail Leggings is sold by: Armorer Acvin (Klick'Anon), Armorer Clorg (the Rathe Mountains), Armorer Dagwood (Rivervale), Armorer Felgaz (Neriak, Nektulos), Armorer Frederick (Shon-To Monastery), Armorer Grimshaw (Anu Village), Armorer Halinson (Halas), Armorer Higgins (Castle Lightwolf), Armorer Hilnem (Mariel Village), Armorer Juss (Highpass Hold), Armorer Kardin (Moradhim), Armorer Kellows (Fayspire), Armorer Kelmer (Hazinak), Armorer Kilger (Qeynos), Armorer Lina (Odus), Armorer Ludren (Odus), Armorer Nelson (Blackwater), Armorer Nesha (Highbourne), Armorer Onrey (Bobble-by-Water), Armorer Pope (Surefall Glade), Armorer Redforger (Gerntar Mines), Armorer Reilia (Fayspire), Armorer Renold (Muniel's Tea Garden), Armorer Serenai (Odus), Armorer Thelsbin (Forkwatch), Armorer Twoforger (Gerntar Mines), Armorer Wells (Castle Lightwolf), Armorer Yarn (Grobb), Armorsmith Utherun (Odus), Bloodfoot armorer (Mt. Hatespike), Forgewife Hesta Grimhammer (an instance), Merchant Ahkham (Freeport), Smithy Glesh (Highbourne).
+Chainmail Leggings is sold by: Armorer Acvin (Klick'Anon), Armorer Clorg (the Rathe Mountains), Armorer Dagwood (Rivervale), Armorer Felgaz (Neriak, Nektulos), Armorer Frederick (Shon-To Monastery), Armorer Grimshaw (Anu Village), Armorer Halinson (Halas), Armorer Higgins (Castle Lightwolf), Armorer Hilnem (Mariel Village), Armorer Juss (Highpass Hold), Armorer Kardin (Moradhim), Armorer Kellows (Fayspire), Armorer Kelmer (Hazinak), Armorer Kilger (Qeynos), Armorer Lina (Odus), Armorer Ludren (Odus), Armorer Nelson (Blackwater), Armorer Nesha (Highbourne), Armorer Onrey (Bobble-by-Water), Armorer Pope (Surefall Glade), Armorer Redforger (Gerntar Mines), Armorer Reilia (Fayspire), Armorer Renold (Muniel's Tea Garden), Armorer Serenai (Odus), Armorer Thelsbin (Forkwatch), Armorer Twoforger (Gerntar Mines), Armorer Wells (Castle Lightwolf), Armorer Yarn (Grobb), Armorsmith Utherun (Odus), Bloodfoot armorer (Mt. Hatespike), Forgewife Hesta Grimhammer (the Homelands), Merchant Ahkham (Freeport), Smithy Glesh (Highbourne).
 
 ## Chainmail of Celerity, item
 Chainmail of Celerity: Slot: Chest. Level required: 60. Classes: Ranger. Races: all races. Stats: +9 AGI, +42 DEX, +115 HP, +302 AC, +20 arcane resist. Durability 55. Value 4,375 tunar.
@@ -1164,7 +1164,7 @@ Chaotic Mark is sold by: Keeper Mezra (Neriak, Nektulos), Merchant Breen (Qeynos
 ## Chaotic Rune, item
 Chaotic Rune: Level required: 55. Classes: Enchanter. Value 2,593 tunar.
 
-Chaotic Rune is sold by: Enchanter Driasa (Darvar Manor), Merchant Grizzar (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Chaotic Rune is sold by: Enchanter Driasa (Darvar Manor), Merchant Grizzar (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Chaotic Shock, item
 Chaotic Shock: Level required: 12. Classes: Enchanter. Races: Human, Elf, Dark Elf, Gnome, Troll, Barbarian, Halfling, Erudite, Ogre, Froglok. Value 160 tunar.
@@ -1325,7 +1325,9 @@ Chattered Ice Choker: Slot: Neck. Level required: 45. Classes: all classes. Race
 ## cheddar cheese, item
 cheddar cheese: Level required: 18. Stats: +18 HP regen. Stacks to 50. Value 172 tunar.
 
-cheddar cheese is sold by: Barkeep Dunk (Grobb), Bartender Grag (Mt. Hatespike), faerie grocer (Twisted Tower), Grocer Appleby (Qeynos), Grocer Bagby (Forkwatch), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Brassnose (an instance), Grocer Briar (Safitzer's House), Grocer Bulgash (an instance), Grocer Bulka (an instance), Grocer Caldwel (Hazinak), Grocer Calinet (Freeport), Grocer Chopo (Merry-by-Water), Grocer Darkcarver (Gerntar Mines), Grocer Delynn (Forkwatch), Grocer Demelza (Trail's End), Grocer Deorda (Highbourne), Grocer Derg (the Rathe Mountains), Grocer Dewberry (an instance), Grocer Dinkin (Misty Thicket), Grocer Donlo Antala (Merry-by-Water), Grocer Downly (Bobble-by-Water), Grocer Droel (Neriak, Nektulos), Grocer Eghis (Kelinar), Grocer Figgs (Darvar Manor), Grocer Flicker (an instance), Grocer Fren (Forkwatch), Grocer G`Zar (Neriak, Nektulos), Grocer Guzzlewugs (Klick'Anon), Grocer Gwynn (Tak 'Xiz South), Grocer Haegermon (Forkwatch), Grocer Hannibal (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Kelpa (an instance), Grocer Kyoko (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lola (Mariel Village), Grocer Lyrrin (an instance), Grocer Marq (Blakedown), Grocer Marrowby (an instance), Grocer Mary (Surefall Glade), Grocer Maxwell (Wymondham), Grocer Miyanne (an instance), Grocer Modeb (Odus), Grocer Mortinson (Temple of Light), Grocer Mudgrub (an instance), Grocer Nethelia (Fayspire), Grocer Nettlewick (an instance), Grocer Nibbla (an instance), Grocer Novak (Oasis), Grocer Peltham (Fayspire), Grocer Pemmi (an instance), Grocer Penelope (Murnf), Grocer Pilsnay (Odus), Grocer Pippkin (an instance), Grocer Pratchett (Highpass Hold), Grocer Puffstool (an instance), Grocer Quilto (Merry-by-Water), Grocer Redders (Rivervale), Grocer Renold (Strag's Rest), Grocer Saelun (an instance), Grocer Skarn (an instance), Grocer Skreel (an instance), Grocer Slimfinger (Merry-by-Water), Grocer Snaggle (an instance), Grocer Snivvet (an instance), Grocer Spitz (Kara Village), Grocer Sskaya (an instance), Grocer Stenson (Anu Village), Grocer Swiggs (Gerntar Mines), Grocer Talie (Bobble-by-Water), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Unydae (Kelinar), Grocer Willowmere (an instance), Grocer Wolin (Moradhim), Grocer Zaranha (Highpass Hold), Grocer Zurt (the Rathe Mountains).
+cheddar cheese is sold by: Barkeep Dunk (Grobb), Bartender Grag (Mt. Hatespike), faerie grocer (Twisted Tower), Grocer Appleby (Qeynos), Grocer Bagby (Forkwatch), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Brassnose (the Homelands), Grocer Briar (Safitzer's House), Grocer Bulgash (the Homelands), Grocer Bulka (the Homelands), Grocer Caldwel (Hazinak), Grocer Calinet (Freeport), Grocer Chopo (Merry-by-Water), Grocer Darkcarver (Gerntar Mines), Grocer Delynn (Forkwatch), Grocer Demelza (Trail's End), Grocer Deorda (Highbourne), Grocer Derg (the Rathe Mountains), Grocer Dewberry (the Homelands), Grocer Dinkin (Misty Thicket), Grocer Donlo Antala (Merry-by-Water), Grocer Downly (Bobble-by-Water), Grocer Droel (Neriak, Nektulos), Grocer Eghis (Kelinar), Grocer Figgs (Darvar Manor), Grocer Flicker (the Homelands), Grocer Fren (Forkwatch), Grocer G`Zar (Neriak, Nektulos), Grocer Guzzlewugs (Klick'Anon), Grocer Gwynn (Tak 'Xiz South), Grocer Haegermon (Forkwatch), Grocer Hannibal (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Kelpa (the Homelands), Grocer Kyoko (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lola (Mariel Village), Grocer Lyrrin (the Homelands), Grocer Marq (Blakedown), Grocer Marrowby (the Homelands), Grocer Mary (Surefall Glade), Grocer Maxwell (Wymondham), Grocer Miyanne (the Homelands), Grocer Modeb (Odus), Grocer Mortinson (Temple of Light), Grocer Mudgrub (the Homelands), Grocer Nethelia (Fayspire), Grocer Nettlewick (the Homelands), Grocer Nibbla (the Homelands), Grocer Novak (Oasis), Grocer Peltham (Fayspire), Grocer Pemmi (the Homelands), Grocer Penelope (Murnf), Grocer Pilsnay (Odus), Grocer Pippkin (the Homelands), Grocer Pratchett (Highpass Hold), Grocer Puffstool (the Homelands), Grocer Quilto (Merry-by-Water), Grocer Redders (Rivervale), Grocer Renold (Strag's Rest), Grocer Saelun (the Homelands), Grocer Skarn (the Homelands), Grocer Skreel (the Homelands), Grocer Slimfinger (Merry-by-Water), Grocer Snaggle (the Homelands), Grocer Snivvet (the Homelands), Grocer Spitz (Kara Village), Grocer Sskaya (the Homelands), Grocer Stenson (Anu Village), Grocer Swiggs (Gerntar Mines), Grocer Talie (Bobble-by-Water), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Unydae (Kelinar), Grocer Willowmere (the Homelands), Grocer Wolin (Moradhim).
+
+cheddar cheese is sold by (continued): Grocer Zaranha (Highpass Hold), Grocer Zurt (the Rathe Mountains).
 
 ## Chemist's Flint, item
 Chemist's Flint: No level requirement. Flags: NO TRADE. Value 24 tunar.
@@ -1950,7 +1952,7 @@ cinder adder fang: No level requirement. Flags: NO TRADE. Stacks to 999. Value 8
 ## Cinder Storm, item
 Cinder Storm: Level required: 54. Classes: Magician. Value 2,500 tunar.
 
-Cinder Storm is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Cinder Storm is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Cinder Storm drops from: accursed maggot, accursed rat, accursed zombie, ancient drudge, anointed mummy, anointed skeleton, bloodthirsty harpy, gargoyle, gargoyle soldier, gargoyle watcher, kobold scout, kobold shaman, mithril gargoyle, Overseer Durekar, shiran harpy.
 
@@ -2000,7 +2002,7 @@ Cipher of the Sun is a reward from the quests: "The Cipher of the Sun".
 ## Circle of Barren Coast, item
 Circle of Barren Coast: Level required: 60. Classes: Druid. Value 2,143 tunar.
 
-Circle of Barren Coast is sold by: Merchant Acquine (Qeynos), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Utmar (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Circle of Barren Coast is sold by: Merchant Acquine (Qeynos), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Utmar (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Circle of Belief, item
 Circle of Belief: Slot: Belt. Level required: 24. Classes: Druid, Shaman, Cleric, Magician, Necromancer, Enchanter, Wizard, Alchemist. Races: all races. Stats: +10 WIS, +10 CHA, +50 Power, +12 AC. Durability 50. Value 1,235 tunar.
@@ -2010,7 +2012,7 @@ Circle of Belief is a world drop: a random drop in any biome (generic loot table
 ## Circle of Dead Hills, item
 Circle of Dead Hills: Level required: 60. Classes: Druid. Value 5,000 tunar.
 
-Circle of Dead Hills is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Circle of Dead Hills is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Circle of Flames, item
 Circle of Flames: Slot: Neck. Level required: 18. Classes: all classes. Races: all races. Stats: +17 fire resist. Durability 50. Value 407 tunar.
@@ -2035,12 +2037,12 @@ Circle of Honor is a world drop: a random drop in any biome (generic loot table)
 ## Circle of Rathe, item
 Circle of Rathe: Level required: 60. Classes: Druid. Value 2,143 tunar.
 
-Circle of Rathe is sold by: Merchant Acquine (Qeynos), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Utmar (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Circle of Rathe is sold by: Merchant Acquine (Qeynos), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Utmar (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Circle of Stonebrunt, item
 Circle of Stonebrunt: Level required: 60. Classes: Druid. Value 4,589 tunar.
 
-Circle of Stonebrunt is sold by: Merchant Acquine (Qeynos), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Utmar (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Circle of Stonebrunt is sold by: Merchant Acquine (Qeynos), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Utmar (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Circlet of Cognizance, item
 Circlet of Cognizance: Slot: Head. Level required: 41. Classes: Magician, Necromancer, Enchanter, Wizard, Alchemist. Races: Human, Elf, Dark Elf, Gnome, Erudite, Ogre, Froglok. Stats: +40 INT, +35 Power, +27 AC. Durability 50. Value 2,752 tunar.
@@ -2707,7 +2709,7 @@ Clearwater Helm is a reward from the quests: "The Three Trials".
 ## Cleave, item
 Cleave: Level required: 46. Classes: Paladin. Value 1,800 tunar.
 
-Cleave is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Cleave is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Cleave drops from: Himlar, phantom, spirit.
 
@@ -2815,7 +2817,7 @@ Cloth Boots Pattern is used in the recipes (continued): Treant Mithril Silk Boot
 ## Cloth Boots, item
 Cloth Boots: Slot: Feet. Level required: 5. Classes: all classes. Races: all races. Stats: +3 AC. Durability 50. Value 15 tunar.
 
-Cloth Boots is sold by: Merchant Darcy (Halas), Petalweaver Lissa (an instance), Reedcutter Syla (an instance), Seamster Durnel (Moradhim), Seamster Jackson (Halas), Seamster Kline (Highbourne), Seamstress Johanna (Qeynos), Spinner Gossamer (an instance), Stitcher Nibb (an instance), Stitcher Vikka (an instance), Tailor Borbo (the Rathe Mountains), Tailor Dend (Highbourne), Tailor Denning (Muniel's Tea Garden), Tailor Desrez (Neriak, Nektulos), Tailor Dibbs (Qeynos), Tailor Dollese (Moradhim), Tailor Dolstine (Freeport), Tailor Everleaf (Fayspire), Tailor Fendhope (Surefall Glade), Tailor Furwin (Moradhim), Tailor Lugs (Grobb), Tailor McQuaid (Halas), Tailor Sinthios (Fayspire), Tailor Soldok (Neriak, Nektulos), Tailor Sylle (Rivervale), Tailor Tavin (Klick'Anon), Tailor Viv (the Rathe Mountains), Tailor Zenie (Qeynos), Tailor Zixar (Freeport), Weaver Fernlight (an instance), Weaver Tikkri (an instance).
+Cloth Boots is sold by: Merchant Darcy (Halas), Petalweaver Lissa (the Homelands), Reedcutter Syla (the Homelands), Seamster Durnel (Moradhim), Seamster Jackson (Halas), Seamster Kline (Highbourne), Seamstress Johanna (Qeynos), Spinner Gossamer (the Homelands), Stitcher Nibb (the Homelands), Stitcher Vikka (the Homelands), Tailor Borbo (the Rathe Mountains), Tailor Dend (Highbourne), Tailor Denning (Muniel's Tea Garden), Tailor Desrez (Neriak, Nektulos), Tailor Dibbs (Qeynos), Tailor Dollese (Moradhim), Tailor Dolstine (Freeport), Tailor Everleaf (Fayspire), Tailor Fendhope (Surefall Glade), Tailor Furwin (Moradhim), Tailor Lugs (Grobb), Tailor McQuaid (Halas), Tailor Sinthios (Fayspire), Tailor Soldok (Neriak, Nektulos), Tailor Sylle (Rivervale), Tailor Tavin (Klick'Anon), Tailor Viv (the Rathe Mountains), Tailor Zenie (Qeynos), Tailor Zixar (Freeport), Weaver Fernlight (the Homelands), Weaver Tikkri (the Homelands).
 
 ## Cloth Bracers Pattern, item
 Cloth Bracers Pattern: Level required: 1. Flags: tradeskill material. Stacks to 999. Value 10 tunar.
@@ -2837,7 +2839,7 @@ Cloth Bracers Pattern is used in the recipes (continued): Takish Hemp Bracers (T
 ## Cloth Bracers, item
 Cloth Bracers: Slot: Both forearms (bracers). Level required: 5. Classes: all classes. Races: all races. Stats: +4 AC. Durability 50. Value 13 tunar.
 
-Cloth Bracers is sold by: Petalweaver Lissa (an instance), Reedcutter Syla (an instance), Seamster Durnel (Moradhim), Seamster Jackson (Halas), Seamster Kline (Highbourne), Seamstress Johanna (Qeynos), Spinner Gossamer (an instance), Stitcher Nibb (an instance), Stitcher Vikka (an instance), Tailor Borbo (the Rathe Mountains), Tailor Dend (Highbourne), Tailor Denning (Muniel's Tea Garden), Tailor Desrez (Neriak, Nektulos), Tailor Dibbs (Qeynos), Tailor Dollese (Moradhim), Tailor Dolstine (Freeport), Tailor Everleaf (Fayspire), Tailor Fendhope (Surefall Glade), Tailor Furwin (Moradhim), Tailor Lugs (Grobb), Tailor McQuaid (Halas), Tailor Sinthios (Fayspire), Tailor Soldok (Neriak, Nektulos), Tailor Sylle (Rivervale), Tailor Tavin (Klick'Anon), Tailor Viv (the Rathe Mountains), Tailor Zenie (Qeynos), Tailor Zixar (Freeport), Weaver Fernlight (an instance), Weaver Tikkri (an instance).
+Cloth Bracers is sold by: Petalweaver Lissa (the Homelands), Reedcutter Syla (the Homelands), Seamster Durnel (Moradhim), Seamster Jackson (Halas), Seamster Kline (Highbourne), Seamstress Johanna (Qeynos), Spinner Gossamer (the Homelands), Stitcher Nibb (the Homelands), Stitcher Vikka (the Homelands), Tailor Borbo (the Rathe Mountains), Tailor Dend (Highbourne), Tailor Denning (Muniel's Tea Garden), Tailor Desrez (Neriak, Nektulos), Tailor Dibbs (Qeynos), Tailor Dollese (Moradhim), Tailor Dolstine (Freeport), Tailor Everleaf (Fayspire), Tailor Fendhope (Surefall Glade), Tailor Furwin (Moradhim), Tailor Lugs (Grobb), Tailor McQuaid (Halas), Tailor Sinthios (Fayspire), Tailor Soldok (Neriak, Nektulos), Tailor Sylle (Rivervale), Tailor Tavin (Klick'Anon), Tailor Viv (the Rathe Mountains), Tailor Zenie (Qeynos), Tailor Zixar (Freeport), Weaver Fernlight (the Homelands), Weaver Tikkri (the Homelands).
 
 ## Cloth Cap Pattern, item
 Cloth Cap Pattern: Level required: 1. Flags: tradeskill material. Stacks to 999. Value 10 tunar.
@@ -2857,7 +2859,7 @@ Cloth Cap Pattern is used in the recipes (continued): Rallosian Hemp Cap (Tailor
 ## Cloth Cap, item
 Cloth Cap: Slot: Head. Level required: 5. Classes: all classes. Races: all races. Stats: +2 AC. Durability 50. Value 14 tunar.
 
-Cloth Cap is sold by: Petalweaver Lissa (an instance), Reedcutter Syla (an instance), Seamster Durnel (Moradhim), Seamster Jackson (Halas), Spinner Gossamer (an instance), Stitcher Vikka (an instance), Tailor Dend (Highbourne), Tailor Dibbs (Qeynos), Tailor Dollese (Moradhim), Tailor Dolstine (Freeport), Tailor Everleaf (Fayspire), Tailor Furwin (Moradhim), Tailor Lugs (Grobb), Tailor McQuaid (Halas), Tailor Sinthios (Fayspire), Tailor Sylle (Rivervale), Tailor Tavin (Klick'Anon), Tailor Viv (the Rathe Mountains), Tailor Zenie (Qeynos), Weaver Fernlight (an instance), Weaver Tikkri (an instance).
+Cloth Cap is sold by: Petalweaver Lissa (the Homelands), Reedcutter Syla (the Homelands), Seamster Durnel (Moradhim), Seamster Jackson (Halas), Spinner Gossamer (the Homelands), Stitcher Vikka (the Homelands), Tailor Dend (Highbourne), Tailor Dibbs (Qeynos), Tailor Dollese (Moradhim), Tailor Dolstine (Freeport), Tailor Everleaf (Fayspire), Tailor Furwin (Moradhim), Tailor Lugs (Grobb), Tailor McQuaid (Halas), Tailor Sinthios (Fayspire), Tailor Sylle (Rivervale), Tailor Tavin (Klick'Anon), Tailor Viv (the Rathe Mountains), Tailor Zenie (Qeynos), Weaver Fernlight (the Homelands), Weaver Tikkri (the Homelands).
 
 Cloth Cap is a world drop: a random drop in the Rathe Mountains, from creatures level 1 to 10; an uncommon random drop in the Rathe Mountains, from creatures level 1 to 10.
 
@@ -2881,12 +2883,12 @@ Cloth Gloves Pattern is used in the recipes (continued): Titan Linen Gloves (Tai
 ## Cloth Gloves, item
 Cloth Gloves: Slot: Hands. Level required: 5. Classes: all classes. Races: all races. Stats: +4 AC. Durability 50. Value 13 tunar.
 
-Cloth Gloves is sold by: Merchant Baine (Qeynos), Merchant Darcy (Halas), Petalweaver Lissa (an instance), Reedcutter Syla (an instance), Seamster Durnel (Moradhim), Seamster Jackson (Halas), Spinner Gossamer (an instance), Stitcher Nibb (an instance), Stitcher Vikka (an instance), Tailor Dend (Highbourne), Tailor Denning (Muniel's Tea Garden), Tailor Desrez (Neriak, Nektulos), Tailor Dibbs (Qeynos), Tailor Dollese (Moradhim), Tailor Dolstine (Freeport), Tailor Everleaf (Fayspire), Tailor Furwin (Moradhim), Tailor Lugs (Grobb), Tailor McQuaid (Halas), Tailor Sinthios (Fayspire), Tailor Soldok (Neriak, Nektulos), Tailor Sylle (Rivervale), Tailor Tavin (Klick'Anon), Tailor Viv (the Rathe Mountains), Tailor Zenie (Qeynos), Tailor Zixar (Freeport), Weaver Fernlight (an instance), Weaver Tikkri (an instance).
+Cloth Gloves is sold by: Merchant Baine (Qeynos), Merchant Darcy (Halas), Petalweaver Lissa (the Homelands), Reedcutter Syla (the Homelands), Seamster Durnel (Moradhim), Seamster Jackson (Halas), Spinner Gossamer (the Homelands), Stitcher Nibb (the Homelands), Stitcher Vikka (the Homelands), Tailor Dend (Highbourne), Tailor Denning (Muniel's Tea Garden), Tailor Desrez (Neriak, Nektulos), Tailor Dibbs (Qeynos), Tailor Dollese (Moradhim), Tailor Dolstine (Freeport), Tailor Everleaf (Fayspire), Tailor Furwin (Moradhim), Tailor Lugs (Grobb), Tailor McQuaid (Halas), Tailor Sinthios (Fayspire), Tailor Soldok (Neriak, Nektulos), Tailor Sylle (Rivervale), Tailor Tavin (Klick'Anon), Tailor Viv (the Rathe Mountains), Tailor Zenie (Qeynos), Tailor Zixar (Freeport), Weaver Fernlight (the Homelands), Weaver Tikkri (the Homelands).
 
 ## cloth helm, item
 cloth helm: Slot: Head. Level required: 5. Classes: all classes. Races: all races. Stats: +2 AC. Durability 50. Value 30 tunar.
 
-cloth helm is sold by: Merchant Darcy (Halas), Seamster Kline (Highbourne), Seamstress Johanna (Qeynos), Stitcher Nibb (an instance), Tailor Borbo (the Rathe Mountains), Tailor Denning (Muniel's Tea Garden), Tailor Desrez (Neriak, Nektulos), Tailor Fendhope (Surefall Glade), Tailor Soldok (Neriak, Nektulos), Tailor Zixar (Freeport).
+cloth helm is sold by: Merchant Darcy (Halas), Seamster Kline (Highbourne), Seamstress Johanna (Qeynos), Stitcher Nibb (the Homelands), Tailor Borbo (the Rathe Mountains), Tailor Denning (Muniel's Tea Garden), Tailor Desrez (Neriak, Nektulos), Tailor Fendhope (Surefall Glade), Tailor Soldok (Neriak, Nektulos), Tailor Zixar (Freeport).
 
 ## Cloth Kromtorr Turban, item
 Cloth Kromtorr Turban: Slot: Head. Level required: 46. Classes: all classes. Races: all races. Stats: +48 AC. Durability 50. Value 2,500 tunar.
@@ -2911,7 +2913,7 @@ Cloth Leggings Pattern is used in the recipes (continued): Sinhalite Elven Twill
 ## cloth leggings, item
 cloth leggings: Slot: Legs. Level required: 5. Classes: all classes. Races: all races. Stats: +5 AC. Durability 50. Value 15 tunar.
 
-cloth leggings is sold by: Merchant Darcy (Halas), Petalweaver Lissa (an instance), Reedcutter Syla (an instance), Seamster Durnel (Moradhim), Seamster Jackson (Halas), Seamster Kline (Highbourne), Seamstress Johanna (Qeynos), Spinner Gossamer (an instance), Stitcher Nibb (an instance), Stitcher Vikka (an instance), Tailor Borbo (the Rathe Mountains), Tailor Dend (Highbourne), Tailor Denning (Muniel's Tea Garden), Tailor Desrez (Neriak, Nektulos), Tailor Dibbs (Qeynos), Tailor Dollese (Moradhim), Tailor Dolstine (Freeport), Tailor Everleaf (Fayspire), Tailor Fendhope (Surefall Glade), Tailor Furwin (Moradhim), Tailor Lugs (Grobb), Tailor McQuaid (Halas), Tailor Sinthios (Fayspire), Tailor Soldok (Neriak, Nektulos), Tailor Sylle (Rivervale), Tailor Tavin (Klick'Anon), Tailor Viv (the Rathe Mountains), Tailor Zenie (Qeynos), Tailor Zixar (Freeport), Weaver Fernlight (an instance), Weaver Tikkri (an instance).
+cloth leggings is sold by: Merchant Darcy (Halas), Petalweaver Lissa (the Homelands), Reedcutter Syla (the Homelands), Seamster Durnel (Moradhim), Seamster Jackson (Halas), Seamster Kline (Highbourne), Seamstress Johanna (Qeynos), Spinner Gossamer (the Homelands), Stitcher Nibb (the Homelands), Stitcher Vikka (the Homelands), Tailor Borbo (the Rathe Mountains), Tailor Dend (Highbourne), Tailor Denning (Muniel's Tea Garden), Tailor Desrez (Neriak, Nektulos), Tailor Dibbs (Qeynos), Tailor Dollese (Moradhim), Tailor Dolstine (Freeport), Tailor Everleaf (Fayspire), Tailor Fendhope (Surefall Glade), Tailor Furwin (Moradhim), Tailor Lugs (Grobb), Tailor McQuaid (Halas), Tailor Sinthios (Fayspire), Tailor Soldok (Neriak, Nektulos), Tailor Sylle (Rivervale), Tailor Tavin (Klick'Anon), Tailor Viv (the Rathe Mountains), Tailor Zenie (Qeynos), Tailor Zixar (Freeport), Weaver Fernlight (the Homelands), Weaver Tikkri (the Homelands).
 
 ## Cloth Pants, item
 Cloth Pants: Slot: Legs. Level required: 5. Classes: all classes. Races: all races. Stats: +5 AC. Durability 50. Value 87 tunar.
@@ -2953,7 +2955,7 @@ Cloth Tunic Pattern is used in the recipes (continued): Treant Mithril Silk Tuni
 ## Cloth Tunic, item
 Cloth Tunic: Slot: Chest. Level required: 5. Classes: all classes. Races: all races. Stats: +8 AC. Durability 50. Value 19 tunar.
 
-Cloth Tunic is sold by: Dorian Beckner (Hodstock and Temby), Merchant Darcy (Halas), Petalweaver Lissa (an instance), Reedcutter Syla (an instance), Seamster Durnel (Moradhim), Seamster Jackson (Halas), Seamster Kline (Highbourne), Seamstress Johanna (Qeynos), Spinner Gossamer (an instance), Stitcher Nibb (an instance), Stitcher Vikka (an instance), Tailor Borbo (the Rathe Mountains), Tailor Dend (Highbourne), Tailor Denning (Muniel's Tea Garden), Tailor Desrez (Neriak, Nektulos), Tailor Dibbs (Qeynos), Tailor Dollese (Moradhim), Tailor Dolstine (Freeport), Tailor Everleaf (Fayspire), Tailor Fendhope (Surefall Glade), Tailor Furwin (Moradhim), Tailor Lugs (Grobb), Tailor McQuaid (Halas), Tailor Sinthios (Fayspire), Tailor Soldok (Neriak, Nektulos), Tailor Sylle (Rivervale), Tailor Tavin (Klick'Anon), Tailor Viv (the Rathe Mountains), Tailor Zenie (Qeynos), Tailor Zixar (Freeport), Weaver Fernlight (an instance), Weaver Tikkri (an instance).
+Cloth Tunic is sold by: Dorian Beckner (Hodstock and Temby), Merchant Darcy (Halas), Petalweaver Lissa (the Homelands), Reedcutter Syla (the Homelands), Seamster Durnel (Moradhim), Seamster Jackson (Halas), Seamster Kline (Highbourne), Seamstress Johanna (Qeynos), Spinner Gossamer (the Homelands), Stitcher Nibb (the Homelands), Stitcher Vikka (the Homelands), Tailor Borbo (the Rathe Mountains), Tailor Dend (Highbourne), Tailor Denning (Muniel's Tea Garden), Tailor Desrez (Neriak, Nektulos), Tailor Dibbs (Qeynos), Tailor Dollese (Moradhim), Tailor Dolstine (Freeport), Tailor Everleaf (Fayspire), Tailor Fendhope (Surefall Glade), Tailor Furwin (Moradhim), Tailor Lugs (Grobb), Tailor McQuaid (Halas), Tailor Sinthios (Fayspire), Tailor Soldok (Neriak, Nektulos), Tailor Sylle (Rivervale), Tailor Tavin (Klick'Anon), Tailor Viv (the Rathe Mountains), Tailor Zenie (Qeynos), Tailor Zixar (Freeport), Weaver Fernlight (the Homelands), Weaver Tikkri (the Homelands).
 
 ## cloth yard, item
 cloth yard: No level requirement. Stacks to 999. Value 60 tunar.
@@ -3698,7 +3700,7 @@ Concentration Totem is a reward from the quests: "The WereHunter Trials".
 ## Concentration, item
 Concentration: Level required: 4. Classes: Warrior, Alchemist. Races: Human, Dark Elf, Gnome, Dwarf, Troll, Barbarian, Halfling, Ogre. Value 24 tunar.
 
-Concentration is sold by: Merchant Burlash (Grobb), Merchant Dref (the Rathe Mountains), Merchant Elgerstein (Qeynos), Merchant Janisar (Freeport), Merchant Jaxius (Moradhim), Merchant McNeil (Halas), Merchant Perosh (Neriak, Nektulos), Merchant Winters (Rivervale), Merchant Witzer (Klick'Anon), Spell Archivist (an instance), Spell Archivist (Freeport).
+Concentration is sold by: Merchant Burlash (Grobb), Merchant Dref (the Rathe Mountains), Merchant Elgerstein (Qeynos), Merchant Janisar (Freeport), Merchant Jaxius (Moradhim), Merchant McNeil (Halas), Merchant Perosh (Neriak, Nektulos), Merchant Winters (Rivervale), Merchant Witzer (Klick'Anon), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Concerto, item
 Concerto: Level required: 8. Classes: Bard. Races: Human, Elf, Froglok. Value 97 tunar.
@@ -3794,7 +3796,7 @@ Construct Shard drops from: discarded construct, enraged construct.
 ## Consume Affliction, item
 Consume Affliction: Level required: 54. Classes: Cleric. Value 2,500 tunar.
 
-Consume Affliction is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Consume Affliction is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Consume Affliction drops from: accursed maggot, accursed rat, accursed zombie, ancient drudge, anointed mummy, anointed skeleton, bloodthirsty harpy, gargoyle, gargoyle soldier, gargoyle watcher, kobold scout, kobold shaman, mithril gargoyle, Overseer Durekar, shiran harpy.
 
@@ -5147,7 +5149,7 @@ crelwin's robe is a reward from the quests: "Assassination".
 ## Cremation, item
 Cremation: Level required: 46. Classes: Necromancer. Value 1,800 tunar.
 
-Cremation is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Cremation is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Cremation drops from: Himlar, phantom, spirit.
 
@@ -5293,7 +5295,7 @@ Crimson Ward of Anger is a reward from the quests: "The Undead Drake Lord".
 ## Crippled Arms, item
 Crippled Arms: Level required: 54. Classes: Enchanter. Value 2,500 tunar.
 
-Crippled Arms is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Crippled Arms is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Crippled Arms drops from: accursed maggot, accursed rat, accursed zombie, ancient drudge, anointed mummy, anointed skeleton, bloodthirsty harpy, gargoyle, gargoyle soldier, gargoyle watcher, kobold scout, kobold shaman, mithril gargoyle, Overseer Durekar, shiran harpy.
 
@@ -5310,7 +5312,7 @@ Critical Assault is sold by: Merchant Axelgard (Klick'Anon), Merchant Barx (the 
 ## Critical Attack, item
 Critical Attack: Level required: 60. Classes: Warrior. No vendor value.
 
-Critical Attack is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Critical Attack is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Critical Barrage, item
 Critical Barrage: Level required: 39. Classes: Warrior. Races: Human, Dark Elf, Gnome, Dwarf, Troll, Barbarian, Halfling, Ogre, Froglok. Value 1,311 tunar.
@@ -5884,7 +5886,7 @@ Cudgel of the Spirit Guide: Slot: Primary. Weapon type: 1H Blunt. Damage 540. Le
 ## Cunning Intent, item
 Cunning Intent: Level required: 60. Classes: Alchemist. Races: Human, Elf, Dark Elf, Gnome, Erudite, Froglok. Value 3,086 tunar.
 
-Cunning Intent is sold by: Alchemist Fromel (Klick'Anon), Chemist Carla (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Cunning Intent is sold by: Alchemist Fromel (Klick'Anon), Chemist Carla (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Cunning, item
 Cunning: Level required: 49. Classes: Rogue. Value 2,058 tunar.
@@ -5899,17 +5901,17 @@ Curative is sold by: Merchant Baritor (Surefall Glade), Merchant Frindle (Riverv
 ## Cure Mystical Plague, item
 Cure Mystical Plague: Level required: 55. Classes: Druid, Shaman, Cleric. No vendor value.
 
-Cure Mystical Plague is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Cure Mystical Plague is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Cured Boots, item
 Cured Boots: Slot: Feet. Level required: 15. Classes: Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric, Alchemist. Races: all races. Stats: +15 AC. Durability 50. Value 237 tunar.
 
-Cured Boots is sold by: Hidebinder Ssilith (an instance), Hidecutter Vess (an instance), Loren McKibbin (Halas), Netmender Ishiko (an instance), Ragpicker Tikka (an instance), Seamster Trilly (Moradhim), Tailor Akesson (Halas), Tailor Anya (Muniel's Tea Garden), Tailor Bariston (Freeport), Tailor Blackhide (Fayspire), Tailor Chloe (Moradhim), Tailor Cristiano (Surefall Glade), Tailor Farlake (Fayspire), Tailor Grug (Grobb), Tailor Jarsil Fiwyll (Fayspire), Tailor Khorn (Qeynos), Tailor Loxen (Surefall Glade), Tailor Moonray (Bobble-by-Water), Tailor Nokar (Klick'Anon), Tailor Stocker (Bobble-by-Water), Tailor Theris (Neriak, Nektulos), Tailor Vali (Rivervale), Tailor Walth (the Rathe Mountains), Tailor Weynia (Northern Ro), Tailor Yuhao (Highbourne).
+Cured Boots is sold by: Hidebinder Ssilith (the Homelands), Hidecutter Vess (the Homelands), Loren McKibbin (Halas), Netmender Ishiko (the Homelands), Ragpicker Tikka (the Homelands), Seamster Trilly (Moradhim), Tailor Akesson (Halas), Tailor Anya (Muniel's Tea Garden), Tailor Bariston (Freeport), Tailor Blackhide (Fayspire), Tailor Chloe (Moradhim), Tailor Cristiano (Surefall Glade), Tailor Farlake (Fayspire), Tailor Grug (Grobb), Tailor Jarsil Fiwyll (Fayspire), Tailor Khorn (Qeynos), Tailor Loxen (Surefall Glade), Tailor Moonray (Bobble-by-Water), Tailor Nokar (Klick'Anon), Tailor Stocker (Bobble-by-Water), Tailor Theris (Neriak, Nektulos), Tailor Vali (Rivervale), Tailor Walth (the Rathe Mountains), Tailor Weynia (Northern Ro), Tailor Yuhao (Highbourne).
 
 ## Cured Bracers, item
 Cured Bracers: Slot: Both forearms (bracers). Level required: 15. Classes: Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric, Alchemist. Races: all races. Stats: +23 AC. Durability 50. Value 255 tunar.
 
-Cured Bracers is sold by: Hidebinder Ssilith (an instance), Hidecutter Vess (an instance), Loren McKibbin (Halas), Netmender Ishiko (an instance), Ragpicker Tikka (an instance), Seamster Trilly (Moradhim), Tailor Akesson (Halas), Tailor Anya (Muniel's Tea Garden), Tailor Bariston (Freeport), Tailor Blackhide (Fayspire), Tailor Chloe (Moradhim), Tailor Cristiano (Surefall Glade), Tailor Farlake (Fayspire), Tailor Grug (Grobb), Tailor Jarsil Fiwyll (Fayspire), Tailor Khorn (Qeynos), Tailor Loxen (Surefall Glade), Tailor Moonray (Bobble-by-Water), Tailor Nokar (Klick'Anon), Tailor Stocker (Bobble-by-Water), Tailor Theris (Neriak, Nektulos), Tailor Vali (Rivervale), Tailor Walth (the Rathe Mountains), Tailor Weynia (Northern Ro), Tailor Yuhao (Highbourne).
+Cured Bracers is sold by: Hidebinder Ssilith (the Homelands), Hidecutter Vess (the Homelands), Loren McKibbin (Halas), Netmender Ishiko (the Homelands), Ragpicker Tikka (the Homelands), Seamster Trilly (Moradhim), Tailor Akesson (Halas), Tailor Anya (Muniel's Tea Garden), Tailor Bariston (Freeport), Tailor Blackhide (Fayspire), Tailor Chloe (Moradhim), Tailor Cristiano (Surefall Glade), Tailor Farlake (Fayspire), Tailor Grug (Grobb), Tailor Jarsil Fiwyll (Fayspire), Tailor Khorn (Qeynos), Tailor Loxen (Surefall Glade), Tailor Moonray (Bobble-by-Water), Tailor Nokar (Klick'Anon), Tailor Stocker (Bobble-by-Water), Tailor Theris (Neriak, Nektulos), Tailor Vali (Rivervale), Tailor Walth (the Rathe Mountains), Tailor Weynia (Northern Ro), Tailor Yuhao (Highbourne).
 
 ## Cured Burlap Leggings, item
 Cured Burlap Leggings: Slot: Legs. Level required: 4. Classes: Alchemist. Races: all races. Stats: +4 WIS, +2 INT, +15 Power, +12 AC. Flags: LORE (only one at a time), NO TRADE. Durability 50. Value 256 tunar.
@@ -5929,17 +5931,17 @@ Cured Drake's Blood is a reward from the quests: "The Scribe's Inks".
 ## Cured Gloves, item
 Cured Gloves: Slot: Hands. Level required: 15. Classes: Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric, Alchemist. Races: all races. Stats: +23 AC. Durability 50. Value 255 tunar.
 
-Cured Gloves is sold by: Hidebinder Ssilith (an instance), Hidecutter Vess (an instance), Loren McKibbin (Halas), Netmender Ishiko (an instance), Ragpicker Tikka (an instance), Seamster Trilly (Moradhim), Tailor Akesson (Halas), Tailor Anya (Muniel's Tea Garden), Tailor Bariston (Freeport), Tailor Blackhide (Fayspire), Tailor Chloe (Moradhim), Tailor Cristiano (Surefall Glade), Tailor Farlake (Fayspire), Tailor Grug (Grobb), Tailor Jarsil Fiwyll (Fayspire), Tailor Khorn (Qeynos), Tailor Loxen (Surefall Glade), Tailor Moonray (Bobble-by-Water), Tailor Nokar (Klick'Anon), Tailor Stocker (Bobble-by-Water), Tailor Theris (Neriak, Nektulos), Tailor Vali (Rivervale), Tailor Walth (the Rathe Mountains), Tailor Weynia (Northern Ro), Tailor Yuhao (Highbourne).
+Cured Gloves is sold by: Hidebinder Ssilith (the Homelands), Hidecutter Vess (the Homelands), Loren McKibbin (Halas), Netmender Ishiko (the Homelands), Ragpicker Tikka (the Homelands), Seamster Trilly (Moradhim), Tailor Akesson (Halas), Tailor Anya (Muniel's Tea Garden), Tailor Bariston (Freeport), Tailor Blackhide (Fayspire), Tailor Chloe (Moradhim), Tailor Cristiano (Surefall Glade), Tailor Farlake (Fayspire), Tailor Grug (Grobb), Tailor Jarsil Fiwyll (Fayspire), Tailor Khorn (Qeynos), Tailor Loxen (Surefall Glade), Tailor Moonray (Bobble-by-Water), Tailor Nokar (Klick'Anon), Tailor Stocker (Bobble-by-Water), Tailor Theris (Neriak, Nektulos), Tailor Vali (Rivervale), Tailor Walth (the Rathe Mountains), Tailor Weynia (Northern Ro), Tailor Yuhao (Highbourne).
 
 ## Cured Helm, item
 Cured Helm: Slot: Head. Level required: 15. Classes: Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric, Alchemist. Races: all races. Stats: +12 AC. Durability 50. Value 231 tunar.
 
-Cured Helm is sold by: Hidebinder Ssilith (an instance), Hidecutter Vess (an instance), Loren McKibbin (Halas), Netmender Ishiko (an instance), Ragpicker Tikka (an instance), Seamster Trilly (Moradhim), Tailor Akesson (Halas), Tailor Anya (Muniel's Tea Garden), Tailor Bariston (Freeport), Tailor Blackhide (Fayspire), Tailor Chloe (Moradhim), Tailor Cristiano (Surefall Glade), Tailor Farlake (Fayspire), Tailor Grug (Grobb), Tailor Jarsil Fiwyll (Fayspire), Tailor Khorn (Qeynos), Tailor Loxen (Surefall Glade), Tailor Moonray (Bobble-by-Water), Tailor Nokar (Klick'Anon), Tailor Stocker (Bobble-by-Water), Tailor Theris (Neriak, Nektulos), Tailor Vali (Rivervale), Tailor Walth (the Rathe Mountains), Tailor Weynia (Northern Ro), Tailor Yuhao (Highbourne).
+Cured Helm is sold by: Hidebinder Ssilith (the Homelands), Hidecutter Vess (the Homelands), Loren McKibbin (Halas), Netmender Ishiko (the Homelands), Ragpicker Tikka (the Homelands), Seamster Trilly (Moradhim), Tailor Akesson (Halas), Tailor Anya (Muniel's Tea Garden), Tailor Bariston (Freeport), Tailor Blackhide (Fayspire), Tailor Chloe (Moradhim), Tailor Cristiano (Surefall Glade), Tailor Farlake (Fayspire), Tailor Grug (Grobb), Tailor Jarsil Fiwyll (Fayspire), Tailor Khorn (Qeynos), Tailor Loxen (Surefall Glade), Tailor Moonray (Bobble-by-Water), Tailor Nokar (Klick'Anon), Tailor Stocker (Bobble-by-Water), Tailor Theris (Neriak, Nektulos), Tailor Vali (Rivervale), Tailor Walth (the Rathe Mountains), Tailor Weynia (Northern Ro), Tailor Yuhao (Highbourne).
 
 ## Cured Leggings, item
 Cured Leggings: Slot: Legs. Level required: 15. Classes: Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric, Alchemist. Races: all races. Stats: +30 AC. Durability 50. Value 237 tunar.
 
-Cured Leggings is sold by: Hidebinder Ssilith (an instance), Hidecutter Vess (an instance), Loren McKibbin (Halas), Netmender Ishiko (an instance), Ragpicker Tikka (an instance), Seamster Trilly (Moradhim), Tailor Akesson (Halas), Tailor Anya (Muniel's Tea Garden), Tailor Bariston (Freeport), Tailor Blackhide (Fayspire), Tailor Chloe (Moradhim), Tailor Cristiano (Surefall Glade), Tailor Farlake (Fayspire), Tailor Grug (Grobb), Tailor Jarsil Fiwyll (Fayspire), Tailor Khorn (Qeynos), Tailor Loxen (Surefall Glade), Tailor Moonray (Bobble-by-Water), Tailor Nokar (Klick'Anon), Tailor Stocker (Bobble-by-Water), Tailor Theris (Neriak, Nektulos), Tailor Vali (Rivervale), Tailor Walth (the Rathe Mountains), Tailor Weynia (Northern Ro), Tailor Yuhao (Highbourne).
+Cured Leggings is sold by: Hidebinder Ssilith (the Homelands), Hidecutter Vess (the Homelands), Loren McKibbin (Halas), Netmender Ishiko (the Homelands), Ragpicker Tikka (the Homelands), Seamster Trilly (Moradhim), Tailor Akesson (Halas), Tailor Anya (Muniel's Tea Garden), Tailor Bariston (Freeport), Tailor Blackhide (Fayspire), Tailor Chloe (Moradhim), Tailor Cristiano (Surefall Glade), Tailor Farlake (Fayspire), Tailor Grug (Grobb), Tailor Jarsil Fiwyll (Fayspire), Tailor Khorn (Qeynos), Tailor Loxen (Surefall Glade), Tailor Moonray (Bobble-by-Water), Tailor Nokar (Klick'Anon), Tailor Stocker (Bobble-by-Water), Tailor Theris (Neriak, Nektulos), Tailor Vali (Rivervale), Tailor Walth (the Rathe Mountains), Tailor Weynia (Northern Ro), Tailor Yuhao (Highbourne).
 
 ## Cured Silk Belt, item
 Cured Silk Belt: Slot: Belt. Level required: 14. Classes: Druid, Shaman, Cleric, Magician, Necromancer, Enchanter, Wizard, Alchemist. Races: all races. Stats: +5 STA, +25 HP, +11 AC. Durability 50. Value 1,569 tunar.
@@ -5949,7 +5951,7 @@ Cured Silk Belt is a world drop: a random drop in the Forest biome, from creatur
 ## Cured Tunic, item
 Cured Tunic: Slot: Chest. Level required: 15. Classes: Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric, Alchemist. Races: all races. Stats: +45 AC. Durability 50. Value 312 tunar.
 
-Cured Tunic is sold by: Hidebinder Ssilith (an instance), Hidecutter Vess (an instance), Loren McKibbin (Halas), Netmender Ishiko (an instance), Ragpicker Tikka (an instance), Seamster Trilly (Moradhim), Tailor Akesson (Halas), Tailor Anya (Muniel's Tea Garden), Tailor Bariston (Freeport), Tailor Blackhide (Fayspire), Tailor Chloe (Moradhim), Tailor Cristiano (Surefall Glade), Tailor Farlake (Fayspire), Tailor Grug (Grobb), Tailor Jarsil Fiwyll (Fayspire), Tailor Khorn (Qeynos), Tailor Loxen (Surefall Glade), Tailor Moonray (Bobble-by-Water), Tailor Nokar (Klick'Anon), Tailor Stocker (Bobble-by-Water), Tailor Theris (Neriak, Nektulos), Tailor Vali (Rivervale), Tailor Walth (the Rathe Mountains), Tailor Weynia (Northern Ro), Tailor Yuhao (Highbourne).
+Cured Tunic is sold by: Hidebinder Ssilith (the Homelands), Hidecutter Vess (the Homelands), Loren McKibbin (Halas), Netmender Ishiko (the Homelands), Ragpicker Tikka (the Homelands), Seamster Trilly (Moradhim), Tailor Akesson (Halas), Tailor Anya (Muniel's Tea Garden), Tailor Bariston (Freeport), Tailor Blackhide (Fayspire), Tailor Chloe (Moradhim), Tailor Cristiano (Surefall Glade), Tailor Farlake (Fayspire), Tailor Grug (Grobb), Tailor Jarsil Fiwyll (Fayspire), Tailor Khorn (Qeynos), Tailor Loxen (Surefall Glade), Tailor Moonray (Bobble-by-Water), Tailor Nokar (Klick'Anon), Tailor Stocker (Bobble-by-Water), Tailor Theris (Neriak, Nektulos), Tailor Vali (Rivervale), Tailor Walth (the Rathe Mountains), Tailor Weynia (Northern Ro), Tailor Yuhao (Highbourne).
 
 ## Curgoth's Cleaver, item
 Curgoth's Cleaver: Slot: Secondary. Weapon type: 1H Slash. Damage 435. Level required: 37. Classes: all classes. Races: all races. Stats: +10 STR, +10 CHA. Durability 50. Value 4,150 tunar.
@@ -5959,7 +5961,7 @@ Curgoth's Cleaver drops from: Commander Curgoth.
 ## Curse of Bertoxxulous, item
 Curse of Bertoxxulous: Level required: 60. Classes: Shadow Knight. Value 5,000 tunar.
 
-Curse of Bertoxxulous is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Curse of Bertoxxulous is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Cursed Adamantite Battle Axe, item
 Cursed Adamantite Battle Axe: Slot: Primary. Weapon type: 1H Slash. Damage 346. Level required: 33. Classes: Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue. Races: all races. Proc: Procs 25-50 arcane damage, a 20% chance each hit. Durability 67. Value 1,569 tunar.
@@ -6289,7 +6291,7 @@ Cursed Combine Steel Stiletto is made by the recipes: Cursed Combine Steel Stile
 ## Cursed Flesh, item
 Cursed Flesh: Level required: 50. Classes: Shadow Knight. Value 2,500 tunar.
 
-Cursed Flesh is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Cursed Flesh is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Cursed Hand, item
 Cursed Hand: Level required: 4. Classes: Shadow Knight. Races: Human, Dark Elf, Troll, Erudite, Ogre, Froglok. Proc: Level 4 - Offensive Proc. Value 160 tunar.
@@ -6304,7 +6306,7 @@ Cursed Hide drops from: pariah of Xrag.
 ## Cursed Kiss, item
 Cursed Kiss: Level required: 57. Classes: Shadow Knight. Value 3,500 tunar.
 
-Cursed Kiss is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Cursed Kiss is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Cursed Mithril Battle Axe, item
 Cursed Mithril Battle Axe: Slot: Primary. Weapon type: 1H Slash. Damage 400. Level required: 38. Classes: Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue. Races: all races. Proc: Procs 30-60 arcane damage, a 20% chance each hit. Durability 70. Value 1,812 tunar.

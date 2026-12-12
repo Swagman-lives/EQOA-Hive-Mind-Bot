@@ -311,7 +311,7 @@ Bowyer Zalfrend is a merchant in Klick'Anon.
 Bowyer Zalfrend sells: arrow (3 tunar), bolt (3 tunar), Simple Light Crossbow (Bow, 2H Crossbow, level 12, Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue) (254 tunar), Simple Medium Crossbow (Bow, 2H Crossbow, level 14, Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue) (296 tunar), Simple War Crossbow (Bow, 2H Crossbow, level 19, Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue) (402 tunar), Weak Longbow (Bow, level 14, Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue) (296 tunar).
 
 ## Brewer Dunmar Sootbeard, merchant
-Brewer Dunmar Sootbeard is a merchant in an instance.
+Brewer Dunmar Sootbeard is a merchant in the Homelands.
 
 Brewer Dunmar Sootbeard sells: apple cider (120 tunar), arcadin brandy (1,100 tunar), buttermilk (281 tunar), dwarven stout (638 tunar), elven wine (952 tunar), gnomish spirits (540 tunar), mead (80 tunar), merlot (726 tunar), milk (172 tunar), mineral water (373 tunar), nog (338 tunar), port (644 tunar), rain water (50 tunar), spring water (490 tunar), well water (20 tunar).
 

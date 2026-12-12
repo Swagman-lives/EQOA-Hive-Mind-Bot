@@ -31,7 +31,7 @@ Quarrymaster Kilgur is found in: Moradhim. Level 50.
 Quartermaster Derosh is found in: Wymondham. Level 40.
 
 ## Quartermaster Dunmore, location
-Quartermaster Dunmore is found in: an instance. Level 25. Merchant.
+Quartermaster Dunmore is found in: the Homelands. Level 25. Merchant.
 
 ## Quartermaster Giblet, location
 Quartermaster Giblet is found in: Blackwater. Level 30.

@@ -682,7 +682,7 @@ Schematic Page 2: Level required: 1. Flags: NO TRADE. Value 42 tunar.
 ## Scholar's Mask, item
 Scholar's Mask: Level required: 47. Classes: Rogue. Value 3,000 tunar.
 
-Scholar's Mask is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Scholar's Mask is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Scholar's Ring of the Arcanum, item
 Scholar's Ring of the Arcanum: Slot: Ring. Level required: 40. Classes: Magician, Necromancer, Enchanter, Wizard, Alchemist. Races: all races. Stats: +10 STA, +20 INT, +80 Power, +4 poison resist, +4 disease resist, +4 fire resist, +4 cold resist, +4 lightning resist, +4 arcane resist. Flags: LORE (only one at a time), NO TRADE, NO RENT. Durability 70. No vendor value.
@@ -1801,7 +1801,7 @@ Scoria Stone is sold by: Merchant Thrum (Freeport).
 ## Scoriae, item
 Scoriae: Level required: 60. Classes: Druid. Value 6,161 tunar.
 
-Scoriae is sold by: Druid Elafamae (Murnf), Merchant Acquine (Qeynos), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Utmar (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Scoriae is sold by: Druid Elafamae (Murnf), Merchant Acquine (Qeynos), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Utmar (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Scornblood Arrowhead, item
 Scornblood Arrowhead: Slot: Neck. Level required: 28. Classes: all classes. Races: all races. Stats: +14 STR, +14 AGI. Durability 50. Value 1,302 tunar.
@@ -1829,7 +1829,7 @@ Scorpion Carapace drops from: young scorpion.
 ## Scorpion Form, item
 Scorpion Form: Level required: 60. Classes: Magician, Necromancer, Enchanter, Wizard, Alchemist. Races: Human, Elf, Dark Elf, Gnome, Dwarf, Barbarian, Halfling, Erudite, Ogre, Froglok. Value 3,086 tunar.
 
-Scorpion Form is sold by: Alchemist Fromel (Klick'Anon), Chemist Carla (Freeport), Merchant Aldin (Freeport), Merchant Grizzar (Freeport), Merchant Ravnous (Freeport), Merchant Thrum (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Scorpion Form is sold by: Alchemist Fromel (Klick'Anon), Chemist Carla (Freeport), Merchant Aldin (Freeport), Merchant Grizzar (Freeport), Merchant Ravnous (Freeport), Merchant Thrum (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Scorpion Leg, item
 Scorpion Leg: No level requirement. Stacks to 999. Value 67 tunar.
@@ -1849,7 +1849,7 @@ Scorpion Tail is a world drop: a random drop in the Desert biome, from creatures
 ## Scorpion's Pestilence, item
 Scorpion's Pestilence: Level required: 60. Classes: Magician, Necromancer, Enchanter, Wizard, Alchemist. Races: Human, Elf, Dark Elf, Gnome, Dwarf, Barbarian, Halfling, Erudite, Ogre, Froglok. Value 3,086 tunar.
 
-Scorpion's Pestilence is sold by: Alchemist Fromel (Klick'Anon), Chemist Carla (Freeport), Merchant Aldin (Freeport), Merchant Grizzar (Freeport), Merchant Ravnous (Freeport), Merchant Thrum (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Scorpion's Pestilence is sold by: Alchemist Fromel (Klick'Anon), Chemist Carla (Freeport), Merchant Aldin (Freeport), Merchant Grizzar (Freeport), Merchant Ravnous (Freeport), Merchant Thrum (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Scoundrel's Bracers, item
 Scoundrel's Bracers: Slot: Both forearms (bracers). Level required: 43. Classes: Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Shaman, Cleric. Races: all races. Stats: +30 AGI, +15 WIS, +119 AC. Durability 50. Value 3,102 tunar.
@@ -1926,7 +1926,7 @@ scrawled note: No level requirement. Flags: NO TRADE. Value 36 tunar.
 ## Scream of Anguish, item
 Scream of Anguish: Level required: 54. Classes: Shadow Knight. Value 2,500 tunar.
 
-Scream of Anguish is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Scream of Anguish is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Scream of Anguish drops from: accursed maggot, accursed rat, accursed zombie, ancient drudge, anointed mummy, anointed skeleton, bloodthirsty harpy, gargoyle, gargoyle soldier, gargoyle watcher, kobold scout, kobold shaman, mithril gargoyle, Overseer Durekar, shiran harpy.
 
@@ -2122,7 +2122,7 @@ sealed plans: No level requirement. Flags: NO TRADE. Value 24 tunar.
 ## Searing Aura, item
 Searing Aura: Level required: 60. Classes: Magician. Value 3,086 tunar.
 
-Searing Aura is sold by: Merchant Thrum (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Searing Aura is sold by: Merchant Thrum (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## seasilk sash, item
 seasilk sash: Slot: Belt. Level required: 55. Classes: all classes. Races: all races. Stats: +15 DEX, +12 INT, +10 CHA, +80 Power, +32 AC, +10 fire resist. Durability 50. Value 3,614 tunar.
@@ -2226,7 +2226,7 @@ Selo's Jeweled Rapier: Slot: Secondary. Weapon type: 1H Pierce. Damage 561. Leve
 ## Selo's Song of Travel, item
 Selo's Song of Travel: Level required: 54. Classes: Bard. Value 2,500 tunar.
 
-Selo's Song of Travel is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Selo's Song of Travel is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Selo's Song of Travel drops from: accursed maggot, accursed rat, accursed zombie, ancient drudge, anointed mummy, anointed skeleton, bloodthirsty harpy, gargoyle, gargoyle soldier, gargoyle watcher, kobold scout, kobold shaman, mithril gargoyle, Overseer Durekar, shiran harpy.
 
@@ -2267,7 +2267,7 @@ Sentinel's Helm: Slot: Head. Level required: 44. Classes: Warrior, Paladin, Shad
 ## Septic Mixture, item
 Septic Mixture: Level required: 60. Classes: Alchemist. Races: Human, Elf, Dark Elf, Gnome, Erudite, Froglok. Value 3,086 tunar.
 
-Septic Mixture is sold by: Alchemist Fromel (Klick'Anon), Chemist Carla (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Septic Mixture is sold by: Alchemist Fromel (Klick'Anon), Chemist Carla (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Septic Potion, item
 Septic Potion: Slot: Bow. Weapon type: Thrown. Level required: 60. Classes: Alchemist. Races: all races. Use effect: Target, Decrease HP per tic by 193, Decrease PR by 30. Durability 65. Stacks to 2000. No vendor value.
@@ -3892,7 +3892,7 @@ Shimmering Aegis: Slot: Shield. Level required: 43. Classes: all classes. Races:
 ## Shimmering Blades, item
 Shimmering Blades: Level required: 60. Classes: Ranger. Races: Human, Elf, Halfling, Froglok. Value 3,086 tunar.
 
-Shimmering Blades is sold by: Merchant Laurel (Surefall Glade), Spell Archivist (an instance), Spell Archivist (Freeport).
+Shimmering Blades is sold by: Merchant Laurel (Surefall Glade), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Shimmering Chain Boots, item
 Shimmering Chain Boots: Slot: Feet. Level required: 48. Classes: Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Shaman, Cleric. Races: all races. Stats: +40 AGI, +87 AC, +25 cold resist. Durability 50. Value 4,292 tunar.
@@ -4251,7 +4251,7 @@ Shredded Keeper's Robe: No level requirement. Flags: NO TRADE. Stacks to 999. Va
 ## Shriek of Dread, item
 Shriek of Dread: Level required: 51. Classes: Shadow Knight. Value 2,500 tunar.
 
-Shriek of Dread is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Shriek of Dread is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Shriek of Dread drops from: accursed maggot, accursed rat, accursed zombie, anointed mummy, anointed skeleton, Battlewretched Ghoul, Envaric skeleton, Envaric zombie, Fallen Knight, gargoyle servant, Himlar, Ithwutet, Jal'Raeth champion, Jal'Raeth channeler, Jal'Raeth commoner, Jal'Raeth knight, Jal'Raeth noble, The Ancient One, Warspine Champion, Xinnalanagus.
 
@@ -4459,7 +4459,7 @@ Shroud of Crystals: Slot: Robe. Level required: 60. Classes: Necromancer. Races:
 ## Shroud of Death, item
 Shroud of Death: Level required: 46. Classes: Shadow Knight. Value 1,800 tunar.
 
-Shroud of Death is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Shroud of Death is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Shroud of Death drops from: Himlar, phantom, spirit.
 
@@ -4601,7 +4601,7 @@ Signet of Polaethius drops from: King Polaethius.
 ## Silent Blade Burglar, item
 Silent Blade Burglar: Level required: 60. Classes: Rogue. Value 5,000 tunar.
 
-Silent Blade Burglar is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Silent Blade Burglar is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Silent Chain Boots, item
 Silent Chain Boots: Slot: Feet. Level required: 60. Classes: Rogue. Races: all races. Stats: +20 STR, +25 DEX, +150 HP, +225 AC. Durability 65. Value 5,393 tunar.
@@ -4635,12 +4635,12 @@ Siliskor's Talon: Slot: Primary. Weapon type: 1H Pierce. Damage 600. Level requi
 ## silk boots, item
 silk boots: Slot: Feet. Level required: 25. Classes: all classes. Races: all races. Stats: +13 AC. Durability 50. Value 519 tunar.
 
-silk boots is sold by: Hidescraper Yipp (an instance), Seamster Conan (Odus), Seamsteress Kella (Odus), Seamstress Milas (Odus), Tailor Bagglebo (Merry-by-Water), Tailor Blake (Highpass Hold), Tailor Celly (Rivervale), Tailor Ciryon Google (Hazinak), Tailor Dunst (Forkwatch), Tailor Eroz (Neriak, Nektulos), Tailor Farcrafter (Gerntar Mines), Tailor Foderhoffen (Freeport), Tailor Grigrot (Basher's Enclave), Tailor Grunrich (Halas), Tailor Helen (Blakedown), Tailor Hender (Fayspire), Tailor Hetha (the Rathe Mountains), Tailor Hugo Freem (North Kithicor), Tailor Jhal (Highbourne), Tailor Johad (Shon-To Monastery), Tailor Johey (Qeynos), Tailor Kirwick (Surefall Glade), Tailor Nanya (North Kithicor), Tailor Nelsnim (Blakedown), Tailor Plenlip (Klick'Anon), Tailor Unga (Grobb), Weaver Mossbutton (an instance).
+silk boots is sold by: Hidescraper Yipp (the Homelands), Seamster Conan (Odus), Seamsteress Kella (Odus), Seamstress Milas (Odus), Tailor Bagglebo (Merry-by-Water), Tailor Blake (Highpass Hold), Tailor Celly (Rivervale), Tailor Ciryon Google (Hazinak), Tailor Dunst (Forkwatch), Tailor Eroz (Neriak, Nektulos), Tailor Farcrafter (Gerntar Mines), Tailor Foderhoffen (Freeport), Tailor Grigrot (Basher's Enclave), Tailor Grunrich (Halas), Tailor Helen (Blakedown), Tailor Hender (Fayspire), Tailor Hetha (the Rathe Mountains), Tailor Hugo Freem (North Kithicor), Tailor Jhal (Highbourne), Tailor Johad (Shon-To Monastery), Tailor Johey (Qeynos), Tailor Kirwick (Surefall Glade), Tailor Nanya (North Kithicor), Tailor Nelsnim (Blakedown), Tailor Plenlip (Klick'Anon), Tailor Unga (Grobb), Weaver Mossbutton (the Homelands).
 
 ## silk bracers, item
 silk bracers: Slot: Both forearms (bracers). Level required: 25. Classes: all classes. Races: all races. Stats: +19 AC. Durability 50. Value 543 tunar.
 
-silk bracers is sold by: Hidescraper Yipp (an instance), Seamster Conan (Odus), Seamsteress Kella (Odus), Seamstress Milas (Odus), Tailor Bagglebo (Merry-by-Water), Tailor Blake (Highpass Hold), Tailor Celly (Rivervale), Tailor Ciryon Google (Hazinak), Tailor Dunst (Forkwatch), Tailor Eroz (Neriak, Nektulos), Tailor Farcrafter (Gerntar Mines), Tailor Foderhoffen (Freeport), Tailor Grigrot (Basher's Enclave), Tailor Grunrich (Halas), Tailor Helen (Blakedown), Tailor Hender (Fayspire), Tailor Hetha (the Rathe Mountains), Tailor Hugo Freem (North Kithicor), Tailor Jhal (Highbourne), Tailor Johad (Shon-To Monastery), Tailor Johey (Qeynos), Tailor Kirwick (Surefall Glade), Tailor Nanya (North Kithicor), Tailor Nelsnim (Blakedown), Tailor Plenlip (Klick'Anon), Tailor Unga (Grobb), Weaver Mossbutton (an instance).
+silk bracers is sold by: Hidescraper Yipp (the Homelands), Seamster Conan (Odus), Seamsteress Kella (Odus), Seamstress Milas (Odus), Tailor Bagglebo (Merry-by-Water), Tailor Blake (Highpass Hold), Tailor Celly (Rivervale), Tailor Ciryon Google (Hazinak), Tailor Dunst (Forkwatch), Tailor Eroz (Neriak, Nektulos), Tailor Farcrafter (Gerntar Mines), Tailor Foderhoffen (Freeport), Tailor Grigrot (Basher's Enclave), Tailor Grunrich (Halas), Tailor Helen (Blakedown), Tailor Hender (Fayspire), Tailor Hetha (the Rathe Mountains), Tailor Hugo Freem (North Kithicor), Tailor Jhal (Highbourne), Tailor Johad (Shon-To Monastery), Tailor Johey (Qeynos), Tailor Kirwick (Surefall Glade), Tailor Nanya (North Kithicor), Tailor Nelsnim (Blakedown), Tailor Plenlip (Klick'Anon), Tailor Unga (Grobb), Weaver Mossbutton (the Homelands).
 
 ## Silk Cap, item
 Silk Cap: Slot: Head. Level required: 38. Classes: all classes. Races: all races. Stats: +33 AC. Durability 72. Value 408 tunar.
@@ -4650,23 +4650,23 @@ Silk Cap is made by the recipes: Silk Cap (Tailoring, trade level 8).
 ## silk cord, item
 silk cord: No level requirement. Value 25 tunar.
 
-silk cord is sold by: Artificer Maelis (an instance), baga shopkeeper (Baga Village), Bal Stalker (Muniel's Tea Garden), Beltray Bellfister (Qeynos), Benen O'Leary (Halas), Blixin Kaboom (Freeport), Bloodfoot merchant (Mt. Hatespike), Brokk (the Rathe Mountains), Capwright Chanter (an instance), Carpenter Ferras (Odus), Carpenter Raggs (Odus), Craftsman Pete (Shon-To Monastery), Crunga (the Rathe Mountains), Dok Tartin (Hodstock and Temby), Dominic Sorelli (Highpass Hold), Engineer Balox (Odus), Erung (the Rathe Mountains), faerie merchant (Twisted Tower), froglok merchant (Guk), Grevak (the Rathe Mountains), Guntrik (the Rathe Mountains), Haltak V`Ghen (Neriak, Nektulos), Hidewife Marna (an instance), Horgus (the Rathe Mountains), Hun Qen (Qeynos), Jextalan shopkeeper (Odus), Junker Plim (Klick'Anon), Junor Littlefoot (Bobble-by-Water), Kellie Tinler (Bobble-by-Water), Kelvin Wiskerman (Qeynos), Kimlar Kemly (Bobble-by-Water), Kraznak (Basher's Enclave), Krengr Blockchip (Moradhim), Lampwright Glimmer (an instance), Layana Tartin (Hodstock and Temby), Leelak Hk'Aarr (Neriak, Nektulos), Liztin Misseliania (the Plane of Sky), Lucas Anstol (Freeport), Marda (the Rathe Mountains), Merchant Annee (the Rathe Mountains), Merchant Artessa (Odus), Merchant Balboa (Halas), Merchant Bamdos (Hazinak), Merchant Baryne (Odus), Merchant Borga (Highbourne), Merchant Callibourn (Odus), Merchant Celura (Odus), Merchant D'Vinn (Dshinn's Redoubt), Merchant Darkbrew (Highpass Hold), Merchant Delia (Odus), Merchant Dinga (Moradhim), Merchant Draevus (Odus), Merchant Dundwell (Odus), Merchant Faid (Odus), Merchant Fawn (Odus), Merchant Festome (Highpass Hold), Merchant Firetalon (Highpass Hold), Merchant Flamedart (Highpass Hold), Merchant Flayden (Odus), Merchant Gaughf (Odus), Merchant Glena (Anu Village), Merchant Granair (Highpass Hold), Merchant Gratin (Hodstock and Temby), Merchant Grife (the Rathe Mountains), Merchant Grimlin (Moradhim), Merchant Grog (Kerplunk Outpost), Merchant Grum (Basher's Enclave), Merchant Heshgule (the Rathe Mountains), Merchant Ikalis (Kelinar), Merchant Ildrenas (Odus), Merchant Irg (the Rathe Mountains), Merchant Issa (Highbourne), Merchant Jasmine (Surefall Glade), Merchant Jega (the Rathe Mountains), Merchant Kelindira (Fayspire), Merchant Kellyna (Odus), Merchant Kole (Qeynos), Merchant Leraias (Odus), Merchant Lightscroll (Highpass Hold).
+silk cord is sold by: Artificer Maelis (the Homelands), baga shopkeeper (Baga Village), Bal Stalker (Muniel's Tea Garden), Beltray Bellfister (Qeynos), Benen O'Leary (Halas), Blixin Kaboom (Freeport), Bloodfoot merchant (Mt. Hatespike), Brokk (the Rathe Mountains), Capwright Chanter (the Homelands), Carpenter Ferras (Odus), Carpenter Raggs (Odus), Craftsman Pete (Shon-To Monastery), Crunga (the Rathe Mountains), Dok Tartin (Hodstock and Temby), Dominic Sorelli (Highpass Hold), Engineer Balox (Odus), Erung (the Rathe Mountains), faerie merchant (Twisted Tower), froglok merchant (Guk), Grevak (the Rathe Mountains), Guntrik (the Rathe Mountains), Haltak V`Ghen (Neriak, Nektulos), Hidewife Marna (the Homelands), Horgus (the Rathe Mountains), Hun Qen (Qeynos), Jextalan shopkeeper (Odus), Junker Plim (Klick'Anon), Junor Littlefoot (Bobble-by-Water), Kellie Tinler (Bobble-by-Water), Kelvin Wiskerman (Qeynos), Kimlar Kemly (Bobble-by-Water), Kraznak (Basher's Enclave), Krengr Blockchip (Moradhim), Lampwright Glimmer (the Homelands), Layana Tartin (Hodstock and Temby), Leelak Hk'Aarr (Neriak, Nektulos), Liztin Misseliania (the Plane of Sky), Lucas Anstol (Freeport), Marda (the Rathe Mountains), Merchant Annee (the Rathe Mountains), Merchant Artessa (Odus), Merchant Balboa (Halas), Merchant Bamdos (Hazinak), Merchant Baryne (Odus), Merchant Borga (Highbourne), Merchant Callibourn (Odus), Merchant Celura (Odus), Merchant D'Vinn (Dshinn's Redoubt), Merchant Darkbrew (Highpass Hold), Merchant Delia (Odus), Merchant Dinga (Moradhim), Merchant Draevus (Odus), Merchant Dundwell (Odus), Merchant Faid (Odus), Merchant Fawn (Odus), Merchant Festome (Highpass Hold), Merchant Firetalon (Highpass Hold), Merchant Flamedart (Highpass Hold), Merchant Flayden (Odus), Merchant Gaughf (Odus), Merchant Glena (Anu Village), Merchant Granair (Highpass Hold), Merchant Gratin (Hodstock and Temby), Merchant Grife (the Rathe Mountains), Merchant Grimlin (Moradhim), Merchant Grog (Kerplunk Outpost), Merchant Grum (Basher's Enclave), Merchant Heshgule (the Rathe Mountains), Merchant Ikalis (Kelinar), Merchant Ildrenas (Odus), Merchant Irg (the Rathe Mountains), Merchant Issa (Highbourne), Merchant Jasmine (Surefall Glade), Merchant Jega (the Rathe Mountains), Merchant Kelindira (Fayspire), Merchant Kellyna (Odus), Merchant Kole (Qeynos), Merchant Leraias (Odus).
 
-silk cord is sold by (continued): Merchant Lopside (Anu Village), Merchant Loubrell (Odus), Merchant Melidore (Odus), Merchant Moira (Qeynos), Merchant Nelly (Freeport), Merchant Nezzka (Neriak, Nektulos), Merchant Nightfist (Highpass Hold), Merchant Ninny (Highbourne), Merchant Oforn (Kelinar), Merchant Ophania (Odus), Merchant Ottgarr (Muniel's Tea Garden), Merchant Perry (Fort Alliance), Merchant Phenil (Odus), Merchant Pureblade (Highpass Hold), Merchant Renguise (Highpass Hold), Merchant Rufo (Hodstock and Temby), Merchant Rugla (Neriak, Nektulos), Merchant Saleira (Odus), Merchant Salumar (Odus), Merchant Samoul (Odus), Merchant Samwe (Klick'Anon), Merchant Shadehand (Highpass Hold), Merchant Smidge (the Rathe Mountains), Merchant Strongroot (Highpass Hold), Merchant Strulenor (Kelinar), Merchant T`Von (Neriak, Nektulos), Merchant Taps (Anu Village), Merchant Tarry (Hodstock and Temby), Merchant Tasia (North Kithicor), Merchant Tiptop (Anu Village), Merchant Ukarin (Odus), Merchant Urlant (Castle Lightwolf), Merchant Warcrest (Highpass Hold), Merchant Wayfar (Forkwatch), Merchant Winterwind (Highpass Hold), Merchant Xei-Sun (Odus), Merchant Yesam (Freeport), Merchant Yini (Highbourne), Merchant Yirda (Grobb), Merchant Zalbot (Klick'Anon), Potter Nylai (Blackwater), Rumas Looky (Bobble-by-Water), Sage Wythin (the Rathe Mountains), Shawndy McKibbin (Halas), Shellwright Pearla (an instance), Shroudmaker Corwen (an instance), Soonag (the Rathe Mountains), Sorroian (Bogman Village), Stonemason Aething (Odus), The Traveling Merchant (Odus), Trodgar (the Rathe Mountains), Weaver Shimra (an instance), Weedle Zinktink (Klick'Anon), Wibble Gninogin (the Plane of Sky), Zulort (the Rathe Mountains).
+silk cord is sold by (continued): Merchant Lightscroll (Highpass Hold), Merchant Lopside (Anu Village), Merchant Loubrell (Odus), Merchant Melidore (Odus), Merchant Moira (Qeynos), Merchant Nelly (Freeport), Merchant Nezzka (Neriak, Nektulos), Merchant Nightfist (Highpass Hold), Merchant Ninny (Highbourne), Merchant Oforn (Kelinar), Merchant Ophania (Odus), Merchant Ottgarr (Muniel's Tea Garden), Merchant Perry (Fort Alliance), Merchant Phenil (Odus), Merchant Pureblade (Highpass Hold), Merchant Renguise (Highpass Hold), Merchant Rufo (Hodstock and Temby), Merchant Rugla (Neriak, Nektulos), Merchant Saleira (Odus), Merchant Salumar (Odus), Merchant Samoul (Odus), Merchant Samwe (Klick'Anon), Merchant Shadehand (Highpass Hold), Merchant Smidge (the Rathe Mountains), Merchant Strongroot (Highpass Hold), Merchant Strulenor (Kelinar), Merchant T`Von (Neriak, Nektulos), Merchant Taps (Anu Village), Merchant Tarry (Hodstock and Temby), Merchant Tasia (North Kithicor), Merchant Tiptop (Anu Village), Merchant Ukarin (Odus), Merchant Urlant (Castle Lightwolf), Merchant Warcrest (Highpass Hold), Merchant Wayfar (Forkwatch), Merchant Winterwind (Highpass Hold), Merchant Xei-Sun (Odus), Merchant Yesam (Freeport), Merchant Yini (Highbourne), Merchant Yirda (Grobb), Merchant Zalbot (Klick'Anon), Potter Nylai (Blackwater), Rumas Looky (Bobble-by-Water), Sage Wythin (the Rathe Mountains), Shawndy McKibbin (Halas), Shellwright Pearla (the Homelands), Shroudmaker Corwen (the Homelands), Soonag (the Rathe Mountains), Sorroian (Bogman Village), Stonemason Aething (Odus), The Traveling Merchant (Odus), Trodgar (the Rathe Mountains), Weaver Shimra (the Homelands), Weedle Zinktink (Klick'Anon), Wibble Gninogin (the Plane of Sky), Zulort (the Rathe Mountains).
 
 silk cord is a reward from the quests: "A Cub's Arms", "A Novice's Arms", "A Plate Against Teeth", "A Shape to Hold", "Arms for the Woken", "White Feathers".
 
 ## silk gloves, item
 silk gloves: Slot: Hands. Level required: 25. Classes: all classes. Races: all races. Stats: +19 AC. Durability 50. Value 543 tunar.
 
-silk gloves is sold by: Hidescraper Yipp (an instance), Seamster Conan (Odus), Seamsteress Kella (Odus), Seamstress Milas (Odus), Tailor Bagglebo (Merry-by-Water), Tailor Blake (Highpass Hold), Tailor Celly (Rivervale), Tailor Ciryon Google (Hazinak), Tailor Dunst (Forkwatch), Tailor Eroz (Neriak, Nektulos), Tailor Farcrafter (Gerntar Mines), Tailor Foderhoffen (Freeport), Tailor Grigrot (Basher's Enclave), Tailor Grunrich (Halas), Tailor Helen (Blakedown), Tailor Hender (Fayspire), Tailor Hetha (the Rathe Mountains), Tailor Hugo Freem (North Kithicor), Tailor Jhal (Highbourne), Tailor Johad (Shon-To Monastery), Tailor Johey (Qeynos), Tailor Kirwick (Surefall Glade), Tailor Nanya (North Kithicor), Tailor Nelsnim (Blakedown), Tailor Plenlip (Klick'Anon), Tailor Unga (Grobb), Weaver Mossbutton (an instance).
+silk gloves is sold by: Hidescraper Yipp (the Homelands), Seamster Conan (Odus), Seamsteress Kella (Odus), Seamstress Milas (Odus), Tailor Bagglebo (Merry-by-Water), Tailor Blake (Highpass Hold), Tailor Celly (Rivervale), Tailor Ciryon Google (Hazinak), Tailor Dunst (Forkwatch), Tailor Eroz (Neriak, Nektulos), Tailor Farcrafter (Gerntar Mines), Tailor Foderhoffen (Freeport), Tailor Grigrot (Basher's Enclave), Tailor Grunrich (Halas), Tailor Helen (Blakedown), Tailor Hender (Fayspire), Tailor Hetha (the Rathe Mountains), Tailor Hugo Freem (North Kithicor), Tailor Jhal (Highbourne), Tailor Johad (Shon-To Monastery), Tailor Johey (Qeynos), Tailor Kirwick (Surefall Glade), Tailor Nanya (North Kithicor), Tailor Nelsnim (Blakedown), Tailor Plenlip (Klick'Anon), Tailor Unga (Grobb), Weaver Mossbutton (the Homelands).
 
 silk gloves is a world drop: a random drop in any biome (generic loot table), from creatures level 20 to 30; an uncommon random drop anywhere, from creatures level 20 to 30.
 
 ## silk helm, item
 silk helm: Slot: Head. Level required: 25. Classes: all classes. Races: all races. Stats: +10 AC. Durability 50. Value 510 tunar.
 
-silk helm is sold by: Hidescraper Yipp (an instance), Seamster Conan (Odus), Seamsteress Kella (Odus), Seamstress Milas (Odus), Tailor Bagglebo (Merry-by-Water), Tailor Blake (Highpass Hold), Tailor Celly (Rivervale), Tailor Ciryon Google (Hazinak), Tailor Dunst (Forkwatch), Tailor Eroz (Neriak, Nektulos), Tailor Farcrafter (Gerntar Mines), Tailor Foderhoffen (Freeport), Tailor Grigrot (Basher's Enclave), Tailor Grunrich (Halas), Tailor Helen (Blakedown), Tailor Hender (Fayspire), Tailor Hetha (the Rathe Mountains), Tailor Hugo Freem (North Kithicor), Tailor Jhal (Highbourne), Tailor Johad (Shon-To Monastery), Tailor Johey (Qeynos), Tailor Kirwick (Surefall Glade), Tailor Nanya (North Kithicor), Tailor Nelsnim (Blakedown), Tailor Plenlip (Klick'Anon), Tailor Unga (Grobb), Weaver Mossbutton (an instance).
+silk helm is sold by: Hidescraper Yipp (the Homelands), Seamster Conan (Odus), Seamsteress Kella (Odus), Seamstress Milas (Odus), Tailor Bagglebo (Merry-by-Water), Tailor Blake (Highpass Hold), Tailor Celly (Rivervale), Tailor Ciryon Google (Hazinak), Tailor Dunst (Forkwatch), Tailor Eroz (Neriak, Nektulos), Tailor Farcrafter (Gerntar Mines), Tailor Foderhoffen (Freeport), Tailor Grigrot (Basher's Enclave), Tailor Grunrich (Halas), Tailor Helen (Blakedown), Tailor Hender (Fayspire), Tailor Hetha (the Rathe Mountains), Tailor Hugo Freem (North Kithicor), Tailor Jhal (Highbourne), Tailor Johad (Shon-To Monastery), Tailor Johey (Qeynos), Tailor Kirwick (Surefall Glade), Tailor Nanya (North Kithicor), Tailor Nelsnim (Blakedown), Tailor Plenlip (Klick'Anon), Tailor Unga (Grobb), Weaver Mossbutton (the Homelands).
 
 ## Silk Leggings, item
 Silk Leggings: Slot: Legs. Level required: 38. Classes: all classes. Races: all races. Stats: +55 AC. Durability 72. Value 408 tunar.
@@ -4676,7 +4676,7 @@ Silk Leggings is made by the recipes: Silk Leggings (Tailoring, trade level 8).
 ## silk legs, item
 silk legs: Slot: Legs. Level required: 25. Classes: all classes. Races: all races. Stats: +25 AC. Durability 50. Value 570 tunar.
 
-silk legs is sold by: Hidescraper Yipp (an instance), Seamster Conan (Odus), Seamsteress Kella (Odus), Seamstress Milas (Odus), Tailor Bagglebo (Merry-by-Water), Tailor Blake (Highpass Hold), Tailor Celly (Rivervale), Tailor Ciryon Google (Hazinak), Tailor Dunst (Forkwatch), Tailor Eroz (Neriak, Nektulos), Tailor Farcrafter (Gerntar Mines), Tailor Foderhoffen (Freeport), Tailor Grigrot (Basher's Enclave), Tailor Grunrich (Halas), Tailor Helen (Blakedown), Tailor Hender (Fayspire), Tailor Hetha (the Rathe Mountains), Tailor Hugo Freem (North Kithicor), Tailor Jhal (Highbourne), Tailor Johad (Shon-To Monastery), Tailor Johey (Qeynos), Tailor Kirwick (Surefall Glade), Tailor Nanya (North Kithicor), Tailor Nelsnim (Blakedown), Tailor Plenlip (Klick'Anon), Tailor Unga (Grobb), Weaver Mossbutton (an instance).
+silk legs is sold by: Hidescraper Yipp (the Homelands), Seamster Conan (Odus), Seamsteress Kella (Odus), Seamstress Milas (Odus), Tailor Bagglebo (Merry-by-Water), Tailor Blake (Highpass Hold), Tailor Celly (Rivervale), Tailor Ciryon Google (Hazinak), Tailor Dunst (Forkwatch), Tailor Eroz (Neriak, Nektulos), Tailor Farcrafter (Gerntar Mines), Tailor Foderhoffen (Freeport), Tailor Grigrot (Basher's Enclave), Tailor Grunrich (Halas), Tailor Helen (Blakedown), Tailor Hender (Fayspire), Tailor Hetha (the Rathe Mountains), Tailor Hugo Freem (North Kithicor), Tailor Jhal (Highbourne), Tailor Johad (Shon-To Monastery), Tailor Johey (Qeynos), Tailor Kirwick (Surefall Glade), Tailor Nanya (North Kithicor), Tailor Nelsnim (Blakedown), Tailor Plenlip (Klick'Anon), Tailor Unga (Grobb), Weaver Mossbutton (the Homelands).
 
 ## Silk Necklace, item
 Silk Necklace: Slot: Neck. Level required: 37. Classes: all classes. Races: all races. Stats: +21 DEX, +13 WIS, +12 AC, +5 fire resist, +12 cold resist. Durability 50. Value 2,360 tunar.
@@ -4741,7 +4741,7 @@ Silk Thread: No level requirement. Flags: NO TRADE. Stacks to 999. Value 72 tuna
 ## silk tunic, item
 silk tunic: Slot: Chest. Level required: 25. Classes: all classes. Races: all races. Stats: +38 AC. Durability 50. Value 618 tunar.
 
-silk tunic is sold by: Hidescraper Yipp (an instance), Seamster Conan (Odus), Seamsteress Kella (Odus), Seamstress Milas (Odus), Tailor Bagglebo (Merry-by-Water), Tailor Blake (Highpass Hold), Tailor Celly (Rivervale), Tailor Ciryon Google (Hazinak), Tailor Dunst (Forkwatch), Tailor Eroz (Neriak, Nektulos), Tailor Farcrafter (Gerntar Mines), Tailor Foderhoffen (Freeport), Tailor Grigrot (Basher's Enclave), Tailor Grunrich (Halas), Tailor Helen (Blakedown), Tailor Hender (Fayspire), Tailor Hetha (the Rathe Mountains), Tailor Hugo Freem (North Kithicor), Tailor Jhal (Highbourne), Tailor Johad (Shon-To Monastery), Tailor Johey (Qeynos), Tailor Kirwick (Surefall Glade), Tailor Nanya (North Kithicor), Tailor Nelsnim (Blakedown), Tailor Plenlip (Klick'Anon), Tailor Unga (Grobb), Weaver Mossbutton (an instance).
+silk tunic is sold by: Hidescraper Yipp (the Homelands), Seamster Conan (Odus), Seamsteress Kella (Odus), Seamstress Milas (Odus), Tailor Bagglebo (Merry-by-Water), Tailor Blake (Highpass Hold), Tailor Celly (Rivervale), Tailor Ciryon Google (Hazinak), Tailor Dunst (Forkwatch), Tailor Eroz (Neriak, Nektulos), Tailor Farcrafter (Gerntar Mines), Tailor Foderhoffen (Freeport), Tailor Grigrot (Basher's Enclave), Tailor Grunrich (Halas), Tailor Helen (Blakedown), Tailor Hender (Fayspire), Tailor Hetha (the Rathe Mountains), Tailor Hugo Freem (North Kithicor), Tailor Jhal (Highbourne), Tailor Johad (Shon-To Monastery), Tailor Johey (Qeynos), Tailor Kirwick (Surefall Glade), Tailor Nanya (North Kithicor), Tailor Nelsnim (Blakedown), Tailor Plenlip (Klick'Anon), Tailor Unga (Grobb), Weaver Mossbutton (the Homelands).
 
 ## silk twine, item
 silk twine: No level requirement. Flags: NO TRADE. Value 51 tunar.
@@ -6891,7 +6891,7 @@ Siphon Strength is sold by: Keeper Druesh (Neriak, Nektulos), Merchant Aggenbon 
 ## Siphon Vitality, item
 Siphon Vitality: Level required: 60. Classes: Necromancer. Value 3,086 tunar.
 
-Siphon Vitality is sold by: Merchant Ravnous (Freeport), Necromancer Jex (Oasis), Spell Archivist (an instance), Spell Archivist (Freeport).
+Siphon Vitality is sold by: Merchant Ravnous (Freeport), Necromancer Jex (Oasis), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Siphoning Brellium Bladed Mace, item
 Siphoning Brellium Bladed Mace: Slot: Primary. Weapon type: 1H Blunt. Damage 452. Level required: 43. Classes: Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Druid, Shaman, Cleric. Races: all races. Proc: Procs a 10 point mana tap, a 10% chance each hit. Durability 72. Value 3,855 tunar.
@@ -7066,7 +7066,7 @@ Sister Falhelm's Draught is a reward from the quests: "Bat Meat", "Centipede Mea
 ## Six Pocket Shirt, item
 Six Pocket Shirt: Slot: Chest. Level required: 1. Classes: Rogue. Races: all races. Stats: +4 AC. Durability 50. No vendor value.
 
-Six Pocket Shirt is sold by: Netmender Ishiko (an instance), Tailor Vali (Rivervale).
+Six Pocket Shirt is sold by: Netmender Ishiko (the Homelands), Tailor Vali (Rivervale).
 
 Six Pocket Shirt is a reward from the quests: "The Six Pocket Shirt".
 
@@ -7097,7 +7097,7 @@ Skeletal Dog Bone: No level requirement. Flags: NO TRADE. Stacks to 999. Value 2
 ## Skeletal Mask, item
 Skeletal Mask: Level required: 60. Classes: Rogue. Value 3,086 tunar.
 
-Skeletal Mask is sold by: Merchant Morian (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Skeletal Mask is sold by: Merchant Morian (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Skeleton Bone, item
 Skeleton Bone: No level requirement. Stacks to 999. Value 60 tunar.
@@ -7192,7 +7192,7 @@ Sky Isle Stone: Level required: 1. Use effect: Self, Teleport to the twins' isle
 ## Sky Portal, item
 Sky Portal: Level required: 60. Classes: Druid, Wizard. Value 5,000 tunar.
 
-Sky Portal is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Sky Portal is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Sky Twins' Mark of Brawn, item
 Sky Twins' Mark of Brawn: Level required: 1. Classes: Ranger, Monk, Bard, Rogue. Flags: NO TRADE. Stacks to 99. No vendor value.
@@ -7377,7 +7377,7 @@ Slash of Resonance is a reward from the quests: "The Bard's Reward, Level 40".
 ## Slash, item
 Slash: Level required: 54. Classes: Warrior. Value 2,500 tunar.
 
-Slash is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Slash is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Slash drops from: accursed maggot, accursed rat, accursed zombie, ancient drudge, anointed mummy, anointed skeleton, bloodthirsty harpy, gargoyle, gargoyle soldier, gargoyle watcher, kobold scout, kobold shaman, mithril gargoyle, Overseer Durekar, shiran harpy.
 
@@ -8367,7 +8367,7 @@ Soul Gem of Thenon: Level required: 1. Flags: NO TRADE. Stacks to 50. Value 120 
 ## Soul Mastery, item
 Soul Mastery: Level required: 51. Classes: Necromancer. Value 2,500 tunar.
 
-Soul Mastery is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Soul Mastery is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Soul Mastery drops from: accursed maggot, accursed rat, accursed zombie, anointed mummy, anointed skeleton, Battlewretched Ghoul, Envaric skeleton, Envaric zombie, Fallen Knight, gargoyle servant, Himlar, Ithwutet, Jal'Raeth champion, Jal'Raeth channeler, Jal'Raeth commoner, Jal'Raeth knight, Jal'Raeth noble, The Ancient One, Warspine Champion, Xinnalanagus.
 
@@ -8475,7 +8475,9 @@ Soundsteel Tunic is a world drop: a random drop in the Arctic biome, from creatu
 ## sourdough bread, item
 sourdough bread: Level required: 46. Stats: +46 HP regen. Stacks to 50. Value 726 tunar.
 
-sourdough bread is sold by: Barkeep Dunk (Grobb), Bartender Grag (Mt. Hatespike), faerie grocer (Twisted Tower), Grocer Appleby (Qeynos), Grocer Bagby (Forkwatch), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Brassnose (an instance), Grocer Briar (Safitzer's House), Grocer Bulgash (an instance), Grocer Bulka (an instance), Grocer Caldwel (Hazinak), Grocer Calinet (Freeport), Grocer Chopo (Merry-by-Water), Grocer Darkcarver (Gerntar Mines), Grocer Delynn (Forkwatch), Grocer Demelza (Trail's End), Grocer Deorda (Highbourne), Grocer Derg (the Rathe Mountains), Grocer Dewberry (an instance), Grocer Dinkin (Misty Thicket), Grocer Donlo Antala (Merry-by-Water), Grocer Downly (Bobble-by-Water), Grocer Droel (Neriak, Nektulos), Grocer Eghis (Kelinar), Grocer Figgs (Darvar Manor), Grocer Flicker (an instance), Grocer Fren (Forkwatch), Grocer G`Zar (Neriak, Nektulos), Grocer Guzzlewugs (Klick'Anon), Grocer Gwynn (Tak 'Xiz South), Grocer Haegermon (Forkwatch), Grocer Hannibal (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Kelpa (an instance), Grocer Kyoko (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lola (Mariel Village), Grocer Lyrrin (an instance), Grocer Marq (Blakedown), Grocer Marrowby (an instance), Grocer Mary (Surefall Glade), Grocer Maxwell (Wymondham), Grocer Miyanne (an instance), Grocer Modeb (Odus), Grocer Mortinson (Temple of Light), Grocer Mudgrub (an instance), Grocer Nethelia (Fayspire), Grocer Nettlewick (an instance), Grocer Nibbla (an instance), Grocer Novak (Oasis), Grocer Peltham (Fayspire), Grocer Pemmi (an instance), Grocer Penelope (Murnf), Grocer Pilsnay (Odus), Grocer Pippkin (an instance), Grocer Pratchett (Highpass Hold), Grocer Puffstool (an instance), Grocer Quilto (Merry-by-Water), Grocer Redders (Rivervale), Grocer Renold (Strag's Rest), Grocer Saelun (an instance), Grocer Skarn (an instance), Grocer Skreel (an instance), Grocer Slimfinger (Merry-by-Water), Grocer Snaggle (an instance), Grocer Snivvet (an instance), Grocer Spitz (Kara Village), Grocer Sskaya (an instance), Grocer Stenson (Anu Village), Grocer Swiggs (Gerntar Mines), Grocer Talie (Bobble-by-Water), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Unydae (Kelinar), Grocer Willowmere (an instance), Grocer Wolin (Moradhim), Grocer Zaranha (Highpass Hold), Grocer Zurt (the Rathe Mountains).
+sourdough bread is sold by: Barkeep Dunk (Grobb), Bartender Grag (Mt. Hatespike), faerie grocer (Twisted Tower), Grocer Appleby (Qeynos), Grocer Bagby (Forkwatch), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Brassnose (the Homelands), Grocer Briar (Safitzer's House), Grocer Bulgash (the Homelands), Grocer Bulka (the Homelands), Grocer Caldwel (Hazinak), Grocer Calinet (Freeport), Grocer Chopo (Merry-by-Water), Grocer Darkcarver (Gerntar Mines), Grocer Delynn (Forkwatch), Grocer Demelza (Trail's End), Grocer Deorda (Highbourne), Grocer Derg (the Rathe Mountains), Grocer Dewberry (the Homelands), Grocer Dinkin (Misty Thicket), Grocer Donlo Antala (Merry-by-Water), Grocer Downly (Bobble-by-Water), Grocer Droel (Neriak, Nektulos), Grocer Eghis (Kelinar), Grocer Figgs (Darvar Manor), Grocer Flicker (the Homelands), Grocer Fren (Forkwatch), Grocer G`Zar (Neriak, Nektulos), Grocer Guzzlewugs (Klick'Anon), Grocer Gwynn (Tak 'Xiz South), Grocer Haegermon (Forkwatch), Grocer Hannibal (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Kelpa (the Homelands), Grocer Kyoko (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lola (Mariel Village), Grocer Lyrrin (the Homelands), Grocer Marq (Blakedown), Grocer Marrowby (the Homelands), Grocer Mary (Surefall Glade), Grocer Maxwell (Wymondham), Grocer Miyanne (the Homelands), Grocer Modeb (Odus), Grocer Mortinson (Temple of Light), Grocer Mudgrub (the Homelands), Grocer Nethelia (Fayspire), Grocer Nettlewick (the Homelands), Grocer Nibbla (the Homelands), Grocer Novak (Oasis), Grocer Peltham (Fayspire), Grocer Pemmi (the Homelands), Grocer Penelope (Murnf), Grocer Pilsnay (Odus), Grocer Pippkin (the Homelands), Grocer Pratchett (Highpass Hold), Grocer Puffstool (the Homelands), Grocer Quilto (Merry-by-Water), Grocer Redders (Rivervale), Grocer Renold (Strag's Rest), Grocer Saelun (the Homelands), Grocer Skarn (the Homelands), Grocer Skreel (the Homelands), Grocer Slimfinger (Merry-by-Water), Grocer Snaggle (the Homelands), Grocer Snivvet (the Homelands), Grocer Spitz (Kara Village), Grocer Sskaya (the Homelands), Grocer Stenson (Anu Village), Grocer Swiggs (Gerntar Mines), Grocer Talie (Bobble-by-Water), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Unydae (Kelinar), Grocer Willowmere (the Homelands), Grocer Wolin (Moradhim).
+
+sourdough bread is sold by (continued): Grocer Zaranha (Highpass Hold), Grocer Zurt (the Rathe Mountains).
 
 ## Sovereign Bracers, item
 Sovereign Bracers: Slot: Both forearms (bracers). Level required: 60. Classes: Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric, Alchemist. Races: all races. Stats: +162 Power, +92 AC. Durability 65. Value 4,292 tunar.
@@ -8658,7 +8660,9 @@ Spiced Cider: Level required: 1. Stats: +20 Power regen. Stacks to 50. Value 30 
 ## spiced jerky, item
 spiced jerky: Level required: 6. Stats: +6 HP regen. Stacks to 50. Value 50 tunar.
 
-spiced jerky is sold by: Barkeep Dunk (Grobb), Bartender Grag (Mt. Hatespike), faerie grocer (Twisted Tower), Grocer Appleby (Qeynos), Grocer Bagby (Forkwatch), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Brassnose (an instance), Grocer Briar (Safitzer's House), Grocer Bulgash (an instance), Grocer Bulka (an instance), Grocer Caldwel (Hazinak), Grocer Calinet (Freeport), Grocer Chopo (Merry-by-Water), Grocer Darkcarver (Gerntar Mines), Grocer Delynn (Forkwatch), Grocer Demelza (Trail's End), Grocer Deorda (Highbourne), Grocer Derg (the Rathe Mountains), Grocer Dewberry (an instance), Grocer Dinkin (Misty Thicket), Grocer Donlo Antala (Merry-by-Water), Grocer Downly (Bobble-by-Water), Grocer Droel (Neriak, Nektulos), Grocer Eghis (Kelinar), Grocer Figgs (Darvar Manor), Grocer Flicker (an instance), Grocer Fren (Forkwatch), Grocer G`Zar (Neriak, Nektulos), Grocer Guzzlewugs (Klick'Anon), Grocer Gwynn (Tak 'Xiz South), Grocer Haegermon (Forkwatch), Grocer Hannibal (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Kelpa (an instance), Grocer Kyoko (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lola (Mariel Village), Grocer Lyrrin (an instance), Grocer Marq (Blakedown), Grocer Marrowby (an instance), Grocer Mary (Surefall Glade), Grocer Maxwell (Wymondham), Grocer Miyanne (an instance), Grocer Modeb (Odus), Grocer Mortinson (Temple of Light), Grocer Mudgrub (an instance), Grocer Nethelia (Fayspire), Grocer Nettlewick (an instance), Grocer Nibbla (an instance), Grocer Novak (Oasis), Grocer Peltham (Fayspire), Grocer Pemmi (an instance), Grocer Penelope (Murnf), Grocer Pilsnay (Odus), Grocer Pippkin (an instance), Grocer Pratchett (Highpass Hold), Grocer Puffstool (an instance), Grocer Quilto (Merry-by-Water), Grocer Redders (Rivervale), Grocer Renold (Strag's Rest), Grocer Saelun (an instance), Grocer Skarn (an instance), Grocer Skreel (an instance), Grocer Slimfinger (Merry-by-Water), Grocer Snaggle (an instance), Grocer Snivvet (an instance), Grocer Spitz (Kara Village), Grocer Sskaya (an instance), Grocer Stenson (Anu Village), Grocer Swiggs (Gerntar Mines), Grocer Talie (Bobble-by-Water), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Unydae (Kelinar), Grocer Willowmere (an instance), Grocer Wolin (Moradhim), Grocer Zaranha (Highpass Hold), Grocer Zurt (the Rathe Mountains).
+spiced jerky is sold by: Barkeep Dunk (Grobb), Bartender Grag (Mt. Hatespike), faerie grocer (Twisted Tower), Grocer Appleby (Qeynos), Grocer Bagby (Forkwatch), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Brassnose (the Homelands), Grocer Briar (Safitzer's House), Grocer Bulgash (the Homelands), Grocer Bulka (the Homelands), Grocer Caldwel (Hazinak), Grocer Calinet (Freeport), Grocer Chopo (Merry-by-Water), Grocer Darkcarver (Gerntar Mines), Grocer Delynn (Forkwatch), Grocer Demelza (Trail's End), Grocer Deorda (Highbourne), Grocer Derg (the Rathe Mountains), Grocer Dewberry (the Homelands), Grocer Dinkin (Misty Thicket), Grocer Donlo Antala (Merry-by-Water), Grocer Downly (Bobble-by-Water), Grocer Droel (Neriak, Nektulos), Grocer Eghis (Kelinar), Grocer Figgs (Darvar Manor), Grocer Flicker (the Homelands), Grocer Fren (Forkwatch), Grocer G`Zar (Neriak, Nektulos), Grocer Guzzlewugs (Klick'Anon), Grocer Gwynn (Tak 'Xiz South), Grocer Haegermon (Forkwatch), Grocer Hannibal (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Kelpa (the Homelands), Grocer Kyoko (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lola (Mariel Village), Grocer Lyrrin (the Homelands), Grocer Marq (Blakedown), Grocer Marrowby (the Homelands), Grocer Mary (Surefall Glade), Grocer Maxwell (Wymondham), Grocer Miyanne (the Homelands), Grocer Modeb (Odus), Grocer Mortinson (Temple of Light), Grocer Mudgrub (the Homelands), Grocer Nethelia (Fayspire), Grocer Nettlewick (the Homelands), Grocer Nibbla (the Homelands), Grocer Novak (Oasis), Grocer Peltham (Fayspire), Grocer Pemmi (the Homelands), Grocer Penelope (Murnf), Grocer Pilsnay (Odus), Grocer Pippkin (the Homelands), Grocer Pratchett (Highpass Hold), Grocer Puffstool (the Homelands), Grocer Quilto (Merry-by-Water), Grocer Redders (Rivervale), Grocer Renold (Strag's Rest), Grocer Saelun (the Homelands), Grocer Skarn (the Homelands), Grocer Skreel (the Homelands), Grocer Slimfinger (Merry-by-Water), Grocer Snaggle (the Homelands), Grocer Snivvet (the Homelands), Grocer Spitz (Kara Village), Grocer Sskaya (the Homelands), Grocer Stenson (Anu Village), Grocer Swiggs (Gerntar Mines), Grocer Talie (Bobble-by-Water), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Unydae (Kelinar), Grocer Willowmere (the Homelands), Grocer Wolin (Moradhim).
+
+spiced jerky is sold by (continued): Grocer Zaranha (Highpass Hold), Grocer Zurt (the Rathe Mountains).
 
 spiced jerky is a reward from the quests: "Shelasse's Revenge".
 
@@ -8760,7 +8764,7 @@ spikeshell crab shell: No level requirement. Flags: NO TRADE. Stacks to 999. Val
 ## Spikeshield, item
 Spikeshield: Level required: 55. Classes: Druid. Value 4,143 tunar.
 
-Spikeshield is sold by: Druid Elafamae (Murnf), Merchant Acquine (Qeynos), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Utmar (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Spikeshield is sold by: Druid Elafamae (Murnf), Merchant Acquine (Qeynos), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Utmar (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Spikey Crusher, item
 Spikey Crusher: Slot: Secondary. Weapon type: 1H Blunt. Damage 344. Level required: 32. Classes: Warrior, Ranger, Shadow Knight, Monk, Bard, Rogue. Races: all races. Stats: +7 STR, +7 DEX. Durability 50. Value 1,220 tunar.
@@ -8847,7 +8851,7 @@ Spirit Walk: Level required: 45. Classes: Shaman. Races: Human, Elf, Troll, Barb
 ## Spirit's boon, item
 Spirit's boon: Level required: 54. Classes: Shaman. Races: Human, Elf, Troll, Barbarian, Halfling, Ogre, Froglok. Value 2,500 tunar.
 
-Spirit's boon is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Spirit's boon is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Spirit's boon drops from: accursed maggot, accursed rat, accursed zombie, ancient drudge, anointed mummy, anointed skeleton, bloodthirsty harpy, gargoyle, gargoyle soldier, gargoyle watcher, kobold scout, kobold shaman, mithril gargoyle, Overseer Durekar, shiran harpy.
 
@@ -9143,7 +9147,7 @@ spotted tongue: No level requirement. Flags: NO TRADE. Stacks to 999. Value 149 
 ## spring water, item
 spring water: Level required: 34. Stats: +34 Power regen. Stacks to 50. Value 490 tunar.
 
-spring water is sold by: Barkeep Dithe (Surefall Glade), Barkeep Florga (the Rathe Mountains), Barkeep Maya (the Rathe Mountains), Barkeep Uta (Grobb), Brewer Dunmar Sootbeard (an instance), Chef Tallik (Wyndhaven), faerie grocer (Twisted Tower), Farmer Phenray (Freeport), Gabble Limpett (Qeynos), Grocer Asyln (Neriak, Nektulos), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Caldwel (Hazinak), Grocer Dela (Rivervale), Grocer Delynn (Forkwatch), Grocer Downly (Bobble-by-Water), Grocer Eghis (Kelinar), Grocer Feran (Freeport), Grocer Figgs (Darvar Manor), Grocer Fren (Forkwatch), Grocer Gera (Qeynos), Grocer Greenwater (Fayspire), Grocer Gujan (Highbourne), Grocer Haegermon (Forkwatch), Grocer Holli (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Keith Newbattle (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lillysnaf (Klick'Anon), Grocer Lindora (Tak 'Xiz South), Grocer Lola (Mariel Village), Grocer Lyrrin (an instance), Grocer Maxwell (Wymondham), Grocer Novak (Oasis), Grocer Patch (Safitzer's House), Grocer Peltham (Fayspire), Grocer Penelope (Murnf), Grocer Poldark (Trail's End), Grocer Pratchett (Highpass Hold), Grocer Puffstool (an instance), Grocer Rythen (Fayspire), Grocer Sala (Odus), Grocer Shortbeard (Gerntar Mines), Grocer Sloan (Blakedown), Grocer Sloan (Misty Thicket), Grocer Spitz (Kara Village), Grocer Stenson (Anu Village), Grocer Strag (Strag's Rest), Grocer Stukthum (Moradhim), Grocer Stumbletoe (Merry-by-Water), Grocer Swiggs (Gerntar Mines), Grocer Tad (Forkwatch), Grocer Talie (Bobble-by-Water), Grocer Tesin (Odus), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Twinkletoes (Merry-by-Water), Grocer Unydae (Kelinar), Grocer Vorlas (Neriak, Nektulos), Grocer Warner (Temple of Light), Grocer Zaranha (Highpass Hold), Innkeeper Halfpint (Wyndhaven), Jack Holson (Freeport), Kilgar Twotoes (Freeport), Merchant Gloresa (Freeport), Ronathan Hamslab (Moradhim).
+spring water is sold by: Barkeep Dithe (Surefall Glade), Barkeep Florga (the Rathe Mountains), Barkeep Maya (the Rathe Mountains), Barkeep Uta (Grobb), Brewer Dunmar Sootbeard (the Homelands), Chef Tallik (Wyndhaven), faerie grocer (Twisted Tower), Farmer Phenray (Freeport), Gabble Limpett (Qeynos), Grocer Asyln (Neriak, Nektulos), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Caldwel (Hazinak), Grocer Dela (Rivervale), Grocer Delynn (Forkwatch), Grocer Downly (Bobble-by-Water), Grocer Eghis (Kelinar), Grocer Feran (Freeport), Grocer Figgs (Darvar Manor), Grocer Fren (Forkwatch), Grocer Gera (Qeynos), Grocer Greenwater (Fayspire), Grocer Gujan (Highbourne), Grocer Haegermon (Forkwatch), Grocer Holli (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Keith Newbattle (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lillysnaf (Klick'Anon), Grocer Lindora (Tak 'Xiz South), Grocer Lola (Mariel Village), Grocer Lyrrin (the Homelands), Grocer Maxwell (Wymondham), Grocer Novak (Oasis), Grocer Patch (Safitzer's House), Grocer Peltham (Fayspire), Grocer Penelope (Murnf), Grocer Poldark (Trail's End), Grocer Pratchett (Highpass Hold), Grocer Puffstool (the Homelands), Grocer Rythen (Fayspire), Grocer Sala (Odus), Grocer Shortbeard (Gerntar Mines), Grocer Sloan (Blakedown), Grocer Sloan (Misty Thicket), Grocer Spitz (Kara Village), Grocer Stenson (Anu Village), Grocer Strag (Strag's Rest), Grocer Stukthum (Moradhim), Grocer Stumbletoe (Merry-by-Water), Grocer Swiggs (Gerntar Mines), Grocer Tad (Forkwatch), Grocer Talie (Bobble-by-Water), Grocer Tesin (Odus), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Twinkletoes (Merry-by-Water), Grocer Unydae (Kelinar), Grocer Vorlas (Neriak, Nektulos), Grocer Warner (Temple of Light), Grocer Zaranha (Highpass Hold), Innkeeper Halfpint (Wyndhaven), Jack Holson (Freeport), Kilgar Twotoes (Freeport), Merchant Gloresa (Freeport), Ronathan Hamslab (Moradhim).
 
 ## Springview Animator's Wand, item
 Springview Animator's Wand: Slot: Held. Level required: 55. Classes: Necromancer. Races: all races. Stats: +26 STA, +26 INT, +150 Power, +15 lightning resist. Durability 50. Value 4,235 tunar.
@@ -9327,7 +9331,7 @@ staff of evocation is a reward from the quests: "Staff of Evocation".
 ## Staff of Faykind, item
 Staff of Faykind: Slot: Primary. Weapon type: 1H Blunt. Damage 413. Level required: 29. Classes: all classes. Races: all races. Flags: NO TRADE. Durability 50. No vendor value.
 
-Staff of Faykind is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Staff of Faykind is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Staff of Fire, item
 Staff of Fire: Slot: Two-handed. Weapon type: 2H Blunt. Damage 522. Level required: 45. Classes: Alchemist. Races: all races. Stats: +100 Power, +10 Power regen, +30 cold resist. Durability 50. Value 3,319 tunar.
@@ -10238,14 +10242,14 @@ Steel Cat's Eye Agate Ring is made by the recipes: Steel Cat's Eye Agate Ring (J
 ## Steel Chain Boots, item
 Steel Chain Boots: Slot: Feet. Level required: 30. Classes: Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Shaman, Cleric. Races: all races. Stats: +45 AC. Durability 50. Value 1,085 tunar.
 
-Steel Chain Boots is sold by: Armorer Acvin (Klick'Anon), Armorer Clorg (the Rathe Mountains), Armorer Dagwood (Rivervale), Armorer Felgaz (Neriak, Nektulos), Armorer Frederick (Shon-To Monastery), Armorer Grimshaw (Anu Village), Armorer Halinson (Halas), Armorer Higgins (Castle Lightwolf), Armorer Hilnem (Mariel Village), Armorer Juss (Highpass Hold), Armorer Kardin (Moradhim), Armorer Kellows (Fayspire), Armorer Kelmer (Hazinak), Armorer Kilger (Qeynos), Armorer Lina (Odus), Armorer Ludren (Odus), Armorer Nelson (Blackwater), Armorer Nesha (Highbourne), Armorer Onrey (Bobble-by-Water), Armorer Pope (Surefall Glade), Armorer Redforger (Gerntar Mines), Armorer Reilia (Fayspire), Armorer Renold (Muniel's Tea Garden), Armorer Serenai (Odus), Armorer Thelsbin (Forkwatch), Armorer Twoforger (Gerntar Mines), Armorer Wells (Castle Lightwolf), Armorer Yarn (Grobb), Armorsmith Utherun (Odus), Bloodfoot armorer (Mt. Hatespike), Forgewife Hesta Grimhammer (an instance), Merchant Ahkham (Freeport), Smithy Glesh (Highbourne).
+Steel Chain Boots is sold by: Armorer Acvin (Klick'Anon), Armorer Clorg (the Rathe Mountains), Armorer Dagwood (Rivervale), Armorer Felgaz (Neriak, Nektulos), Armorer Frederick (Shon-To Monastery), Armorer Grimshaw (Anu Village), Armorer Halinson (Halas), Armorer Higgins (Castle Lightwolf), Armorer Hilnem (Mariel Village), Armorer Juss (Highpass Hold), Armorer Kardin (Moradhim), Armorer Kellows (Fayspire), Armorer Kelmer (Hazinak), Armorer Kilger (Qeynos), Armorer Lina (Odus), Armorer Ludren (Odus), Armorer Nelson (Blackwater), Armorer Nesha (Highbourne), Armorer Onrey (Bobble-by-Water), Armorer Pope (Surefall Glade), Armorer Redforger (Gerntar Mines), Armorer Reilia (Fayspire), Armorer Renold (Muniel's Tea Garden), Armorer Serenai (Odus), Armorer Thelsbin (Forkwatch), Armorer Twoforger (Gerntar Mines), Armorer Wells (Castle Lightwolf), Armorer Yarn (Grobb), Armorsmith Utherun (Odus), Bloodfoot armorer (Mt. Hatespike), Forgewife Hesta Grimhammer (the Homelands), Merchant Ahkham (Freeport), Smithy Glesh (Highbourne).
 
 Steel Chain Boots is made by the recipes: Steel Chain Boots (Armor Crafting, trade level 5).
 
 ## Steel Chain Bracers, item
 Steel Chain Bracers: Slot: Both forearms (bracers). Level required: 30. Classes: Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Shaman, Cleric. Races: all races. Stats: +68 AC. Durability 50. Value 1,137 tunar.
 
-Steel Chain Bracers is sold by: Armorer Acvin (Klick'Anon), Armorer Clorg (the Rathe Mountains), Armorer Dagwood (Rivervale), Armorer Felgaz (Neriak, Nektulos), Armorer Frederick (Shon-To Monastery), Armorer Grimshaw (Anu Village), Armorer Halinson (Halas), Armorer Higgins (Castle Lightwolf), Armorer Hilnem (Mariel Village), Armorer Juss (Highpass Hold), Armorer Kardin (Moradhim), Armorer Kellows (Fayspire), Armorer Kelmer (Hazinak), Armorer Kilger (Qeynos), Armorer Ludren (Odus), Armorer Nesha (Highbourne), Armorer Onrey (Bobble-by-Water), Armorer Pope (Surefall Glade), Armorer Redforger (Gerntar Mines), Armorer Reilia (Fayspire), Armorer Thelsbin (Forkwatch), Armorer Yarn (Grobb), Armorsmith Utherun (Odus), Bloodfoot armorer (Mt. Hatespike), Forgewife Hesta Grimhammer (an instance), Merchant Ahkham (Freeport), Smithy Glesh (Highbourne).
+Steel Chain Bracers is sold by: Armorer Acvin (Klick'Anon), Armorer Clorg (the Rathe Mountains), Armorer Dagwood (Rivervale), Armorer Felgaz (Neriak, Nektulos), Armorer Frederick (Shon-To Monastery), Armorer Grimshaw (Anu Village), Armorer Halinson (Halas), Armorer Higgins (Castle Lightwolf), Armorer Hilnem (Mariel Village), Armorer Juss (Highpass Hold), Armorer Kardin (Moradhim), Armorer Kellows (Fayspire), Armorer Kelmer (Hazinak), Armorer Kilger (Qeynos), Armorer Ludren (Odus), Armorer Nesha (Highbourne), Armorer Onrey (Bobble-by-Water), Armorer Pope (Surefall Glade), Armorer Redforger (Gerntar Mines), Armorer Reilia (Fayspire), Armorer Thelsbin (Forkwatch), Armorer Yarn (Grobb), Armorsmith Utherun (Odus), Bloodfoot armorer (Mt. Hatespike), Forgewife Hesta Grimhammer (the Homelands), Merchant Ahkham (Freeport), Smithy Glesh (Highbourne).
 
 Steel Chain Bracers is made by the recipes: Steel Chain Bracers (Armor Crafting, trade level 5).
 
@@ -10260,19 +10264,19 @@ Steel Chain Coif is made by the recipes: Steel Chain Coif (Armor Crafting, trade
 ## Steel Chain Gloves, item
 Steel Chain Gloves: Slot: Hands. Level required: 30. Classes: Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Shaman, Cleric. Races: all races. Stats: +68 AC. Durability 50. Value 1,137 tunar.
 
-Steel Chain Gloves is sold by: Armorer Acvin (Klick'Anon), Armorer Clorg (the Rathe Mountains), Armorer Dagwood (Rivervale), Armorer Felgaz (Neriak, Nektulos), Armorer Frederick (Shon-To Monastery), Armorer Grimshaw (Anu Village), Armorer Halinson (Halas), Armorer Higgins (Castle Lightwolf), Armorer Hilnem (Mariel Village), Armorer Juss (Highpass Hold), Armorer Kardin (Moradhim), Armorer Kellows (Fayspire), Armorer Kelmer (Hazinak), Armorer Kilger (Qeynos), Armorer Ludren (Odus), Armorer Nesha (Highbourne), Armorer Onrey (Bobble-by-Water), Armorer Pope (Surefall Glade), Armorer Redforger (Gerntar Mines), Armorer Reilia (Fayspire), Armorer Thelsbin (Forkwatch), Armorer Yarn (Grobb), Armorsmith Utherun (Odus), Bloodfoot armorer (Mt. Hatespike), Forgewife Hesta Grimhammer (an instance), Merchant Ahkham (Freeport), Smithy Glesh (Highbourne).
+Steel Chain Gloves is sold by: Armorer Acvin (Klick'Anon), Armorer Clorg (the Rathe Mountains), Armorer Dagwood (Rivervale), Armorer Felgaz (Neriak, Nektulos), Armorer Frederick (Shon-To Monastery), Armorer Grimshaw (Anu Village), Armorer Halinson (Halas), Armorer Higgins (Castle Lightwolf), Armorer Hilnem (Mariel Village), Armorer Juss (Highpass Hold), Armorer Kardin (Moradhim), Armorer Kellows (Fayspire), Armorer Kelmer (Hazinak), Armorer Kilger (Qeynos), Armorer Ludren (Odus), Armorer Nesha (Highbourne), Armorer Onrey (Bobble-by-Water), Armorer Pope (Surefall Glade), Armorer Redforger (Gerntar Mines), Armorer Reilia (Fayspire), Armorer Thelsbin (Forkwatch), Armorer Yarn (Grobb), Armorsmith Utherun (Odus), Bloodfoot armorer (Mt. Hatespike), Forgewife Hesta Grimhammer (the Homelands), Merchant Ahkham (Freeport), Smithy Glesh (Highbourne).
 
 Steel Chain Gloves is made by the recipes: Steel Chain Gloves (Armor Crafting, trade level 5).
 
 ## Steel Chain Helm, item
 Steel Chain Helm: Slot: Head. Level required: 30. Classes: Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Shaman, Cleric. Races: all races. Stats: +36 AC. Durability 50. Value 1,065 tunar.
 
-Steel Chain Helm is sold by: Armorer Acvin (Klick'Anon), Armorer Clorg (the Rathe Mountains), Armorer Dagwood (Rivervale), Armorer Felgaz (Neriak, Nektulos), Armorer Frederick (Shon-To Monastery), Armorer Grimshaw (Anu Village), Armorer Halinson (Halas), Armorer Higgins (Castle Lightwolf), Armorer Hilnem (Mariel Village), Armorer Juss (Highpass Hold), Armorer Kardin (Moradhim), Armorer Kellows (Fayspire), Armorer Kelmer (Hazinak), Armorer Kilger (Qeynos), Armorer Lina (Odus), Armorer Ludren (Odus), Armorer Nelson (Blackwater), Armorer Nesha (Highbourne), Armorer Onrey (Bobble-by-Water), Armorer Pope (Surefall Glade), Armorer Redforger (Gerntar Mines), Armorer Reilia (Fayspire), Armorer Renold (Muniel's Tea Garden), Armorer Serenai (Odus), Armorer Thelsbin (Forkwatch), Armorer Twoforger (Gerntar Mines), Armorer Wells (Castle Lightwolf), Armorer Yarn (Grobb), Armorsmith Utherun (Odus), Bloodfoot armorer (Mt. Hatespike), Forgewife Hesta Grimhammer (an instance), Merchant Ahkham (Freeport), Smithy Glesh (Highbourne).
+Steel Chain Helm is sold by: Armorer Acvin (Klick'Anon), Armorer Clorg (the Rathe Mountains), Armorer Dagwood (Rivervale), Armorer Felgaz (Neriak, Nektulos), Armorer Frederick (Shon-To Monastery), Armorer Grimshaw (Anu Village), Armorer Halinson (Halas), Armorer Higgins (Castle Lightwolf), Armorer Hilnem (Mariel Village), Armorer Juss (Highpass Hold), Armorer Kardin (Moradhim), Armorer Kellows (Fayspire), Armorer Kelmer (Hazinak), Armorer Kilger (Qeynos), Armorer Lina (Odus), Armorer Ludren (Odus), Armorer Nelson (Blackwater), Armorer Nesha (Highbourne), Armorer Onrey (Bobble-by-Water), Armorer Pope (Surefall Glade), Armorer Redforger (Gerntar Mines), Armorer Reilia (Fayspire), Armorer Renold (Muniel's Tea Garden), Armorer Serenai (Odus), Armorer Thelsbin (Forkwatch), Armorer Twoforger (Gerntar Mines), Armorer Wells (Castle Lightwolf), Armorer Yarn (Grobb), Armorsmith Utherun (Odus), Bloodfoot armorer (Mt. Hatespike), Forgewife Hesta Grimhammer (the Homelands), Merchant Ahkham (Freeport), Smithy Glesh (Highbourne).
 
 ## Steel Chain Leggings, item
 Steel Chain Leggings: Slot: Legs. Level required: 30. Classes: Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Shaman, Cleric. Races: all races. Stats: +90 AC. Durability 50. Value 1,185 tunar.
 
-Steel Chain Leggings is sold by: Armorer Acvin (Klick'Anon), Armorer Clorg (the Rathe Mountains), Armorer Dagwood (Rivervale), Armorer Felgaz (Neriak, Nektulos), Armorer Frederick (Shon-To Monastery), Armorer Grimshaw (Anu Village), Armorer Halinson (Halas), Armorer Higgins (Castle Lightwolf), Armorer Hilnem (Mariel Village), Armorer Juss (Highpass Hold), Armorer Kardin (Moradhim), Armorer Kellows (Fayspire), Armorer Kelmer (Hazinak), Armorer Kilger (Qeynos), Armorer Ludren (Odus), Armorer Nesha (Highbourne), Armorer Onrey (Bobble-by-Water), Armorer Pope (Surefall Glade), Armorer Redforger (Gerntar Mines), Armorer Reilia (Fayspire), Armorer Thelsbin (Forkwatch), Armorer Yarn (Grobb), Armorsmith Utherun (Odus), Bloodfoot armorer (Mt. Hatespike), Forgewife Hesta Grimhammer (an instance), Merchant Ahkham (Freeport), Smithy Glesh (Highbourne).
+Steel Chain Leggings is sold by: Armorer Acvin (Klick'Anon), Armorer Clorg (the Rathe Mountains), Armorer Dagwood (Rivervale), Armorer Felgaz (Neriak, Nektulos), Armorer Frederick (Shon-To Monastery), Armorer Grimshaw (Anu Village), Armorer Halinson (Halas), Armorer Higgins (Castle Lightwolf), Armorer Hilnem (Mariel Village), Armorer Juss (Highpass Hold), Armorer Kardin (Moradhim), Armorer Kellows (Fayspire), Armorer Kelmer (Hazinak), Armorer Kilger (Qeynos), Armorer Ludren (Odus), Armorer Nesha (Highbourne), Armorer Onrey (Bobble-by-Water), Armorer Pope (Surefall Glade), Armorer Redforger (Gerntar Mines), Armorer Reilia (Fayspire), Armorer Thelsbin (Forkwatch), Armorer Yarn (Grobb), Armorsmith Utherun (Odus), Bloodfoot armorer (Mt. Hatespike), Forgewife Hesta Grimhammer (the Homelands), Merchant Ahkham (Freeport), Smithy Glesh (Highbourne).
 
 Steel Chain Leggings is made by the recipes: Steel Chain Leggings (Armor Crafting, trade level 5).
 
@@ -10284,7 +10288,7 @@ steel chain legs is sold by: Armorer Lina (Odus), Armorer Nelson (Blackwater), A
 ## steel chain tunic, item
 steel chain tunic: Slot: Chest. Level required: 30. Classes: Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Shaman, Cleric. Races: all races. Stats: +135 AC. Durability 50. Value 1,287 tunar.
 
-steel chain tunic is sold by: Armorer Acvin (Klick'Anon), Armorer Clorg (the Rathe Mountains), Armorer Dagwood (Rivervale), Armorer Felgaz (Neriak, Nektulos), Armorer Frederick (Shon-To Monastery), Armorer Grimshaw (Anu Village), Armorer Halinson (Halas), Armorer Higgins (Castle Lightwolf), Armorer Hilnem (Mariel Village), Armorer Juss (Highpass Hold), Armorer Kardin (Moradhim), Armorer Kellows (Fayspire), Armorer Kelmer (Hazinak), Armorer Kilger (Qeynos), Armorer Lina (Odus), Armorer Ludren (Odus), Armorer Nelson (Blackwater), Armorer Nesha (Highbourne), Armorer Onrey (Bobble-by-Water), Armorer Pope (Surefall Glade), Armorer Redforger (Gerntar Mines), Armorer Reilia (Fayspire), Armorer Renold (Muniel's Tea Garden), Armorer Serenai (Odus), Armorer Thelsbin (Forkwatch), Armorer Twoforger (Gerntar Mines), Armorer Wells (Castle Lightwolf), Armorer Yarn (Grobb), Armorsmith Utherun (Odus), Bloodfoot armorer (Mt. Hatespike), Forgewife Hesta Grimhammer (an instance), Merchant Ahkham (Freeport), Smithy Glesh (Highbourne).
+steel chain tunic is sold by: Armorer Acvin (Klick'Anon), Armorer Clorg (the Rathe Mountains), Armorer Dagwood (Rivervale), Armorer Felgaz (Neriak, Nektulos), Armorer Frederick (Shon-To Monastery), Armorer Grimshaw (Anu Village), Armorer Halinson (Halas), Armorer Higgins (Castle Lightwolf), Armorer Hilnem (Mariel Village), Armorer Juss (Highpass Hold), Armorer Kardin (Moradhim), Armorer Kellows (Fayspire), Armorer Kelmer (Hazinak), Armorer Kilger (Qeynos), Armorer Lina (Odus), Armorer Ludren (Odus), Armorer Nelson (Blackwater), Armorer Nesha (Highbourne), Armorer Onrey (Bobble-by-Water), Armorer Pope (Surefall Glade), Armorer Redforger (Gerntar Mines), Armorer Reilia (Fayspire), Armorer Renold (Muniel's Tea Garden), Armorer Serenai (Odus), Armorer Thelsbin (Forkwatch), Armorer Twoforger (Gerntar Mines), Armorer Wells (Castle Lightwolf), Armorer Yarn (Grobb), Armorsmith Utherun (Odus), Bloodfoot armorer (Mt. Hatespike), Forgewife Hesta Grimhammer (the Homelands), Merchant Ahkham (Freeport), Smithy Glesh (Highbourne).
 
 ## Steel Claymore, item
 Steel Claymore: Slot: Two-handed. Weapon type: 2H Slash. Damage 279. Level required: 24. Classes: Warrior, Ranger, Paladin, Shadow Knight. Races: all races. Durability 50. Value 510 tunar.
@@ -10971,7 +10975,9 @@ Stiletto of Furious Revenge: Slot: Secondary. Weapon type: 1H Pierce. Damage 801
 ## stilton cheese, item
 stilton cheese: Level required: 42. Stats: +42 HP regen. Stacks to 50. Value 644 tunar.
 
-stilton cheese is sold by: Barkeep Dunk (Grobb), Bartender Grag (Mt. Hatespike), faerie grocer (Twisted Tower), Grocer Appleby (Qeynos), Grocer Bagby (Forkwatch), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Brassnose (an instance), Grocer Briar (Safitzer's House), Grocer Bulgash (an instance), Grocer Bulka (an instance), Grocer Caldwel (Hazinak), Grocer Calinet (Freeport), Grocer Chopo (Merry-by-Water), Grocer Darkcarver (Gerntar Mines), Grocer Delynn (Forkwatch), Grocer Demelza (Trail's End), Grocer Deorda (Highbourne), Grocer Derg (the Rathe Mountains), Grocer Dewberry (an instance), Grocer Dinkin (Misty Thicket), Grocer Donlo Antala (Merry-by-Water), Grocer Downly (Bobble-by-Water), Grocer Droel (Neriak, Nektulos), Grocer Eghis (Kelinar), Grocer Figgs (Darvar Manor), Grocer Flicker (an instance), Grocer Fren (Forkwatch), Grocer G`Zar (Neriak, Nektulos), Grocer Guzzlewugs (Klick'Anon), Grocer Gwynn (Tak 'Xiz South), Grocer Haegermon (Forkwatch), Grocer Hannibal (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Kelpa (an instance), Grocer Kyoko (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lola (Mariel Village), Grocer Lyrrin (an instance), Grocer Marq (Blakedown), Grocer Marrowby (an instance), Grocer Mary (Surefall Glade), Grocer Maxwell (Wymondham), Grocer Miyanne (an instance), Grocer Modeb (Odus), Grocer Mortinson (Temple of Light), Grocer Mudgrub (an instance), Grocer Nethelia (Fayspire), Grocer Nettlewick (an instance), Grocer Nibbla (an instance), Grocer Novak (Oasis), Grocer Peltham (Fayspire), Grocer Pemmi (an instance), Grocer Penelope (Murnf), Grocer Pilsnay (Odus), Grocer Pippkin (an instance), Grocer Pratchett (Highpass Hold), Grocer Puffstool (an instance), Grocer Quilto (Merry-by-Water), Grocer Redders (Rivervale), Grocer Renold (Strag's Rest), Grocer Saelun (an instance), Grocer Skarn (an instance), Grocer Skreel (an instance), Grocer Slimfinger (Merry-by-Water), Grocer Snaggle (an instance), Grocer Snivvet (an instance), Grocer Spitz (Kara Village), Grocer Sskaya (an instance), Grocer Stenson (Anu Village), Grocer Swiggs (Gerntar Mines), Grocer Talie (Bobble-by-Water), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Unydae (Kelinar), Grocer Willowmere (an instance), Grocer Wolin (Moradhim), Grocer Zaranha (Highpass Hold), Grocer Zurt (the Rathe Mountains).
+stilton cheese is sold by: Barkeep Dunk (Grobb), Bartender Grag (Mt. Hatespike), faerie grocer (Twisted Tower), Grocer Appleby (Qeynos), Grocer Bagby (Forkwatch), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Brassnose (the Homelands), Grocer Briar (Safitzer's House), Grocer Bulgash (the Homelands), Grocer Bulka (the Homelands), Grocer Caldwel (Hazinak), Grocer Calinet (Freeport), Grocer Chopo (Merry-by-Water), Grocer Darkcarver (Gerntar Mines), Grocer Delynn (Forkwatch), Grocer Demelza (Trail's End), Grocer Deorda (Highbourne), Grocer Derg (the Rathe Mountains), Grocer Dewberry (the Homelands), Grocer Dinkin (Misty Thicket), Grocer Donlo Antala (Merry-by-Water), Grocer Downly (Bobble-by-Water), Grocer Droel (Neriak, Nektulos), Grocer Eghis (Kelinar), Grocer Figgs (Darvar Manor), Grocer Flicker (the Homelands), Grocer Fren (Forkwatch), Grocer G`Zar (Neriak, Nektulos), Grocer Guzzlewugs (Klick'Anon), Grocer Gwynn (Tak 'Xiz South), Grocer Haegermon (Forkwatch), Grocer Hannibal (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Kelpa (the Homelands), Grocer Kyoko (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lola (Mariel Village), Grocer Lyrrin (the Homelands), Grocer Marq (Blakedown), Grocer Marrowby (the Homelands), Grocer Mary (Surefall Glade), Grocer Maxwell (Wymondham), Grocer Miyanne (the Homelands), Grocer Modeb (Odus), Grocer Mortinson (Temple of Light), Grocer Mudgrub (the Homelands), Grocer Nethelia (Fayspire), Grocer Nettlewick (the Homelands), Grocer Nibbla (the Homelands), Grocer Novak (Oasis), Grocer Peltham (Fayspire), Grocer Pemmi (the Homelands), Grocer Penelope (Murnf), Grocer Pilsnay (Odus), Grocer Pippkin (the Homelands), Grocer Pratchett (Highpass Hold), Grocer Puffstool (the Homelands), Grocer Quilto (Merry-by-Water), Grocer Redders (Rivervale), Grocer Renold (Strag's Rest), Grocer Saelun (the Homelands), Grocer Skarn (the Homelands), Grocer Skreel (the Homelands), Grocer Slimfinger (Merry-by-Water), Grocer Snaggle (the Homelands), Grocer Snivvet (the Homelands), Grocer Spitz (Kara Village), Grocer Sskaya (the Homelands), Grocer Stenson (Anu Village), Grocer Swiggs (Gerntar Mines), Grocer Talie (Bobble-by-Water), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Unydae (Kelinar), Grocer Willowmere (the Homelands), Grocer Wolin (Moradhim).
+
+stilton cheese is sold by (continued): Grocer Zaranha (Highpass Hold), Grocer Zurt (the Rathe Mountains).
 
 ## Stinging Kite Shield, item
 Stinging Kite Shield: Slot: Shield. Level required: 26. Classes: Warrior, Paladin, Shadow Knight. Races: all races. Stats: +5 AGI, +195 AC. Durability 55. Value 1,089 tunar.
@@ -11169,7 +11175,7 @@ Stonebile Dagger is a world drop: a random drop in the Mountain biome, from crea
 ## Stonebrunt Portal, item
 Stonebrunt Portal: Level required: 55. Classes: Wizard. Value 4,589 tunar.
 
-Stonebrunt Portal is sold by: Merchant Aldin (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Stonebrunt Portal is sold by: Merchant Aldin (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Stoneburnt Portal, item
 Stoneburnt Portal: Level required: 55. Classes: Wizard. No vendor value.
@@ -11354,7 +11360,7 @@ Storm Construct Shard drops from: Construct of Storms.
 ## Storm of Blades, item
 Storm of Blades: Level required: 60. Classes: Enchanter. Races: Human, Elf, Dark Elf, Gnome, Troll, Barbarian, Halfling, Erudite, Ogre, Froglok. Value 3,086 tunar.
 
-Storm of Blades is sold by: Enchanter Driasa (Darvar Manor), Merchant Grizzar (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Storm of Blades is sold by: Enchanter Driasa (Darvar Manor), Merchant Grizzar (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Storm Robe, item
 Storm Robe: Slot: Robe. Level required: 25. Classes: Druid, Shaman, Cleric, Magician, Necromancer, Enchanter, Wizard, Alchemist. Races: all races. Stats: +15 INT, +75 Power, +10 AC. Durability 50. Value 2,636 tunar.
@@ -11415,7 +11421,7 @@ Stormfyre Knuckles is a world drop: a random drop in the Plains biome, from crea
 ## Stormlord's Touch, item
 Stormlord's Touch: Level required: 60. Classes: Enchanter. Value 8,632 tunar.
 
-Stormlord's Touch is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Stormlord's Touch is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Stormreaper Scimitar, item
 Stormreaper Scimitar: Slot: Primary. Weapon type: 1H Slash. Damage 136. Level required: 10. Classes: Druid. Races: all races. Stats: +5 DEX, +5 WIS. Flags: LORE (only one at a time). Durability 50. Value 241 tunar.
@@ -11469,7 +11475,7 @@ Stormwatcher Leggings: Slot: Legs. Level required: 26. Classes: all classes. Rac
 ## stormweave tunic, item
 stormweave tunic: Slot: Chest. Level required: 1. Classes: Druid. Races: all races. Stats: +4 AC. Durability 50. No vendor value.
 
-stormweave tunic is sold by: Netmender Ishiko (an instance), Tailor Vali (Rivervale).
+stormweave tunic is sold by: Netmender Ishiko (the Homelands), Tailor Vali (Rivervale).
 
 stormweave tunic is a reward from the quests: "The Stormweave Tunic".
 
@@ -11534,7 +11540,7 @@ strange poison sac: No level requirement. Flags: NO TRADE. Value 19 tunar.
 ## Strangling Hold, item
 Strangling Hold: Level required: 55. Classes: Enchanter. Races: Human, Elf, Dark Elf, Gnome, Troll, Barbarian, Halfling, Erudite, Ogre, Froglok. Value 2,593 tunar.
 
-Strangling Hold is sold by: Enchanter Driasa (Darvar Manor), Merchant Grizzar (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Strangling Hold is sold by: Enchanter Driasa (Darvar Manor), Merchant Grizzar (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## strangling vine, item
 strangling vine: Slot: Belt. Level required: 46. Classes: all classes. Races: all races. Stats: -20 STA, +10 WIS, +10 INT, +125 Power, +5 AC. Durability 50. Value 3,146 tunar.
@@ -11607,7 +11613,7 @@ Striking Cobra is sold by: Merchant Bodhi (Qeynos).
 ## Striking Couatl, item
 Striking Couatl: Level required: 60. Classes: Monk. Value 3,086 tunar.
 
-Striking Couatl is sold by: Merchant Bodhi (Qeynos), Spell Archivist (an instance), Spell Archivist (Freeport).
+Striking Couatl is sold by: Merchant Bodhi (Qeynos), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Striking Viper, item
 Striking Viper: Level required: 39. Classes: Monk. Value 1,311 tunar.
@@ -11761,7 +11767,7 @@ Stunning Robe: Slot: Robe. Level required: 43. Classes: Druid, Shaman, Cleric, M
 ## Stupefy, item
 Stupefy: Level required: 55. Classes: Wizard. No vendor value.
 
-Stupefy is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Stupefy is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Sturdy Bandit Belt, item
 Sturdy Bandit Belt: No level requirement. Stacks to 999. Value 98 tunar.
@@ -12127,7 +12133,7 @@ Summon Arch Familiar: Level required: 50. Classes: Wizard. No vendor value.
 ## Summon Badi (60), item
 Summon Badi (60): Level required: 55. Classes: Magician. Value 2,593 tunar.
 
-Summon Badi (60) is sold by: Keeper Inda (Neriak, Nektulos), Merchant Blumeria (Klick'Anon), Merchant Galsen (Highbourne), Merchant Radcliff (Qeynos), Merchant Renferl (Fayspire), Merchant Thrum (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Summon Badi (60) is sold by: Keeper Inda (Neriak, Nektulos), Merchant Blumeria (Klick'Anon), Merchant Galsen (Highbourne), Merchant Radcliff (Qeynos), Merchant Renferl (Fayspire), Merchant Thrum (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Summon Djinn, item
 Summon Djinn: Level required: 49. Classes: Magician. Value 2,058 tunar.
@@ -12152,7 +12158,7 @@ Summon: Ginger Root Ale is sold by: Keeper Aleo (Neriak, Nektulos), Merchant Edm
 ## Summon: Strawberry Lemonade, item
 Summon: Strawberry Lemonade: Level required: 55. Classes: Magician. Races: Human, Elf, Dark Elf, Gnome, Erudite, Froglok. Value 2,593 tunar.
 
-Summon: Strawberry Lemonade is sold by: Merchant Thrum (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Summon: Strawberry Lemonade is sold by: Merchant Thrum (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Summon: Unfiltered Water, item
 Summon: Unfiltered Water: Level required: 1. Classes: Magician. Races: Human, Elf, Dark Elf, Gnome, Erudite, Froglok. Value 11 tunar.
@@ -12354,7 +12360,7 @@ Sunbright Tunic is a world drop: a random drop in the Plains biome, from creatur
 ## Sunder, item
 Sunder: Level required: 54. Classes: Paladin. Value 2,500 tunar.
 
-Sunder is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Sunder is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Sunder drops from: accursed maggot, accursed rat, accursed zombie, ancient drudge, anointed mummy, anointed skeleton, bloodthirsty harpy, gargoyle, gargoyle soldier, gargoyle watcher, kobold scout, kobold shaman, mithril gargoyle, Overseer Durekar, shiran harpy.
 
@@ -12471,7 +12477,7 @@ Sunstrider's Hammer is a world drop: a random drop in any biome (generic loot ta
 ## Sunstrike, item
 Sunstrike: Level required: 60. Classes: Wizard. No vendor value.
 
-Sunstrike is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Sunstrike is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Sunvision Ring, item
 Sunvision Ring: Slot: Ring. Level required: 45. Classes: Druid, Shaman, Cleric. Races: all races. Stats: +10 AGI, +10 WIS, +10 CHA, +25 HP, +25 AC. Durability 50. Value 2,670 tunar.
@@ -12547,7 +12553,7 @@ Superior Helm Pattern is used in the recipes: Ascended harmonic helm (60) (Tailo
 ## Superior Invisibility, item
 Superior Invisibility: Level required: 51. Classes: Magician, Enchanter, Wizard. Value 2,500 tunar.
 
-Superior Invisibility is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Superior Invisibility is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Superior Invisibility drops from: accursed maggot, accursed rat, accursed zombie, anointed mummy, anointed skeleton, Battlewretched Ghoul, Envaric skeleton, Envaric zombie, Fallen Knight, gargoyle servant, Himlar, Ithwutet, Jal'Raeth champion, Jal'Raeth channeler, Jal'Raeth commoner, Jal'Raeth knight, Jal'Raeth noble, The Ancient One, Warspine Champion, Xinnalanagus.
 
@@ -12604,7 +12610,7 @@ superior war crossbow: Slot: Bow. Weapon type: 2H Crossbow. Damage 452. Level re
 ## Supernova, item
 Supernova: Level required: 60. Classes: Wizard. No vendor value.
 
-Supernova is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Supernova is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Supreme Gloves, item
 Supreme Gloves: Slot: Hands. Level required: 60. Classes: all classes. Races: all races. Stats: +146 AC, +21 disease resist. Durability 65. Value 4,292 tunar.
@@ -12730,7 +12736,7 @@ Swampweed Necklace is a world drop: a random drop in the Swamp biome, from creat
 ## Swarming Bones, item
 Swarming Bones: Level required: 55. Classes: Necromancer. Value 2,593 tunar.
 
-Swarming Bones is sold by: Merchant Ravnous (Freeport), Necromancer Jex (Oasis), Spell Archivist (an instance), Spell Archivist (Freeport).
+Swarming Bones is sold by: Merchant Ravnous (Freeport), Necromancer Jex (Oasis), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Swarming Death Sash, item
 Swarming Death Sash: Slot: Belt. Level required: 60. Classes: Warrior, Paladin, Shadow Knight. Races: all races. Stats: +40 STA, +170 HP, +30 AC. Durability 65. Value 3,614 tunar.
@@ -12740,7 +12746,7 @@ Swarming Death Sash drops from: Gamboo, Othmet, plagued fungusman, plagued fungu
 ## Swarming Death, item
 Swarming Death: Level required: 60. Classes: Necromancer. Value 3,086 tunar.
 
-Swarming Death is sold by: Merchant Ravnous (Freeport), Necromancer Jex (Oasis), Spell Archivist (an instance), Spell Archivist (Freeport).
+Swarming Death is sold by: Merchant Ravnous (Freeport), Necromancer Jex (Oasis), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## swashbuckler's coin purse, item
 swashbuckler's coin purse: No level requirement. Flags: LORE (only one at a time), NO TRADE. No vendor value.
@@ -12946,7 +12952,7 @@ Sword of Zilwind: Slot: Primary. Weapon type: 1H Slash. Damage 540. Level requir
 ## Sycamore Circle, item
 Sycamore Circle: Level required: 60. Classes: Druid. Value 5,000 tunar.
 
-Sycamore Circle is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Sycamore Circle is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Sydnia's Book of Disease, item
 Sydnia's Book of Disease: No level requirement. Flags: NO TRADE. Value 28 tunar.

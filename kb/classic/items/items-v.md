@@ -986,7 +986,7 @@ Veshiue Insignia Ring: Level required: 1. Classes: Necromancer. Races: Human, El
 ## Vessel Spirit, item
 Vessel Spirit: Level required: 46. Classes: Shaman. Races: Troll, Barbarian, Ogre, Froglok. No vendor value.
 
-Vessel Spirit is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Vessel Spirit is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Vessel Spirit drops from: Himlar, phantom, spirit.
 
@@ -1286,12 +1286,12 @@ Virtus Ferrum: Slot: Two-handed. Weapon type: 2H Slash. Damage 668. Level requir
 ## Virulent Blade Assassin, item
 Virulent Blade Assassin: Level required: 60. Classes: Rogue. Value 5,000 tunar.
 
-Virulent Blade Assassin is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Virulent Blade Assassin is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Virulent Blade, item
 Virulent Blade: Level required: 60. Classes: Rogue. Value 8,632 tunar.
 
-Virulent Blade is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Virulent Blade is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Virulent Infusion, item
 Virulent Infusion: Level required: 45. Classes: Alchemist. Races: Human, Elf, Dark Elf, Gnome, Erudite, Froglok. Value 1,739 tunar.
@@ -1337,17 +1337,17 @@ Visionwalkers Totem is a world drop: a random drop in the Arctic biome, from cre
 ## Vital Antidote, item
 Vital Antidote: Level required: 55. Classes: Druid, Shaman, Cleric. Value 4,589 tunar.
 
-Vital Antidote is sold by: Merchant Acquine (Qeynos), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Utmar (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Vital Antidote is sold by: Merchant Acquine (Qeynos), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Utmar (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Vital Curative, item
 Vital Curative: Level required: 55. Classes: Shaman, Cleric. Value 4,589 tunar.
 
-Vital Curative is sold by: Druid Elafamae (Murnf), Merchant Acquine (Qeynos), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Utmar (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Vital Curative is sold by: Druid Elafamae (Murnf), Merchant Acquine (Qeynos), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Utmar (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Vital Purity, item
 Vital Purity: Level required: 55. Classes: Monk. Value 2,593 tunar.
 
-Vital Purity is sold by: Merchant Bodhi (Qeynos), Spell Archivist (an instance), Spell Archivist (Freeport).
+Vital Purity is sold by: Merchant Bodhi (Qeynos), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Vitalize, item
 Vitalize: Level required: 12. Classes: Magician. Races: Human, Elf, Dark Elf, Gnome, Erudite, Froglok. Value 160 tunar.
@@ -1984,12 +1984,12 @@ Vylinnuza's Merciless ?: Level required: 60. Classes: Wizard. Flags: LORE (only 
 ## Vylinnuza's Merciless Blizzard, item
 Vylinnuza's Merciless Blizzard: Level required: 60. Classes: Wizard. Value 5,000 tunar.
 
-Vylinnuza's Merciless Blizzard is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Vylinnuza's Merciless Blizzard is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Vylinnuza's Merciless Inferno, item
 Vylinnuza's Merciless Inferno: Level required: 60. Classes: Wizard. Flags: LORE (only one at a time), NO TRADE. No vendor value.
 
-Vylinnuza's Merciless Inferno is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Vylinnuza's Merciless Inferno is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Vylinnuza's soul, item
 Vylinnuza's soul: No level requirement. Flags: LORE (only one at a time), NO TRADE. Value 139 tunar.

@@ -1659,17 +1659,17 @@ Gnome Ear drops from: Brother Zigbar, Cogwhisker, Engineer Hooversal, Engineer M
 ## Gnomish Ration, item
 Gnomish Ration: Level required: 1. Stacks to 20. No vendor value.
 
-Gnomish Ration is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Gnomish Ration is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## gnomish spirits, item
 gnomish spirits: Level required: 54. Stats: +54 Power regen. Stacks to 50. Value 540 tunar.
 
-gnomish spirits is sold by: Barkeep Dithe (Surefall Glade), Barkeep Florga (the Rathe Mountains), Barkeep Maya (the Rathe Mountains), Barkeep Uta (Grobb), Brewer Dunmar Sootbeard (an instance), Chef Tallik (Wyndhaven), faerie grocer (Twisted Tower), Farmer Phenray (Freeport), Gabble Limpett (Qeynos), Grocer Asyln (Neriak, Nektulos), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Caldwel (Hazinak), Grocer Dela (Rivervale), Grocer Delynn (Forkwatch), Grocer Downly (Bobble-by-Water), Grocer Eghis (Kelinar), Grocer Feran (Freeport), Grocer Figgs (Darvar Manor), Grocer Fren (Forkwatch), Grocer Gera (Qeynos), Grocer Greenwater (Fayspire), Grocer Gujan (Highbourne), Grocer Haegermon (Forkwatch), Grocer Holli (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Keith Newbattle (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lillysnaf (Klick'Anon), Grocer Lindora (Tak 'Xiz South), Grocer Lola (Mariel Village), Grocer Lyrrin (an instance), Grocer Maxwell (Wymondham), Grocer Novak (Oasis), Grocer Patch (Safitzer's House), Grocer Peltham (Fayspire), Grocer Penelope (Murnf), Grocer Poldark (Trail's End), Grocer Pratchett (Highpass Hold), Grocer Puffstool (an instance), Grocer Rythen (Fayspire), Grocer Sala (Odus), Grocer Shortbeard (Gerntar Mines), Grocer Sloan (Blakedown), Grocer Sloan (Misty Thicket), Grocer Spitz (Kara Village), Grocer Stenson (Anu Village), Grocer Strag (Strag's Rest), Grocer Stukthum (Moradhim), Grocer Stumbletoe (Merry-by-Water), Grocer Swiggs (Gerntar Mines), Grocer Tad (Forkwatch), Grocer Talie (Bobble-by-Water), Grocer Tesin (Odus), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Twinkletoes (Merry-by-Water), Grocer Unydae (Kelinar), Grocer Vorlas (Neriak, Nektulos), Grocer Warner (Temple of Light), Grocer Zaranha (Highpass Hold), Innkeeper Halfpint (Wyndhaven), Merchant Gloresa (Freeport), Ronathan Hamslab (Moradhim).
+gnomish spirits is sold by: Barkeep Dithe (Surefall Glade), Barkeep Florga (the Rathe Mountains), Barkeep Maya (the Rathe Mountains), Barkeep Uta (Grobb), Brewer Dunmar Sootbeard (the Homelands), Chef Tallik (Wyndhaven), faerie grocer (Twisted Tower), Farmer Phenray (Freeport), Gabble Limpett (Qeynos), Grocer Asyln (Neriak, Nektulos), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Caldwel (Hazinak), Grocer Dela (Rivervale), Grocer Delynn (Forkwatch), Grocer Downly (Bobble-by-Water), Grocer Eghis (Kelinar), Grocer Feran (Freeport), Grocer Figgs (Darvar Manor), Grocer Fren (Forkwatch), Grocer Gera (Qeynos), Grocer Greenwater (Fayspire), Grocer Gujan (Highbourne), Grocer Haegermon (Forkwatch), Grocer Holli (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Keith Newbattle (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lillysnaf (Klick'Anon), Grocer Lindora (Tak 'Xiz South), Grocer Lola (Mariel Village), Grocer Lyrrin (the Homelands), Grocer Maxwell (Wymondham), Grocer Novak (Oasis), Grocer Patch (Safitzer's House), Grocer Peltham (Fayspire), Grocer Penelope (Murnf), Grocer Poldark (Trail's End), Grocer Pratchett (Highpass Hold), Grocer Puffstool (the Homelands), Grocer Rythen (Fayspire), Grocer Sala (Odus), Grocer Shortbeard (Gerntar Mines), Grocer Sloan (Blakedown), Grocer Sloan (Misty Thicket), Grocer Spitz (Kara Village), Grocer Stenson (Anu Village), Grocer Strag (Strag's Rest), Grocer Stukthum (Moradhim), Grocer Stumbletoe (Merry-by-Water), Grocer Swiggs (Gerntar Mines), Grocer Tad (Forkwatch), Grocer Talie (Bobble-by-Water), Grocer Tesin (Odus), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Twinkletoes (Merry-by-Water), Grocer Unydae (Kelinar), Grocer Vorlas (Neriak, Nektulos), Grocer Warner (Temple of Light), Grocer Zaranha (Highpass Hold), Innkeeper Halfpint (Wyndhaven), Merchant Gloresa (Freeport), Ronathan Hamslab (Moradhim).
 
 ## Goad, item
 Goad: Level required: 55. Classes: Warrior, Paladin, Shadow Knight. Value 3,086 tunar.
 
-Goad is sold by: Merchant Gable (Qeynos), Merchant Harriston (Freeport), Merchant Scurver (Freeport), Merchant Terk (Grobb), Spell Archivist (an instance), Spell Archivist (Freeport).
+Goad is sold by: Merchant Gable (Qeynos), Merchant Harriston (Freeport), Merchant Scurver (Freeport), Merchant Terk (Grobb), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Goblin Alchemist's Mix, item
 Goblin Alchemist's Mix: No level requirement. Flags: NO TRADE. Stacks to 999. Value 26 tunar.
@@ -3242,7 +3242,7 @@ Greater Backstab is sold by: Merchant Bagruck (Rivervale), Merchant Hitch (Qeyno
 ## Greater Camouflage, item
 Greater Camouflage: Level required: 51. Classes: Ranger. Value 2,500 tunar.
 
-Greater Camouflage is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Greater Camouflage is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Greater Camouflage drops from: accursed maggot, accursed rat, accursed zombie, anointed mummy, anointed skeleton, Battlewretched Ghoul, Envaric skeleton, Envaric zombie, Fallen Knight, gargoyle servant, Himlar, Ithwutet, Jal'Raeth champion, Jal'Raeth channeler, Jal'Raeth commoner, Jal'Raeth knight, Jal'Raeth noble, The Ancient One, Warspine Champion, Xinnalanagus.
 
@@ -3270,7 +3270,7 @@ Greater Distillation is sold by: Chemist Carla (Freeport), Chemist Kalden (Faysp
 ## Greater Energy Storm, item
 Greater Energy Storm: Level required: 46. Classes: Wizard. Value 1,800 tunar.
 
-Greater Energy Storm is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Greater Energy Storm is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Greater Energy Storm drops from: Himlar, phantom, spirit.
 
@@ -3792,7 +3792,7 @@ Group Daring is sold by: Merchant Domin (Freeport), Merchant Liliac (Surefall Gl
 ## Group Wolf Form, item
 Group Wolf Form: Level required: 46. Classes: Druid. Value 1,800 tunar.
 
-Group Wolf Form is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Group Wolf Form is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Group Wolf Form drops from: Himlar, phantom, spirit.
 
@@ -3996,7 +3996,7 @@ Gusty Leggings is a world drop: a random drop in the Mountain biome, from creatu
 ## Gymnast's Acuity, item
 Gymnast's Acuity: Level required: 51. Classes: Rogue. Value 2,500 tunar.
 
-Gymnast's Acuity is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Gymnast's Acuity is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Gymnast's Acuity drops from: accursed maggot, accursed rat, accursed zombie, anointed mummy, anointed skeleton, Battlewretched Ghoul, Envaric skeleton, Envaric zombie, Fallen Knight, gargoyle servant, Himlar, Ithwutet, Jal'Raeth champion, Jal'Raeth channeler, Jal'Raeth commoner, Jal'Raeth knight, Jal'Raeth noble, The Ancient One, Warspine Champion, Xinnalanagus.
 

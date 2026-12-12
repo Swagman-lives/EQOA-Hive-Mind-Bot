@@ -1509,12 +1509,12 @@ tattered blanket is a reward from the quests: "The Professor's Field Work".
 ## Tattered Boots, item
 Tattered Boots: Slot: Feet. Level required: 1. Classes: all classes. Races: all races. Stats: +1 AC. Durability 50. Value 18 tunar.
 
-Tattered Boots is sold by: Petalweaver Lissa (an instance), Reedcutter Syla (an instance), Seamster Durnel (Moradhim), Seamster Jackson (Halas), Seamster Kline (Highbourne), Seamstress Johanna (Qeynos), Spinner Gossamer (an instance), Stitcher Nibb (an instance), Stitcher Vikka (an instance), Tailor Borbo (the Rathe Mountains), Tailor Dend (Highbourne), Tailor Desrez (Neriak, Nektulos), Tailor Dibbs (Qeynos), Tailor Dollese (Moradhim), Tailor Dolstine (Freeport), Tailor Everleaf (Fayspire), Tailor Fendhope (Surefall Glade), Tailor Furwin (Moradhim), Tailor Lugs (Grobb), Tailor McQuaid (Halas), Tailor Sinthios (Fayspire), Tailor Soldok (Neriak, Nektulos), Tailor Sylle (Rivervale), Tailor Tavin (Klick'Anon), Tailor Viv (the Rathe Mountains), Tailor Zenie (Qeynos), Tailor Zixar (Freeport), Weaver Fernlight (an instance), Weaver Tikkri (an instance).
+Tattered Boots is sold by: Petalweaver Lissa (the Homelands), Reedcutter Syla (the Homelands), Seamster Durnel (Moradhim), Seamster Jackson (Halas), Seamster Kline (Highbourne), Seamstress Johanna (Qeynos), Spinner Gossamer (the Homelands), Stitcher Nibb (the Homelands), Stitcher Vikka (the Homelands), Tailor Borbo (the Rathe Mountains), Tailor Dend (Highbourne), Tailor Desrez (Neriak, Nektulos), Tailor Dibbs (Qeynos), Tailor Dollese (Moradhim), Tailor Dolstine (Freeport), Tailor Everleaf (Fayspire), Tailor Fendhope (Surefall Glade), Tailor Furwin (Moradhim), Tailor Lugs (Grobb), Tailor McQuaid (Halas), Tailor Sinthios (Fayspire), Tailor Soldok (Neriak, Nektulos), Tailor Sylle (Rivervale), Tailor Tavin (Klick'Anon), Tailor Viv (the Rathe Mountains), Tailor Zenie (Qeynos), Tailor Zixar (Freeport), Weaver Fernlight (the Homelands), Weaver Tikkri (the Homelands).
 
 ## Tattered Bracers, item
 Tattered Bracers: Slot: Both forearms (bracers). Level required: 1. Classes: all classes. Races: all races. Stats: +1 AC. Durability 50. No vendor value.
 
-Tattered Bracers is sold by: Merchant Trad (the Rathe Mountains), Petalweaver Lissa (an instance), Reedcutter Syla (an instance), Seamster Durnel (Moradhim), Seamster Jackson (Halas), Seamster Kline (Highbourne), Seamstress Johanna (Qeynos), Spinner Gossamer (an instance), Stitcher Nibb (an instance), Stitcher Vikka (an instance), Tailor Borbo (the Rathe Mountains), Tailor Dend (Highbourne), Tailor Desrez (Neriak, Nektulos), Tailor Dibbs (Qeynos), Tailor Dollese (Moradhim), Tailor Dolstine (Freeport), Tailor Everleaf (Fayspire), Tailor Fendhope (Surefall Glade), Tailor Furwin (Moradhim), Tailor Lugs (Grobb), Tailor McQuaid (Halas), Tailor Sinthios (Fayspire), Tailor Soldok (Neriak, Nektulos), Tailor Sylle (Rivervale), Tailor Tavin (Klick'Anon), Tailor Viv (the Rathe Mountains), Tailor Zenie (Qeynos), Tailor Zixar (Freeport), Weaver Fernlight (an instance), Weaver Tikkri (an instance).
+Tattered Bracers is sold by: Merchant Trad (the Rathe Mountains), Petalweaver Lissa (the Homelands), Reedcutter Syla (the Homelands), Seamster Durnel (Moradhim), Seamster Jackson (Halas), Seamster Kline (Highbourne), Seamstress Johanna (Qeynos), Spinner Gossamer (the Homelands), Stitcher Nibb (the Homelands), Stitcher Vikka (the Homelands), Tailor Borbo (the Rathe Mountains), Tailor Dend (Highbourne), Tailor Desrez (Neriak, Nektulos), Tailor Dibbs (Qeynos), Tailor Dollese (Moradhim), Tailor Dolstine (Freeport), Tailor Everleaf (Fayspire), Tailor Fendhope (Surefall Glade), Tailor Furwin (Moradhim), Tailor Lugs (Grobb), Tailor McQuaid (Halas), Tailor Sinthios (Fayspire), Tailor Soldok (Neriak, Nektulos), Tailor Sylle (Rivervale), Tailor Tavin (Klick'Anon), Tailor Viv (the Rathe Mountains), Tailor Zenie (Qeynos), Tailor Zixar (Freeport), Weaver Fernlight (the Homelands), Weaver Tikkri (the Homelands).
 
 ## tattered brown robe, item
 tattered brown robe: Slot: Robe. Level required: 47. Classes: Magician, Necromancer, Enchanter, Wizard, Alchemist. Races: all races. Stats: +5 STA, +5 AGI, +5 DEX, +10 INT, +5 CHA, +65 Power, +15 AC. Durability 55. Value 3,866 tunar.
@@ -1522,7 +1522,7 @@ tattered brown robe: Slot: Robe. Level required: 47. Classes: Magician, Necroman
 ## Tattered Cap, item
 Tattered Cap: Slot: Head. Level required: 1. Classes: all classes. Races: all races. Stats: +1 AC. Durability 50. Value 15 tunar.
 
-Tattered Cap is sold by: Petalweaver Lissa (an instance), Reedcutter Syla (an instance), Seamster Durnel (Moradhim), Seamster Jackson (Halas), Seamster Kline (Highbourne), Seamstress Johanna (Qeynos), Spinner Gossamer (an instance), Stitcher Nibb (an instance), Stitcher Vikka (an instance), Tailor Borbo (the Rathe Mountains), Tailor Dend (Highbourne), Tailor Desrez (Neriak, Nektulos), Tailor Dibbs (Qeynos), Tailor Dollese (Moradhim), Tailor Dolstine (Freeport), Tailor Everleaf (Fayspire), Tailor Fendhope (Surefall Glade), Tailor Furwin (Moradhim), Tailor Lugs (Grobb), Tailor McQuaid (Halas), Tailor Sinthios (Fayspire), Tailor Soldok (Neriak, Nektulos), Tailor Sylle (Rivervale), Tailor Tavin (Klick'Anon), Tailor Viv (the Rathe Mountains), Tailor Zenie (Qeynos), Tailor Zixar (Freeport), Weaver Fernlight (an instance), Weaver Tikkri (an instance).
+Tattered Cap is sold by: Petalweaver Lissa (the Homelands), Reedcutter Syla (the Homelands), Seamster Durnel (Moradhim), Seamster Jackson (Halas), Seamster Kline (Highbourne), Seamstress Johanna (Qeynos), Spinner Gossamer (the Homelands), Stitcher Nibb (the Homelands), Stitcher Vikka (the Homelands), Tailor Borbo (the Rathe Mountains), Tailor Dend (Highbourne), Tailor Desrez (Neriak, Nektulos), Tailor Dibbs (Qeynos), Tailor Dollese (Moradhim), Tailor Dolstine (Freeport), Tailor Everleaf (Fayspire), Tailor Fendhope (Surefall Glade), Tailor Furwin (Moradhim), Tailor Lugs (Grobb), Tailor McQuaid (Halas), Tailor Sinthios (Fayspire), Tailor Soldok (Neriak, Nektulos), Tailor Sylle (Rivervale), Tailor Tavin (Klick'Anon), Tailor Viv (the Rathe Mountains), Tailor Zenie (Qeynos), Tailor Zixar (Freeport), Weaver Fernlight (the Homelands), Weaver Tikkri (the Homelands).
 
 ## Tattered Cloth Pants, item
 Tattered Cloth Pants: No level requirement. Stacks to 999. Value 87 tunar.
@@ -1532,7 +1532,7 @@ Tattered Cloth Pants drops from: kappa guard, kappa worker.
 ## Tattered Gloves, item
 Tattered Gloves: Slot: Hands. Level required: 1. Classes: all classes. Races: all races. Stats: +1 AC. Durability 50. Value 8 tunar.
 
-Tattered Gloves is sold by: Merchant Baine (Qeynos), Petalweaver Lissa (an instance), Reedcutter Syla (an instance), Seamster Durnel (Moradhim), Seamster Jackson (Halas), Spinner Gossamer (an instance), Stitcher Vikka (an instance), Tailor Dend (Highbourne), Tailor Dibbs (Qeynos), Tailor Dollese (Moradhim), Tailor Dolstine (Freeport), Tailor Everleaf (Fayspire), Tailor Furwin (Moradhim), Tailor Lugs (Grobb), Tailor McQuaid (Halas), Tailor Sinthios (Fayspire), Tailor Sylle (Rivervale), Tailor Tavin (Klick'Anon), Tailor Viv (the Rathe Mountains), Tailor Zenie (Qeynos), Weaver Fernlight (an instance), Weaver Tikkri (an instance).
+Tattered Gloves is sold by: Merchant Baine (Qeynos), Petalweaver Lissa (the Homelands), Reedcutter Syla (the Homelands), Seamster Durnel (Moradhim), Seamster Jackson (Halas), Spinner Gossamer (the Homelands), Stitcher Vikka (the Homelands), Tailor Dend (Highbourne), Tailor Dibbs (Qeynos), Tailor Dollese (Moradhim), Tailor Dolstine (Freeport), Tailor Everleaf (Fayspire), Tailor Furwin (Moradhim), Tailor Lugs (Grobb), Tailor McQuaid (Halas), Tailor Sinthios (Fayspire), Tailor Sylle (Rivervale), Tailor Tavin (Klick'Anon), Tailor Viv (the Rathe Mountains), Tailor Zenie (Qeynos), Weaver Fernlight (the Homelands), Weaver Tikkri (the Homelands).
 
 ## Tattered Harness, item
 Tattered Harness: Slot: Belt. Level required: 16. Classes: all classes. Races: all races. Stats: +5 INT, +5 CHA, +21 Power. Durability 50. Value 1,065 tunar.
@@ -1579,7 +1579,7 @@ Tattered Leather Strap is a reward from the quests: "The Restless", "The Three T
 ## Tattered Pants, item
 Tattered Pants: Slot: Legs. Level required: 1. Classes: all classes. Races: all races. Stats: +2 AC. Durability 50. Value 30 tunar.
 
-Tattered Pants is sold by: Petalweaver Lissa (an instance), Reedcutter Syla (an instance), Seamster Durnel (Moradhim), Seamster Jackson (Halas), Seamster Kline (Highbourne), Seamstress Johanna (Qeynos), Spinner Gossamer (an instance), Stitcher Nibb (an instance), Stitcher Vikka (an instance), Tailor Borbo (the Rathe Mountains), Tailor Dend (Highbourne), Tailor Desrez (Neriak, Nektulos), Tailor Dibbs (Qeynos), Tailor Dollese (Moradhim), Tailor Dolstine (Freeport), Tailor Everleaf (Fayspire), Tailor Fendhope (Surefall Glade), Tailor Furwin (Moradhim), Tailor Lugs (Grobb), Tailor McQuaid (Halas), Tailor Sinthios (Fayspire), Tailor Soldok (Neriak, Nektulos), Tailor Sylle (Rivervale), Tailor Tavin (Klick'Anon), Tailor Viv (the Rathe Mountains), Tailor Zenie (Qeynos), Tailor Zixar (Freeport), Weaver Fernlight (an instance), Weaver Tikkri (an instance).
+Tattered Pants is sold by: Petalweaver Lissa (the Homelands), Reedcutter Syla (the Homelands), Seamster Durnel (Moradhim), Seamster Jackson (Halas), Seamster Kline (Highbourne), Seamstress Johanna (Qeynos), Spinner Gossamer (the Homelands), Stitcher Nibb (the Homelands), Stitcher Vikka (the Homelands), Tailor Borbo (the Rathe Mountains), Tailor Dend (Highbourne), Tailor Desrez (Neriak, Nektulos), Tailor Dibbs (Qeynos), Tailor Dollese (Moradhim), Tailor Dolstine (Freeport), Tailor Everleaf (Fayspire), Tailor Fendhope (Surefall Glade), Tailor Furwin (Moradhim), Tailor Lugs (Grobb), Tailor McQuaid (Halas), Tailor Sinthios (Fayspire), Tailor Soldok (Neriak, Nektulos), Tailor Sylle (Rivervale), Tailor Tavin (Klick'Anon), Tailor Viv (the Rathe Mountains), Tailor Zenie (Qeynos), Tailor Zixar (Freeport), Weaver Fernlight (the Homelands), Weaver Tikkri (the Homelands).
 
 ## Tattered Piece of Map, item
 Tattered Piece of Map: No level requirement. Flags: NO TRADE. Stacks to 999. Value 31 tunar.
@@ -1587,7 +1587,7 @@ Tattered Piece of Map: No level requirement. Flags: NO TRADE. Stacks to 999. Val
 ## tattered robe, item
 tattered robe: Slot: Robe. Level required: 1. Classes: Necromancer. Races: all races. Stats: +3 AC. Durability 50. No vendor value.
 
-tattered robe is sold by: Stitcher Vikka (an instance), Tailor Tavin (Klick'Anon).
+tattered robe is sold by: Stitcher Vikka (the Homelands), Tailor Tavin (Klick'Anon).
 
 tattered robe is a reward from the quests: "The Broken Oath".
 
@@ -1607,7 +1607,7 @@ Tattered Shark Skin: Level required: 1. Flags: NO TRADE. Stacks to 99. Value 41 
 ## tattered tunic, item
 tattered tunic: Slot: Chest. Level required: 1. Classes: all classes. Races: all races. Stats: +4 AC. Durability 50. No vendor value.
 
-tattered tunic is sold by: Merchant Filgo (the Rathe Mountains), Petalweaver Lissa (an instance), Reedcutter Syla (an instance), Seamster Durnel (Moradhim), Seamster Jackson (Halas), Seamster Kline (Highbourne), Seamstress Johanna (Qeynos), Spinner Gossamer (an instance), Stitcher Nibb (an instance), Stitcher Vikka (an instance), Tailor Borbo (the Rathe Mountains), Tailor Dend (Highbourne), Tailor Desrez (Neriak, Nektulos), Tailor Dibbs (Qeynos), Tailor Dollese (Moradhim), Tailor Dolstine (Freeport), Tailor Everleaf (Fayspire), Tailor Fendhope (Surefall Glade), Tailor Furwin (Moradhim), Tailor Lugs (Grobb), Tailor McQuaid (Halas), Tailor Sinthios (Fayspire), Tailor Soldok (Neriak, Nektulos), Tailor Sylle (Rivervale), Tailor Tavin (Klick'Anon), Tailor Viv (the Rathe Mountains), Tailor Zenie (Qeynos), Tailor Zixar (Freeport), Weaver Fernlight (an instance), Weaver Tikkri (an instance).
+tattered tunic is sold by: Merchant Filgo (the Rathe Mountains), Petalweaver Lissa (the Homelands), Reedcutter Syla (the Homelands), Seamster Durnel (Moradhim), Seamster Jackson (Halas), Seamster Kline (Highbourne), Seamstress Johanna (Qeynos), Spinner Gossamer (the Homelands), Stitcher Nibb (the Homelands), Stitcher Vikka (the Homelands), Tailor Borbo (the Rathe Mountains), Tailor Dend (Highbourne), Tailor Desrez (Neriak, Nektulos), Tailor Dibbs (Qeynos), Tailor Dollese (Moradhim), Tailor Dolstine (Freeport), Tailor Everleaf (Fayspire), Tailor Fendhope (Surefall Glade), Tailor Furwin (Moradhim), Tailor Lugs (Grobb), Tailor McQuaid (Halas), Tailor Sinthios (Fayspire), Tailor Soldok (Neriak, Nektulos), Tailor Sylle (Rivervale), Tailor Tavin (Klick'Anon), Tailor Viv (the Rathe Mountains), Tailor Zenie (Qeynos), Tailor Zixar (Freeport), Weaver Fernlight (the Homelands), Weaver Tikkri (the Homelands).
 
 ## Taulmaril the Heartseeker, item
 Taulmaril the Heartseeker: Slot: Bow. Weapon type: Bow. Damage 754. Level required: 60. Classes: Ranger. Races: all races. Stats: +63 STR, +25 Power regen. Flags: LORE (only one at a time), NO TRADE. Durability 65. Value 4,792 tunar.
@@ -1728,7 +1728,7 @@ Teledic's Chilling Breath: Level required: 60. Use effect: Target, Decrease Hitp
 ## Teledic's Frozen Heart, item
 Teledic's Frozen Heart: Level required: 60. Classes: Magician. Value 5,000 tunar.
 
-Teledic's Frozen Heart is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Teledic's Frozen Heart is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## teleport gem, item
 teleport gem: No level requirement. Flags: LORE (only one at a time), NO TRADE. No vendor value.
@@ -2278,7 +2278,7 @@ thicket beetle shell: No level requirement. Flags: NO TRADE. Stacks to 999. Valu
 ## Thicket Rations, item
 Thicket Rations: Level required: 1. Flags: NO TRADE. Stacks to 20. No vendor value.
 
-Thicket Rations is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Thicket Rations is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Thicket Viper Venom, item
 Thicket Viper Venom: No level requirement. Flags: NO TRADE. Value 19 tunar.
@@ -2545,7 +2545,7 @@ Thunderbolt Earring: Slot: Earring. Level required: 22. Classes: all classes. Ra
 ## Thunderbolt, item
 Thunderbolt: Level required: 55. Classes: Wizard. No vendor value.
 
-Thunderbolt is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Thunderbolt is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Tiara of Spirit, item
 Tiara of Spirit: Slot: Head. Level required: 45. Classes: Necromancer. Races: all races. Stats: +29 AGI, +75 Power, +23 AC, +19 arcane resist. Flags: LORE (only one at a time), NO TRADE. Durability 50. Value 3,391 tunar.
@@ -3824,7 +3824,7 @@ Titanium Spring is a world drop: a modifier random drop anywhere, from creatures
 ## toad snacks, item
 toad snacks: Level required: 1. Stacks to 20. No vendor value.
 
-toad snacks is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+toad snacks is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Tobrin's Eyepatch, item
 Tobrin's Eyepatch: Slot: Head. Level required: 50. Classes: all classes. Races: all races. Durability 50. Value 2,154 tunar.
@@ -4203,7 +4203,7 @@ Torrid Colbaltic Tunic is a reward from the quests: "The Ancient Stone Golem".
 ## Torture Death, item
 Torture Death: Level required: 55. Classes: Cleric, Necromancer. Value 4,589 tunar.
 
-Torture Death is sold by: Merchant Acquine (Qeynos), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Ravnous (Freeport), Merchant Utmar (Freeport), Necromancer Jex (Oasis), Spell Archivist (an instance), Spell Archivist (Freeport).
+Torture Death is sold by: Merchant Acquine (Qeynos), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Ravnous (Freeport), Merchant Utmar (Freeport), Necromancer Jex (Oasis), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Totem Boots, item
 Totem Boots: Slot: Feet. Level required: 44. Classes: Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Druid, Shaman, Cleric. Races: all races. Stats: +10 STA, +20 WIS, +100 Power, +91 AC. Durability 60. Value 4,292 tunar.
@@ -4375,7 +4375,7 @@ Toxic Blade is sold by: Merchant Bagruck (Rivervale), Merchant Hitch (Qeynos), M
 ## Toxic Bolt, item
 Toxic Bolt: Level required: 60. Classes: Shaman. Races: Troll, Barbarian, Ogre, Froglok. No vendor value.
 
-Toxic Bolt is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Toxic Bolt is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Toxic Coil of the Lair, item
 Toxic Coil of the Lair: Slot: Belt. Level required: 60. Classes: all classes. Races: all races. Stats: +35 STA, +25 AGI, +175 HP, +40 AC, +30 poison resist. Flags: LORE (only one at a time). Durability 65. Value 3,614 tunar.
@@ -4424,7 +4424,7 @@ Toxophilite is sold by: Merchant Kaladrael (Fayspire), Merchant Redfern (Surefal
 ## Toxxulia Circle, item
 Toxxulia Circle: Level required: 57. Classes: Druid. Value 3,500 tunar.
 
-Toxxulia Circle is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Toxxulia Circle is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Toxxulia Circle drops from: ancient drudge, bloodthirsty harpy, child of Xrag, mithril gargoyle, Overlord Xrag, Overseer Durekar, pariah of Xrag, shiran harpy.
 
@@ -4445,7 +4445,7 @@ Toxxulia's Venomscale Plate drops from: Toxxulia.
 ## Toxxulian Blight, item
 Toxxulian Blight: Level required: 60. Classes: Necromancer. Value 3,086 tunar.
 
-Toxxulian Blight is sold by: Merchant Ravnous (Freeport), Necromancer Jex (Oasis), Spell Archivist (an instance), Spell Archivist (Freeport).
+Toxxulian Blight is sold by: Merchant Ravnous (Freeport), Necromancer Jex (Oasis), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Toxxulian Bracelet, item
 Toxxulian Bracelet: Slot: Forearm (bracelet). Level required: 43. Classes: all classes. Races: all races. Stats: +15 STA, +25 DEX, +25 AC, +15 poison resist. Durability 60. Value 2,670 tunar.
@@ -4484,7 +4484,7 @@ Tracker's Instinct is sold by: Merchant Kaladrael (Fayspire), Merchant Redfern (
 ## trail rations, item
 trail rations: Level required: 1. Stacks to 20. No vendor value.
 
-trail rations is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+trail rations is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Traitorous Bracers, item
 Traitorous Bracers: Slot: Both forearms (bracers). Level required: 58. Classes: Shadow Knight. Races: all races. Stats: +27 DEX, +100 HP, +218 AC, +25 poison resist. Durability 75. Value 6,553 tunar.
@@ -4498,7 +4498,7 @@ Traitorous Greaves: Slot: Legs. Level required: 58. Classes: Shadow Knight. Race
 ## Tranquility, item
 Tranquility: Level required: 60. Classes: Enchanter. Races: Human, Elf, Dark Elf, Gnome, Troll, Barbarian, Halfling, Erudite, Ogre, Froglok. Value 3,086 tunar.
 
-Tranquility is sold by: Enchanter Driasa (Darvar Manor), Merchant Grizzar (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Tranquility is sold by: Enchanter Driasa (Darvar Manor), Merchant Grizzar (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Transcendant Belt, item
 Transcendant Belt: Slot: Belt. Level required: 42. Classes: Druid, Shaman, Cleric. Races: all races. Stats: +7 STA, +7 DEX, +7 WIS, +25 Power, +17 AC. Flags: LORE (only one at a time). Durability 50. Value 2,258 tunar.
@@ -4631,7 +4631,7 @@ Trapmaw's Paw: No level requirement. Flags: LORE (only one at a time), NO TRADE.
 ## travel cuisine, item
 travel cuisine: Level required: 1. Stacks to 20. No vendor value.
 
-travel cuisine is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+travel cuisine is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## traveler's rapier, item
 traveler's rapier: Slot: Primary. Weapon type: 1H Pierce. Damage 50. Level required: 5. Classes: Bard. Races: all races. Stats: +1 DEX, +1 CHA. Durability 50. Value 180 tunar.
@@ -5257,7 +5257,7 @@ Tribal Strength: Level required: 23. Classes: Shaman. Races: Troll, Barbarian, O
 ## Tribal Thew, item
 Tribal Thew: Level required: 51. Classes: Shaman. Races: Troll, Barbarian, Ogre, Froglok. Value 2,500 tunar.
 
-Tribal Thew is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Tribal Thew is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Tribal Thew drops from: accursed maggot, accursed rat, accursed zombie, anointed mummy, anointed skeleton, Battlewretched Ghoul, Envaric skeleton, Envaric zombie, Fallen Knight, gargoyle servant, Himlar, Ithwutet, Jal'Raeth champion, Jal'Raeth channeler, Jal'Raeth commoner, Jal'Raeth knight, Jal'Raeth noble, The Ancient One, Warspine Champion, Xinnalanagus.
 
@@ -6028,7 +6028,7 @@ Tumbler's Grace is sold by: Merchant Conner (Halas), Merchant Donder (Qeynos), M
 ## Tumult, item
 Tumult: Level required: 55. Classes: Bard. Races: Human, Elf, Froglok. Value 2,593 tunar.
 
-Tumult is sold by: Merchant Cordon (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Tumult is sold by: Merchant Cordon (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Tunare Analine Leather Boots, item
 Tunare Analine Leather Boots: Slot: Feet. Level required: 33. Classes: Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric, Alchemist. Races: all races. Stats: +8 DEX, +8 WIS, +46 AC. Durability 70. Value 1,569 tunar.
@@ -6511,7 +6511,7 @@ Tunare Wool Robe is made by the recipes: Tunare Wool Robe (Tailoring, trade leve
 ## Tunare's Blessing, item
 Tunare's Blessing: Level required: 60. Classes: Druid. Value 8,632 tunar.
 
-Tunare's Blessing is sold by: Merchant Acquine (Qeynos), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Utmar (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Tunare's Blessing is sold by: Merchant Acquine (Qeynos), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Utmar (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Tunare's Bounty, item
 Tunare's Bounty: Slot: Neck. Level required: 55. Classes: all classes. Races: all races. Stats: +10 AGI, +30 DEX, +10 WIS, +75 Power, +10 AC. Durability 60. Value 3,447 tunar.
@@ -6593,7 +6593,7 @@ Tundra Gloves is a world drop: a random drop in the Arctic biome, from creatures
 ## tundra rations, item
 tundra rations: Level required: 1. Stacks to 20. No vendor value.
 
-tundra rations is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+tundra rations is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Tundra Tear, item
 Tundra Tear: Slot: Shield. Level required: 32. Classes: Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric. Races: all races. Stats: +15 STA, +50 HP, +289 AC, +10 cold resist. Durability 70. Value 3,358 tunar.

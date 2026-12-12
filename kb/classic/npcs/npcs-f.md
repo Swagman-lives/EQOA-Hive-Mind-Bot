@@ -139,7 +139,7 @@ Fayspires Announcements is found in: Fayspire. Level 65.
 Faz is found in: Salt Mine, an instance. Level 47 to 66.
 
 ## Feerrott sentinel, location
-Feerrott sentinel is found in: an instance. Level 25.
+Feerrott sentinel is found in: the Homelands. Level 25.
 
 ## Felath K`Dorr, location
 Felath K`Dorr is found in: Neriak, Nektulos. Level 45.
@@ -199,7 +199,7 @@ Ferg Beck is found in: Darvar Manor. Level 30.
 Feria Huckert is found in: Hodstock and Temby. Level 30.
 
 ## fern viper, location
-fern viper is found in: an instance. Level 3 to 4. Not aggressive.
+fern viper is found in: the Homelands. Level 3 to 4. Not aggressive.
 
 ## ferocious anglers, location
 ferocious anglers is found in: Northern Ro. Level 13 to 20.
@@ -541,7 +541,7 @@ Footman Sweets is found in: Wyndhaven. Level 20.
 Footman West is found in: Wyndhaven. Level 20.
 
 ## forces of nature, location
-forces of nature is found in: Twisted Tower, an instance. Level 42.
+forces of nature is found in: Twisted Tower, the Homelands. Level 42.
 
 ## Foreman Darkaxe, location
 Foreman Darkaxe is found in: Gerntar Mines. Level 50.
@@ -598,7 +598,7 @@ Forgemaster M'Gzar is found in: Neriak, Nektulos. Level 55.
 forger wolf is found in: Misty Thicket. Level 14 to 15.
 
 ## Forgewife Hesta Grimhammer, location
-Forgewife Hesta Grimhammer is found in: an instance. Level 35. Merchant.
+Forgewife Hesta Grimhammer is found in: the Homelands. Level 35. Merchant.
 
 ## forglok forager, location
 forglok forager is found in: Grobb. Level 8.
@@ -1111,7 +1111,7 @@ frosteye warlock is found in: Diren Village. Level 25.
 Frostmange is found in: Frosteye Valley. Level 22.
 
 ## frostpaw cub, location
-frostpaw cub is found in: an instance. Level 12 to 14. Not aggressive.
+frostpaw cub is found in: the Homelands. Level 12 to 14. Not aggressive.
 
 ## frosty chest, location
 frosty chest is found in: Greyvax's Caves. Level 1.

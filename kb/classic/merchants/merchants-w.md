@@ -84,22 +84,22 @@ Weaponsmith Vellana is a merchant in Fayspire.
 Weaponsmith Vellana sells: bronze hammer (Secondary, 1H Blunt, level 20, Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric) (365 tunar), bronze mace (Secondary, 1H Blunt, level 16, Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric) (292 tunar), Bronze Smithing Hammer (Secondary, 1H Blunt, level 12, Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric) (219 tunar), Bronze Warhammer (Two-handed, 2H Blunt, level 20, Warrior, Ranger, Paladin, Shadow Knight, Monk, Druid, Shaman, Cleric) (424 tunar), Oaken Crook Staff (Two-handed, 2H Blunt, level 13, all classes) (276 tunar), oaken gnarled club (Secondary, 1H Blunt, level 19, Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric) (347 tunar), Oaken Gnarled Staff (Two-handed, 2H Blunt, level 16, all classes) (340 tunar), oaken greatclub (Two-handed, 2H Blunt, level 16, Warrior, Ranger, Paladin, Shadow Knight, Monk, Druid, Shaman, Cleric) (342 tunar), Oaken Maul (Two-handed, 2H Blunt, level 14, Warrior, Ranger, Paladin, Shadow Knight, Monk, Druid, Shaman, Cleric) (298 tunar), Oaken Quarterstaff (Two-handed, 2H Blunt, level 12, all classes) (254 tunar), Oaken Spiked Staff (Two-handed, 2H Blunt, level 19, all classes) (404 tunar).
 
 ## Weaver Fernlight, merchant
-Weaver Fernlight is a merchant in an instance.
+Weaver Fernlight is a merchant in the Homelands.
 
 Weaver Fernlight sells: Burlap Boots (Feet, level 10, all classes) (89 tunar), Burlap Bracers (Both forearms (bracers), level 10, all classes) (98 tunar), Burlap Cap (Head, level 10, all classes) (87 tunar), Burlap Gloves (Hands, level 10, all classes) (98 tunar), Burlap Pants (Legs, level 10, all classes) (140 tunar), Burlap Tunic (Chest, level 10, all classes) (135 tunar), Cloth Boots (Feet, level 5, all classes) (15 tunar), Cloth Bracers (Both forearms (bracers), level 5, all classes) (13 tunar), Cloth Cap (Head, level 5, all classes) (14 tunar), Cloth Gloves (Hands, level 5, all classes) (13 tunar), cloth leggings (Legs, level 5, all classes) (15 tunar), Cloth Tunic (Chest, level 5, all classes) (19 tunar), Rogue's Tunic (Chest, level 1, Rogue), Tattered Boots (Feet, level 1, all classes) (18 tunar), Tattered Bracers (Both forearms (bracers), level 1, all classes), Tattered Cap (Head, level 1, all classes) (15 tunar), Tattered Gloves (Hands, level 1, all classes) (8 tunar), Tattered Pants (Legs, level 1, all classes) (30 tunar), tattered tunic (Chest, level 1, all classes).
 
 ## Weaver Mossbutton, merchant
-Weaver Mossbutton is a merchant in an instance.
+Weaver Mossbutton is a merchant in the Homelands.
 
 Weaver Mossbutton sells: silk boots (Feet, level 25, all classes) (519 tunar), silk bracers (Both forearms (bracers), level 25, all classes) (543 tunar), silk gloves (Hands, level 25, all classes) (543 tunar), silk helm (Head, level 25, all classes) (510 tunar), silk legs (Legs, level 25, all classes) (570 tunar), silk tunic (Chest, level 25, all classes) (618 tunar).
 
 ## Weaver Shimra, merchant
-Weaver Shimra is a merchant in an instance.
+Weaver Shimra is a merchant in the Homelands.
 
 Weaver Shimra sells: bit of charcoal (49 tunar), bit of ivory (40 tunar), block of ore (50 tunar), dice (53 tunar), fish liver oil (10 tunar), iron ore (50 tunar), lantern oil (25 tunar), leather strip (40 tunar), oilstone (35 tunar), silk cord (25 tunar), wooden shaft (40 tunar), yerg oil (10 tunar).
 
 ## Weaver Tikkri, merchant
-Weaver Tikkri is a merchant in an instance.
+Weaver Tikkri is a merchant in the Homelands.
 
 Weaver Tikkri sells: Burlap Boots (Feet, level 10, all classes) (89 tunar), Burlap Bracers (Both forearms (bracers), level 10, all classes) (98 tunar), Burlap Cap (Head, level 10, all classes) (87 tunar), Burlap Gloves (Hands, level 10, all classes) (98 tunar), Burlap Pants (Legs, level 10, all classes) (140 tunar), Burlap Tunic (Chest, level 10, all classes) (135 tunar), Cloth Boots (Feet, level 5, all classes) (15 tunar), Cloth Bracers (Both forearms (bracers), level 5, all classes) (13 tunar), Cloth Cap (Head, level 5, all classes) (14 tunar), Cloth Gloves (Hands, level 5, all classes) (13 tunar), cloth leggings (Legs, level 5, all classes) (15 tunar), Cloth Tunic (Chest, level 5, all classes) (19 tunar), Rogue's Tunic (Chest, level 1, Rogue), Tattered Boots (Feet, level 1, all classes) (18 tunar), Tattered Bracers (Both forearms (bracers), level 1, all classes), Tattered Cap (Head, level 1, all classes) (15 tunar), Tattered Gloves (Hands, level 1, all classes) (8 tunar), Tattered Pants (Legs, level 1, all classes) (30 tunar), tattered tunic (Chest, level 1, all classes).
 

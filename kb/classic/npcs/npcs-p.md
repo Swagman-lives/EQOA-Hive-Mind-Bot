@@ -25,10 +25,10 @@ Pack Master Usled is found in: Blackburrow, an instance. Level 33 to 64.
 Pack Master Wardelg is found in: Blackburrow. Level 33.
 
 ## Packleader Varg, location
-Packleader Varg is found in: an instance. Level 30.
+Packleader Varg is found in: the Homelands. Level 30.
 
 ## Packleader Yarrk, location
-Packleader Yarrk is found in: an instance. Level 30.
+Packleader Yarrk is found in: the Homelands. Level 30.
 
 ## Packlord Sharptooth, location
 Packlord Sharptooth is found in: Jethro's Cast. Level 24.
@@ -55,7 +55,7 @@ paladin lord is found in: Twisted Tower. Level 49.
 paladin of Rodcet Nife is found in: Darvar Manor. Level 58.
 
 ## pale owl, location
-pale owl is found in: an instance. Level 10 to 12. Not aggressive.
+pale owl is found in: the Homelands. Level 10 to 12. Not aggressive.
 
 ## Palidan Talimas, location
 Palidan Talimas is found in: Thedruk. Level 60.
@@ -232,7 +232,7 @@ pestilence sentinels is found in: Dark Solace. Level 35.
 Pet Groomer is found in: Fayspire, Freeport, Grobb, Halas, Highbourne, Klick'Anon, Moradhim, Neriak, Nektulos, Qeynos, Rivervale, Surefall Glade, the Rathe Mountains. Level 2 to 65.
 
 ## Petalweaver Lissa, location
-Petalweaver Lissa is found in: an instance. Level 25. Merchant.
+Petalweaver Lissa is found in: the Homelands. Level 25. Merchant.
 
 ## Pete Dupree, location
 Pete Dupree is found in: Hodstock and Temby. Level 30.
@@ -328,7 +328,7 @@ pirate stonemason is found in: Rogue Clockworks. Level 14.
 Pitchclaw is found in: Alseop's Wall. Level 31.
 
 ## Pitmaster Grukk, location
-Pitmaster Grukk is found in: an instance. Level 30.
+Pitmaster Grukk is found in: the Homelands. Level 30.
 
 ## Piug, location
 Piug is found in: Secrets. Level 62.
@@ -409,10 +409,10 @@ plains basilisk is found in: Odus. Level 40 to 45.
 Plateau Envoy is found in: Secrets. Level 60.
 
 ## Plateau sentinel, location
-Plateau sentinel is found in: an instance. Level 25.
+Plateau sentinel is found in: the Homelands. Level 25.
 
 ## plateau skink, location
-plateau skink is found in: an instance. Level 2 to 3. Not aggressive.
+plateau skink is found in: the Homelands. Level 2 to 3. Not aggressive.
 
 ## Pluxklez, location
 Pluxklez is found in: Secrets. Level 52.

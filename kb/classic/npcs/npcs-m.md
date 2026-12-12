@@ -250,10 +250,10 @@ marrow bat is found in: Al Karad Ruins, Ant Colonies, Basher's Enclave, Brokensk
 Marrow Maw is found in: Mila's Reef. Level 45.
 
 ## marsh rat, location
-marsh rat is found in: an instance. Level 2 to 3. Not aggressive.
+marsh rat is found in: the Homelands. Level 2 to 3. Not aggressive.
 
 ## marsh serpent, location
-marsh serpent is found in: an instance. Level 3 to 4. Not aggressive.
+marsh serpent is found in: the Homelands. Level 3 to 4. Not aggressive.
 
 ## Marshall Drake, location
 Marshall Drake is found in: Rivervale. Level 40.
@@ -415,7 +415,7 @@ Maya Krim is found in: Bobble-by-Water. Level 11.
 Mayabeth Sparrowhart is found in: Odus. Level 40.
 
 ## mayfly swarm, location
-mayfly swarm is found in: an instance. Level 2 to 3. Not aggressive.
+mayfly swarm is found in: the Homelands. Level 2 to 3. Not aggressive.
 
 ## Mayong Mistmoore, location
 Mayong Mistmoore is found in: Salt Mine, an instance. Level 54 to 68. Aggressive.
@@ -439,7 +439,7 @@ Mazanda P'Fhel is found in: Neriak, Nektulos. Level 21.
 Mcayla Evenson is found in: Mt. Hatespike. Level 35.
 
 ## mead wasp, location
-mead wasp is found in: an instance. Level 3 to 4. Not aggressive.
+mead wasp is found in: the Homelands. Level 3 to 4. Not aggressive.
 
 ## Mecei Lostaud, location
 Mecei Lostaud is found in: Dshinn's Redoubt. Level 60. Undead.
@@ -1810,7 +1810,7 @@ mindwhipper wasp is found in: Kara Village. Level 8.
 mindwhipper is found in: Collonridge Cemetary, Kara Village, Klick'Anon, Rogue Clockworks. Level 5 to 8.
 
 ## mine rat, location
-mine rat is found in: an instance. Level 2 to 3. Not aggressive.
+mine rat is found in: the Homelands. Level 2 to 3. Not aggressive.
 
 ## mine worker, location
 mine worker is found in: Gerntar Mines. Level 20.
@@ -1885,7 +1885,7 @@ Mira Dappledown is found in: Rivervale. Level 62.
 Mirea is found in: Salisearaneen. Level 50.
 
 ## Mirewatch sentinel, location
-Mirewatch sentinel is found in: an instance. Level 25.
+Mirewatch sentinel is found in: the Homelands. Level 25.
 
 ## Mirgmor Stalker, location
 Mirgmor Stalker is found in: Surefall Glade. Level 9.
@@ -2014,7 +2014,7 @@ moon wraith is found in: Takish'Hiz. Level 52. Aggressive, undead.
 Moradhim Announcements is found in: Moradhim. Level 1.
 
 ## Moradhim tracker, location
-Moradhim tracker is found in: an instance. Level 4 to 6. Aggressive.
+Moradhim tracker is found in: the Homelands. Level 4 to 6. Aggressive.
 
 ## moray eel, location
 moray eel is found in: Bobble-by-Water, Neriak, Nektulos. Level 8 to 10.
@@ -2044,7 +2044,7 @@ Moser Blackfist is found in: Gerntar Mines. Level 40.
 mosquitos is found in: Ant Colonies, Basher's Enclave, Brokenskull Rock, Grobb, Spirit Talker's Wood, Surefall Glade, the Rathe Mountains. Level 1 to 6.
 
 ## Moss Mouth lookout, location
-Moss Mouth lookout is found in: an instance. Level 25.
+Moss Mouth lookout is found in: the Homelands. Level 25.
 
 ## moss snake, location
 moss snake is found in: Baga Village, Bobble-by-Water, Collonridge Cemetary, Crethley Manor, Diren Village, Fayspire, Freeport, Freezeblood Village, Goldfeather Eyrie, Hagley, Highbourne, Hodstock and Temby, Jethro's Cast, Kara Village, Klick'Anon, Misty Thicket, Moradhim, Moss Mouth Cavern, Mu Lin's Reach, Murnf, Neriak, Nektulos, North Kithicor, Northwestern Ro, Qeynos, Rivervale, Rogue Clockworks, Runnyeye, Safitzer's House, Shon-To Monastery, Surefall Glade, Temple of Light, Thedruk, Whale Hill, Wymondham. Level 7 to 10.
@@ -2059,7 +2059,7 @@ moth larva is found in: Secrets. Level 53.
 moth monarch is found in: Secrets. Level 62.
 
 ## Mother Mossweb, location
-Mother Mossweb is found in: an instance. Level 5. Aggressive.
+Mother Mossweb is found in: the Homelands. Level 5. Aggressive.
 
 ## mound of slime, location
 mound of slime is found in: Odus. Level 65.
@@ -2086,13 +2086,13 @@ Mu Nan is found in: Qeynos. Level 50.
 muck bat is found in: Basher's Enclave, Grobb, Surefall Glade, the Rathe Mountains. Level 2 to 3.
 
 ## muck roach, location
-muck roach is found in: an instance. Level 3 to 4. Not aggressive.
+muck roach is found in: the Homelands. Level 3 to 4. Not aggressive.
 
 ## mud snake, location
 mud snake is found in: Grobb. Level 1.
 
 ## mudfang basilisk, location
-mudfang basilisk is found in: an instance. Level 3 to 4. Not aggressive.
+mudfang basilisk is found in: the Homelands. Level 3 to 4. Not aggressive.
 
 ## Mugwort, location
 Mugwort is found in: Twisted Tower. Level 50.

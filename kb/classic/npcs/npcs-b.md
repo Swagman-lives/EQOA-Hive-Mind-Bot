@@ -217,7 +217,7 @@ Bardif is found in: Qeynos. Level 20.
 Bareen Coalcarver is found in: Gerntar Mines. Level 50.
 
 ## bark beetle, location
-bark beetle is found in: an instance. Level 2 to 3. Not aggressive.
+bark beetle is found in: the Homelands. Level 2 to 3. Not aggressive.
 
 ## Barkeep Dithe, location
 Barkeep Dithe is found in: Surefall Glade. Level 20. Merchant.
@@ -754,7 +754,7 @@ Blacktongue Ravager is found in: Ferran's Hope. Level 37.
 Blacktongue is found in: Ferran's Hope. Level 42.
 
 ## Blackvein sentry, location
-Blackvein sentry is found in: an instance. Level 40.
+Blackvein sentry is found in: the Homelands. Level 40.
 
 ## Blackwater Announcements, location
 Blackwater Announcements is found in: Blackwater. Level 65.
@@ -898,13 +898,13 @@ Board of Memories is found in: Freeport. Level 1. Not aggressive.
 Bobble-By-Water Militia is found in: Bobble-by-Water. Level 35.
 
 ## bog beetle, location
-bog beetle is found in: an instance. Level 2 to 3. Not aggressive.
+bog beetle is found in: the Homelands. Level 2 to 3. Not aggressive.
 
 ## bog gnats, location
-bog gnats is found in: an instance. Level 3 to 4. Not aggressive.
+bog gnats is found in: the Homelands. Level 3 to 4. Not aggressive.
 
 ## bog rat, location
-bog rat is found in: an instance. Level 2 to 3. Not aggressive.
+bog rat is found in: the Homelands. Level 2 to 3. Not aggressive.
 
 ## bog serpent, location
 bog serpent is found in: Basher's Enclave, Grobb, Murnf, Surefall Glade. Level 2 to 3.
@@ -952,7 +952,7 @@ Bone Sentinel is found in: Elephant Graveyard. Level 60. Aggressive, undead.
 bone servant is found in: Castle Felstar, an instance. Level 22 to 64. Aggressive, undead.
 
 ## Bonecaller Sigrun Coalmourn, location
-Bonecaller Sigrun Coalmourn is found in: an instance. Level 50.
+Bonecaller Sigrun Coalmourn is found in: the Homelands. Level 50.
 
 ## bonecrusher, location
 bonecrusher is found in: Oggok Gate. Level 45. Aggressive.
@@ -1303,7 +1303,7 @@ Bram D'Lizo is found in: Greyvax's Caves. Level 50.
 Bram Kolsson is found in: Anu Village. Level 50.
 
 ## bramble rat, location
-bramble rat is found in: an instance. Level 2 to 3. Not aggressive.
+bramble rat is found in: the Homelands. Level 2 to 3. Not aggressive.
 
 ## Brandon Lear, location
 Brandon Lear is found in: Dshinn's Redoubt. Level 54. Undead.
@@ -1318,10 +1318,10 @@ Braver Krim is found in: Bobble-by-Water. Level 30.
 breath stealer is found in: Isle of Dread. Level 53. Undead, charmable.
 
 ## Brellsworn paladin, location
-Brellsworn paladin is found in: an instance. Level 12. Aggressive.
+Brellsworn paladin is found in: the Homelands. Level 12. Aggressive.
 
 ## Brellsworn zealot, location
-Brellsworn zealot is found in: an instance. Level 7 to 9. Aggressive.
+Brellsworn zealot is found in: the Homelands. Level 7 to 9. Aggressive.
 
 ## Brend Groomer, location
 Brend Groomer is found in: Bobble-by-Water. Level 40.
@@ -1330,7 +1330,7 @@ Brend Groomer is found in: Bobble-by-Water. Level 40.
 Brenn Raven is found in: Diren Village. Level 40.
 
 ## Brewer Dunmar Sootbeard, location
-Brewer Dunmar Sootbeard is found in: an instance. Level 35. Merchant.
+Brewer Dunmar Sootbeard is found in: the Homelands. Level 35. Merchant.
 
 ## Brianne Nadine, location
 Brianne Nadine is found in: Diren Village. Level 30.
@@ -1429,7 +1429,7 @@ Brugis is found in: Grobb. Level 15.
 Brunsgill is found in: Moradhim. Level 60.
 
 ## brush wasp, location
-brush wasp is found in: an instance. Level 3 to 4. Not aggressive.
+brush wasp is found in: the Homelands. Level 3 to 4. Not aggressive.
 
 ## Brutus Antor, location
 Brutus Antor is found in: Blakedown. Level 30.
@@ -1477,7 +1477,7 @@ Burgomaster Delvin is found in: Forkwatch. Level 50.
 Burn Greybeard is found in: Mt. Hatespike. Level 35.
 
 ## Burrow guard, location
-Burrow guard is found in: an instance. Level 25.
+Burrow guard is found in: the Homelands. Level 25.
 
 ## Businessman Lure, location
 Businessman Lure is found in: Muniel's Tea Garden. Level 55.

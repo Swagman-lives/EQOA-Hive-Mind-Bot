@@ -4,7 +4,7 @@
 # Classic merchants: L
 
 ## Lampwright Glimmer, merchant
-Lampwright Glimmer is a merchant in an instance.
+Lampwright Glimmer is a merchant in the Homelands.
 
 Lampwright Glimmer sells: bit of charcoal (49 tunar), bit of ivory (40 tunar), block of ore (50 tunar), dice (53 tunar), fish liver oil (10 tunar), iron ore (50 tunar), lantern oil (25 tunar), leather strip (40 tunar), oilstone (35 tunar), silk cord (25 tunar), wooden shaft (40 tunar), yerg oil (10 tunar).
 

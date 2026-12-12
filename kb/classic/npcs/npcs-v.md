@@ -28,7 +28,7 @@ Vahk'Kiv is found in: Guk, an instance. Level 40 to 66. Undead.
 Valcaron O'Rothl is found in: Neriak, Nektulos. Level 48.
 
 ## valley raven, location
-valley raven is found in: an instance. Level 3 to 4. Not aggressive.
+valley raven is found in: the Homelands. Level 3 to 4. Not aggressive.
 
 ## Vallon Zek, location
 Vallon Zek is found in: Secrets. Level 68. Aggressive.

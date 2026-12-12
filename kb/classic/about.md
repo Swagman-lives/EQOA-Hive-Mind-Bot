@@ -5,6 +5,9 @@
 ## What the Hive Mind knows about EQOA Classic
 What information the bot has, what you can ask it, and what it can help with on Classic.
 The Hive Mind knows EQOA Classic (eqoaclassic.com) in depth, from the server's own game data. You can ask about:
+- Races and classes: every playable race, where it starts, which classes it can be, its stat bonuses and starting
+  gear; which races can be each class; the Heirloom server's extra races and the Totemcaller class.
+- Lycanthropy: catching a were infection, curing it, the five were lines, were forms and werehunters.
 - Quests: about 2,500, from the level 1 to 20 city quests through the level 60 epics, Portal, Weres, Hunt and Gather and seasonal events. Who gives each, the level, which classes and races can take it, every step, the reward, and what comes before and after.
 - Items: about 30,000. Slot, weapon type, level, classes and races, damage, stats, resists, use effects, LORE, NO TRADE
   and NO RENT, value, and where each comes from: merchants, creature drops, random biome drops, quest rewards and

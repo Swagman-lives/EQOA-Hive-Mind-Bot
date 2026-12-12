@@ -4,6 +4,6 @@
 # Classic merchants: Q
 
 ## Quartermaster Dunmore, merchant
-Quartermaster Dunmore is a merchant in an instance.
+Quartermaster Dunmore is a merchant in the Homelands.
 
 Quartermaster Dunmore sells: oilstone (35 tunar).

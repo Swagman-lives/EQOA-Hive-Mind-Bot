@@ -131,14 +131,14 @@ Nature's Blessing is a reward from the quests: "The Fallen Leaf Bracer", "The St
 ## Nature's Boon, item
 Nature's Boon: Level required: 54. Classes: Druid. Races: Human, Elf, Troll, Barbarian, Halfling, Ogre, Froglok. Value 2,500 tunar.
 
-Nature's Boon is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Nature's Boon is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Nature's Boon drops from: accursed maggot, accursed rat, accursed zombie, ancient drudge, anointed mummy, anointed skeleton, bloodthirsty harpy, gargoyle, gargoyle soldier, gargoyle watcher, kobold scout, kobold shaman, mithril gargoyle, Overseer Durekar, shiran harpy.
 
 ## Nature's Mantle, item
 Nature's Mantle: Level required: 60. Classes: Druid. Value 8,632 tunar.
 
-Nature's Mantle is sold by: Merchant Acquine (Qeynos), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Utmar (Freeport), Priestess Misona (Fayspire), Spell Archivist (an instance), Spell Archivist (Freeport).
+Nature's Mantle is sold by: Merchant Acquine (Qeynos), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Utmar (Freeport), Priestess Misona (Fayspire), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Nature's Sword of Faith, item
 Nature's Sword of Faith: Slot: Forearm (bracelet). Damage 530. Level required: 48. Classes: Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue. Races: all races. Stats: +12 AGI, +13 DEX, +15 WIS, +50 HP. Durability 50. Value 4,257 tunar.
@@ -1357,7 +1357,7 @@ Noble's Gem drops from: Jal'Raeth noble.
 ## nog, item
 nog: Level required: 26. Stats: +26 Power regen. Stacks to 50. Value 338 tunar.
 
-nog is sold by: Barkeep Dithe (Surefall Glade), Barkeep Florga (the Rathe Mountains), Barkeep Maya (the Rathe Mountains), Barkeep Uta (Grobb), Brewer Dunmar Sootbeard (an instance), Chef Tallik (Wyndhaven), faerie grocer (Twisted Tower), Farmer Phenray (Freeport), Gabble Limpett (Qeynos), Grocer Asyln (Neriak, Nektulos), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Caldwel (Hazinak), Grocer Dela (Rivervale), Grocer Delynn (Forkwatch), Grocer Downly (Bobble-by-Water), Grocer Eghis (Kelinar), Grocer Feran (Freeport), Grocer Figgs (Darvar Manor), Grocer Fren (Forkwatch), Grocer Gera (Qeynos), Grocer Greenwater (Fayspire), Grocer Gujan (Highbourne), Grocer Haegermon (Forkwatch), Grocer Holli (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Keith Newbattle (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lillysnaf (Klick'Anon), Grocer Lindora (Tak 'Xiz South), Grocer Lola (Mariel Village), Grocer Lyrrin (an instance), Grocer Maxwell (Wymondham), Grocer Novak (Oasis), Grocer Patch (Safitzer's House), Grocer Peltham (Fayspire), Grocer Penelope (Murnf), Grocer Poldark (Trail's End), Grocer Pratchett (Highpass Hold), Grocer Puffstool (an instance), Grocer Rythen (Fayspire), Grocer Sala (Odus), Grocer Shortbeard (Gerntar Mines), Grocer Sloan (Blakedown), Grocer Sloan (Misty Thicket), Grocer Spitz (Kara Village), Grocer Stenson (Anu Village), Grocer Strag (Strag's Rest), Grocer Stukthum (Moradhim), Grocer Stumbletoe (Merry-by-Water), Grocer Swiggs (Gerntar Mines), Grocer Tad (Forkwatch), Grocer Talie (Bobble-by-Water), Grocer Tesin (Odus), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Twinkletoes (Merry-by-Water), Grocer Unydae (Kelinar), Grocer Vorlas (Neriak, Nektulos), Grocer Warner (Temple of Light), Grocer Zaranha (Highpass Hold), Innkeeper Halfpint (Wyndhaven), Jack Holson (Freeport), Kilgar Twotoes (Freeport), Merchant Gloresa (Freeport), Ronathan Hamslab (Moradhim).
+nog is sold by: Barkeep Dithe (Surefall Glade), Barkeep Florga (the Rathe Mountains), Barkeep Maya (the Rathe Mountains), Barkeep Uta (Grobb), Brewer Dunmar Sootbeard (the Homelands), Chef Tallik (Wyndhaven), faerie grocer (Twisted Tower), Farmer Phenray (Freeport), Gabble Limpett (Qeynos), Grocer Asyln (Neriak, Nektulos), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Caldwel (Hazinak), Grocer Dela (Rivervale), Grocer Delynn (Forkwatch), Grocer Downly (Bobble-by-Water), Grocer Eghis (Kelinar), Grocer Feran (Freeport), Grocer Figgs (Darvar Manor), Grocer Fren (Forkwatch), Grocer Gera (Qeynos), Grocer Greenwater (Fayspire), Grocer Gujan (Highbourne), Grocer Haegermon (Forkwatch), Grocer Holli (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Keith Newbattle (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lillysnaf (Klick'Anon), Grocer Lindora (Tak 'Xiz South), Grocer Lola (Mariel Village), Grocer Lyrrin (the Homelands), Grocer Maxwell (Wymondham), Grocer Novak (Oasis), Grocer Patch (Safitzer's House), Grocer Peltham (Fayspire), Grocer Penelope (Murnf), Grocer Poldark (Trail's End), Grocer Pratchett (Highpass Hold), Grocer Puffstool (the Homelands), Grocer Rythen (Fayspire), Grocer Sala (Odus), Grocer Shortbeard (Gerntar Mines), Grocer Sloan (Blakedown), Grocer Sloan (Misty Thicket), Grocer Spitz (Kara Village), Grocer Stenson (Anu Village), Grocer Strag (Strag's Rest), Grocer Stukthum (Moradhim), Grocer Stumbletoe (Merry-by-Water), Grocer Swiggs (Gerntar Mines), Grocer Tad (Forkwatch), Grocer Talie (Bobble-by-Water), Grocer Tesin (Odus), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Twinkletoes (Merry-by-Water), Grocer Unydae (Kelinar), Grocer Vorlas (Neriak, Nektulos), Grocer Warner (Temple of Light), Grocer Zaranha (Highpass Hold), Innkeeper Halfpint (Wyndhaven), Jack Holson (Freeport), Kilgar Twotoes (Freeport), Merchant Gloresa (Freeport), Ronathan Hamslab (Moradhim).
 
 ## Nomad Edge, item
 Nomad Edge: Slot: Secondary. Weapon type: 1H Slash. Damage 337. Level required: 29. Classes: Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue. Races: all races. Stats: +10 STR, +10 AGI, +25 HP. Durability 60. Value 1,220 tunar.
@@ -1621,7 +1621,7 @@ novice's prayer beads is a reward from the quests: "A Novice's Prayer Beads".
 ## Noxious Blade, item
 Noxious Blade: Level required: 55. Classes: Rogue. Value 2,593 tunar.
 
-Noxious Blade is sold by: Merchant Morian (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Noxious Blade is sold by: Merchant Morian (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Nubuck Leather Boots, item
 Nubuck Leather Boots: Slot: Feet. Level required: 38. Classes: Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric, Alchemist. Races: all races. Stats: +55 AC. Durability 72. Value 408 tunar.

@@ -67,7 +67,7 @@ raging rhinoceros is found in: Odus. Level 46 to 56. Charmable.
 Ragna is found in: the Rathe Mountains. Level 50.
 
 ## Ragpicker Tikka, location
-Ragpicker Tikka is found in: an instance. Level 25. Merchant.
+Ragpicker Tikka is found in: the Homelands. Level 25. Merchant.
 
 ## Raider Z`Motl, location
 Raider Z`Motl is found in: Neriak, Nektulos. Level 15.
@@ -322,7 +322,7 @@ razorgill is found in: Blackburrow. Level 25 to 26.
 razortooth shark is found in: Brokenskull Rock. Level 30.
 
 ## Razortusk, location
-Razortusk is found in: an instance. Level 5. Aggressive.
+Razortusk is found in: the Homelands. Level 5. Aggressive.
 
 ## Razuam Marus, location
 Razuam Marus is found in: Wyndhaven. Level 25.
@@ -439,7 +439,7 @@ Red-Eyed Monster is found in: Moradhim. Level 8.
 Redroot Treespeaker is found in: Safitzer's House. Level 35.
 
 ## Redsting, location
-Redsting is found in: an instance. Level 5. Aggressive.
+Redsting is found in: the Homelands. Level 5. Aggressive.
 
 ## redtusk boar, location
 redtusk boar is found in: Mayfly Glade. Level 35.
@@ -448,10 +448,10 @@ redtusk boar is found in: Mayfly Glade. Level 35.
 reed cobra is found in: Odus. Level 46 to 53.
 
 ## Reedcutter Syla, location
-Reedcutter Syla is found in: an instance. Level 25. Merchant.
+Reedcutter Syla is found in: the Homelands. Level 25. Merchant.
 
 ## Reedwarden Tsumo, location
-Reedwarden Tsumo is found in: an instance. Level 30.
+Reedwarden Tsumo is found in: the Homelands. Level 30.
 
 ## Reek, location
 Reek is found in: Kara Village. Level 40.
@@ -577,7 +577,7 @@ Ricser is found in: Wyndhaven. Level 40.
 Riddletic Porter is found in: Halas. Level 50.
 
 ## ridge viper, location
-ridge viper is found in: an instance. Level 3 to 4. Not aggressive.
+ridge viper is found in: the Homelands. Level 3 to 4. Not aggressive.
 
 ## Rigalig Porter, location
 Rigalig Porter is found in: Grobb. Level 35.
@@ -586,13 +586,13 @@ Rigalig Porter is found in: Grobb. Level 35.
 Rigo Dartar is found in: Oasis. Level 62.
 
 ## rime elemental, location
-rime elemental is found in: an instance. Level 15 to 17. Aggressive.
+rime elemental is found in: the Homelands. Level 15 to 17. Aggressive.
 
 ## rime spider, location
-rime spider is found in: an instance. Level 9 to 11. Not aggressive.
+rime spider is found in: the Homelands. Level 9 to 11. Not aggressive.
 
 ## Rimeheart, location
-Rimeheart is found in: an instance. Level 17. Aggressive.
+Rimeheart is found in: the Homelands. Level 17. Aggressive.
 
 ## Rimli Stoneguard, location
 Rimli Stoneguard is found in: Moradhim. Level 5.
@@ -628,7 +628,7 @@ roaming spirit is found in: Tomb of Kings. Level 32. Undead.
 Robyn Angelpoise is found in: Safitzer's House. Level 35.
 
 ## rock badger, location
-rock badger is found in: an instance. Level 3 to 4. Not aggressive.
+rock badger is found in: the Homelands. Level 3 to 4. Not aggressive.
 
 ## rock crab, location
 rock crab is found in: Brokenskull Rock, Muniel's Tea Garden. Level 23.
@@ -676,19 +676,19 @@ Ronlo Thistlefoot is found in: Misty Thicket, Rivervale. Level 30.
 rook is found in: Baga Village, Bobble-by-Water, Brokenskull Rock, Freeport, Frosteye Valley, Goldfeather Eyrie, Grobb, Halas, Highbourne, Isle of Dread, Klick'Anon, Misty Thicket, Moradhim, Murnf, Neriak, Nektulos, Northern Ro, Rivervale, Rogue Clockworks, Runnyeye, Safitzer's House, Shon-To Monastery, Surefall Glade, Temple of Light, Thedruk, Wymondham, the Rathe Mountains. Level 3 to 6. Not aggressive.
 
 ## Roost sentinel, location
-Roost sentinel is found in: an instance. Level 25.
+Roost sentinel is found in: the Homelands. Level 25.
 
 ## root spirit, location
 root spirit is found in: The Green Rift. Level 21.
 
 ## rootcoil snake, location
-rootcoil snake is found in: an instance. Level 3 to 4. Not aggressive.
+rootcoil snake is found in: the Homelands. Level 3 to 4. Not aggressive.
 
 ## Rory Redface, location
 Rory Redface is found in: Hagley. Level 12.
 
 ## Rotbark, location
-Rotbark is found in: an instance. Level 5. Aggressive.
+Rotbark is found in: the Homelands. Level 5. Aggressive.
 
 ## rotbone skeleton, location
 rotbone skeleton is found in: Al Karad Ruins, Spider Mine. Level 27 to 28. Aggressive, undead.
@@ -778,7 +778,7 @@ Rustel Minotaur Scout is found in: Gerntar Mines. Level 40.
 Rustel Minotaur is found in: Gerntar Mines. Level 41 to 43.
 
 ## Rustel sentry, location
-Rustel sentry is found in: an instance. Level 25.
+Rustel sentry is found in: the Homelands. Level 25.
 
 ## Ruth Klenns, location
 Ruth Klenns is found in: Qeynos. Level 30.

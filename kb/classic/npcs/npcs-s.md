@@ -247,7 +247,7 @@ scourge rat is found in: Secrets. Level 55.
 Scout Brinebeak is found in: Rogue Clockworks. Level 30.
 
 ## Scout Feyla, location
-Scout Feyla is found in: an instance. Level 25.
+Scout Feyla is found in: the Homelands. Level 25.
 
 ## Scout Fogtin, location
 Scout Fogtin is found in: Surefall Glade. Level 35.
@@ -301,7 +301,7 @@ Scratch is found in: Freezeblood Village. Level 47.
 screaming beetle is found in: Hagley. Level 8.
 
 ## scree spider, location
-scree spider is found in: an instance. Level 3 to 4. Not aggressive.
+scree spider is found in: the Homelands. Level 3 to 4. Not aggressive.
 
 ## Scribe Bedawa, location
 Scribe Bedawa is found in: Highbourne. Level 30.
@@ -328,7 +328,7 @@ Scribe of Marr is found in: Halas. Level 60.
 Scribe Qerus is found in: Highbourne. Level 30.
 
 ## scrub rat, location
-scrub rat is found in: an instance. Level 2 to 3. Not aggressive.
+scrub rat is found in: the Homelands. Level 2 to 3. Not aggressive.
 
 ## scrub snake, location
 scrub snake is found in: Freeport, Temple of Light. Level 1 to 3.
@@ -724,7 +724,7 @@ Shawndy McKibbin is found in: Halas. Level 30. Merchant.
 Shelasse McIntyre is found in: Halas. Level 15.
 
 ## Shellwright Pearla, location
-Shellwright Pearla is found in: an instance. Level 25. Merchant.
+Shellwright Pearla is found in: the Homelands. Level 25. Merchant.
 
 ## Shepherd Brook, location
 Shepherd Brook is found in: Moradhim. Level 53.
@@ -811,7 +811,7 @@ shiran harpy is found in: Odus. Level 58 to 60.
 shocking eel is found in: Guk. Level 40.
 
 ## shore crab, location
-shore crab is found in: an instance. Level 2 to 3. Not aggressive.
+shore crab is found in: the Homelands. Level 2 to 3. Not aggressive.
 
 ## shoreline gharial, location
 shoreline gharial is found in: Sycamore Joy's Rest. Level 44.
@@ -826,7 +826,7 @@ shriek is found in: Elephant Graveyard, Gramash Ruins, Murnf, Tak 'Xiz, Tak 'Xiz
 Shrixiv is found in: Odus. Level 60.
 
 ## Shroudmaker Corwen, location
-Shroudmaker Corwen is found in: an instance. Level 25. Merchant.
+Shroudmaker Corwen is found in: the Homelands. Level 25. Merchant.
 
 ## shrubling, location
 shrubling is found in: Mt. Hatespike. Level 30. Not aggressive.
@@ -1312,7 +1312,7 @@ small piranha is found in: Shon-To Monastery, The Green Rift. Level 25 to 27.
 Smiling Demon is found in: Freeport. Level 60.
 
 ## Smith Dargha, location
-Smith Dargha is found in: an instance. Level 25. Merchant.
+Smith Dargha is found in: the Homelands. Level 25. Merchant.
 
 ## Smith Solbog, location
 Smith Solbog is found in: Honjour. Level 30. Merchant.
@@ -1861,7 +1861,7 @@ snow leopard is found in: Diren Village, Fayspire Gate, Freezeblood Village, Fro
 Snowfeather is found in: Permafrost, an instance. Level 50 to 64.
 
 ## snowfield badger, location
-snowfield badger is found in: an instance. Level 7 to 9. Not aggressive.
+snowfield badger is found in: the Homelands. Level 7 to 9. Not aggressive.
 
 ## snowfist alemaker, location
 snowfist alemaker is found in: Snowfist. Level 20.
@@ -2095,7 +2095,7 @@ Spectre's soul is found in: Centaur Valley. Level 63. Aggressive, undead.
 spectre is found in: Bogman Village, Druid's Watch, Mariel Village, Twisted Tower. Level 28 to 45. Aggressive, undead.
 
 ## Spell Archivist, location
-Spell Archivist is found in: Freeport, an instance. Level 30 to 50. Merchant, not aggressive.
+Spell Archivist is found in: Freeport, the Homelands. Level 30 to 50. Merchant, not aggressive.
 
 ## Spellsmith Doldanaf, location
 Spellsmith Doldanaf is found in: Moradhim. Level 50.
@@ -2140,7 +2140,7 @@ Spikeshell crab is found in: Neriak, Nektulos. Level 10 to 11.
 spineback is found in: Blackwater, Cazic-Thule, Centaur Valley, Deathfist Horde, Desert Hate, Dinbak, Druid's Watch, Dshinn's Redoubt, Elephant Graveyard, Ferran's Hope, Forkwatch, Fort Alliance, Gerntar Mines, Guk, Kelinar, Kerplunk Outpost, Mila's Reef, Oggok Gate, Salt Mine, Serpent Hills, Sslathis, Tak 'Xiv, Tak 'Xiz, Tak 'Xiz South, Takish'Hiz, Urglunt's Wall, Widow's Peak, Wktaan's 4th Talon, an instance. Level 36 to 60.
 
 ## Spinner Gossamer, location
-Spinner Gossamer is found in: an instance. Level 25. Merchant.
+Spinner Gossamer is found in: the Homelands. Level 25. Merchant.
 
 ## spirit guardian altar, location
 spirit guardian altar is found in: Cazic-Thule. Level 1.
@@ -2179,7 +2179,7 @@ spirit is found in: Gerntar Mines, Gramash Ruins, Murnf, Odus, Spirit Talker's W
 Spiritbinder Pluto is found in: Freeport. Level 35.
 
 ## Spiritcaller, location
-Spiritcaller is found in: Freeport, an instance. Level 15 to 30.
+Spiritcaller is found in: Freeport, the Homelands. Level 15 to 30.
 
 ## spiritfeather aviak, location
 spiritfeather aviak is found in: Goldfeather Eyrie. Level 5 to 22.
@@ -2197,7 +2197,7 @@ Spiritmaster Alyrik is found in: Fayspire. Level 35.
 Spiritmaster Anja is found in: Highbourne. Level 35.
 
 ## Spiritmaster Ashleaf, location
-Spiritmaster Ashleaf is found in: an instance. Level 30.
+Spiritmaster Ashleaf is found in: the Homelands. Level 30.
 
 ## Spiritmaster Backa, location
 Spiritmaster Backa is found in: Grobb. Level 35.
@@ -2233,7 +2233,7 @@ Spiritmaster Codwin is found in: Moradhim. Level 30.
 Spiritmaster Colanin is found in: Gerntar Mines. Level 35.
 
 ## Spiritmaster Corvann, location
-Spiritmaster Corvann is found in: an instance. Level 30.
+Spiritmaster Corvann is found in: the Homelands. Level 30.
 
 ## Spiritmaster Dean, location
 Spiritmaster Dean is found in: Halas. Level 30.
@@ -2272,7 +2272,7 @@ Spiritmaster Felspar is found in: Moradhim. Level 35.
 Spiritmaster Fend is found in: Wymondham. Level 35.
 
 ## Spiritmaster Fennick, location
-Spiritmaster Fennick is found in: an instance. Level 30.
+Spiritmaster Fennick is found in: the Homelands. Level 30.
 
 ## Spiritmaster Ferd, location
 Spiritmaster Ferd is found in: Qeynos. Level 30.
@@ -2284,13 +2284,13 @@ Spiritmaster Ferga is found in: the Rathe Mountains. Level 35.
 Spiritmaster Friey is found in: Neriak, Nektulos. Level 40.
 
 ## Spiritmaster Glimmerdew, location
-Spiritmaster Glimmerdew is found in: an instance. Level 30.
+Spiritmaster Glimmerdew is found in: the Homelands. Level 30.
 
 ## Spiritmaster Griffnik, location
 Spiritmaster Griffnik is found in: Grobb. Level 35.
 
 ## Spiritmaster Grizzik, location
-Spiritmaster Grizzik is found in: an instance. Level 30.
+Spiritmaster Grizzik is found in: the Homelands. Level 30.
 
 ## Spiritmaster Grueldor, location
 Spiritmaster Grueldor is found in: Grobb. Level 25.
@@ -2353,10 +2353,10 @@ Spiritmaster Kloe is found in: Qeynos. Level 30.
 Spiritmaster Korg is found in: the Rathe Mountains. Level 35.
 
 ## Spiritmaster Kraaz, location
-Spiritmaster Kraaz is found in: an instance. Level 30.
+Spiritmaster Kraaz is found in: the Homelands. Level 30.
 
 ## Spiritmaster Kreeal, location
-Spiritmaster Kreeal is found in: an instance. Level 30.
+Spiritmaster Kreeal is found in: the Homelands. Level 30.
 
 ## Spiritmaster Kriss, location
 Spiritmaster Kriss is found in: Highbourne. Level 30.
@@ -2377,7 +2377,7 @@ Spiritmaster Lesha is found in: Moradhim. Level 30.
 Spiritmaster Lily is found in: Rivervale. Level 35.
 
 ## Spiritmaster Lirelle, location
-Spiritmaster Lirelle is found in: an instance. Level 30.
+Spiritmaster Lirelle is found in: the Homelands. Level 30.
 
 ## Spiritmaster Lo, location
 Spiritmaster Lo is found in: Qeynos. Level 30.
@@ -2398,25 +2398,25 @@ Spiritmaster Moulik is found in: Zentar's Keep. Level 35.
 Spiritmaster Muselender is found in: Fayspire. Level 35.
 
 ## Spiritmaster Nerissa, location
-Spiritmaster Nerissa is found in: an instance. Level 30.
+Spiritmaster Nerissa is found in: the Homelands. Level 30.
 
 ## Spiritmaster of Toxxulia, location
 Spiritmaster of Toxxulia is found in: Odus. Level 50.
 
 ## Spiritmaster Ognarr, location
-Spiritmaster Ognarr is found in: an instance. Level 30.
+Spiritmaster Ognarr is found in: the Homelands. Level 30.
 
 ## Spiritmaster Ooggo, location
 Spiritmaster Ooggo is found in: Kerplunk Outpost. Level 35.
 
 ## Spiritmaster Oravai, location
-Spiritmaster Oravai is found in: an instance. Level 30.
+Spiritmaster Oravai is found in: the Homelands. Level 30.
 
 ## Spiritmaster Oruko, location
-Spiritmaster Oruko is found in: an instance. Level 30.
+Spiritmaster Oruko is found in: the Homelands. Level 30.
 
 ## Spiritmaster Oswin, location
-Spiritmaster Oswin is found in: an instance. Level 30.
+Spiritmaster Oswin is found in: the Homelands. Level 30.
 
 ## Spiritmaster Perfinoth, location
 Spiritmaster Perfinoth is found in: Fayspire. Level 35.
@@ -2428,7 +2428,7 @@ Spiritmaster Phendar is found in: Highbourne. Level 35.
 Spiritmaster Polston is found in: Muniel's Tea Garden. Level 35.
 
 ## Spiritmaster Rakk, location
-Spiritmaster Rakk is found in: an instance. Level 30.
+Spiritmaster Rakk is found in: the Homelands. Level 30.
 
 ## Spiritmaster Redmyre, location
 Spiritmaster Redmyre is found in: Darvar Manor. Level 35.
@@ -2440,7 +2440,7 @@ Spiritmaster Rendor is found in: Neriak, Nektulos. Level 35.
 Spiritmaster Rory is found in: Rivervale. Level 35.
 
 ## Spiritmaster Ruhga, location
-Spiritmaster Ruhga is found in: an instance. Level 30.
+Spiritmaster Ruhga is found in: the Homelands. Level 30.
 
 ## Spiritmaster Savi, location
 Spiritmaster Savi is found in: Klick'Anon. Level 35.
@@ -2449,22 +2449,22 @@ Spiritmaster Savi is found in: Klick'Anon. Level 35.
 Spiritmaster Sharun is found in: Neriak, Nektulos. Level 38.
 
 ## Spiritmaster Shimmer, location
-Spiritmaster Shimmer is found in: an instance. Level 30.
+Spiritmaster Shimmer is found in: the Homelands. Level 30.
 
 ## Spiritmaster Snizzle, location
 Spiritmaster Snizzle is found in: Merry-by-Water. Level 30.
 
 ## Spiritmaster Sporewell, location
-Spiritmaster Sporewell is found in: an instance. Level 30.
+Spiritmaster Sporewell is found in: the Homelands. Level 30.
 
 ## Spiritmaster Talhrin, location
-Spiritmaster Talhrin is found in: an instance. Level 30.
+Spiritmaster Talhrin is found in: the Homelands. Level 30.
 
 ## Spiritmaster Terent, location
 Spiritmaster Terent is found in: Surefall Glade. Level 35.
 
 ## Spiritmaster Thessik, location
-Spiritmaster Thessik is found in: an instance. Level 30.
+Spiritmaster Thessik is found in: the Homelands. Level 30.
 
 ## Spiritmaster Thom, location
 Spiritmaster Thom is found in: Rivervale. Level 35.
@@ -2485,22 +2485,22 @@ Spiritmaster Tresk is found in: Wyndhaven. Level 35.
 Spiritmaster Ula is found in: Klick'Anon. Level 35.
 
 ## Spiritmaster Urzog, location
-Spiritmaster Urzog is found in: an instance. Level 30.
+Spiritmaster Urzog is found in: the Homelands. Level 30.
 
 ## Spiritmaster Vellum, location
-Spiritmaster Vellum is found in: an instance. Level 30.
+Spiritmaster Vellum is found in: the Homelands. Level 30.
 
 ## Spiritmaster Vessik, location
-Spiritmaster Vessik is found in: an instance. Level 30.
+Spiritmaster Vessik is found in: the Homelands. Level 30.
 
 ## Spiritmaster Viroxin, location
 Spiritmaster Viroxin is found in: Mt. Hatespike. Level 35.
 
 ## Spiritmaster Vorna Ironvein, location
-Spiritmaster Vorna Ironvein is found in: an instance. Level 35.
+Spiritmaster Vorna Ironvein is found in: the Homelands. Level 35.
 
 ## Spiritmaster Vorth, location
-Spiritmaster Vorth is found in: an instance. Level 30.
+Spiritmaster Vorth is found in: the Homelands. Level 30.
 
 ## Spiritmaster Walana, location
 Spiritmaster Walana is found in: Odus. Level 50.
@@ -2629,10 +2629,10 @@ Sthlumchoxius is found in: Secrets. Level 60.
 Stily Hornbar is found in: Klick'Anon. Level 10.
 
 ## Stitcher Nibb, location
-Stitcher Nibb is found in: an instance. Level 25. Merchant.
+Stitcher Nibb is found in: the Homelands. Level 25. Merchant.
 
 ## Stitcher Vikka, location
-Stitcher Vikka is found in: an instance. Level 25. Merchant.
+Stitcher Vikka is found in: the Homelands. Level 25. Merchant.
 
 ## Stolfson Krieger, location
 Stolfson Krieger is found in: Freeport. Level 10.
@@ -2671,7 +2671,7 @@ stoneback tortoise is found in: Odus. Level 36 to 40. Not aggressive.
 stonefish is found in: Bobble-by-Water. Level 11 to 15.
 
 ## Stonehand Borrik, location
-Stonehand Borrik is found in: an instance. Level 30.
+Stonehand Borrik is found in: the Homelands. Level 30.
 
 ## Stoneite Golem, location
 Stoneite Golem is found in: Trail's End. Level 20.
@@ -2698,10 +2698,10 @@ storm griffon is found in: Permafrost. Level 53.
 Storyteller Merchant is found in: Baga Village. Level 2.
 
 ## Strand sentinel, location
-Strand sentinel is found in: an instance. Level 25.
+Strand sentinel is found in: the Homelands. Level 25.
 
 ## strand turtle, location
-strand turtle is found in: an instance. Level 3 to 4. Not aggressive.
+strand turtle is found in: the Homelands. Level 3 to 4. Not aggressive.
 
 ## strange clockwork, location
 strange clockwork is found in: Klick'Anon. Level 11.

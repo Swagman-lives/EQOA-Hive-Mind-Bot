@@ -217,13 +217,13 @@ hearty boar is found in: Spider Mine. Level 40.
 Heather Johns is found in: Dshinn's Redoubt. Level 55. Undead.
 
 ## Hedgewarden Tansy, location
-Hedgewarden Tansy is found in: an instance. Level 30.
+Hedgewarden Tansy is found in: the Homelands. Level 30.
 
 ## Heirloom Keeper, location
 Heirloom Keeper is found in: Freeport, Muniel's Tea Garden, Northern Ro. Level 60. Not aggressive.
 
 ## Heirloom Outfitter, location
-Heirloom Outfitter is found in: Fayspire, Freeport, Grobb, Halas, Highbourne, Klick'Anon, Moradhim, Neriak, Nektulos, Qeynos, Rivervale, Surefall Glade, an instance, the Rathe Mountains. Level 2 to 65. Merchant.
+Heirloom Outfitter is found in: Fayspire, Freeport, Grobb, Halas, Highbourne, Klick'Anon, Moradhim, Neriak, Nektulos, Qeynos, Rivervale, Surefall Glade, the Homelands, the Rathe Mountains. Level 2 to 65. Merchant.
 
 ## Hekzin K`Jral, location
 Hekzin K`Jral is found in: Neriak, Nektulos. Level 8.
@@ -283,19 +283,19 @@ hexbone is found in: Druid's Watch, Gramash Ruins, Twisted Tower, Zentar's Keep.
 Hezphire is found in: Salt Mine, an instance. Level 47 to 66.
 
 ## Hidebinder Ssilith, location
-Hidebinder Ssilith is found in: an instance. Level 25. Merchant.
+Hidebinder Ssilith is found in: the Homelands. Level 25. Merchant.
 
 ## Hidecutter Marga, location
-Hidecutter Marga is found in: an instance. Level 25. Merchant.
+Hidecutter Marga is found in: the Homelands. Level 25. Merchant.
 
 ## Hidecutter Vess, location
-Hidecutter Vess is found in: an instance. Level 25. Merchant.
+Hidecutter Vess is found in: the Homelands. Level 25. Merchant.
 
 ## Hidescraper Yipp, location
-Hidescraper Yipp is found in: an instance. Level 25. Merchant.
+Hidescraper Yipp is found in: the Homelands. Level 25. Merchant.
 
 ## Hidewife Marna, location
-Hidewife Marna is found in: an instance. Level 25. Merchant.
+Hidewife Marna is found in: the Homelands. Level 25. Merchant.
 
 ## Hierophant Koligo, location
 Hierophant Koligo is found in: Grobb. Level 40.
@@ -379,7 +379,7 @@ Hilarn Strongfist is found in: Castle Lightwolf. Level 45.
 Hilial Landstrider is found in: Fayspire. Level 35.
 
 ## hill badger, location
-hill badger is found in: an instance. Level 2 to 3. Not aggressive.
+hill badger is found in: the Homelands. Level 2 to 3. Not aggressive.
 
 ## hill giant, location
 hill giant is found in: Elephant Graveyard, Fort Alliance, Kelinar, Odus, Wktaan's 4th Talon. Level 40 to 51.
@@ -487,7 +487,7 @@ Holger the Bear is found in: Shon-To Monastery. Level 35.
 Holiday Elf is found in: Freeport. Level 20. Not aggressive.
 
 ## Hollow Pilgrim, location
-Hollow Pilgrim is found in: an instance. Level 5. Aggressive.
+Hollow Pilgrim is found in: the Homelands. Level 5. Aggressive.
 
 ## hollow tyrant, location
 hollow tyrant is found in: Brokenskull Rock. Level 46. Charmable.
@@ -532,7 +532,7 @@ Honor Guard veteran is found in: Secrets. Level 61.
 hooded cobra is found in: Odus. Level 36 to 40.
 
 ## Hoodscale, location
-Hoodscale is found in: an instance. Level 5. Aggressive.
+Hoodscale is found in: the Homelands. Level 5. Aggressive.
 
 ## Horgus, location
 Horgus is found in: the Rathe Mountains. Level 40. Merchant.
@@ -541,7 +541,7 @@ Horgus is found in: the Rathe Mountains. Level 40. Merchant.
 horn beetle is found in: Highbourne. Level 2. Not aggressive.
 
 ## Hornwarden Tavos, location
-Hornwarden Tavos is found in: an instance. Level 30.
+Hornwarden Tavos is found in: the Homelands. Level 30.
 
 ## Horror, location
 Horror is found in: Muniel's Tea Garden. Level 33. Undead.
@@ -637,19 +637,19 @@ Hunter Thorran is found in: Halas. Level 65.
 Hunter Vaeril is found in: Fayspire. Level 62.
 
 ## Huntmaster Arrok, location
-Huntmaster Arrok is found in: an instance. Level 30.
+Huntmaster Arrok is found in: the Homelands. Level 30.
 
 ## Huntmaster Kessrak, location
-Huntmaster Kessrak is found in: an instance. Level 30.
+Huntmaster Kessrak is found in: the Homelands. Level 30.
 
 ## Huntress Kazhra, location
-Huntress Kazhra is found in: an instance. Level 30.
+Huntress Kazhra is found in: the Homelands. Level 30.
 
 ## Huntress Lilly, location
 Huntress Lilly is found in: Murnf. Level 40.
 
 ## Huntress Thistledown, location
-Huntress Thistledown is found in: an instance. Level 30.
+Huntress Thistledown is found in: the Homelands. Level 30.
 
 ## Huntsman Borim, location
 Huntsman Borim is found in: Surefall Glade. Level 30.

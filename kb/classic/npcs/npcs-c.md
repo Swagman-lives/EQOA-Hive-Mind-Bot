@@ -28,7 +28,7 @@ Caller Arkhad is found in: Highbourne. Level 30.
 Cambrick Scott is found in: Muniel's Tea Garden. Level 50.
 
 ## camp rat, location
-camp rat is found in: an instance. Level 2 to 3. Not aggressive.
+camp rat is found in: the Homelands. Level 2 to 3. Not aggressive.
 
 ## Camwe Gearcrafter, location
 Camwe Gearcrafter is found in: Rogue Clockworks. Level 15. Undead.
@@ -64,7 +64,7 @@ Captain Drailis is found in: Forkwatch. Level 50.
 Captain Ealesha is found in: Gramash Ruins. Level 49.
 
 ## Captain Harrow, location
-Captain Harrow is found in: an instance. Level 30.
+Captain Harrow is found in: the Homelands. Level 30.
 
 ## Captain Holberg, location
 Captain Holberg is found in: Castle Felstar, an instance. Level 19 to 64. Undead.
@@ -172,7 +172,7 @@ Captain Xarta is found in: Klick'Anon. Level 50.
 captured guard is found in: Qeynos Prison. Level 16.
 
 ## Capwright Chanter, location
-Capwright Chanter is found in: an instance. Level 25. Merchant.
+Capwright Chanter is found in: the Homelands. Level 25. Merchant.
 
 ## Caravan Master Glen, location
 Caravan Master Glen is found in: Forkwatch. Level 50.
@@ -220,10 +220,10 @@ Cavalier Ovlina is found in: Odus. Level 42. Aggressive.
 cave alligator is found in: Baga Village. Level 19.
 
 ## cave bat, location
-cave bat is found in: an instance. Level 3 to 4. Not aggressive.
+cave bat is found in: the Homelands. Level 3 to 4. Not aggressive.
 
 ## cave beetle, location
-cave beetle is found in: an instance. Level 2 to 3. Not aggressive.
+cave beetle is found in: the Homelands. Level 2 to 3. Not aggressive.
 
 ## cave crawler, location
 cave crawler is found in: Spider Mine. Level 28.
@@ -490,7 +490,7 @@ Christopher Lamb is found in: Bear Cave. Level 20.
 Chrystal Shanda is found in: Blackwater. Level 38.
 
 ## cinder adder, location
-cinder adder is found in: an instance. Level 3 to 4. Not aggressive.
+cinder adder is found in: the Homelands. Level 3 to 4. Not aggressive.
 
 ## cinder cat, location
 cinder cat is found in: Takish'Hiz. Level 44 to 46.
@@ -502,7 +502,7 @@ cinder hornet is found in: Deathfist Forge, Guk, Hazinak, Muniel's Tea Garden, N
 cinder pool is found in: an instance. Level 1.
 
 ## Cindersnap, location
-Cindersnap is found in: an instance. Level 5. Aggressive.
+Cindersnap is found in: the Homelands. Level 5. Aggressive.
 
 ## cipher guardian, location
 cipher guardian is found in: Box Canyons. Level 50.
@@ -604,7 +604,7 @@ Coachman Billfer is found in: Qeynos. Level 10.
 Coachman Boblon is found in: Bobble-by-Water. Level 10.
 
 ## Coachman Brannoc, location
-Coachman Brannoc is found in: an instance. Level 25.
+Coachman Brannoc is found in: the Homelands. Level 25.
 
 ## Coachman Brody, location
 Coachman Brody is found in: Castle Lightwolf. Level 10.
@@ -628,13 +628,13 @@ Coachman Dilga is found in: the Rathe Mountains. Level 10.
 Coachman Doba is found in: Moradhim. Level 10.
 
 ## Coachman Dobu, location
-Coachman Dobu is found in: an instance. Level 25.
+Coachman Dobu is found in: the Homelands. Level 25.
 
 ## Coachman Dorran, location
-Coachman Dorran is found in: an instance. Level 25.
+Coachman Dorran is found in: the Homelands. Level 25.
 
 ## Coachman Drekk, location
-Coachman Drekk is found in: an instance. Level 25.
+Coachman Drekk is found in: the Homelands. Level 25.
 
 ## Coachman Droogra, location
 Coachman Droogra is found in: Hazinak. Level 10.
@@ -643,22 +643,22 @@ Coachman Droogra is found in: Hazinak. Level 10.
 Coachman Dudley is found in: Halas. Level 10.
 
 ## Coachman Durgo, location
-Coachman Durgo is found in: an instance. Level 25.
+Coachman Durgo is found in: the Homelands. Level 25.
 
 ## Coachman Durn, location
-Coachman Durn is found in: an instance. Level 25.
+Coachman Durn is found in: the Homelands. Level 25.
 
 ## Coachman Durruk, location
-Coachman Durruk is found in: an instance. Level 25.
+Coachman Durruk is found in: the Homelands. Level 25.
 
 ## Coachman Dursh, location
-Coachman Dursh is found in: an instance. Level 25.
+Coachman Dursh is found in: the Homelands. Level 25.
 
 ## Coachman Farn, location
 Coachman Farn is found in: Muniel's Tea Garden. Level 10.
 
 ## Coachman Fernwick, location
-Coachman Fernwick is found in: an instance. Level 25.
+Coachman Fernwick is found in: the Homelands. Level 25.
 
 ## Coachman Frender, location
 Coachman Frender is found in: Surefall Glade. Level 10.
@@ -667,19 +667,19 @@ Coachman Frender is found in: Surefall Glade. Level 10.
 Coachman Galdah is found in: Highbourne. Level 10.
 
 ## Coachman Grimsby, location
-Coachman Grimsby is found in: an instance. Level 25.
+Coachman Grimsby is found in: the Homelands. Level 25.
 
 ## Coachman Grumli Soothand, location
-Coachman Grumli Soothand is found in: an instance. Level 10.
+Coachman Grumli Soothand is found in: the Homelands. Level 10.
 
 ## Coachman Harrek, location
-Coachman Harrek is found in: an instance. Level 25.
+Coachman Harrek is found in: the Homelands. Level 25.
 
 ## Coachman Huff, location
 Coachman Huff is found in: Rivervale. Level 10.
 
 ## Coachman Inkcap, location
-Coachman Inkcap is found in: an instance. Level 25.
+Coachman Inkcap is found in: the Homelands. Level 25.
 
 ## Coachman Lothi, location
 Coachman Lothi is found in: Neriak, Nektulos. Level 10.
@@ -697,7 +697,7 @@ Coachman Opelim is found in: Mt. Hatespike. Level 10.
 Coachman Quicksteed is found in: Highpass Hold. Level 10.
 
 ## Coachman Rassk, location
-Coachman Rassk is found in: an instance. Level 25.
+Coachman Rassk is found in: the Homelands. Level 25.
 
 ## Coachman Rizkar, location
 Coachman Rizkar is found in: Klick'Anon. Level 10.
@@ -706,10 +706,10 @@ Coachman Rizkar is found in: Klick'Anon. Level 10.
 Coachman Ronks is found in: Freeport. Level 10.
 
 ## Coachman Rukkit, location
-Coachman Rukkit is found in: an instance. Level 25.
+Coachman Rukkit is found in: the Homelands. Level 25.
 
 ## Coachman Rusk, location
-Coachman Rusk is found in: an instance. Level 25.
+Coachman Rusk is found in: the Homelands. Level 25.
 
 ## Coachman Saca, location
 Coachman Saca is found in: Kerplunk Outpost. Level 60.
@@ -718,31 +718,31 @@ Coachman Saca is found in: Kerplunk Outpost. Level 60.
 Coachman Skeel is found in: Zentar's Keep. Level 10.
 
 ## Coachman Skulk, location
-Coachman Skulk is found in: an instance. Level 25.
+Coachman Skulk is found in: the Homelands. Level 25.
 
 ## Coachman Therun, location
-Coachman Therun is found in: an instance. Level 25.
+Coachman Therun is found in: the Homelands. Level 25.
 
 ## Coachman Thirtreel, location
 Coachman Thirtreel is found in: Fayspire. Level 10.
 
 ## Coachman Thistlewick, location
-Coachman Thistlewick is found in: an instance. Level 25.
+Coachman Thistlewick is found in: the Homelands. Level 25.
 
 ## Coachman Tolhra, location
-Coachman Tolhra is found in: an instance. Level 25.
+Coachman Tolhra is found in: the Homelands. Level 25.
 
 ## Coachman Tumbleseed, location
-Coachman Tumbleseed is found in: an instance. Level 25.
+Coachman Tumbleseed is found in: the Homelands. Level 25.
 
 ## Coachman Twigg, location
-Coachman Twigg is found in: an instance. Level 25.
+Coachman Twigg is found in: the Homelands. Level 25.
 
 ## Coachman Ungar, location
 Coachman Ungar is found in: Gerntar Mines. Level 10.
 
 ## Coachman Wick, location
-Coachman Wick is found in: an instance. Level 25.
+Coachman Wick is found in: the Homelands. Level 25.
 
 ## Coachman Zaris, location
 Coachman Zaris is found in: Fayspire. Level 10.
@@ -754,7 +754,7 @@ Coachman Zelik is found in: Hazinak. Level 10.
 Coachman Zuggug is found in: Grobb. Level 10.
 
 ## Coachwoman Brenna, location
-Coachwoman Brenna is found in: an instance. Level 25.
+Coachwoman Brenna is found in: the Homelands. Level 25.
 
 ## Coachwoman Dainei, location
 Coachwoman Dainei is found in: Murnf. Level 10.
@@ -1024,10 +1024,10 @@ cracktooth warrior is found in: Hodstock and Temby. Level 21 to 28.
 Craftsman Pete is found in: Shon-To Monastery. Level 30. Merchant.
 
 ## crag bat, location
-crag bat is found in: an instance. Level 2 to 3. Not aggressive.
+crag bat is found in: the Homelands. Level 2 to 3. Not aggressive.
 
 ## Crag sentinel, location
-Crag sentinel is found in: an instance. Level 25.
+Crag sentinel is found in: the Homelands. Level 25.
 
 ## crag spider, location
 crag spider is found in: Al Farak Ruins, Box Canyons, Burial Mounds, Centaur Valley, Chiktar Hive, Deathfist Citadel, Deathfist Horde, Desert Hate, Dshinn's Redoubt, Elemental Towers, Eternal Desert, Great Waste, Lake Noregard, Oasis, Sycamore Joy's Rest, Tak 'Xiv, Tak 'Xiz, Tak 'Xiz South, Takish'Hiz, Wktaan's 4th Talon, an instance. Level 41 to 62.
@@ -1039,7 +1039,7 @@ crag titan is found in: Elemental Towers. Level 44 to 45.
 crag wisp is found in: Hazinak, Muniel's Tea Garden, Slithtar Hive, Tomb of Kings. Level 28 to 34. Not aggressive, charmable.
 
 ## cragside skink, location
-cragside skink is found in: an instance. Level 3 to 4. Not aggressive.
+cragside skink is found in: the Homelands. Level 3 to 4. Not aggressive.
 
 ## Craigwold, location
 Craigwold is found in: Freeport. Level 54.
@@ -1192,7 +1192,7 @@ Crusader Wona is found in: Guk. Level 40.
 Crying Maiden is found in: Freeport. Level 40.
 
 ## crypt bat, location
-crypt bat is found in: an instance. Level 3 to 4. Not aggressive.
+crypt bat is found in: the Homelands. Level 3 to 4. Not aggressive.
 
 ## crypt cobra, location
 crypt cobra is found in: Odus. Level 41 to 45.

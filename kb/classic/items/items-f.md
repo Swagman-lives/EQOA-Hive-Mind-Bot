@@ -46,7 +46,7 @@ Fairy Jug: Level required: 40. Use effect: Self, Summon a familiar to aid you. F
 ## Fairy's Grace, item
 Fairy's Grace: Level required: 57. Classes: Ranger. Value 3,500 tunar.
 
-Fairy's Grace is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Fairy's Grace is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Fairy's Grace drops from: ancient drudge, bloodthirsty harpy, child of Xrag, mithril gargoyle, Overlord Xrag, Overseer Durekar, pariah of Xrag, shiran harpy.
 
@@ -637,7 +637,7 @@ Field Dress is a reward from the quests: "A Bounty in Talons", "A Good Neighbor"
 ## field rations, item
 field rations: Level required: 1. Stacks to 20. No vendor value.
 
-field rations is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+field rations is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## fiendish robe, item
 fiendish robe: Slot: Robe. Level required: 34. Classes: Magician, Necromancer, Enchanter, Wizard, Alchemist. Races: all races. Stats: +10 DEX, +30 INT, +5 cold resist. Durability 50. Value 2,636 tunar.
@@ -645,7 +645,7 @@ fiendish robe: Slot: Robe. Level required: 34. Classes: Magician, Necromancer, E
 ## Fierce Strike, item
 Fierce Strike: Level required: 46. Classes: Monk. Value 1,800 tunar.
 
-Fierce Strike is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Fierce Strike is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Fierce Strike drops from: Himlar, phantom, spirit.
 
@@ -1059,7 +1059,7 @@ Fiery Pebble: Level required: 40. Use effect: Target, Decrease Hitpoints by 670 
 ## Fiery Punch, item
 Fiery Punch: Level required: 55. Classes: Monk. Value 2,593 tunar.
 
-Fiery Punch is sold by: Merchant Bodhi (Qeynos), Spell Archivist (an instance), Spell Archivist (Freeport).
+Fiery Punch is sold by: Merchant Bodhi (Qeynos), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Fiery Scimitar, item
 Fiery Scimitar: Slot: Secondary. Weapon type: 1H Slash. Damage 550. Level required: 53. Classes: Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue. Races: all races. Stats: +20 AGI, +10 DEX, +68 HP, +45 Power. Durability 60. Value 4,792 tunar.
@@ -2021,9 +2021,9 @@ Fish Fin drops from: saw fish.
 ## fish liver oil, item
 fish liver oil: No level requirement. Value 10 tunar.
 
-fish liver oil is sold by: Artificer Maelis (an instance), baga shopkeeper (Baga Village), Bal Stalker (Muniel's Tea Garden), Beltray Bellfister (Qeynos), Benen O'Leary (Halas), Blixin Kaboom (Freeport), Bloodfoot merchant (Mt. Hatespike), Brokk (the Rathe Mountains), Capwright Chanter (an instance), Carpenter Ferras (Odus), Carpenter Raggs (Odus), Craftsman Pete (Shon-To Monastery), Crunga (the Rathe Mountains), Dok Tartin (Hodstock and Temby), Dominic Sorelli (Highpass Hold), Engineer Balox (Odus), Erung (the Rathe Mountains), faerie merchant (Twisted Tower), froglok merchant (Guk), Grevak (the Rathe Mountains), Guntrik (the Rathe Mountains), Haltak V`Ghen (Neriak, Nektulos), Hidewife Marna (an instance), Horgus (the Rathe Mountains), Hun Qen (Qeynos), Jextalan shopkeeper (Odus), Junker Plim (Klick'Anon), Junor Littlefoot (Bobble-by-Water), Kellie Tinler (Bobble-by-Water), Kelvin Wiskerman (Qeynos), Kimlar Kemly (Bobble-by-Water), Kraznak (Basher's Enclave), Krengr Blockchip (Moradhim), Lampwright Glimmer (an instance), Layana Tartin (Hodstock and Temby), Leelak Hk'Aarr (Neriak, Nektulos), Liztin Misseliania (the Plane of Sky), Lucas Anstol (Freeport), Marda (the Rathe Mountains), Merchant Annee (the Rathe Mountains), Merchant Artessa (Odus), Merchant Balboa (Halas), Merchant Bamdos (Hazinak), Merchant Baryne (Odus), Merchant Borga (Highbourne), Merchant Callibourn (Odus), Merchant Celura (Odus), Merchant Charlie (Highpass Hold), Merchant D'Vinn (Dshinn's Redoubt), Merchant Darkbrew (Highpass Hold), Merchant Delia (Odus), Merchant Dinga (Moradhim), Merchant Draevus (Odus), Merchant Dundwell (Odus), Merchant Faid (Odus), Merchant Fawn (Odus), Merchant Festome (Highpass Hold), Merchant Firetalon (Highpass Hold), Merchant Flamedart (Highpass Hold), Merchant Flayden (Odus), Merchant Gaughf (Odus), Merchant Glena (Anu Village), Merchant Granair (Highpass Hold), Merchant Gratin (Hodstock and Temby), Merchant Grife (the Rathe Mountains), Merchant Grimlin (Moradhim), Merchant Grog (Kerplunk Outpost), Merchant Grum (Basher's Enclave), Merchant Heshgule (the Rathe Mountains), Merchant Ikalis (Kelinar), Merchant Ildrenas (Odus), Merchant Irg (the Rathe Mountains), Merchant Issa (Highbourne), Merchant Jasmine (Surefall Glade), Merchant Jega (the Rathe Mountains), Merchant Kelindira (Fayspire), Merchant Kellyna (Odus), Merchant Kole (Qeynos), Merchant Leraias (Odus).
+fish liver oil is sold by: Artificer Maelis (the Homelands), baga shopkeeper (Baga Village), Bal Stalker (Muniel's Tea Garden), Beltray Bellfister (Qeynos), Benen O'Leary (Halas), Blixin Kaboom (Freeport), Bloodfoot merchant (Mt. Hatespike), Brokk (the Rathe Mountains), Capwright Chanter (the Homelands), Carpenter Ferras (Odus), Carpenter Raggs (Odus), Craftsman Pete (Shon-To Monastery), Crunga (the Rathe Mountains), Dok Tartin (Hodstock and Temby), Dominic Sorelli (Highpass Hold), Engineer Balox (Odus), Erung (the Rathe Mountains), faerie merchant (Twisted Tower), froglok merchant (Guk), Grevak (the Rathe Mountains), Guntrik (the Rathe Mountains), Haltak V`Ghen (Neriak, Nektulos), Hidewife Marna (the Homelands), Horgus (the Rathe Mountains), Hun Qen (Qeynos), Jextalan shopkeeper (Odus), Junker Plim (Klick'Anon), Junor Littlefoot (Bobble-by-Water), Kellie Tinler (Bobble-by-Water), Kelvin Wiskerman (Qeynos), Kimlar Kemly (Bobble-by-Water), Kraznak (Basher's Enclave), Krengr Blockchip (Moradhim), Lampwright Glimmer (the Homelands), Layana Tartin (Hodstock and Temby), Leelak Hk'Aarr (Neriak, Nektulos), Liztin Misseliania (the Plane of Sky), Lucas Anstol (Freeport), Marda (the Rathe Mountains), Merchant Annee (the Rathe Mountains), Merchant Artessa (Odus), Merchant Balboa (Halas), Merchant Bamdos (Hazinak), Merchant Baryne (Odus), Merchant Borga (Highbourne), Merchant Callibourn (Odus), Merchant Celura (Odus), Merchant Charlie (Highpass Hold), Merchant D'Vinn (Dshinn's Redoubt), Merchant Darkbrew (Highpass Hold), Merchant Delia (Odus), Merchant Dinga (Moradhim), Merchant Draevus (Odus), Merchant Dundwell (Odus), Merchant Faid (Odus), Merchant Fawn (Odus), Merchant Festome (Highpass Hold), Merchant Firetalon (Highpass Hold), Merchant Flamedart (Highpass Hold), Merchant Flayden (Odus), Merchant Gaughf (Odus), Merchant Glena (Anu Village), Merchant Granair (Highpass Hold), Merchant Gratin (Hodstock and Temby), Merchant Grife (the Rathe Mountains), Merchant Grimlin (Moradhim), Merchant Grog (Kerplunk Outpost), Merchant Grum (Basher's Enclave), Merchant Heshgule (the Rathe Mountains), Merchant Ikalis (Kelinar), Merchant Ildrenas (Odus), Merchant Irg (the Rathe Mountains), Merchant Issa (Highbourne), Merchant Jasmine (Surefall Glade), Merchant Jega (the Rathe Mountains), Merchant Kelindira (Fayspire), Merchant Kellyna (Odus), Merchant Kole (Qeynos).
 
-fish liver oil is sold by (continued): Merchant Lightscroll (Highpass Hold), Merchant Lopside (Anu Village), Merchant Loubrell (Odus), Merchant Melidore (Odus), Merchant Moira (Qeynos), Merchant Nelly (Freeport), Merchant Nezzka (Neriak, Nektulos), Merchant Nightfist (Highpass Hold), Merchant Ninny (Highbourne), Merchant Oforn (Kelinar), Merchant Ophania (Odus), Merchant Ottgarr (Muniel's Tea Garden), Merchant Perry (Fort Alliance), Merchant Phenil (Odus), Merchant Pureblade (Highpass Hold), Merchant Renguise (Highpass Hold), Merchant Rufo (Hodstock and Temby), Merchant Rugla (Neriak, Nektulos), Merchant Saleira (Odus), Merchant Salumar (Odus), Merchant Samoul (Odus), Merchant Samwe (Klick'Anon), Merchant Shadehand (Highpass Hold), Merchant Smidge (the Rathe Mountains), Merchant Strongroot (Highpass Hold), Merchant Strulenor (Kelinar), Merchant T`Von (Neriak, Nektulos), Merchant Taps (Anu Village), Merchant Tarry (Hodstock and Temby), Merchant Tasia (North Kithicor), Merchant Tiptop (Anu Village), Merchant Ukarin (Odus), Merchant Urlant (Castle Lightwolf), Merchant Warcrest (Highpass Hold), Merchant Wayfar (Forkwatch), Merchant Winterwind (Highpass Hold), Merchant Xei-Sun (Odus), Merchant Yini (Highbourne), Merchant Yirda (Grobb), Merchant Zalbot (Klick'Anon), Potter Nylai (Blackwater), Rumas Looky (Bobble-by-Water), Sage Wythin (the Rathe Mountains), Shawndy McKibbin (Halas), Shellwright Pearla (an instance), Shroudmaker Corwen (an instance), Soonag (the Rathe Mountains), Sorroian (Bogman Village), Stonemason Aething (Odus), The Traveling Merchant (Odus), Trodgar (the Rathe Mountains), Weaver Shimra (an instance), Weedle Zinktink (Klick'Anon), Wibble Gninogin (the Plane of Sky), Zulort (the Rathe Mountains).
+fish liver oil is sold by (continued): Merchant Leraias (Odus), Merchant Lightscroll (Highpass Hold), Merchant Lopside (Anu Village), Merchant Loubrell (Odus), Merchant Melidore (Odus), Merchant Moira (Qeynos), Merchant Nelly (Freeport), Merchant Nezzka (Neriak, Nektulos), Merchant Nightfist (Highpass Hold), Merchant Ninny (Highbourne), Merchant Oforn (Kelinar), Merchant Ophania (Odus), Merchant Ottgarr (Muniel's Tea Garden), Merchant Perry (Fort Alliance), Merchant Phenil (Odus), Merchant Pureblade (Highpass Hold), Merchant Renguise (Highpass Hold), Merchant Rufo (Hodstock and Temby), Merchant Rugla (Neriak, Nektulos), Merchant Saleira (Odus), Merchant Salumar (Odus), Merchant Samoul (Odus), Merchant Samwe (Klick'Anon), Merchant Shadehand (Highpass Hold), Merchant Smidge (the Rathe Mountains), Merchant Strongroot (Highpass Hold), Merchant Strulenor (Kelinar), Merchant T`Von (Neriak, Nektulos), Merchant Taps (Anu Village), Merchant Tarry (Hodstock and Temby), Merchant Tasia (North Kithicor), Merchant Tiptop (Anu Village), Merchant Ukarin (Odus), Merchant Urlant (Castle Lightwolf), Merchant Warcrest (Highpass Hold), Merchant Wayfar (Forkwatch), Merchant Winterwind (Highpass Hold), Merchant Xei-Sun (Odus), Merchant Yini (Highbourne), Merchant Yirda (Grobb), Merchant Zalbot (Klick'Anon), Potter Nylai (Blackwater), Rumas Looky (Bobble-by-Water), Sage Wythin (the Rathe Mountains), Shawndy McKibbin (Halas), Shellwright Pearla (the Homelands), Shroudmaker Corwen (the Homelands), Soonag (the Rathe Mountains), Sorroian (Bogman Village), Stonemason Aething (Odus), The Traveling Merchant (Odus), Trodgar (the Rathe Mountains), Weaver Shimra (the Homelands), Weedle Zinktink (Klick'Anon), Wibble Gninogin (the Plane of Sky), Zulort (the Rathe Mountains).
 
 ## Fish Scale, item
 Fish Scale: No level requirement. Stacks to 999. Value 44 tunar.
@@ -2733,7 +2733,9 @@ Flawless Worm Tooth drops from: ancient worm, avalanche worm, frost worm, glacie
 ## flax bread, item
 flax bread: Level required: 38. Stats: +38 HP regen. Stacks to 50. Value 638 tunar.
 
-flax bread is sold by: Barkeep Dunk (Grobb), Bartender Grag (Mt. Hatespike), faerie grocer (Twisted Tower), Grocer Appleby (Qeynos), Grocer Bagby (Forkwatch), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Brassnose (an instance), Grocer Briar (Safitzer's House), Grocer Bulgash (an instance), Grocer Bulka (an instance), Grocer Caldwel (Hazinak), Grocer Calinet (Freeport), Grocer Chopo (Merry-by-Water), Grocer Darkcarver (Gerntar Mines), Grocer Delynn (Forkwatch), Grocer Demelza (Trail's End), Grocer Deorda (Highbourne), Grocer Derg (the Rathe Mountains), Grocer Dewberry (an instance), Grocer Dinkin (Misty Thicket), Grocer Donlo Antala (Merry-by-Water), Grocer Downly (Bobble-by-Water), Grocer Droel (Neriak, Nektulos), Grocer Eghis (Kelinar), Grocer Figgs (Darvar Manor), Grocer Flicker (an instance), Grocer Fren (Forkwatch), Grocer G`Zar (Neriak, Nektulos), Grocer Guzzlewugs (Klick'Anon), Grocer Gwynn (Tak 'Xiz South), Grocer Haegermon (Forkwatch), Grocer Hannibal (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Kelpa (an instance), Grocer Kyoko (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lola (Mariel Village), Grocer Lyrrin (an instance), Grocer Marq (Blakedown), Grocer Marrowby (an instance), Grocer Mary (Surefall Glade), Grocer Maxwell (Wymondham), Grocer Miyanne (an instance), Grocer Modeb (Odus), Grocer Mortinson (Temple of Light), Grocer Mudgrub (an instance), Grocer Nethelia (Fayspire), Grocer Nettlewick (an instance), Grocer Nibbla (an instance), Grocer Novak (Oasis), Grocer Peltham (Fayspire), Grocer Pemmi (an instance), Grocer Penelope (Murnf), Grocer Pilsnay (Odus), Grocer Pippkin (an instance), Grocer Pratchett (Highpass Hold), Grocer Puffstool (an instance), Grocer Quilto (Merry-by-Water), Grocer Redders (Rivervale), Grocer Renold (Strag's Rest), Grocer Saelun (an instance), Grocer Skarn (an instance), Grocer Skreel (an instance), Grocer Slimfinger (Merry-by-Water), Grocer Snaggle (an instance), Grocer Snivvet (an instance), Grocer Spitz (Kara Village), Grocer Sskaya (an instance), Grocer Stenson (Anu Village), Grocer Swiggs (Gerntar Mines), Grocer Talie (Bobble-by-Water), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Unydae (Kelinar), Grocer Willowmere (an instance), Grocer Wolin (Moradhim), Grocer Zaranha (Highpass Hold), Grocer Zurt (the Rathe Mountains).
+flax bread is sold by: Barkeep Dunk (Grobb), Bartender Grag (Mt. Hatespike), faerie grocer (Twisted Tower), Grocer Appleby (Qeynos), Grocer Bagby (Forkwatch), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Brassnose (the Homelands), Grocer Briar (Safitzer's House), Grocer Bulgash (the Homelands), Grocer Bulka (the Homelands), Grocer Caldwel (Hazinak), Grocer Calinet (Freeport), Grocer Chopo (Merry-by-Water), Grocer Darkcarver (Gerntar Mines), Grocer Delynn (Forkwatch), Grocer Demelza (Trail's End), Grocer Deorda (Highbourne), Grocer Derg (the Rathe Mountains), Grocer Dewberry (the Homelands), Grocer Dinkin (Misty Thicket), Grocer Donlo Antala (Merry-by-Water), Grocer Downly (Bobble-by-Water), Grocer Droel (Neriak, Nektulos), Grocer Eghis (Kelinar), Grocer Figgs (Darvar Manor), Grocer Flicker (the Homelands), Grocer Fren (Forkwatch), Grocer G`Zar (Neriak, Nektulos), Grocer Guzzlewugs (Klick'Anon), Grocer Gwynn (Tak 'Xiz South), Grocer Haegermon (Forkwatch), Grocer Hannibal (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Kelpa (the Homelands), Grocer Kyoko (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lola (Mariel Village), Grocer Lyrrin (the Homelands), Grocer Marq (Blakedown), Grocer Marrowby (the Homelands), Grocer Mary (Surefall Glade), Grocer Maxwell (Wymondham), Grocer Miyanne (the Homelands), Grocer Modeb (Odus), Grocer Mortinson (Temple of Light), Grocer Mudgrub (the Homelands), Grocer Nethelia (Fayspire), Grocer Nettlewick (the Homelands), Grocer Nibbla (the Homelands), Grocer Novak (Oasis), Grocer Peltham (Fayspire), Grocer Pemmi (the Homelands), Grocer Penelope (Murnf), Grocer Pilsnay (Odus), Grocer Pippkin (the Homelands), Grocer Pratchett (Highpass Hold), Grocer Puffstool (the Homelands), Grocer Quilto (Merry-by-Water), Grocer Redders (Rivervale), Grocer Renold (Strag's Rest), Grocer Saelun (the Homelands), Grocer Skarn (the Homelands), Grocer Skreel (the Homelands), Grocer Slimfinger (Merry-by-Water), Grocer Snaggle (the Homelands), Grocer Snivvet (the Homelands), Grocer Spitz (Kara Village), Grocer Sskaya (the Homelands), Grocer Stenson (Anu Village), Grocer Swiggs (Gerntar Mines), Grocer Talie (Bobble-by-Water), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Unydae (Kelinar), Grocer Willowmere (the Homelands), Grocer Wolin (Moradhim).
+
+flax bread is sold by (continued): Grocer Zaranha (Highpass Hold), Grocer Zurt (the Rathe Mountains).
 
 ## fledgling's wingband of Faith, item
 fledgling's wingband of Faith: Slot: Both forearms (bracers). Level required: 1. Classes: Druid, Shaman, Cleric. Races: all races. Stats: +1 WIS, +4 AC. Flags: NO TRADE. Durability 50. Value 52 tunar.
@@ -2856,7 +2858,7 @@ Foamy Greaves: Slot: Legs. Level required: 27. Classes: Druid, Shaman, Cleric. R
 ## Focus & Desire, item
 Focus & Desire: Level required: 57. Classes: Monk. Value 3,500 tunar.
 
-Focus & Desire is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Focus & Desire is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Focus & Desire drops from: ancient drudge, bloodthirsty harpy, child of Xrag, mithril gargoyle, Overlord Xrag, Overseer Durekar, pariah of Xrag, Sarek the Betrayer, shiran harpy.
 
@@ -2886,7 +2888,7 @@ Focus of the Creator: Slot: Held. Level required: 60. Classes: Magician. Races: 
 ## Focus, item
 Focus: Level required: 60. Classes: Wizard. Races: Human, Elf, Dark Elf, Gnome, Erudite, Froglok. Value 3,086 tunar.
 
-Focus is sold by: Merchant Aldin (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Focus is sold by: Merchant Aldin (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Focus2, item
 Focus2: Level required: 60. Classes: Wizard. No vendor value.
@@ -2978,7 +2980,7 @@ Forage Berries is a reward from the quests: "The Elddar Seed".
 ## Forage Tuber, item
 Forage Tuber: Level required: 54. Classes: Ranger. Value 2,500 tunar.
 
-Forage Tuber is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Forage Tuber is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Forage Tuber drops from: accursed maggot, accursed rat, accursed zombie, ancient drudge, anointed mummy, anointed skeleton, bloodthirsty harpy, gargoyle, gargoyle soldier, gargoyle watcher, kobold scout, kobold shaman, mithril gargoyle, Overseer Durekar, shiran harpy.
 
@@ -3006,7 +3008,7 @@ Force Burst Totem: Slot: Secondary. Weapon type: 1H Blunt. Damage 405. Level req
 ## Force Kick, item
 Force Kick: Level required: 51. Classes: Monk. Value 2,500 tunar.
 
-Force Kick is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Force Kick is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Force Kick drops from: accursed maggot, accursed rat, accursed zombie, anointed mummy, anointed skeleton, Battlewretched Ghoul, Envaric skeleton, Envaric zombie, Fallen Knight, gargoyle servant, Himlar, Ithwutet, Jal'Raeth champion, Jal'Raeth channeler, Jal'Raeth commoner, Jal'Raeth knight, Jal'Raeth noble, The Ancient One, Warspine Champion, Xinnalanagus.
 
@@ -3243,7 +3245,7 @@ Forlorn Scout Bracers: Slot: Both forearms (bracers). Level required: 55. Classe
 ## Form of the Great Bear, item
 Form of the Great Bear: Level required: 60. Classes: Shaman. Races: Troll, Barbarian, Ogre, Froglok. No vendor value.
 
-Form of the Great Bear is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Form of the Great Bear is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Form of the Hunter, item
 Form of the Hunter: Level required: 49. Classes: Druid. Value 2,058 tunar.
@@ -3258,7 +3260,7 @@ Form of the Mauler is sold by: Merchant Jimbra (Grobb), Merchant McDougal (Halas
 ## Form of the Predator, item
 Form of the Predator: Level required: 60. Classes: Druid. Value 8,632 tunar.
 
-Form of the Predator is sold by: Merchant Acquine (Qeynos), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Utmar (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Form of the Predator is sold by: Merchant Acquine (Qeynos), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Utmar (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Fortify, item
 Fortify: Level required: 20. Classes: Paladin. Flags: LORE (only one at a time), NO TRADE. Value 369 tunar.
@@ -3509,7 +3511,7 @@ Freeport Travel Stone: Level required: 1. Stacks to 10. No vendor value.
 ## Freeze, item
 Freeze: Level required: 55. Classes: Magician. Value 2,593 tunar.
 
-Freeze is sold by: Merchant Thrum (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Freeze is sold by: Merchant Thrum (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Freezeblood Battle Plans, item
 Freezeblood Battle Plans: Level required: 1. Flags: NO TRADE. Stacks to 999. Value 9 tunar.
@@ -3926,12 +3928,12 @@ Freezing Mithril Spetum is made by the recipes: Freezing Mithril Spetum (Weapon 
 ## Freezing Mixture, item
 Freezing Mixture: Level required: 57. Classes: Alchemist. Races: Human, Elf, Dark Elf, Gnome, Erudite, Froglok. Value 2,785 tunar.
 
-Freezing Mixture is sold by: Chemist Carla (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Freezing Mixture is sold by: Chemist Carla (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Freezing Nova, item
 Freezing Nova: Level required: 60. Classes: Wizard. Value 8,632 tunar.
 
-Freezing Nova is sold by: Merchant Aldin (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Freezing Nova is sold by: Merchant Aldin (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Freezing Potion, item
 Freezing Potion: Slot: Bow. Weapon type: Thrown. Level required: 57. Classes: Alchemist. Races: all races. Use effect: Target, Decrease Hitpoints by 1302 ; Increase 15% based on WIS. Durability 100. Stacks to 9999. No vendor value.
@@ -4633,7 +4635,7 @@ fungus cockroach wing: Level required: 1. Flags: NO TRADE. Stacks to 999. Value 
 ## Fungusman Form, item
 Fungusman Form: Level required: 30. Classes: Druid. Value 1,200 tunar.
 
-Fungusman Form is sold by: Merchant Acquine (Qeynos), Merchant Brezzler (Klick'Anon), Merchant Diziria (Neriak, Nektulos), Merchant Ezzlebip (Rivervale), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Marith (Highbourne), Merchant McDougal (Halas), Merchant Redbarj (Fayspire), Merchant Sandmill (Rivervale), Merchant Utmar (Freeport), Merchant Yornman (Moradhim), Spell Archivist (an instance), Spell Archivist (Freeport).
+Fungusman Form is sold by: Merchant Acquine (Qeynos), Merchant Brezzler (Klick'Anon), Merchant Diziria (Neriak, Nektulos), Merchant Ezzlebip (Rivervale), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Marith (Highbourne), Merchant McDougal (Halas), Merchant Redbarj (Fayspire), Merchant Sandmill (Rivervale), Merchant Utmar (Freeport), Merchant Yornman (Moradhim), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Fur Boots, item
 Fur Boots: Slot: Feet. Level required: 3. Classes: all classes. Races: all races. Stats: +5 AC. Durability 51. Value 18 tunar.
@@ -4722,7 +4724,7 @@ fused slime heart is a reward from the quests: "The Fuming Portal".
 ## Fusion, item
 Fusion: Level required: 60. Classes: Magician. Value 3,086 tunar.
 
-Fusion is sold by: Merchant Thrum (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Fusion is sold by: Merchant Thrum (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Fyreblood Forged Greaves, item
 Fyreblood Forged Greaves: Slot: Legs. Level required: 39. Classes: Warrior. Races: all races. Stats: +5 HP regen, +198 AC. Durability 78. Value 3,360 tunar.

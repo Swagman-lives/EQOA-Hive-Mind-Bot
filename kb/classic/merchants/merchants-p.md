@@ -4,7 +4,7 @@
 # Classic merchants: P
 
 ## Petalweaver Lissa, merchant
-Petalweaver Lissa is a merchant in an instance.
+Petalweaver Lissa is a merchant in the Homelands.
 
 Petalweaver Lissa sells: Burlap Boots (Feet, level 10, all classes) (89 tunar), Burlap Bracers (Both forearms (bracers), level 10, all classes) (98 tunar), Burlap Cap (Head, level 10, all classes) (87 tunar), Burlap Gloves (Hands, level 10, all classes) (98 tunar), Burlap Pants (Legs, level 10, all classes) (140 tunar), Burlap Tunic (Chest, level 10, all classes) (135 tunar), Cloth Boots (Feet, level 5, all classes) (15 tunar), Cloth Bracers (Both forearms (bracers), level 5, all classes) (13 tunar), Cloth Cap (Head, level 5, all classes) (14 tunar), Cloth Gloves (Hands, level 5, all classes) (13 tunar), cloth leggings (Legs, level 5, all classes) (15 tunar), Cloth Tunic (Chest, level 5, all classes) (19 tunar), Tattered Boots (Feet, level 1, all classes) (18 tunar), Tattered Bracers (Both forearms (bracers), level 1, all classes), Tattered Cap (Head, level 1, all classes) (15 tunar), Tattered Gloves (Hands, level 1, all classes) (8 tunar), Tattered Pants (Legs, level 1, all classes) (30 tunar), tattered tunic (Chest, level 1, all classes).
 

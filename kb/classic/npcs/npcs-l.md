@@ -55,7 +55,7 @@ lake trout is found in: Rivervale. Level 4.
 Laknar is found in: Lavastorm. Level 65.
 
 ## Lampwright Glimmer, location
-Lampwright Glimmer is found in: an instance. Level 25. Merchant.
+Lampwright Glimmer is found in: the Homelands. Level 25. Merchant.
 
 ## Lana, location
 Lana is found in: Dark Solace. Level 35.

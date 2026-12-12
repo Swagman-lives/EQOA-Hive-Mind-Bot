@@ -127,82 +127,82 @@ Gate Guard Chastis is found in: Castle Lightwolf. Level 50.
 Gate Guard Parilin is found in: Castle Lightwolf. Level 50.
 
 ## Gatekeeper Brindle, location
-Gatekeeper Brindle is found in: an instance. Level 35.
+Gatekeeper Brindle is found in: the Homelands. Level 35.
 
 ## Gatekeeper Burrowby, location
-Gatekeeper Burrowby is found in: an instance. Level 35.
+Gatekeeper Burrowby is found in: the Homelands. Level 35.
 
 ## Gatekeeper Dimlight, location
-Gatekeeper Dimlight is found in: an instance. Level 35.
+Gatekeeper Dimlight is found in: the Homelands. Level 35.
 
 ## Gatekeeper Dorvan, location
-Gatekeeper Dorvan is found in: an instance. Level 35.
+Gatekeeper Dorvan is found in: the Homelands. Level 35.
 
 ## Gatekeeper Dustcloak, location
-Gatekeeper Dustcloak is found in: an instance. Level 35.
+Gatekeeper Dustcloak is found in: the Homelands. Level 35.
 
 ## Gatekeeper Furyfoot, location
 Gatekeeper Furyfoot is found in: Gerntar Mines. Level 50.
 
 ## Gatekeeper Gillford, location
-Gatekeeper Gillford is found in: an instance. Level 35.
+Gatekeeper Gillford is found in: the Homelands. Level 35.
 
 ## Gatekeeper Kabbo, location
-Gatekeeper Kabbo is found in: an instance. Level 35.
+Gatekeeper Kabbo is found in: the Homelands. Level 35.
 
 ## Gatekeeper Kragg, location
-Gatekeeper Kragg is found in: an instance. Level 35.
+Gatekeeper Kragg is found in: the Homelands. Level 35.
 
 ## Gatekeeper Ksarr, location
-Gatekeeper Ksarr is found in: an instance. Level 35.
+Gatekeeper Ksarr is found in: the Homelands. Level 35.
 
 ## Gatekeeper Kuggin, location
 Gatekeeper Kuggin is found in: the Rathe Mountains. Level 50.
 
 ## Gatekeeper Raszhar, location
-Gatekeeper Raszhar is found in: an instance. Level 35.
+Gatekeeper Raszhar is found in: the Homelands. Level 35.
 
 ## Gatekeeper Ruknar, location
-Gatekeeper Ruknar is found in: an instance. Level 35.
+Gatekeeper Ruknar is found in: the Homelands. Level 35.
 
 ## Gatekeeper Skabber, location
-Gatekeeper Skabber is found in: an instance. Level 35.
+Gatekeeper Skabber is found in: the Homelands. Level 35.
 
 ## Gatekeeper Starling, location
-Gatekeeper Starling is found in: an instance. Level 35.
+Gatekeeper Starling is found in: the Homelands. Level 35.
 
 ## Gatekeeper Stonehoof, location
-Gatekeeper Stonehoof is found in: an instance. Level 35.
+Gatekeeper Stonehoof is found in: the Homelands. Level 35.
 
 ## Gatekeeper Tavrin, location
-Gatekeeper Tavrin is found in: an instance. Level 35.
+Gatekeeper Tavrin is found in: the Homelands. Level 35.
 
 ## Gatekeeper Thalassa, location
-Gatekeeper Thalassa is found in: an instance. Level 35.
+Gatekeeper Thalassa is found in: the Homelands. Level 35.
 
 ## Gatekeeper Thistlewhirl, location
-Gatekeeper Thistlewhirl is found in: an instance. Level 35.
+Gatekeeper Thistlewhirl is found in: the Homelands. Level 35.
 
 ## Gatekeeper Thornwyn, location
-Gatekeeper Thornwyn is found in: an instance. Level 35.
+Gatekeeper Thornwyn is found in: the Homelands. Level 35.
 
 ## Gatekeeper Thrakka, location
-Gatekeeper Thrakka is found in: an instance. Level 35.
+Gatekeeper Thrakka is found in: the Homelands. Level 35.
 
 ## Gatekeeper Threm, location
 Gatekeeper Threm is found in: Oggok Gate. Level 50.
 
 ## Gatekeeper Thundrik, location
-Gatekeeper Thundrik is found in: an instance. Level 35.
+Gatekeeper Thundrik is found in: the Homelands. Level 35.
 
 ## Gatekeeper Vosskar, location
-Gatekeeper Vosskar is found in: an instance. Level 35.
+Gatekeeper Vosskar is found in: the Homelands. Level 35.
 
 ## Gatekeeper Wavar, location
 Gatekeeper Wavar is found in: the Rathe Mountains. Level 50.
 
 ## Gatekeeper Windwhistle, location
-Gatekeeper Windwhistle is found in: an instance. Level 35.
+Gatekeeper Windwhistle is found in: the Homelands. Level 35.
 
 ## gatorwere, location
 gatorwere is found in: Blackwater, Dinbak, Lake Noregard, Stone Watchers. Level 30 to 39.
@@ -490,16 +490,16 @@ glacier worm is found in: Permafrost, Snowblind Plains. Level 49 to 51.
 Glacier is found in: Permafrost. Level 45.
 
 ## Glade sentinel, location
-Glade sentinel is found in: an instance. Level 25.
+Glade sentinel is found in: the Homelands. Level 25.
 
 ## glade snake, location
-glade snake is found in: an instance. Level 3 to 4. Not aggressive.
+glade snake is found in: the Homelands. Level 3 to 4. Not aggressive.
 
 ## glade spiderling, location
-glade spiderling is found in: an instance. Level 2 to 3. Not aggressive.
+glade spiderling is found in: the Homelands. Level 2 to 3. Not aggressive.
 
 ## Glade watcher, location
-Glade watcher is found in: an instance. Level 25.
+Glade watcher is found in: the Homelands. Level 25.
 
 ## glade wolf, location
 glade wolf is found in: Surefall Glade. Level 40.
@@ -883,7 +883,7 @@ golden gnoll is found in: Crethley Manor. Level 45.
 goldfeather aviak is found in: Goldfeather Eyrie. Level 22.
 
 ## Goldfeather raider, location
-Goldfeather raider is found in: an instance. Level 18 to 20. Aggressive.
+Goldfeather raider is found in: the Homelands. Level 18 to 20. Aggressive.
 
 ## golem of fear, location
 golem of fear is found in: Deathfist Forge. Level 42.
@@ -925,7 +925,7 @@ Goran's pet is found in: Bandit Hills. Level 58.
 Gorbrash Strongarm is found in: Surefall Glade. Level 9.
 
 ## Gorespine, location
-Gorespine is found in: an instance. Level 5. Aggressive.
+Gorespine is found in: the Homelands. Level 5. Aggressive.
 
 ## Goretusk the Boar, location
 Goretusk the Boar is found in: Druid's Watch. Level 20.
@@ -1021,7 +1021,7 @@ grave is found in: the Rathe Mountains. Level 1.
 Gravedigger is found in: Crethley Manor, an instance. Level 18 to 64. Undead.
 
 ## Gravelmaw, location
-Gravelmaw is found in: an instance. Level 5. Aggressive.
+Gravelmaw is found in: the Homelands. Level 5. Aggressive.
 
 ## Gravis Candlemarr, location
 Gravis Candlemarr is found in: Hodstock and Temby. Level 30.
@@ -1183,10 +1183,10 @@ Grevak is found in: the Rathe Mountains. Level 40. Merchant.
 greyflesh pike is found in: Qeynos. Level 8.
 
 ## Greyjaw, location
-Greyjaw is found in: an instance. Level 5. Aggressive.
+Greyjaw is found in: the Homelands. Level 5. Aggressive.
 
 ## Greymuzzle, location
-Greymuzzle is found in: an instance. Level 5. Aggressive.
+Greymuzzle is found in: the Homelands. Level 5. Aggressive.
 
 ## Greyson, location
 Greyson is found in: Qeynos. Level 15.
@@ -1258,7 +1258,7 @@ Grimrik warrior is found in: Spider Mine. Level 28.
 Grindal is found in: Freeport. Level 35.
 
 ## Grindstone, location
-Grindstone is found in: an instance. Level 5. Aggressive.
+Grindstone is found in: the Homelands. Level 5. Aggressive.
 
 ## Grishinthak, location
 Grishinthak is found in: Surefall Glade. Level 19. Undead.
@@ -1315,16 +1315,16 @@ Grocer Bells is found in: Zentar's Keep. Level 40. Merchant.
 Grocer Boots is found in: Aviak Village. Level 25.
 
 ## Grocer Brassnose, location
-Grocer Brassnose is found in: an instance. Level 25. Merchant.
+Grocer Brassnose is found in: the Homelands. Level 25. Merchant.
 
 ## Grocer Briar, location
 Grocer Briar is found in: Safitzer's House. Level 15. Merchant.
 
 ## Grocer Bulgash, location
-Grocer Bulgash is found in: an instance. Level 25. Merchant.
+Grocer Bulgash is found in: the Homelands. Level 25. Merchant.
 
 ## Grocer Bulka, location
-Grocer Bulka is found in: an instance. Level 25. Merchant.
+Grocer Bulka is found in: the Homelands. Level 25. Merchant.
 
 ## Grocer Caldwel, location
 Grocer Caldwel is found in: Hazinak. Level 20. Merchant.
@@ -1354,7 +1354,7 @@ Grocer Deorda is found in: Highbourne. Level 30. Merchant.
 Grocer Derg is found in: the Rathe Mountains. Level 30. Merchant.
 
 ## Grocer Dewberry, location
-Grocer Dewberry is found in: an instance. Level 25. Merchant.
+Grocer Dewberry is found in: the Homelands. Level 25. Merchant.
 
 ## Grocer Dinkin, location
 Grocer Dinkin is found in: Misty Thicket. Level 20. Merchant.
@@ -1384,7 +1384,7 @@ Grocer Fern is found in: Forkwatch. Level 30.
 Grocer Figgs is found in: Darvar Manor. Level 15. Merchant.
 
 ## Grocer Flicker, location
-Grocer Flicker is found in: an instance. Level 25. Merchant.
+Grocer Flicker is found in: the Homelands. Level 25. Merchant.
 
 ## Grocer Fren, location
 Grocer Fren is found in: Forkwatch. Level 15. Merchant.
@@ -1426,7 +1426,7 @@ Grocer Kazanar is found in: Oasis. Level 35. Merchant.
 Grocer Keith Newbattle is found in: Northwestern Ro. Level 30. Merchant.
 
 ## Grocer Kelpa, location
-Grocer Kelpa is found in: an instance. Level 25. Merchant.
+Grocer Kelpa is found in: the Homelands. Level 25. Merchant.
 
 ## Grocer Kyoko, location
 Grocer Kyoko is found in: Northwestern Ro. Level 30. Merchant.
@@ -1444,13 +1444,13 @@ Grocer Lindora is found in: Tak 'Xiz South. Level 30. Merchant.
 Grocer Lola is found in: Mariel Village. Level 30. Merchant.
 
 ## Grocer Lyrrin, location
-Grocer Lyrrin is found in: an instance. Level 25. Merchant.
+Grocer Lyrrin is found in: the Homelands. Level 25. Merchant.
 
 ## Grocer Marq, location
 Grocer Marq is found in: Blakedown. Level 30. Merchant.
 
 ## Grocer Marrowby, location
-Grocer Marrowby is found in: an instance. Level 25. Merchant.
+Grocer Marrowby is found in: the Homelands. Level 25. Merchant.
 
 ## Grocer Mary, location
 Grocer Mary is found in: Surefall Glade. Level 30. Merchant.
@@ -1459,7 +1459,7 @@ Grocer Mary is found in: Surefall Glade. Level 30. Merchant.
 Grocer Maxwell is found in: Wymondham. Level 30. Merchant.
 
 ## Grocer Miyanne, location
-Grocer Miyanne is found in: an instance. Level 25. Merchant.
+Grocer Miyanne is found in: the Homelands. Level 25. Merchant.
 
 ## Grocer Modeb, location
 Grocer Modeb is found in: Odus. Level 30. Merchant.
@@ -1468,16 +1468,16 @@ Grocer Modeb is found in: Odus. Level 30. Merchant.
 Grocer Mortinson is found in: Temple of Light. Level 30. Merchant.
 
 ## Grocer Mudgrub, location
-Grocer Mudgrub is found in: an instance. Level 25. Merchant.
+Grocer Mudgrub is found in: the Homelands. Level 25. Merchant.
 
 ## Grocer Nethelia, location
 Grocer Nethelia is found in: Fayspire. Level 15. Merchant.
 
 ## Grocer Nettlewick, location
-Grocer Nettlewick is found in: an instance. Level 25. Merchant.
+Grocer Nettlewick is found in: the Homelands. Level 25. Merchant.
 
 ## Grocer Nibbla, location
-Grocer Nibbla is found in: an instance. Level 25. Merchant.
+Grocer Nibbla is found in: the Homelands. Level 25. Merchant.
 
 ## Grocer Novak, location
 Grocer Novak is found in: Oasis. Level 35. Merchant.
@@ -1489,7 +1489,7 @@ Grocer Patch is found in: Safitzer's House. Level 15. Merchant.
 Grocer Peltham is found in: Fayspire. Level 15. Merchant.
 
 ## Grocer Pemmi, location
-Grocer Pemmi is found in: an instance. Level 25. Merchant.
+Grocer Pemmi is found in: the Homelands. Level 25. Merchant.
 
 ## Grocer Penelope, location
 Grocer Penelope is found in: Murnf. Level 15. Merchant.
@@ -1498,7 +1498,7 @@ Grocer Penelope is found in: Murnf. Level 15. Merchant.
 Grocer Pilsnay is found in: Odus. Level 30. Merchant.
 
 ## Grocer Pippkin, location
-Grocer Pippkin is found in: an instance. Level 25. Merchant.
+Grocer Pippkin is found in: the Homelands. Level 25. Merchant.
 
 ## Grocer Poldark, location
 Grocer Poldark is found in: Trail's End. Level 30. Merchant.
@@ -1507,7 +1507,7 @@ Grocer Poldark is found in: Trail's End. Level 30. Merchant.
 Grocer Pratchett is found in: Highpass Hold. Level 25. Merchant.
 
 ## Grocer Puffstool, location
-Grocer Puffstool is found in: an instance. Level 25. Merchant.
+Grocer Puffstool is found in: the Homelands. Level 25. Merchant.
 
 ## Grocer Quilto, location
 Grocer Quilto is found in: Merry-by-Water. Level 30. Merchant.
@@ -1525,7 +1525,7 @@ Grocer Rilsek is found in: Castle Felstar. Level 15. Merchant.
 Grocer Rythen is found in: Fayspire. Level 15. Merchant.
 
 ## Grocer Saelun, location
-Grocer Saelun is found in: an instance. Level 25. Merchant.
+Grocer Saelun is found in: the Homelands. Level 25. Merchant.
 
 ## Grocer Sala, location
 Grocer Sala is found in: Odus. Level 30. Merchant.
@@ -1534,10 +1534,10 @@ Grocer Sala is found in: Odus. Level 30. Merchant.
 Grocer Shortbeard is found in: Gerntar Mines. Level 40. Merchant.
 
 ## Grocer Skarn, location
-Grocer Skarn is found in: an instance. Level 25. Merchant.
+Grocer Skarn is found in: the Homelands. Level 25. Merchant.
 
 ## Grocer Skreel, location
-Grocer Skreel is found in: an instance. Level 25. Merchant.
+Grocer Skreel is found in: the Homelands. Level 25. Merchant.
 
 ## Grocer Slimfinger, location
 Grocer Slimfinger is found in: Merry-by-Water. Level 30. Merchant.
@@ -1546,16 +1546,16 @@ Grocer Slimfinger is found in: Merry-by-Water. Level 30. Merchant.
 Grocer Sloan is found in: Blakedown, Misty Thicket. Level 20 to 30. Merchant.
 
 ## Grocer Snaggle, location
-Grocer Snaggle is found in: an instance. Level 25. Merchant.
+Grocer Snaggle is found in: the Homelands. Level 25. Merchant.
 
 ## Grocer Snivvet, location
-Grocer Snivvet is found in: an instance. Level 25. Merchant.
+Grocer Snivvet is found in: the Homelands. Level 25. Merchant.
 
 ## Grocer Spitz, location
 Grocer Spitz is found in: Kara Village. Level 30. Merchant.
 
 ## Grocer Sskaya, location
-Grocer Sskaya is found in: an instance. Level 25. Merchant.
+Grocer Sskaya is found in: the Homelands. Level 25. Merchant.
 
 ## Grocer Stenson, location
 Grocer Stenson is found in: Anu Village. Level 45. Merchant.
@@ -1600,7 +1600,7 @@ Grocer Vorlas is found in: Neriak, Nektulos. Level 5. Merchant.
 Grocer Warner is found in: Temple of Light. Level 30. Merchant.
 
 ## Grocer Willowmere, location
-Grocer Willowmere is found in: an instance. Level 25. Merchant.
+Grocer Willowmere is found in: the Homelands. Level 25. Merchant.
 
 ## Grocer Wolin, location
 Grocer Wolin is found in: Moradhim. Level 30. Merchant.
@@ -1633,7 +1633,7 @@ Groundskeeper W'Lai is found in: Collonridge Cemetary, an instance. Level 20 to 
 groundskeeper is found in: Crethley Manor, an instance. Level 18 to 62. Undead.
 
 ## Grove sentinel, location
-Grove sentinel is found in: an instance. Level 25.
+Grove sentinel is found in: the Homelands. Level 25.
 
 ## Growl Thornpaw, location
 Growl Thornpaw is found in: Blackburrow, an instance. Level 27 to 63.
@@ -3532,13 +3532,13 @@ Guildmaster Tresle is found in: Castle Lightwolf. Level 50.
 Guitarhero is found in: Moradhim. Level 4.
 
 ## Guk sporeguard, location
-Guk sporeguard is found in: an instance. Level 25.
+Guk sporeguard is found in: the Homelands. Level 25.
 
 ## Gullio Porter, location
 Gullio Porter is found in: Highbourne. Level 50.
 
 ## Gulpjaw, location
-Gulpjaw is found in: an instance. Level 5. Aggressive.
+Gulpjaw is found in: the Homelands. Level 5. Aggressive.
 
 ## Gungar Guglar, location
 Gungar Guglar is found in: Grobb. Level 15.

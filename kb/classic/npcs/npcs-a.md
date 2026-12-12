@@ -1093,7 +1093,7 @@ Aros'Thalinor, II is found in: Fayspire. Level 1.
 artic spider is found in: Frosteye Valley. Level 18 to 19.
 
 ## Artificer Maelis, location
-Artificer Maelis is found in: an instance. Level 25. Merchant.
+Artificer Maelis is found in: the Homelands. Level 25. Merchant.
 
 ## Artiokanis, location
 Artiokanis is found in: the Plane of Sky. Level 58. Undead.
@@ -1105,7 +1105,7 @@ Aryee is found in: Northern Ro. Level 59.
 Arzen is found in: Collonridge Cemetary. Level 10.
 
 ## ash grub, location
-ash grub is found in: an instance. Level 2 to 3. Not aggressive.
+ash grub is found in: the Homelands. Level 2 to 3. Not aggressive.
 
 ## Asogwe Greth, location
 Asogwe Greth is found in: the Rathe Mountains. Level 2.

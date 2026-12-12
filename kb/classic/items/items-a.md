@@ -1295,7 +1295,7 @@ Acolyte's Mace is a reward from the quests: "The Acolyte's Mace".
 ## acolyte's robe, item
 acolyte's robe: Slot: Robe. Level required: 1. Classes: Cleric. Races: all races. Stats: +3 Power, +2 AC. Flags: LORE (only one at a time), NO TRADE. Durability 50. No vendor value.
 
-acolyte's robe is sold by: Merchant Domdi (Moradhim), Merchant Lillyfoot (Rivervale), Seamster Durnel (Moradhim), Stitcher Vikka (an instance), Tailor Sylle (Rivervale), Tailor Tavin (Klick'Anon).
+acolyte's robe is sold by: Merchant Domdi (Moradhim), Merchant Lillyfoot (Rivervale), Seamster Durnel (Moradhim), Stitcher Vikka (the Homelands), Tailor Sylle (Rivervale), Tailor Tavin (Klick'Anon).
 
 acolyte's robe is a reward from the quests: "The Acolyte's Robe".
 
@@ -1370,7 +1370,7 @@ Acts of Necromancy, Vol. 1 is a reward from the quests: "Necromancy".
 ## Acumen, item
 Acumen: Level required: 55. Classes: Shaman. Races: Troll, Barbarian, Ogre, Froglok. No vendor value.
 
-Acumen is sold by: Merchant Wenda (the Rathe Mountains), Spell Archivist (an instance), Spell Archivist (Freeport).
+Acumen is sold by: Merchant Wenda (the Rathe Mountains), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Acute Ring, item
 Acute Ring: Slot: Ring. Level required: 26. Classes: all classes. Races: all races. Stats: +5 STA, +10 DEX, +50 HP, +15 AC. Durability 50. Value 1,235 tunar.
@@ -2454,7 +2454,7 @@ Agility of the Gods is a world drop: a random drop in any biome (generic loot ta
 ## Agitate, item
 Agitate: Level required: 55. Classes: Magician. Value 2,593 tunar.
 
-Agitate is sold by: Merchant Thrum (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Agitate is sold by: Merchant Thrum (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Agony, item
 Agony: Level required: 16. Classes: Shadow Knight. Races: Human, Dark Elf, Troll, Erudite, Ogre, Froglok. Value 251 tunar.
@@ -2630,7 +2630,7 @@ Alchemical Fastener is sold by: Alchemist Ambrakma (Klick'Anon), Chemist Falen (
 ## Alchemical Hold, item
 Alchemical Hold: Level required: 60. Classes: Alchemist. Races: Human, Elf, Dark Elf, Gnome, Erudite, Froglok. Value 3,086 tunar.
 
-Alchemical Hold is sold by: Alchemist Fromel (Klick'Anon), Chemist Carla (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Alchemical Hold is sold by: Alchemist Fromel (Klick'Anon), Chemist Carla (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## alchemical tome, item
 alchemical tome: Slot: Held. Level required: 20. Classes: Alchemist. Races: all races. Stats: +15 WIS, +15 INT, +40 Power. Flags: LORE (only one at a time), NO TRADE. Durability 50. Value 1,302 tunar.
@@ -2713,7 +2713,7 @@ Alloy Etched Choker is a world drop: a random drop in any biome (generic loot ta
 ## Allure, item
 Allure: Level required: 55. Classes: Enchanter. Races: Human, Elf, Dark Elf, Gnome, Troll, Barbarian, Halfling, Erudite, Ogre, Froglok. Value 2,593 tunar.
 
-Allure is sold by: Enchanter Driasa (Darvar Manor), Merchant Grizzar (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Allure is sold by: Enchanter Driasa (Darvar Manor), Merchant Grizzar (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## alpha reaper collar, item
 alpha reaper collar: Slot: Neck. Level required: 60. Classes: all classes. Races: all races. Stats: +30 STA, +20 AGI, +35 AC. Durability 65. Value 3,614 tunar.
@@ -4749,7 +4749,7 @@ Ankextet Executioner Blade drops from: Ankextet Boar, Ankextet caster, Ankextet 
 ## Ankle Biter, item
 Ankle Biter: Level required: 55. Classes: Warrior. Races: Human, Dark Elf, Gnome, Dwarf, Troll, Barbarian, Halfling, Erudite, Ogre, Froglok. Value 2,593 tunar.
 
-Ankle Biter is sold by: Merchant Harriston (Freeport), Merchant Terk (Grobb), Spell Archivist (an instance), Spell Archivist (Freeport).
+Ankle Biter is sold by: Merchant Harriston (Freeport), Merchant Terk (Grobb), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Annihilate, item
 Annihilate: Level required: 34. Classes: Wizard. Races: Human, Elf, Dark Elf, Gnome, Erudite, Froglok. Value 1,002 tunar.
@@ -4806,7 +4806,7 @@ Anthelmintic Bracers is a world drop: a random drop in any biome (generic loot t
 ## Anthem of Conquest, item
 Anthem of Conquest: Level required: 60. Classes: Bard. Races: Human, Elf, Froglok. Value 3,086 tunar.
 
-Anthem of Conquest is sold by: Merchant Cordon (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Anthem of Conquest is sold by: Merchant Cordon (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Anthem of Deeds, item
 Anthem of Deeds: Level required: 39. Classes: Bard. Value 1,311 tunar.
@@ -5990,7 +5990,7 @@ Apothic Tunic is made by the recipes: apothic tunic (50) (Tailoring, trade level
 ## apple cider, item
 apple cider: Level required: 14. Stats: +14 Power regen. Stacks to 50. Value 120 tunar.
 
-apple cider is sold by: Barkeep Dithe (Surefall Glade), Barkeep Florga (the Rathe Mountains), Barkeep Maya (the Rathe Mountains), Barkeep Uta (Grobb), Brewer Dunmar Sootbeard (an instance), Chef Tallik (Wyndhaven), faerie grocer (Twisted Tower), Farmer Phenray (Freeport), Gabble Limpett (Qeynos), Grocer Asyln (Neriak, Nektulos), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Caldwel (Hazinak), Grocer Dela (Rivervale), Grocer Delynn (Forkwatch), Grocer Downly (Bobble-by-Water), Grocer Eghis (Kelinar), Grocer Feran (Freeport), Grocer Figgs (Darvar Manor), Grocer Fren (Forkwatch), Grocer Gera (Qeynos), Grocer Greenwater (Fayspire), Grocer Gujan (Highbourne), Grocer Haegermon (Forkwatch), Grocer Holli (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Keith Newbattle (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lillysnaf (Klick'Anon), Grocer Lindora (Tak 'Xiz South), Grocer Lola (Mariel Village), Grocer Lyrrin (an instance), Grocer Maxwell (Wymondham), Grocer Novak (Oasis), Grocer Patch (Safitzer's House), Grocer Peltham (Fayspire), Grocer Penelope (Murnf), Grocer Poldark (Trail's End), Grocer Pratchett (Highpass Hold), Grocer Puffstool (an instance), Grocer Rythen (Fayspire), Grocer Sala (Odus), Grocer Shortbeard (Gerntar Mines), Grocer Sloan (Blakedown), Grocer Sloan (Misty Thicket), Grocer Spitz (Kara Village), Grocer Stenson (Anu Village), Grocer Strag (Strag's Rest), Grocer Stukthum (Moradhim), Grocer Stumbletoe (Merry-by-Water), Grocer Swiggs (Gerntar Mines), Grocer Tad (Forkwatch), Grocer Talie (Bobble-by-Water), Grocer Tesin (Odus), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Twinkletoes (Merry-by-Water), Grocer Unydae (Kelinar), Grocer Vorlas (Neriak, Nektulos), Grocer Warner (Temple of Light), Grocer Zaranha (Highpass Hold), Innkeeper Halfpint (Wyndhaven), Jack Holson (Freeport), Kilgar Twotoes (Freeport), Merchant Gloresa (Freeport), Ronathan Hamslab (Moradhim).
+apple cider is sold by: Barkeep Dithe (Surefall Glade), Barkeep Florga (the Rathe Mountains), Barkeep Maya (the Rathe Mountains), Barkeep Uta (Grobb), Brewer Dunmar Sootbeard (the Homelands), Chef Tallik (Wyndhaven), faerie grocer (Twisted Tower), Farmer Phenray (Freeport), Gabble Limpett (Qeynos), Grocer Asyln (Neriak, Nektulos), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Caldwel (Hazinak), Grocer Dela (Rivervale), Grocer Delynn (Forkwatch), Grocer Downly (Bobble-by-Water), Grocer Eghis (Kelinar), Grocer Feran (Freeport), Grocer Figgs (Darvar Manor), Grocer Fren (Forkwatch), Grocer Gera (Qeynos), Grocer Greenwater (Fayspire), Grocer Gujan (Highbourne), Grocer Haegermon (Forkwatch), Grocer Holli (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Keith Newbattle (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lillysnaf (Klick'Anon), Grocer Lindora (Tak 'Xiz South), Grocer Lola (Mariel Village), Grocer Lyrrin (the Homelands), Grocer Maxwell (Wymondham), Grocer Novak (Oasis), Grocer Patch (Safitzer's House), Grocer Peltham (Fayspire), Grocer Penelope (Murnf), Grocer Poldark (Trail's End), Grocer Pratchett (Highpass Hold), Grocer Puffstool (the Homelands), Grocer Rythen (Fayspire), Grocer Sala (Odus), Grocer Shortbeard (Gerntar Mines), Grocer Sloan (Blakedown), Grocer Sloan (Misty Thicket), Grocer Spitz (Kara Village), Grocer Stenson (Anu Village), Grocer Strag (Strag's Rest), Grocer Stukthum (Moradhim), Grocer Stumbletoe (Merry-by-Water), Grocer Swiggs (Gerntar Mines), Grocer Tad (Forkwatch), Grocer Talie (Bobble-by-Water), Grocer Tesin (Odus), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Twinkletoes (Merry-by-Water), Grocer Unydae (Kelinar), Grocer Vorlas (Neriak, Nektulos), Grocer Warner (Temple of Light), Grocer Zaranha (Highpass Hold), Innkeeper Halfpint (Wyndhaven), Jack Holson (Freeport), Kilgar Twotoes (Freeport), Merchant Gloresa (Freeport), Ronathan Hamslab (Moradhim).
 
 ## Applied Intent, item
 Applied Intent: Level required: 34. Classes: Alchemist. Value 1,002 tunar.
@@ -6079,7 +6079,7 @@ Arachnidan Scepter: Slot: Held. Level required: 48. Classes: Druid, Shaman, Cler
 ## arcadin brandy, item
 arcadin brandy: Level required: 59. Stats: +59 Power regen. Stacks to 50. Value 1,100 tunar.
 
-arcadin brandy is sold by: Brewer Dunmar Sootbeard (an instance), Grocer Asyln (Neriak, Nektulos), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Caldwel (Hazinak), Grocer Dela (Rivervale), Grocer Delynn (Forkwatch), Grocer Downly (Bobble-by-Water), Grocer Eghis (Kelinar), Grocer Feran (Freeport), Grocer Figgs (Darvar Manor), Grocer Fren (Forkwatch), Grocer Gera (Qeynos), Grocer Greenwater (Fayspire), Grocer Gujan (Highbourne), Grocer Haegermon (Forkwatch), Grocer Holli (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Keith Newbattle (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lillysnaf (Klick'Anon), Grocer Lindora (Tak 'Xiz South), Grocer Lola (Mariel Village), Grocer Lyrrin (an instance), Grocer Maxwell (Wymondham), Grocer Novak (Oasis), Grocer Patch (Safitzer's House), Grocer Peltham (Fayspire), Grocer Penelope (Murnf), Grocer Poldark (Trail's End), Grocer Pratchett (Highpass Hold), Grocer Puffstool (an instance), Grocer Rythen (Fayspire), Grocer Sala (Odus), Grocer Shortbeard (Gerntar Mines), Grocer Sloan (Blakedown), Grocer Sloan (Misty Thicket), Grocer Spitz (Kara Village), Grocer Stenson (Anu Village), Grocer Strag (Strag's Rest), Grocer Stukthum (Moradhim), Grocer Stumbletoe (Merry-by-Water), Grocer Swiggs (Gerntar Mines), Grocer Tad (Forkwatch), Grocer Talie (Bobble-by-Water), Grocer Tesin (Odus), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Twinkletoes (Merry-by-Water), Grocer Unydae (Kelinar), Grocer Vorlas (Neriak, Nektulos), Grocer Warner (Temple of Light), Grocer Zaranha (Highpass Hold).
+arcadin brandy is sold by: Brewer Dunmar Sootbeard (the Homelands), Grocer Asyln (Neriak, Nektulos), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Caldwel (Hazinak), Grocer Dela (Rivervale), Grocer Delynn (Forkwatch), Grocer Downly (Bobble-by-Water), Grocer Eghis (Kelinar), Grocer Feran (Freeport), Grocer Figgs (Darvar Manor), Grocer Fren (Forkwatch), Grocer Gera (Qeynos), Grocer Greenwater (Fayspire), Grocer Gujan (Highbourne), Grocer Haegermon (Forkwatch), Grocer Holli (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Keith Newbattle (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lillysnaf (Klick'Anon), Grocer Lindora (Tak 'Xiz South), Grocer Lola (Mariel Village), Grocer Lyrrin (the Homelands), Grocer Maxwell (Wymondham), Grocer Novak (Oasis), Grocer Patch (Safitzer's House), Grocer Peltham (Fayspire), Grocer Penelope (Murnf), Grocer Poldark (Trail's End), Grocer Pratchett (Highpass Hold), Grocer Puffstool (the Homelands), Grocer Rythen (Fayspire), Grocer Sala (Odus), Grocer Shortbeard (Gerntar Mines), Grocer Sloan (Blakedown), Grocer Sloan (Misty Thicket), Grocer Spitz (Kara Village), Grocer Stenson (Anu Village), Grocer Strag (Strag's Rest), Grocer Stukthum (Moradhim), Grocer Stumbletoe (Merry-by-Water), Grocer Swiggs (Gerntar Mines), Grocer Tad (Forkwatch), Grocer Talie (Bobble-by-Water), Grocer Tesin (Odus), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Twinkletoes (Merry-by-Water), Grocer Unydae (Kelinar), Grocer Vorlas (Neriak, Nektulos), Grocer Warner (Temple of Light), Grocer Zaranha (Highpass Hold).
 
 ## Arcanablade Zerin's head, item
 Arcanablade Zerin's head: No level requirement. Flags: NO TRADE. Stacks to 999. Value 120 tunar.
@@ -6109,7 +6109,7 @@ Arcane Bolt is sold by: Keeper Zeren (Neriak, Nektulos), Merchant Coridon (Freep
 ## Arcane Bonding, item
 Arcane Bonding: Level required: 46. Classes: Enchanter. Value 1,800 tunar.
 
-Arcane Bonding is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Arcane Bonding is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Arcane Bonding drops from: Himlar, phantom, spirit.
 
@@ -6121,7 +6121,7 @@ Arcane Chest Key is a reward from the quests: "The Polished Field Tunic", "The S
 ## Arcane Grounding, item
 Arcane Grounding: Level required: 54. Classes: Wizard. Value 2,500 tunar.
 
-Arcane Grounding is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Arcane Grounding is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Arcane Grounding drops from: accursed maggot, accursed rat, accursed zombie, ancient drudge, anointed mummy, anointed skeleton, bloodthirsty harpy, gargoyle, gargoyle soldier, gargoyle watcher, kobold scout, kobold shaman, mithril gargoyle, Overseer Durekar, shiran harpy.
 
@@ -6184,7 +6184,7 @@ Arcanist's Staff is a world drop: a random drop in the Plains biome, from creatu
 ## Arch Familiar, item
 Arch Familiar: Level required: 50. Classes: Wizard. Value 8,632 tunar.
 
-Arch Familiar is sold by: Merchant Aldin (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Arch Familiar is sold by: Merchant Aldin (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Archaic Mallet, item
 Archaic Mallet: No level requirement. Flags: NO TRADE. Value 70 tunar.
@@ -6290,7 +6290,7 @@ Arrow of Love: Level required: 1. Flags: NO TRADE. Stacks to 999. Value 134 tuna
 ## arrow, item
 arrow: Level required: 1. Stacks to 9999. Value 3 tunar.
 
-arrow is sold by: Bowsmith Markil (Odus), Bowyer Anderson (Wyndhaven), Bowyer Ariehlle (Fayspire), Bowyer Aymrite (Surefall Glade), Bowyer Backsten (Klick'Anon), Bowyer Chogurt (Grobb), Bowyer Dantwin (Forkwatch), Bowyer Darkin (Moradhim), Bowyer Deadra (the Rathe Mountains), Bowyer Derinthal (Fayspire), Bowyer Derlask (Freeport), Bowyer Derstum (Qeynos), Bowyer Do`Ulthin (Neriak, Nektulos), Bowyer Dobbins (Rivervale), Bowyer Eddy (Qeynos), Bowyer Eoli (Moradhim), Bowyer Fillkner (Surefall Glade), Bowyer Freisha (Freeport), Bowyer Frisbin (Rivervale), Bowyer Graf (Highbourne), Bowyer Hagorth (Bobble-by-Water), Bowyer Hujan (Highbourne), Bowyer Jera (the Rathe Mountains), Bowyer Jerin (Forkwatch), Bowyer Kapop (Merry-by-Water), Bowyer Keelgud (Grobb), Bowyer Kelae (Odus), Bowyer Koll (Freeport), Bowyer Landolen (Fayspire), Bowyer Logan (Murnf), Bowyer Lylora (Fayspire), Bowyer Mattson (Halas), Bowyer Nyran (Fayspire), Bowyer Oakbranch (Highpass Hold), Bowyer Oaktale (Fayspire), Bowyer Oleson (Halas), Bowyer Olivette (Qeynos), Bowyer Quinn (Castle Lightwolf), Bowyer Setherina (Neriak, Nektulos), Bowyer Stend (Highbourne), Bowyer Thunderbolt (Gerntar Mines), Bowyer Tildee (Rivervale), Bowyer Trislin (Muniel's Tea Garden), Bowyer Tristinia (Halas), Bowyer Trueshot (Surefall Glade), Bowyer Ugas (Grobb), Bowyer Ulrish (Neriak, Nektulos), Bowyer Zalfrend (Klick'Anon), Grocer Mudgrub (an instance), Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains), Hunter Golluf (Shon-To Monastery), Smithy Burger (the Rathe Mountains), Smithy Gulkot (Grobb), Smithy Palin (Highpass Hold), Smithy Welspire (Surefall Glade), Weaponsmith Degion (Odus), Weaponsmith Gourell (Moradhim), Weaponsmith Phelon (Odus).
+arrow is sold by: Bowsmith Markil (Odus), Bowyer Anderson (Wyndhaven), Bowyer Ariehlle (Fayspire), Bowyer Aymrite (Surefall Glade), Bowyer Backsten (Klick'Anon), Bowyer Chogurt (Grobb), Bowyer Dantwin (Forkwatch), Bowyer Darkin (Moradhim), Bowyer Deadra (the Rathe Mountains), Bowyer Derinthal (Fayspire), Bowyer Derlask (Freeport), Bowyer Derstum (Qeynos), Bowyer Do`Ulthin (Neriak, Nektulos), Bowyer Dobbins (Rivervale), Bowyer Eddy (Qeynos), Bowyer Eoli (Moradhim), Bowyer Fillkner (Surefall Glade), Bowyer Freisha (Freeport), Bowyer Frisbin (Rivervale), Bowyer Graf (Highbourne), Bowyer Hagorth (Bobble-by-Water), Bowyer Hujan (Highbourne), Bowyer Jera (the Rathe Mountains), Bowyer Jerin (Forkwatch), Bowyer Kapop (Merry-by-Water), Bowyer Keelgud (Grobb), Bowyer Kelae (Odus), Bowyer Koll (Freeport), Bowyer Landolen (Fayspire), Bowyer Logan (Murnf), Bowyer Lylora (Fayspire), Bowyer Mattson (Halas), Bowyer Nyran (Fayspire), Bowyer Oakbranch (Highpass Hold), Bowyer Oaktale (Fayspire), Bowyer Oleson (Halas), Bowyer Olivette (Qeynos), Bowyer Quinn (Castle Lightwolf), Bowyer Setherina (Neriak, Nektulos), Bowyer Stend (Highbourne), Bowyer Thunderbolt (Gerntar Mines), Bowyer Tildee (Rivervale), Bowyer Trislin (Muniel's Tea Garden), Bowyer Tristinia (Halas), Bowyer Trueshot (Surefall Glade), Bowyer Ugas (Grobb), Bowyer Ulrish (Neriak, Nektulos), Bowyer Zalfrend (Klick'Anon), Grocer Mudgrub (the Homelands), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains), Hunter Golluf (Shon-To Monastery), Smithy Burger (the Rathe Mountains), Smithy Gulkot (Grobb), Smithy Palin (Highpass Hold), Smithy Welspire (Surefall Glade), Weaponsmith Degion (Odus), Weaponsmith Gourell (Moradhim), Weaponsmith Phelon (Odus).
 
 arrow is a reward from the quests: "Arms for the Old Road".
 
@@ -49542,7 +49542,7 @@ Autonomy Theory is a reward from the quests: "Psova's Robe".
 ## Avenge, item
 Avenge: Level required: 55. Classes: Cleric. Value 4,589 tunar.
 
-Avenge is sold by: Merchant Acquine (Qeynos), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Utmar (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Avenge is sold by: Merchant Acquine (Qeynos), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Utmar (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Aviak Bracers, item
 Aviak Bracers: Slot: Both forearms (bracers). Level required: 20. Classes: all classes. Races: all races. Stats: +15 AC. Durability 50. Value 317 tunar.

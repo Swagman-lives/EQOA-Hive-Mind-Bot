@@ -559,7 +559,7 @@ Tallon's Rage is found in: Secrets. Level 66. Aggressive.
 Tallon's ward is found in: Secrets. Level 1.
 
 ## Talonmaster Krall, location
-Talonmaster Krall is found in: an instance. Level 30.
+Talonmaster Krall is found in: the Homelands. Level 30.
 
 ## Talvin Cinderbrush, location
 Talvin Cinderbrush is found in: Muniel's Tea Garden. Level 50.
@@ -865,7 +865,7 @@ The Watchman is found in: Isle of Dread, an instance. Level 62 to 64.
 The Watchmen is found in: Isle of Dread. Level 62.
 
 ## Thedruk sentry, location
-Thedruk sentry is found in: an instance. Level 25.
+Thedruk sentry is found in: the Homelands. Level 25.
 
 ## Thelanzelan, location
 Thelanzelan is found in: Salt Mine, an instance. Level 47 to 66.
@@ -892,13 +892,13 @@ Thera Al'Gar is found in: Oasis. Level 35.
 thick coat wolves is found in: Hagley. Level 11.
 
 ## thicket beetle, location
-thicket beetle is found in: an instance. Level 3 to 4. Not aggressive.
+thicket beetle is found in: the Homelands. Level 3 to 4. Not aggressive.
 
 ## thicket viper, location
 thicket viper is found in: Misty Thicket, Rivervale, Runnyeye, Shon-To Monastery, Thedruk. Level 7 to 9.
 
 ## Thicket warden, location
-Thicket warden is found in: an instance. Level 25.
+Thicket warden is found in: the Homelands. Level 25.
 
 ## Thief Granger, location
 Thief Granger is found in: Kara Village. Level 21.
@@ -925,7 +925,7 @@ thornless treant is found in: Jethro's Cast. Level 15. Charmable.
 Thornmage Lirial is found in: Odus. Level 58.
 
 ## Thornwarden Briony, location
-Thornwarden Briony is found in: an instance. Level 30.
+Thornwarden Briony is found in: the Homelands. Level 30.
 
 ## thoughtbleeder, location
 thoughtbleeder is found in: Isle of Dread. Level 55.
@@ -970,10 +970,10 @@ Ti'Rizeth artisan is found in: Odus. Level 52 to 54.
 Ti'Rizeth guardian is found in: Odus. Level 52 to 54.
 
 ## Tidewarden Merrow, location
-Tidewarden Merrow is found in: an instance. Level 30.
+Tidewarden Merrow is found in: the Homelands. Level 30.
 
 ## tidewrack crab, location
-tidewrack crab is found in: an instance. Level 3 to 4. Not aggressive.
+tidewrack crab is found in: the Homelands. Level 3 to 4. Not aggressive.
 
 ## Tier`Dal looter, location
 Tier`Dal looter is found in: Tomb of Kings. Level 32.
@@ -1057,7 +1057,7 @@ Toi Razorbeak is found in: the Plane of Sky. Level 60.
 Tolo Grimsteel is found in: Anu Village. Level 52.
 
 ## tomb beetle, location
-tomb beetle is found in: an instance. Level 2 to 3. Not aggressive.
+tomb beetle is found in: the Homelands. Level 2 to 3. Not aggressive.
 
 ## tomb keeper, location
 tomb keeper is found in: Forkwatch. Level 45. Aggressive, undead.
@@ -1066,10 +1066,10 @@ tomb keeper is found in: Forkwatch. Level 45. Aggressive, undead.
 tomb rat is found in: Collonridge Cemetary, Hagley, Highbourne, Shon-To Monastery. Level 7 to 15.
 
 ## Tomb Robber Sela, location
-Tomb Robber Sela is found in: an instance. Level 5. Aggressive.
+Tomb Robber Sela is found in: the Homelands. Level 5. Aggressive.
 
 ## Tomb sentinel, location
-Tomb sentinel is found in: an instance. Level 25.
+Tomb sentinel is found in: the Homelands. Level 25.
 
 ## tomb serpent, location
 tomb serpent is found in: the Rathe Mountains. Level 51 to 55.
@@ -1129,7 +1129,7 @@ tower guard is found in: Darvar Manor. Level 20.
 tower servant is found in: Darvar Manor. Level 20 to 35. Not aggressive.
 
 ## Tower watcher, location
-Tower watcher is found in: an instance. Level 25.
+Tower watcher is found in: the Homelands. Level 25.
 
 ## toxic breath, location
 toxic breath is found in: Odus, an instance. Level 57 to 63. Charmable.
@@ -1417,7 +1417,7 @@ Trukat is found in: Frosteye Valley. Level 10.
 Trulan is found in: Fayspire. Level 35.
 
 ## Truthbearer Haldric Ironbrow, location
-Truthbearer Haldric Ironbrow is found in: an instance. Level 14. Aggressive.
+Truthbearer Haldric Ironbrow is found in: the Homelands. Level 14. Aggressive.
 
 ## Tsekar Kelriss, location
 Tsekar Kelriss is found in: The Green Rift. Level 31.
@@ -1447,16 +1447,16 @@ Tulla Milkrose is found in: Blakedown. Level 30.
 Tunare is found in: Freeport. Level 70.
 
 ## tunnel beetle, location
-tunnel beetle is found in: an instance. Level 2 to 3. Not aggressive.
+tunnel beetle is found in: the Homelands. Level 2 to 3. Not aggressive.
 
 ## tunnel rat, location
-tunnel rat is found in: an instance. Level 2 to 3. Not aggressive.
+tunnel rat is found in: the Homelands. Level 2 to 3. Not aggressive.
 
 ## Tunnelrunner Chisk, location
-Tunnelrunner Chisk is found in: an instance. Level 30.
+Tunnelrunner Chisk is found in: the Homelands. Level 30.
 
 ## Tunnelwarden Brokk Deepdelve, location
-Tunnelwarden Brokk Deepdelve is found in: an instance. Level 40.
+Tunnelwarden Brokk Deepdelve is found in: the Homelands. Level 40.
 
 ## Turkey King, location
 Turkey King is found in: Blackwater. Level 64.

@@ -245,7 +245,7 @@ Every `#`, `##` or `###` heading starts a new searchable entry. Keep one topic p
 (zones, NPCs, items, spells). Put `<!-- license: CC-BY-SA-4.0 -->` (or whatever applies) at the top of each file.
 Imported wiki text keeps its original license. Files starting with `_` are skipped. See `kb/shared/_example.md`.
 
-`kb/classic/` holds Classic's game data (quests, drops, items, merchants, spells, masteries, recipes, factions, NPC
+`kb/classic/` holds Classic's game data (races and classes, quests, drops, items, merchants, spells, masteries, recipes, factions, NPC
 locations, fishing, teleports, buff stacking, stats, lycanthropy) and `kb/sandstorm/` Sandstorm's (items, NPCs and drops, quests and
 walkthroughs, zones, XP camps, achievements, rare encounters, guides). `kb/live/` holds the guides of the live-era
 forum EQoA Quest, Lore, & More... restated as facts. The bot uses those only when nothing current answers a question,

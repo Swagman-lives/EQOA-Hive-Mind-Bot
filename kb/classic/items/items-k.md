@@ -375,7 +375,7 @@ Kinetic Bracelet is a reward from the quests: "The Monk Tower".
 ## Kinetic Mixture, item
 Kinetic Mixture: Level required: 55. Classes: Alchemist. Races: Human, Elf, Dark Elf, Gnome, Erudite, Froglok. Value 2,593 tunar.
 
-Kinetic Mixture is sold by: Alchemist Fromel (Klick'Anon), Chemist Carla (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Kinetic Mixture is sold by: Alchemist Fromel (Klick'Anon), Chemist Carla (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Kinetic Potion, item
 Kinetic Potion: Slot: Bow. Weapon type: Thrown. Level required: 55. Classes: Alchemist. Races: all races. Use effect: Target, Decrease Hitpoints by 1256 ; Increase 15% based on WIS. Durability 50. Stacks to 9999. No vendor value.
@@ -456,7 +456,7 @@ Kite Shield Mold is used in the recipes (continued): Zoisite Brellium Kite Shiel
 ## Kithacor Circle, item
 Kithacor Circle: Level required: 60. Classes: Druid. Value 5,000 tunar.
 
-Kithacor Circle is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Kithacor Circle is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Kithgrin's talisman, item
 Kithgrin's talisman: Level required: 50. Use effect: Self, Teleport to Cazic Thule's Estate. Flags: LORE (only one at a time), NO TRADE. No vendor value.

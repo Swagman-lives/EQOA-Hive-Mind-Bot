@@ -187,7 +187,7 @@ Neshki Widdlewick is found in: Klick'Anon. Level 30.
 Neskar the Deep is found in: the Rathe Mountains. Level 12.
 
 ## Netmender Ishiko, location
-Netmender Ishiko is found in: an instance. Level 25. Merchant.
+Netmender Ishiko is found in: the Homelands. Level 25. Merchant.
 
 ## Nianfi, location
 Nianfi is found in: Freeport. Level 10.
@@ -226,7 +226,7 @@ nightmare spirit is found in: Odus. Level 40. Undead.
 nightmare wolf is found in: Odus. Level 37 to 41.
 
 ## Nightpelt, location
-Nightpelt is found in: an instance. Level 5. Aggressive.
+Nightpelt is found in: the Homelands. Level 5. Aggressive.
 
 ## Nightseer Kevros, location
 Nightseer Kevros is found in: Sycamore Joy's Rest. Level 49.

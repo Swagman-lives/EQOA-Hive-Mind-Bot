@@ -121,7 +121,7 @@ Hallowed Mace is a world drop: a random drop in any biome (generic loot table), 
 ## Hallowed Might, item
 Hallowed Might: Level required: 51. Classes: Paladin. Value 2,500 tunar.
 
-Hallowed Might is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Hallowed Might is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Hallowed Might drops from: accursed maggot, accursed rat, accursed zombie, anointed mummy, anointed skeleton, Battlewretched Ghoul, Envaric skeleton, Envaric zombie, Fallen Knight, gargoyle servant, Himlar, Ithwutet, Jal'Raeth champion, Jal'Raeth channeler, Jal'Raeth commoner, Jal'Raeth knight, Jal'Raeth noble, The Ancient One, Warspine Champion, Xinnalanagus.
 
@@ -259,7 +259,7 @@ Hammer of Virtue is a reward from the quests: "The Paladin's Reward, Level 40".
 ## Hand of Bertoxxulous, item
 Hand of Bertoxxulous: Level required: 60. Classes: Shadow Knight. Value 8,632 tunar.
 
-Hand of Bertoxxulous is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Hand of Bertoxxulous is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Hand of Hate, item
 Hand of Hate: Level required: 34. Classes: Shadow Knight. Value 1,002 tunar.
@@ -408,12 +408,12 @@ Hardened Ant Carapace drops from: black ant guard, black ant leafcutter, red ant
 ## Hardened Boots, item
 Hardened Boots: Slot: Feet. Level required: 20. Classes: Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric, Alchemist. Races: all races. Stats: +20 AC. Durability 50. Value 405 tunar.
 
-Hardened Boots is sold by: Hidebinder Ssilith (an instance), Hidecutter Vess (an instance), Loren McKibbin (Halas), Netmender Ishiko (an instance), Ragpicker Tikka (an instance), Seamster Trilly (Moradhim), Tailor Akesson (Halas), Tailor Anya (Muniel's Tea Garden), Tailor Bariston (Freeport), Tailor Blackhide (Fayspire), Tailor Chloe (Moradhim), Tailor Cristiano (Surefall Glade), Tailor Farlake (Fayspire), Tailor Grug (Grobb), Tailor Jarsil Fiwyll (Fayspire), Tailor Khorn (Qeynos), Tailor Loxen (Surefall Glade), Tailor Moonray (Bobble-by-Water), Tailor Nokar (Klick'Anon), Tailor Stocker (Bobble-by-Water), Tailor Theris (Neriak, Nektulos), Tailor Vali (Rivervale), Tailor Walth (the Rathe Mountains), Tailor Weynia (Northern Ro), Tailor Yuhao (Highbourne).
+Hardened Boots is sold by: Hidebinder Ssilith (the Homelands), Hidecutter Vess (the Homelands), Loren McKibbin (Halas), Netmender Ishiko (the Homelands), Ragpicker Tikka (the Homelands), Seamster Trilly (Moradhim), Tailor Akesson (Halas), Tailor Anya (Muniel's Tea Garden), Tailor Bariston (Freeport), Tailor Blackhide (Fayspire), Tailor Chloe (Moradhim), Tailor Cristiano (Surefall Glade), Tailor Farlake (Fayspire), Tailor Grug (Grobb), Tailor Jarsil Fiwyll (Fayspire), Tailor Khorn (Qeynos), Tailor Loxen (Surefall Glade), Tailor Moonray (Bobble-by-Water), Tailor Nokar (Klick'Anon), Tailor Stocker (Bobble-by-Water), Tailor Theris (Neriak, Nektulos), Tailor Vali (Rivervale), Tailor Walth (the Rathe Mountains), Tailor Weynia (Northern Ro), Tailor Yuhao (Highbourne).
 
 ## Hardened Bracers, item
 Hardened Bracers: Slot: Both forearms (bracers). Level required: 20. Classes: Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric, Alchemist. Races: all races. Stats: +30 AC. Durability 50. Value 429 tunar.
 
-Hardened Bracers is sold by: Armorer Lina (Odus), Armorer Nelson (Blackwater), Armorer Renold (Muniel's Tea Garden), Armorer Serenai (Odus), Armorer Twoforger (Gerntar Mines), Armorer Wells (Castle Lightwolf), Hidebinder Ssilith (an instance), Hidecutter Vess (an instance), Loren McKibbin (Halas), Netmender Ishiko (an instance), Ragpicker Tikka (an instance), Seamster Trilly (Moradhim), Tailor Akesson (Halas), Tailor Anya (Muniel's Tea Garden), Tailor Bariston (Freeport), Tailor Blackhide (Fayspire), Tailor Chloe (Moradhim), Tailor Cristiano (Surefall Glade), Tailor Farlake (Fayspire), Tailor Grug (Grobb), Tailor Jarsil Fiwyll (Fayspire), Tailor Khorn (Qeynos), Tailor Loxen (Surefall Glade), Tailor Moonray (Bobble-by-Water), Tailor Nokar (Klick'Anon), Tailor Stocker (Bobble-by-Water), Tailor Theris (Neriak, Nektulos), Tailor Vali (Rivervale), Tailor Walth (the Rathe Mountains), Tailor Weynia (Northern Ro), Tailor Yuhao (Highbourne).
+Hardened Bracers is sold by: Armorer Lina (Odus), Armorer Nelson (Blackwater), Armorer Renold (Muniel's Tea Garden), Armorer Serenai (Odus), Armorer Twoforger (Gerntar Mines), Armorer Wells (Castle Lightwolf), Hidebinder Ssilith (the Homelands), Hidecutter Vess (the Homelands), Loren McKibbin (Halas), Netmender Ishiko (the Homelands), Ragpicker Tikka (the Homelands), Seamster Trilly (Moradhim), Tailor Akesson (Halas), Tailor Anya (Muniel's Tea Garden), Tailor Bariston (Freeport), Tailor Blackhide (Fayspire), Tailor Chloe (Moradhim), Tailor Cristiano (Surefall Glade), Tailor Farlake (Fayspire), Tailor Grug (Grobb), Tailor Jarsil Fiwyll (Fayspire), Tailor Khorn (Qeynos), Tailor Loxen (Surefall Glade), Tailor Moonray (Bobble-by-Water), Tailor Nokar (Klick'Anon), Tailor Stocker (Bobble-by-Water), Tailor Theris (Neriak, Nektulos), Tailor Vali (Rivervale), Tailor Walth (the Rathe Mountains), Tailor Weynia (Northern Ro), Tailor Yuhao (Highbourne).
 
 ## Hardened Clay Armguard, item
 Hardened Clay Armguard: Slot: Shield. Level required: 12. Classes: Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Druid, Shaman, Cleric. Races: all races. Stats: +56 AC. Durability 50. Value 312 tunar.
@@ -434,12 +434,12 @@ Hardened Dragonfly Carapace drops from: jade hornfly.
 ## Hardened Gloves, item
 Hardened Gloves: Slot: Hands. Level required: 20. Classes: Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric, Alchemist. Races: all races. Stats: +30 AC. Durability 50. Value 429 tunar.
 
-Hardened Gloves is sold by: Hidebinder Ssilith (an instance), Hidecutter Vess (an instance), Netmender Ishiko (an instance), Ragpicker Tikka (an instance), Seamster Trilly (Moradhim), Tailor Akesson (Halas), Tailor Bariston (Freeport), Tailor Blackhide (Fayspire), Tailor Chloe (Moradhim), Tailor Cristiano (Surefall Glade), Tailor Farlake (Fayspire), Tailor Grug (Grobb), Tailor Jarsil Fiwyll (Fayspire), Tailor Khorn (Qeynos), Tailor Loxen (Surefall Glade), Tailor Moonray (Bobble-by-Water), Tailor Nokar (Klick'Anon), Tailor Stocker (Bobble-by-Water), Tailor Theris (Neriak, Nektulos), Tailor Vali (Rivervale), Tailor Walth (the Rathe Mountains), Tailor Weynia (Northern Ro), Tailor Yuhao (Highbourne).
+Hardened Gloves is sold by: Hidebinder Ssilith (the Homelands), Hidecutter Vess (the Homelands), Netmender Ishiko (the Homelands), Ragpicker Tikka (the Homelands), Seamster Trilly (Moradhim), Tailor Akesson (Halas), Tailor Bariston (Freeport), Tailor Blackhide (Fayspire), Tailor Chloe (Moradhim), Tailor Cristiano (Surefall Glade), Tailor Farlake (Fayspire), Tailor Grug (Grobb), Tailor Jarsil Fiwyll (Fayspire), Tailor Khorn (Qeynos), Tailor Loxen (Surefall Glade), Tailor Moonray (Bobble-by-Water), Tailor Nokar (Klick'Anon), Tailor Stocker (Bobble-by-Water), Tailor Theris (Neriak, Nektulos), Tailor Vali (Rivervale), Tailor Walth (the Rathe Mountains), Tailor Weynia (Northern Ro), Tailor Yuhao (Highbourne).
 
 ## Hardened Helm, item
 Hardened Helm: Slot: Head. Level required: 20. Classes: Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric, Alchemist. Races: all races. Stats: +16 AC. Durability 50. Value 393 tunar.
 
-Hardened Helm is sold by: Hidebinder Ssilith (an instance), Hidecutter Vess (an instance), Loren McKibbin (Halas), Netmender Ishiko (an instance), Ragpicker Tikka (an instance), Seamster Trilly (Moradhim), Tailor Akesson (Halas), Tailor Anya (Muniel's Tea Garden), Tailor Bariston (Freeport), Tailor Blackhide (Fayspire), Tailor Chloe (Moradhim), Tailor Cristiano (Surefall Glade), Tailor Farlake (Fayspire), Tailor Grug (Grobb), Tailor Jarsil Fiwyll (Fayspire), Tailor Khorn (Qeynos), Tailor Loxen (Surefall Glade), Tailor Moonray (Bobble-by-Water), Tailor Nokar (Klick'Anon), Tailor Stocker (Bobble-by-Water), Tailor Theris (Neriak, Nektulos), Tailor Vali (Rivervale), Tailor Walth (the Rathe Mountains), Tailor Weynia (Northern Ro), Tailor Yuhao (Highbourne).
+Hardened Helm is sold by: Hidebinder Ssilith (the Homelands), Hidecutter Vess (the Homelands), Loren McKibbin (Halas), Netmender Ishiko (the Homelands), Ragpicker Tikka (the Homelands), Seamster Trilly (Moradhim), Tailor Akesson (Halas), Tailor Anya (Muniel's Tea Garden), Tailor Bariston (Freeport), Tailor Blackhide (Fayspire), Tailor Chloe (Moradhim), Tailor Cristiano (Surefall Glade), Tailor Farlake (Fayspire), Tailor Grug (Grobb), Tailor Jarsil Fiwyll (Fayspire), Tailor Khorn (Qeynos), Tailor Loxen (Surefall Glade), Tailor Moonray (Bobble-by-Water), Tailor Nokar (Klick'Anon), Tailor Stocker (Bobble-by-Water), Tailor Theris (Neriak, Nektulos), Tailor Vali (Rivervale), Tailor Walth (the Rathe Mountains), Tailor Weynia (Northern Ro), Tailor Yuhao (Highbourne).
 
 ## Hardened Iron Chain, item
 Hardened Iron Chain: Slot: Neck. Level required: 22. Classes: all classes. Races: all races. Stats: +50 AC. Durability 50. Value 1,302 tunar.
@@ -456,7 +456,7 @@ Hardened Kelp Wand is a world drop: a random drop in the Marine biome, from crea
 ## Hardened Leggings, item
 Hardened Leggings: Slot: Legs. Level required: 20. Classes: Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric, Alchemist. Races: all races. Stats: +40 AC. Durability 50. Value 456 tunar.
 
-Hardened Leggings is sold by: Hidebinder Ssilith (an instance), Hidecutter Vess (an instance), Loren McKibbin (Halas), Netmender Ishiko (an instance), Ragpicker Tikka (an instance), Seamster Trilly (Moradhim), Tailor Akesson (Halas), Tailor Anya (Muniel's Tea Garden), Tailor Bariston (Freeport), Tailor Blackhide (Fayspire), Tailor Chloe (Moradhim), Tailor Cristiano (Surefall Glade), Tailor Farlake (Fayspire), Tailor Grug (Grobb), Tailor Jarsil Fiwyll (Fayspire), Tailor Khorn (Qeynos), Tailor Loxen (Surefall Glade), Tailor Moonray (Bobble-by-Water), Tailor Nokar (Klick'Anon), Tailor Stocker (Bobble-by-Water), Tailor Theris (Neriak, Nektulos), Tailor Vali (Rivervale), Tailor Walth (the Rathe Mountains), Tailor Weynia (Northern Ro), Tailor Yuhao (Highbourne).
+Hardened Leggings is sold by: Hidebinder Ssilith (the Homelands), Hidecutter Vess (the Homelands), Loren McKibbin (Halas), Netmender Ishiko (the Homelands), Ragpicker Tikka (the Homelands), Seamster Trilly (Moradhim), Tailor Akesson (Halas), Tailor Anya (Muniel's Tea Garden), Tailor Bariston (Freeport), Tailor Blackhide (Fayspire), Tailor Chloe (Moradhim), Tailor Cristiano (Surefall Glade), Tailor Farlake (Fayspire), Tailor Grug (Grobb), Tailor Jarsil Fiwyll (Fayspire), Tailor Khorn (Qeynos), Tailor Loxen (Surefall Glade), Tailor Moonray (Bobble-by-Water), Tailor Nokar (Klick'Anon), Tailor Stocker (Bobble-by-Water), Tailor Theris (Neriak, Nektulos), Tailor Vali (Rivervale), Tailor Walth (the Rathe Mountains), Tailor Weynia (Northern Ro), Tailor Yuhao (Highbourne).
 
 ## Hardened Mace, item
 Hardened Mace: Slot: Primary. Weapon type: 1H Blunt. Damage 110. No level requirement. Classes: Druid, Shaman, Cleric. Races: all races. Stats: +5 WIS, +20 Power. Durability 50. Value 241 tunar.
@@ -486,7 +486,7 @@ Hardened Spider Carapace drops from: giant black widow, vineweb spiderling.
 ## Hardened Tunic, item
 Hardened Tunic: Slot: Chest. Level required: 20. Classes: Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric, Alchemist. Races: all races. Stats: +60 AC. Durability 50. Value 510 tunar.
 
-Hardened Tunic is sold by: Hidebinder Ssilith (an instance), Hidecutter Vess (an instance), Loren McKibbin (Halas), Netmender Ishiko (an instance), Ragpicker Tikka (an instance), Seamster Trilly (Moradhim), Tailor Akesson (Halas), Tailor Anya (Muniel's Tea Garden), Tailor Bariston (Freeport), Tailor Blackhide (Fayspire), Tailor Chloe (Moradhim), Tailor Cristiano (Surefall Glade), Tailor Farlake (Fayspire), Tailor Grug (Grobb), Tailor Jarsil Fiwyll (Fayspire), Tailor Khorn (Qeynos), Tailor Loxen (Surefall Glade), Tailor Moonray (Bobble-by-Water), Tailor Nokar (Klick'Anon), Tailor Stocker (Bobble-by-Water), Tailor Theris (Neriak, Nektulos), Tailor Vali (Rivervale), Tailor Walth (the Rathe Mountains), Tailor Weynia (Northern Ro), Tailor Yuhao (Highbourne).
+Hardened Tunic is sold by: Hidebinder Ssilith (the Homelands), Hidecutter Vess (the Homelands), Loren McKibbin (Halas), Netmender Ishiko (the Homelands), Ragpicker Tikka (the Homelands), Seamster Trilly (Moradhim), Tailor Akesson (Halas), Tailor Anya (Muniel's Tea Garden), Tailor Bariston (Freeport), Tailor Blackhide (Fayspire), Tailor Chloe (Moradhim), Tailor Cristiano (Surefall Glade), Tailor Farlake (Fayspire), Tailor Grug (Grobb), Tailor Jarsil Fiwyll (Fayspire), Tailor Khorn (Qeynos), Tailor Loxen (Surefall Glade), Tailor Moonray (Bobble-by-Water), Tailor Nokar (Klick'Anon), Tailor Stocker (Bobble-by-Water), Tailor Theris (Neriak, Nektulos), Tailor Vali (Rivervale), Tailor Walth (the Rathe Mountains), Tailor Weynia (Northern Ro), Tailor Yuhao (Highbourne).
 
 ## Hardened Wasp Carapace, item
 Hardened Wasp Carapace: No level requirement. Stacks to 999. Value 91 tunar.
@@ -587,7 +587,7 @@ Harmony's Sword is a reward from the quests: "A Good Neighbor", "A Name Not Thie
 ## Harmony, item
 Harmony: Level required: 55. Classes: Bard. Races: Human, Elf, Froglok. Value 2,593 tunar.
 
-Harmony is sold by: Merchant Cordon (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Harmony is sold by: Merchant Cordon (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Harness of the Drowned Legion, item
 Harness of the Drowned Legion: Slot: Belt. Level required: 60. Classes: Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue. Races: all races. Stats: +30 STR, +12 AGI, +125 HP, +59 AC. Flags: LORE (only one at a time). Durability 62. Value 3,614 tunar.
@@ -769,14 +769,14 @@ Headband of the Tornado: Slot: Head. Level required: 49. Classes: Monk. Races: a
 ## Heal, item
 Heal: Level required: 54. Classes: Monk. Value 2,500 tunar.
 
-Heal is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Heal is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Heal drops from: accursed maggot, accursed rat, accursed zombie, ancient drudge, anointed mummy, anointed skeleton, bloodthirsty harpy, gargoyle, gargoyle soldier, gargoyle watcher, kobold scout, kobold shaman, mithril gargoyle, Overseer Durekar, shiran harpy.
 
 ## Healbot's Cog, item
 Healbot's Cog: Level required: 1. Flags: LORE (only one at a time), NO TRADE. No vendor value.
 
-Healbot's Cog is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Healbot's Cog is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Healer boots, item
 Healer boots: Slot: Feet. Level required: 60. Classes: all classes. Races: all races. Stats: +110 AC. Flags: NO TRADE. Durability 65. Value 2,500 tunar.
@@ -1807,7 +1807,9 @@ Heartwood Shield is a world drop: a random drop in any biome (generic loot table
 ## hearty bread, item
 hearty bread: Level required: 10. Stats: +10 HP regen. Stacks to 50. Value 80 tunar.
 
-hearty bread is sold by: Barkeep Dunk (Grobb), Bartender Grag (Mt. Hatespike), faerie grocer (Twisted Tower), Grocer Appleby (Qeynos), Grocer Bagby (Forkwatch), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Brassnose (an instance), Grocer Briar (Safitzer's House), Grocer Bulgash (an instance), Grocer Bulka (an instance), Grocer Caldwel (Hazinak), Grocer Calinet (Freeport), Grocer Chopo (Merry-by-Water), Grocer Darkcarver (Gerntar Mines), Grocer Delynn (Forkwatch), Grocer Demelza (Trail's End), Grocer Deorda (Highbourne), Grocer Derg (the Rathe Mountains), Grocer Dewberry (an instance), Grocer Dinkin (Misty Thicket), Grocer Donlo Antala (Merry-by-Water), Grocer Downly (Bobble-by-Water), Grocer Droel (Neriak, Nektulos), Grocer Eghis (Kelinar), Grocer Figgs (Darvar Manor), Grocer Flicker (an instance), Grocer Fren (Forkwatch), Grocer G`Zar (Neriak, Nektulos), Grocer Guzzlewugs (Klick'Anon), Grocer Gwynn (Tak 'Xiz South), Grocer Haegermon (Forkwatch), Grocer Hannibal (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Kelpa (an instance), Grocer Kyoko (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lola (Mariel Village), Grocer Lyrrin (an instance), Grocer Marq (Blakedown), Grocer Marrowby (an instance), Grocer Mary (Surefall Glade), Grocer Maxwell (Wymondham), Grocer Miyanne (an instance), Grocer Modeb (Odus), Grocer Mortinson (Temple of Light), Grocer Mudgrub (an instance), Grocer Nethelia (Fayspire), Grocer Nettlewick (an instance), Grocer Nibbla (an instance), Grocer Novak (Oasis), Grocer Peltham (Fayspire), Grocer Pemmi (an instance), Grocer Penelope (Murnf), Grocer Pilsnay (Odus), Grocer Pippkin (an instance), Grocer Pratchett (Highpass Hold), Grocer Puffstool (an instance), Grocer Quilto (Merry-by-Water), Grocer Redders (Rivervale), Grocer Renold (Strag's Rest), Grocer Saelun (an instance), Grocer Skarn (an instance), Grocer Skreel (an instance), Grocer Slimfinger (Merry-by-Water), Grocer Snaggle (an instance), Grocer Snivvet (an instance), Grocer Spitz (Kara Village), Grocer Sskaya (an instance), Grocer Stenson (Anu Village), Grocer Swiggs (Gerntar Mines), Grocer Talie (Bobble-by-Water), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Unydae (Kelinar), Grocer Willowmere (an instance), Grocer Wolin (Moradhim), Grocer Zaranha (Highpass Hold), Grocer Zurt (the Rathe Mountains).
+hearty bread is sold by: Barkeep Dunk (Grobb), Bartender Grag (Mt. Hatespike), faerie grocer (Twisted Tower), Grocer Appleby (Qeynos), Grocer Bagby (Forkwatch), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Brassnose (the Homelands), Grocer Briar (Safitzer's House), Grocer Bulgash (the Homelands), Grocer Bulka (the Homelands), Grocer Caldwel (Hazinak), Grocer Calinet (Freeport), Grocer Chopo (Merry-by-Water), Grocer Darkcarver (Gerntar Mines), Grocer Delynn (Forkwatch), Grocer Demelza (Trail's End), Grocer Deorda (Highbourne), Grocer Derg (the Rathe Mountains), Grocer Dewberry (the Homelands), Grocer Dinkin (Misty Thicket), Grocer Donlo Antala (Merry-by-Water), Grocer Downly (Bobble-by-Water), Grocer Droel (Neriak, Nektulos), Grocer Eghis (Kelinar), Grocer Figgs (Darvar Manor), Grocer Flicker (the Homelands), Grocer Fren (Forkwatch), Grocer G`Zar (Neriak, Nektulos), Grocer Guzzlewugs (Klick'Anon), Grocer Gwynn (Tak 'Xiz South), Grocer Haegermon (Forkwatch), Grocer Hannibal (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Kelpa (the Homelands), Grocer Kyoko (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lola (Mariel Village), Grocer Lyrrin (the Homelands), Grocer Marq (Blakedown), Grocer Marrowby (the Homelands), Grocer Mary (Surefall Glade), Grocer Maxwell (Wymondham), Grocer Miyanne (the Homelands), Grocer Modeb (Odus), Grocer Mortinson (Temple of Light), Grocer Mudgrub (the Homelands), Grocer Nethelia (Fayspire), Grocer Nettlewick (the Homelands), Grocer Nibbla (the Homelands), Grocer Novak (Oasis), Grocer Peltham (Fayspire), Grocer Pemmi (the Homelands), Grocer Penelope (Murnf), Grocer Pilsnay (Odus), Grocer Pippkin (the Homelands), Grocer Pratchett (Highpass Hold), Grocer Puffstool (the Homelands), Grocer Quilto (Merry-by-Water), Grocer Redders (Rivervale), Grocer Renold (Strag's Rest), Grocer Saelun (the Homelands), Grocer Skarn (the Homelands), Grocer Skreel (the Homelands), Grocer Slimfinger (Merry-by-Water), Grocer Snaggle (the Homelands), Grocer Snivvet (the Homelands), Grocer Spitz (Kara Village), Grocer Sskaya (the Homelands), Grocer Stenson (Anu Village), Grocer Swiggs (Gerntar Mines), Grocer Talie (Bobble-by-Water), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Unydae (Kelinar), Grocer Willowmere (the Homelands), Grocer Wolin (Moradhim).
+
+hearty bread is sold by (continued): Grocer Zaranha (Highpass Hold), Grocer Zurt (the Rathe Mountains).
 
 ## heated stone, item
 heated stone: No level requirement. Stacks to 999. Value 231 tunar.
@@ -1910,87 +1912,87 @@ Heightened Mind: Level required: 49. Classes: Wizard. Flags: LORE (only one at a
 ## Heirloom Ascendant Staff, item
 Heirloom Ascendant Staff: Slot: Two-handed. Weapon type: 2H Blunt. Level required: 1. Classes: Monk. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Monk, twohand.
 
-Heirloom Ascendant Staff is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Ascendant Staff is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Axe of Innocence, item
 Heirloom Axe of Innocence: Slot: Secondary. Weapon type: 1H Slash. Level required: 1. Classes: Ranger. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Ranger, main.
 
-Heirloom Axe of Innocence is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Axe of Innocence is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Axe of Purity, item
 Heirloom Axe of Purity: Slot: Secondary. Weapon type: 1H Slash. Level required: 1. Classes: Ranger. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Ranger, main.
 
-Heirloom Axe of Purity is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Axe of Purity is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Azure Knight's Cape, item
 Heirloom Azure Knight's Cape: Level required: 1. Flags: NO TRADE. No vendor value.
 
-Heirloom Azure Knight's Cape is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Azure Knight's Cape is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Ballad of Mithril, item
 Heirloom Ballad of Mithril: Slot: Secondary. Weapon type: 1H Slash. Level required: 1. Classes: Bard. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Bard, main.
 
-Heirloom Ballad of Mithril is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Ballad of Mithril is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Bedlam, item
 Heirloom Bedlam: Slot: Primary. Weapon type: 1H Blunt. Level required: 1. Classes: Druid. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Druid, main.
 
-Heirloom Bedlam is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Bedlam is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Beheader of Isthiak, item
 Heirloom Beheader of Isthiak: Slot: Two-handed. Weapon type: 2H Slash. Level required: 1. Classes: Shadow Knight. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Shadow Knight, twohand.
 
-Heirloom Beheader of Isthiak is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Beheader of Isthiak is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Belt, item
 Heirloom Belt: Slot: Belt. Level required: 1. Classes: Warrior. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Warrior, waist.
 
-Heirloom Belt is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Belt is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Blacktongue, item
 Heirloom Blacktongue: Slot: Secondary. Weapon type: 1H Pierce. Level required: 1. Classes: Rogue. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Rogue, main.
 
-Heirloom Blacktongue is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Blacktongue is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Blade of Innocence, item
 Heirloom Blade of Innocence: Slot: Secondary. Weapon type: 1H Slash. Level required: 1. Classes: Ranger. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Ranger, main.
 
-Heirloom Blade of Innocence is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Blade of Innocence is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Blade of Purity, item
 Heirloom Blade of Purity: Slot: Secondary. Weapon type: 1H Slash. Level required: 1. Classes: Ranger. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Ranger, main.
 
-Heirloom Blade of Purity is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Blade of Purity is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Boots, item
 Heirloom Boots: Slot: Feet. Level required: 1. Classes: Warrior. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Warrior, feet.
 
-Heirloom Boots is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Boots is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Bracelet, item
 Heirloom Bracelet: Slot: Forearm (bracelet). Level required: 1. Classes: Warrior. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Warrior, bracelet.
 
-Heirloom Bracelet is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Bracelet is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Bracers, item
 Heirloom Bracers: Slot: Both forearms (bracers). Level required: 1. Classes: Warrior. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Warrior, bracers.
 
-Heirloom Bracers is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Bracers is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Chestguard, item
 Heirloom Chestguard: Slot: Chest. Level required: 1. Classes: Warrior. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Warrior, chest.
 
-Heirloom Chestguard is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Chestguard is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Claws of Insurrection, item
 Heirloom Claws of Insurrection: Slot: Secondary. Weapon type: 1H Slash. Level required: 1. Classes: Monk. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Monk, main.
 
-Heirloom Claws of Insurrection is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Claws of Insurrection is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Claws of Mayhem, item
 Heirloom Claws of Mayhem: Slot: Secondary. Weapon type: 1H Slash. Level required: 1. Classes: Ranger. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Ranger, main.
 
-Heirloom Claws of Mayhem is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Claws of Mayhem is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Crimson Cloak, item
 Heirloom Crimson Cloak: Level required: 1. Flags: NO TRADE. No vendor value.
@@ -2001,17 +2003,17 @@ Heirloom Crown of Twisted Virtue: Slot: Head. Level required: 1. Classes: Shadow
 ## Heirloom Crystalmana Crosier, item
 Heirloom Crystalmana Crosier: Slot: Two-handed. Weapon type: 2H Blunt. Level required: 1. Classes: Magician. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Magician, twohand.
 
-Heirloom Crystalmana Crosier is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Crystalmana Crosier is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Dagger of Bloodletting, item
 Heirloom Dagger of Bloodletting: Slot: Secondary. Weapon type: 1H Pierce. Level required: 1. Classes: Rogue. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Rogue, main.
 
-Heirloom Dagger of Bloodletting is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Dagger of Bloodletting is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Downfall, item
 Heirloom Downfall: Slot: Two-handed. Weapon type: 2H Pierce. Level required: 1. Classes: Shadow Knight. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Shadow Knight, twohand.
 
-Heirloom Downfall is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Downfall is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Dreadlord's Cape, item
 Heirloom Dreadlord's Cape: Level required: 1. Flags: NO TRADE. No vendor value.
@@ -2022,17 +2024,17 @@ Heirloom Dreadlord's Mantle: Level required: 1. Flags: NO TRADE. No vendor value
 ## Heirloom Earring, item
 Heirloom Earring: Slot: Earring. Level required: 1. Classes: Warrior. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Warrior, ear.
 
-Heirloom Earring is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Earring is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Enlightened Staff, item
 Heirloom Enlightened Staff: Slot: Two-handed. Weapon type: 2H Blunt. Level required: 1. Classes: Necromancer. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Necromancer, twohand.
 
-Heirloom Enlightened Staff is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Enlightened Staff is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Ethereal Hammer, item
 Heirloom Ethereal Hammer: Slot: Primary. Weapon type: 1H Blunt. Level required: 1. Classes: Cleric. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Cleric, main.
 
-Heirloom Ethereal Hammer is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Ethereal Hammer is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Fang of the Wolf, item
 Heirloom Fang of the Wolf: Level required: 1. Flags: NO TRADE. No vendor value.
@@ -2040,7 +2042,7 @@ Heirloom Fang of the Wolf: Level required: 1. Flags: NO TRADE. No vendor value.
 ## Heirloom Foereaver, item
 Heirloom Foereaver: Slot: Two-handed. Weapon type: 2H Slash. Level required: 1. Classes: Warrior. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Warrior, twohand.
 
-Heirloom Foereaver is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Foereaver is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Forest Cloak, item
 Heirloom Forest Cloak: Level required: 1. Flags: NO TRADE. No vendor value.
@@ -2048,12 +2050,12 @@ Heirloom Forest Cloak: Level required: 1. Flags: NO TRADE. No vendor value.
 ## Heirloom Furious Revenge, item
 Heirloom Furious Revenge: Slot: Secondary. Weapon type: 1H Pierce. Level required: 1. Classes: Rogue. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Rogue, main.
 
-Heirloom Furious Revenge is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Furious Revenge is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Gauntlets, item
 Heirloom Gauntlets: Slot: Hands. Level required: 1. Classes: Warrior. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Warrior, hands.
 
-Heirloom Gauntlets is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Gauntlets is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Gilded Cloak, item
 Heirloom Gilded Cloak: Level required: 1. Flags: NO TRADE. No vendor value.
@@ -2061,22 +2063,22 @@ Heirloom Gilded Cloak: Level required: 1. Flags: NO TRADE. No vendor value.
 ## Heirloom Greaves, item
 Heirloom Greaves: Slot: Legs. Level required: 1. Classes: Warrior. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Warrior, legs.
 
-Heirloom Greaves is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Greaves is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Hammer of Absolution, item
 Heirloom Hammer of Absolution: Slot: Primary. Weapon type: 1H Blunt. Level required: 1. Classes: Cleric. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Cleric, main.
 
-Heirloom Hammer of Absolution is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Hammer of Absolution is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Heartsbane, item
 Heirloom Heartsbane: Slot: Secondary. Weapon type: 1H Pierce. Level required: 1. Classes: Rogue. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Rogue, main.
 
-Heirloom Heartsbane is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Heartsbane is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Helm, item
 Heirloom Helm: Slot: Head. Level required: 1. Classes: Warrior. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Warrior, head.
 
-Heirloom Helm is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Helm is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Jar of Breath, item
 Heirloom Jar of Breath: Level required: 1. Use effect: Self, Enduring Breath, 4hr. Flags: LORE (only one at a time), NO TRADE. No vendor value.
@@ -2084,77 +2086,77 @@ Heirloom Jar of Breath: Level required: 1. Use effect: Self, Enduring Breath, 4h
 ## Heirloom Judgement, item
 Heirloom Judgement: Slot: Two-handed. Weapon type: 2H Blunt. Level required: 1. Classes: Paladin. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Paladin, twohand.
 
-Heirloom Judgement is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Judgement is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Longbow, item
 Heirloom Longbow: Slot: Bow. Weapon type: Bow. Level required: 1. Classes: Ranger. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Ranger, ranged.
 
-Heirloom Longbow is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Longbow is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Lyrical Harmony, item
 Heirloom Lyrical Harmony: Slot: Secondary. Weapon type: 1H Slash. Level required: 1. Classes: Bard. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Bard, main.
 
-Heirloom Lyrical Harmony is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Lyrical Harmony is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Lyrical Refrain, item
 Heirloom Lyrical Refrain: Slot: Secondary. Weapon type: 1H Slash. Level required: 1. Classes: Ranger. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Ranger, main.
 
-Heirloom Lyrical Refrain is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Lyrical Refrain is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Mace of Repentence, item
 Heirloom Mace of Repentence: Slot: Two-handed. Weapon type: 2H Blunt. Level required: 1. Classes: Cleric. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Cleric, twohand.
 
-Heirloom Mace of Repentence is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Mace of Repentence is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Mountain Path, item
 Heirloom Mountain Path: Slot: Two-handed. Weapon type: 2H Blunt. Level required: 1. Classes: Monk. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Monk, twohand.
 
-Heirloom Mountain Path is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Mountain Path is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Mystical Hammer, item
 Heirloom Mystical Hammer: Slot: Primary. Weapon type: 1H Blunt. Level required: 1. Classes: Shaman. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Shaman, main.
 
-Heirloom Mystical Hammer is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Mystical Hammer is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Nightborne Cloak, item
 Heirloom Nightborne Cloak: Level required: 1. Flags: NO TRADE. No vendor value.
 
-Heirloom Nightborne Cloak is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Nightborne Cloak is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Oak Staff of Eilerawdl, item
 Heirloom Oak Staff of Eilerawdl: Slot: Two-handed. Weapon type: 2H Blunt. Level required: 1. Classes: Druid. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Druid, twohand.
 
-Heirloom Oak Staff of Eilerawdl is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Oak Staff of Eilerawdl is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Pendant, item
 Heirloom Pendant: Slot: Neck. Level required: 1. Classes: Warrior. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Warrior, neck.
 
-Heirloom Pendant is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Pendant is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Pure Emerald Longsword, item
 Heirloom Pure Emerald Longsword: Slot: Secondary. Weapon type: 1H Slash. Level required: 1. Classes: Ranger. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Ranger, main.
 
-Heirloom Pure Emerald Longsword is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Pure Emerald Longsword is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Quicksilver Longbow, item
 Heirloom Quicksilver Longbow: Slot: Bow. Weapon type: Bow. Level required: 1. Classes: Ranger. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Ranger, ranged.
 
-Heirloom Quicksilver Longbow is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Quicksilver Longbow is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Ring, item
 Heirloom Ring: Slot: Ring. Level required: 1. Classes: Warrior. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Warrior, ring.
 
-Heirloom Ring is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Ring is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Robe, item
 Heirloom Robe: Slot: Robe. Level required: 1. Classes: Warrior. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Warrior, robe.
 
-Heirloom Robe is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Robe is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Rod of Elemental Union, item
 Heirloom Rod of Elemental Union: Slot: Held. Level required: 1. Classes: Magician. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Magician, twohand.
 
-Heirloom Rod of Elemental Union is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Rod of Elemental Union is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Royal Cloak, item
 Heirloom Royal Cloak: Level required: 1. Flags: NO TRADE. No vendor value.
@@ -2162,17 +2164,17 @@ Heirloom Royal Cloak: Level required: 1. Flags: NO TRADE. No vendor value.
 ## Heirloom Scimitar of Fury, item
 Heirloom Scimitar of Fury: Slot: Secondary. Weapon type: 1H Slash. Level required: 1. Classes: Ranger. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Ranger, main.
 
-Heirloom Scimitar of Fury is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Scimitar of Fury is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Scimitar of the Cosmos, item
 Heirloom Scimitar of the Cosmos: Slot: Primary. Weapon type: 1H Slash. Level required: 1. Classes: Druid. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Druid, main.
 
-Heirloom Scimitar of the Cosmos is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Scimitar of the Cosmos is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Selo's Jeweled Rapier, item
 Heirloom Selo's Jeweled Rapier: Slot: Secondary. Weapon type: 1H Pierce. Level required: 1. Classes: Bard. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Bard, main.
 
-Heirloom Selo's Jeweled Rapier is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Selo's Jeweled Rapier is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Shield of Lightning Bolts, item
 Heirloom Shield of Lightning Bolts: Slot: Shield. Level required: 1. Classes: Wizard. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Wizard, shield.
@@ -2183,97 +2185,97 @@ Heirloom Shield of Twisted Virtue: Slot: Shield. Level required: 1. Classes: Sha
 ## Heirloom Shield, item
 Heirloom Shield: Slot: Shield. Level required: 1. Classes: Warrior. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Warrior, shield.
 
-Heirloom Shield is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Shield is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Sickle of Avhi Escron, item
 Heirloom Sickle of Avhi Escron: Slot: Primary. Weapon type: 1H Slash. Level required: 1. Classes: Necromancer. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Necromancer, main.
 
-Heirloom Sickle of Avhi Escron is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Sickle of Avhi Escron is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Sickle of the Cosmos, item
 Heirloom Sickle of the Cosmos: Slot: Primary. Weapon type: 1H Slash. Level required: 1. Classes: Druid. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Druid, main.
 
-Heirloom Sickle of the Cosmos is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Sickle of the Cosmos is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Spear of Fate, item
 Heirloom Spear of Fate: Slot: Two-handed. Weapon type: 2H Pierce. Level required: 1. Classes: Shaman. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Shaman, twohand.
 
-Heirloom Spear of Fate is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Spear of Fate is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Spirit Guide Cudgel, item
 Heirloom Spirit Guide Cudgel: Slot: Primary. Weapon type: 1H Blunt. Level required: 1. Classes: Shaman. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Shaman, main.
 
-Heirloom Spirit Guide Cudgel is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Spirit Guide Cudgel is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Spiritual Staff, item
 Heirloom Spiritual Staff: Slot: Two-handed. Weapon type: 2H Blunt. Level required: 1. Classes: Shaman. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Shaman, twohand.
 
-Heirloom Spiritual Staff is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Spiritual Staff is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Staff of Divinity, item
 Heirloom Staff of Divinity: Slot: Two-handed. Weapon type: 2H Blunt. Level required: 1. Classes: Cleric. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Cleric, twohand.
 
-Heirloom Staff of Divinity is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Staff of Divinity is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Staff of Nature, item
 Heirloom Staff of Nature: Slot: Two-handed. Weapon type: 2H Blunt. Level required: 1. Classes: Druid. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Druid, twohand.
 
-Heirloom Staff of Nature is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Staff of Nature is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Staff of the Summoner, item
 Heirloom Staff of the Summoner: Slot: Two-handed. Weapon type: 2H Blunt. Level required: 1. Classes: Magician. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Magician, twohand.
 
-Heirloom Staff of the Summoner is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Staff of the Summoner is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Steelwind, item
 Heirloom Steelwind: Slot: Secondary. Weapon type: 1H Slash. Level required: 1. Classes: Warrior. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Warrior, main.
 
-Heirloom Steelwind is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Steelwind is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Stiletto of Bloodshed, item
 Heirloom Stiletto of Bloodshed: Slot: Secondary. Weapon type: 1H Pierce. Level required: 1. Classes: Rogue. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Rogue, main.
 
-Heirloom Stiletto of Bloodshed is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Stiletto of Bloodshed is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Sunsilver Blade, item
 Heirloom Sunsilver Blade: Slot: Secondary. Weapon type: 1H Slash. Level required: 1. Classes: Monk. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Monk, main.
 
-Heirloom Sunsilver Blade is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Sunsilver Blade is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Sword of Dreams, item
 Heirloom Sword of Dreams: Slot: Two-handed. Weapon type: 2H Slash. Level required: 1. Classes: Shadow Knight. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Shadow Knight, twohand.
 
-Heirloom Sword of Dreams is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Sword of Dreams is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Sword of the Challenger, item
 Heirloom Sword of the Challenger: Slot: Two-handed. Weapon type: 2H Slash. Level required: 1. Classes: Warrior. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Warrior, twohand.
 
-Heirloom Sword of the Challenger is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Sword of the Challenger is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Sword of the Contender, item
 Heirloom Sword of the Contender: Slot: Secondary. Weapon type: 1H Slash. Level required: 1. Classes: Warrior. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Warrior, main.
 
-Heirloom Sword of the Contender is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Sword of the Contender is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Sword of Twisted Virtue, item
 Heirloom Sword of Twisted Virtue: Slot: Primary. Weapon type: 1H Slash. Level required: 1. Classes: Shadow Knight. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Shadow Knight, main.
 
-Heirloom Sword of Twisted Virtue is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Sword of Twisted Virtue is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Sword of Virtue, item
 Heirloom Sword of Virtue: Slot: Primary. Weapon type: 1H Slash. Damage 667. Level required: 1. Classes: Paladin. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Paladin, main.
 
-Heirloom Sword of Virtue is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Sword of Virtue is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Triad Scimitar, item
 Heirloom Triad Scimitar: Slot: Primary. Weapon type: 1H Slash. Level required: 1. Classes: Druid. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Druid, main.
 
-Heirloom Triad Scimitar is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Triad Scimitar is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Vendetta's Resolved, item
 Heirloom Vendetta's Resolved: Slot: Secondary. Weapon type: 1H Pierce. Level required: 1. Classes: Rogue. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Rogue, main.
 
-Heirloom Vendetta's Resolved is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Vendetta's Resolved is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Violet Mantle, item
 Heirloom Violet Mantle: Level required: 1. Flags: NO TRADE. No vendor value.
@@ -2281,12 +2283,12 @@ Heirloom Violet Mantle: Level required: 1. Flags: NO TRADE. No vendor value.
 ## Heirloom Virtus Ferrum, item
 Heirloom Virtus Ferrum: Slot: Two-handed. Weapon type: 2H Slash. Level required: 1. Classes: Paladin. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Paladin, twohand.
 
-Heirloom Virtus Ferrum is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Virtus Ferrum is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirloom Ykesha, item
 Heirloom Ykesha: Slot: Two-handed. Weapon type: 2H Blunt. Level required: 1. Classes: Ranger. Races: all races. Flags: NO TRADE. Durability 80. No vendor value. Heirloom for Ranger, main.
 
-Heirloom Ykesha is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+Heirloom Ykesha is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Heirophant's Jerkin, item
 Heirophant's Jerkin: Slot: Chest. Level required: 48. Classes: Druid. Races: all races. Stats: +10 DEX, +20 WIS, +100 Power, +169 AC. Durability 50. Value 4,726 tunar.
@@ -2296,7 +2298,7 @@ Heirophant's Jerkin drops from: Majorkahn giant.
 ## Heist, item
 Heist: Level required: 55. Classes: Rogue. Value 2,593 tunar.
 
-Heist is sold by: Merchant Morian (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Heist is sold by: Merchant Morian (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Heliodor Adamantite Battle Axe, item
 Heliodor Adamantite Battle Axe: Slot: Primary. Weapon type: 1H Slash. Damage 346. Level required: 33. Classes: Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue. Races: all races. Stats: +11 WIS. Durability 67. Value 1,419 tunar.
@@ -3999,7 +4001,7 @@ Howling Spirit Tunic: Slot: Chest. Level required: 29. Classes: Warrior, Ranger,
 ## Howling Spirits, item
 Howling Spirits: Level required: 55. Classes: Shaman. Races: Troll, Barbarian, Ogre, Froglok. No vendor value.
 
-Howling Spirits is sold by: Merchant Wenda (the Rathe Mountains), Spell Archivist (an instance), Spell Archivist (Freeport).
+Howling Spirits is sold by: Merchant Wenda (the Rathe Mountains), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## huge chunk of meat, item
 huge chunk of meat: Level required: 1. Stacks to 999. No vendor value.
@@ -4121,7 +4123,7 @@ Hymn of Life is sold by: Merchant Cordon (Freeport), Merchant Fair (Qeynos), Mer
 ## Hymn of Nife, item
 Hymn of Nife: Level required: 60. Classes: Bard. Value 8,632 tunar.
 
-Hymn of Nife is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Hymn of Nife is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Hymn of Vigor, item
 Hymn of Vigor: Level required: 4. Classes: Bard. Races: Human, Elf, Froglok. Value 24 tunar.

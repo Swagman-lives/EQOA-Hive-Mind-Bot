@@ -367,10 +367,10 @@ Island Madman is found in: Northern Ro. Level 63.
 Island of Wonder is found in: the Plane of Sky. Level 60.
 
 ## isle crab, location
-isle crab is found in: an instance. Level 2 to 3. Not aggressive.
+isle crab is found in: the Homelands. Level 2 to 3. Not aggressive.
 
 ## Isle sentinel, location
-Isle sentinel is found in: an instance. Level 25.
+Isle sentinel is found in: the Homelands. Level 25.
 
 ## Itheria Silverwind, location
 Itheria Silverwind is found in: Fayspire. Level 40.

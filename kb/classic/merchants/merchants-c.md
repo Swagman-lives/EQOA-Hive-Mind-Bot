@@ -4,7 +4,7 @@
 # Classic merchants: C
 
 ## Capwright Chanter, merchant
-Capwright Chanter is a merchant in an instance.
+Capwright Chanter is a merchant in the Homelands.
 
 Capwright Chanter sells: bit of charcoal (49 tunar), bit of ivory (40 tunar), block of ore (50 tunar), dice (53 tunar), fish liver oil (10 tunar), iron ore (50 tunar), lantern oil (25 tunar), leather strip (40 tunar), oilstone (35 tunar), silk cord (25 tunar), wooden shaft (40 tunar), yerg oil (10 tunar).
 

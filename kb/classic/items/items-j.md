@@ -363,7 +363,7 @@ Jumbled Goblin Reaper: Slot: Primary. Weapon type: 1H Slash. Damage 238. Level r
 ## jungle rations, item
 jungle rations: Level required: 1. Stacks to 20. No vendor value.
 
-jungle rations is sold by: Heirloom Outfitter (an instance), Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Rathe Mountains).
+jungle rations is sold by: Heirloom Outfitter (Fayspire), Heirloom Outfitter (Freeport), Heirloom Outfitter (Grobb), Heirloom Outfitter (Halas), Heirloom Outfitter (Highbourne), Heirloom Outfitter (Klick'Anon), Heirloom Outfitter (Moradhim), Heirloom Outfitter (Neriak, Nektulos), Heirloom Outfitter (Qeynos), Heirloom Outfitter (Rivervale), Heirloom Outfitter (Surefall Glade), Heirloom Outfitter (the Homelands), Heirloom Outfitter (the Rathe Mountains).
 
 ## Jungleweed Boots, item
 Jungleweed Boots: Slot: Feet. Level required: 1. Classes: Shaman. Races: all races. Stats: +2 WIS. Flags: LORE (only one at a time), NO TRADE. Durability 50. No vendor value.
@@ -388,4 +388,4 @@ Juresh's red bandana: No level requirement. Flags: NO TRADE. Stacks to 999. No v
 ## Justice, item
 Justice: Level required: 60. Classes: Cleric. Value 8,632 tunar.
 
-Justice is sold by: Merchant Acquine (Qeynos), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Utmar (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Justice is sold by: Merchant Acquine (Qeynos), Merchant Gayle (Surefall Glade), Merchant Jimbra (Grobb), Merchant Utmar (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).

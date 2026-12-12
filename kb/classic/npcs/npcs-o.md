@@ -10,7 +10,7 @@ Oakbrow is found in: Odus. Level 50.
 Oakhollow is found in: Unkempt North. Level 44.
 
 ## Oathbreaker Thrain Blackvein, location
-Oathbreaker Thrain Blackvein is found in: an instance. Level 50.
+Oathbreaker Thrain Blackvein is found in: the Homelands. Level 50.
 
 ## obsidian assassin, location
 obsidian assassin is found in: the Rathe Mountains. Level 58.
@@ -49,10 +49,10 @@ ogre thug is found in: the Rathe Mountains. Level 20.
 Olauf is found in: Qeynos. Level 30.
 
 ## Old Frostjaw, location
-Old Frostjaw is found in: an instance. Level 14. Aggressive.
+Old Frostjaw is found in: the Homelands. Level 14. Aggressive.
 
 ## Old Greyback, location
-Old Greyback is found in: an instance. Level 5. Aggressive.
+Old Greyback is found in: the Homelands. Level 5. Aggressive.
 
 ## Old Man Antiok, location
 Old Man Antiok is found in: Mila's Reef. Level 50.
@@ -61,19 +61,19 @@ Old Man Antiok is found in: Mila's Reef. Level 50.
 Old Man is found in: Bandit Hills, Permafrost, Qeynos. Level 26 to 50.
 
 ## Old Manylegs, location
-Old Manylegs is found in: an instance. Level 5. Aggressive.
+Old Manylegs is found in: the Homelands. Level 5. Aggressive.
 
 ## Old Red, location
 Old Red is found in: Zentar's Keep. Level 50.
 
 ## Old Scarback, location
-Old Scarback is found in: an instance. Level 5. Aggressive.
+Old Scarback is found in: the Homelands. Level 5. Aggressive.
 
 ## Old Snapclaw, location
-Old Snapclaw is found in: an instance. Level 5. Aggressive.
+Old Snapclaw is found in: the Homelands. Level 5. Aggressive.
 
 ## Old Snapjaw, location
-Old Snapjaw is found in: an instance. Level 5. Aggressive.
+Old Snapjaw is found in: the Homelands. Level 5. Aggressive.
 
 ## Old Woman, location
 Old Woman is found in: Jethro's Cast. Level 30.
@@ -256,7 +256,7 @@ orc wizard is found in: Fayspire. Level 10.
 orcish scout is found in: Thedruk. Level 18.
 
 ## ore beetle, location
-ore beetle is found in: an instance. Level 3 to 4. Not aggressive.
+ore beetle is found in: the Homelands. Level 3 to 4. Not aggressive.
 
 ## orge thug, location
 orge thug is found in: the Rathe Mountains. Level 15 to 19.
@@ -292,7 +292,7 @@ Othmet is found in: Odus, an instance. Level 57 to 63.
 Outer Gate is found in: an instance. Level 60.
 
 ## Outpost sentry, location
-Outpost sentry is found in: an instance. Level 25.
+Outpost sentry is found in: the Homelands. Level 25.
 
 ## Oveed the Unwashed, location
 Oveed the Unwashed is found in: Runnyeye, an instance. Level 30 to 65.

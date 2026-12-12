@@ -97,10 +97,10 @@ elder bearwere is found in: Odus. Level 54 to 58.
 Elder Bluey is found in: Aviak Village. Level 28.
 
 ## Elder Brightwing, location
-Elder Brightwing is found in: an instance. Level 30.
+Elder Brightwing is found in: the Homelands. Level 30.
 
 ## Elder Coralyn, location
-Elder Coralyn is found in: an instance. Level 30.
+Elder Coralyn is found in: the Homelands. Level 30.
 
 ## Elder Courin, location
 Elder Courin is found in: Dark Solace. Level 50.
@@ -109,7 +109,7 @@ Elder Courin is found in: Dark Solace. Level 50.
 elder elephant is found in: Odus. Level 55.
 
 ## Elder Faintglow, location
-Elder Faintglow is found in: an instance. Level 30.
+Elder Faintglow is found in: the Homelands. Level 30.
 
 ## Elder Felligan, location
 Elder Felligan is found in: Halas. Level 50.
@@ -139,19 +139,19 @@ Elder Garfeg is found in: Odus. Level 57.
 elder gatorwere is found in: Odus. Level 54 to 58.
 
 ## Elder Gorrak, location
-Elder Gorrak is found in: an instance. Level 30.
+Elder Gorrak is found in: the Homelands. Level 30.
 
 ## Elder Gorruk, location
-Elder Gorruk is found in: an instance. Level 30.
+Elder Gorruk is found in: the Homelands. Level 30.
 
 ## Elder Grawl, location
-Elder Grawl is found in: an instance. Level 30.
+Elder Grawl is found in: the Homelands. Level 30.
 
 ## Elder Gregor, location
 Elder Gregor is found in: Collonridge Cemetary. Level 23.
 
 ## Elder Grikkis, location
-Elder Grikkis is found in: an instance. Level 30.
+Elder Grikkis is found in: the Homelands. Level 30.
 
 ## Elder Grott, location
 Elder Grott is found in: Collonridge Cemetary. Level 23.
@@ -163,19 +163,19 @@ Elder Grryow is found in: Lavastorm. Level 65.
 Elder Hoalg is found in: Dark Solace. Level 50.
 
 ## Elder Hornbrand, location
-Elder Hornbrand is found in: an instance. Level 30.
+Elder Hornbrand is found in: the Homelands. Level 30.
 
 ## Elder Hoshuk, location
-Elder Hoshuk is found in: an instance. Level 30.
+Elder Hoshuk is found in: the Homelands. Level 30.
 
 ## Elder Hrolmog, location
-Elder Hrolmog is found in: an instance. Level 30.
+Elder Hrolmog is found in: the Homelands. Level 30.
 
 ## Elder Hsslarn, location
-Elder Hsslarn is found in: an instance. Level 30.
+Elder Hsslarn is found in: the Homelands. Level 30.
 
 ## Elder Ithrael, location
-Elder Ithrael is found in: an instance. Level 30.
+Elder Ithrael is found in: the Homelands. Level 30.
 
 ## Elder Jerlusk, location
 Elder Jerlusk is found in: Collonridge Cemetary. Level 23.
@@ -187,16 +187,16 @@ Elder Joram is found in: Halas. Level 60.
 Elder Keav is found in: Aviak Village. Level 28.
 
 ## Elder Kraawk, location
-Elder Kraawk is found in: an instance. Level 30.
+Elder Kraawk is found in: the Homelands. Level 30.
 
 ## elder lionwere, location
 elder lionwere is found in: Odus. Level 50 to 54.
 
 ## Elder Moldcap, location
-Elder Moldcap is found in: an instance. Level 30.
+Elder Moldcap is found in: the Homelands. Level 30.
 
 ## Elder Moonpetal, location
-Elder Moonpetal is found in: an instance. Level 30.
+Elder Moonpetal is found in: the Homelands. Level 30.
 
 ## Elder Mysidia, location
 Elder Mysidia is found in: Klick'Anon. Level 50.
@@ -205,10 +205,10 @@ Elder Mysidia is found in: Klick'Anon. Level 50.
 elder orc sapper is found in: Freeport. Level 50. Aggressive.
 
 ## Elder Ossric, location
-Elder Ossric is found in: an instance. Level 30.
+Elder Ossric is found in: the Homelands. Level 30.
 
 ## Elder Pannoch, location
-Elder Pannoch is found in: an instance. Level 30.
+Elder Pannoch is found in: the Homelands. Level 30.
 
 ## Elder Pugnug, location
 Elder Pugnug is found in: Kerplunk Outpost. Level 50.
@@ -217,13 +217,13 @@ Elder Pugnug is found in: Kerplunk Outpost. Level 50.
 elder ratwere is found in: the Rathe Mountains. Level 56.
 
 ## Elder Silverbough, location
-Elder Silverbough is found in: an instance. Level 30.
+Elder Silverbough is found in: the Homelands. Level 30.
 
 ## Elder Skritch, location
-Elder Skritch is found in: an instance. Level 30.
+Elder Skritch is found in: the Homelands. Level 30.
 
 ## Elder Snikkit, location
-Elder Snikkit is found in: an instance. Level 30.
+Elder Snikkit is found in: the Homelands. Level 30.
 
 ## elder spirit, location
 elder spirit is found in: Guk, Odus, an instance. Level 41 to 65. Undead.
@@ -232,13 +232,13 @@ elder spirit is found in: Guk, Odus, an instance. Level 41 to 65. Undead.
 Elder Squeeks is found in: Zentar's Keep. Level 47.
 
 ## Elder Ssharu, location
-Elder Ssharu is found in: an instance. Level 30.
+Elder Ssharu is found in: the Homelands. Level 30.
 
 ## Elder Tchekof, location
 Elder Tchekof is found in: Oasis. Level 62.
 
 ## Elder Thimbleroot, location
-Elder Thimbleroot is found in: an instance. Level 30.
+Elder Thimbleroot is found in: the Homelands. Level 30.
 
 ## Elder Thorg, location
 Elder Thorg is found in: the Rathe Mountains. Level 50.
@@ -484,7 +484,7 @@ enthralled halfling is found in: Runnyeye, an instance. Level 25 to 65.
 enthralled minotaur is found in: Runnyeye, an instance. Level 26 to 65.
 
 ## Envar sentinel, location
-Envar sentinel is found in: an instance. Level 25.
+Envar sentinel is found in: the Homelands. Level 25.
 
 ## Envaric Orb, location
 Envaric Orb is found in: the Rathe Mountains. Level 50.

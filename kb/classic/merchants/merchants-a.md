@@ -361,6 +361,6 @@ Armorsmith Valorein is a merchant in Odus.
 Armorsmith Valorein sells: footman's heater (Shield, level 25, Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Druid, Shaman, Cleric) (1,089 tunar), iron targe (Shield, level 15, Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Druid, Shaman, Cleric) (330 tunar), Light Shield (Shield, level 5, Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Druid, Shaman, Cleric) (63 tunar), mithron heater (Shield, level 30, Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Druid, Shaman, Cleric) (1,521 tunar), steel targe (Shield, level 20, Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Druid, Shaman, Cleric) (642 tunar), Wooden Shield (Shield, level 10, Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Druid, Shaman, Cleric) (186 tunar).
 
 ## Artificer Maelis, merchant
-Artificer Maelis is a merchant in an instance.
+Artificer Maelis is a merchant in the Homelands.
 
 Artificer Maelis sells: bit of charcoal (49 tunar), bit of ivory (40 tunar), block of ore (50 tunar), dice (53 tunar), fish liver oil (10 tunar), iron ore (50 tunar), lantern oil (25 tunar), leather strip (40 tunar), oilstone (35 tunar), silk cord (25 tunar), wooden shaft (40 tunar), yerg oil (10 tunar).

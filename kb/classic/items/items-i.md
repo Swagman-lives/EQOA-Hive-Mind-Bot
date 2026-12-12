@@ -1543,7 +1543,7 @@ Idol of Zsetikaowa is a reward from the quests: "The Idols of Zsetikaowa".
 ## Ignite Bones, item
 Ignite Bones: Level required: 57. Classes: Necromancer. Value 3,500 tunar.
 
-Ignite Bones is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Ignite Bones is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Ignite Bones drops from: ancient drudge, bloodthirsty harpy, child of Xrag, mithril gargoyle, Overlord Xrag, Overseer Durekar, pariah of Xrag, shiran harpy.
 
@@ -1571,7 +1571,7 @@ Illusion: Barbarian is sold by: Keeper Mezra (Neriak, Nektulos), Merchant Breen 
 ## Illusion: Brownie, item
 Illusion: Brownie: Level required: 1. Stacks to 3. No vendor value.
 
-Illusion: Brownie is sold by: Enchanter Driasa (Darvar Manor), Merchant Grizzar (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Illusion: Brownie is sold by: Enchanter Driasa (Darvar Manor), Merchant Grizzar (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Illusion: Clay Golem, item
 Illusion: Clay Golem: Level required: 39. Classes: Enchanter. Races: Human, Elf, Dark Elf, Gnome, Troll, Barbarian, Halfling, Erudite, Ogre, Froglok. Value 1,311 tunar.
@@ -1676,7 +1676,7 @@ Illusion: Marionette: Level required: 1. Stacks to 3. No vendor value.
 ## Illusion: Ogre, item
 Illusion: Ogre: Level required: 55. Classes: Enchanter. Races: Human, Elf, Dark Elf, Gnome, Troll, Barbarian, Halfling, Erudite, Ogre, Froglok. Value 2,593 tunar.
 
-Illusion: Ogre is sold by: Enchanter Driasa (Darvar Manor), Merchant Grizzar (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Illusion: Ogre is sold by: Enchanter Driasa (Darvar Manor), Merchant Grizzar (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Illusion: Owl, item
 Illusion: Owl: Level required: 1. Stacks to 3. No vendor value.
@@ -1801,12 +1801,12 @@ Immaculate Pants of Penance: Slot: Legs. Level required: 60. Classes: all classe
 ## Immortal Guard, item
 Immortal Guard: Level required: 60. Classes: Warrior. Flags: LORE (only one at a time), NO TRADE. Value 8,632 tunar.
 
-Immortal Guard is sold by: Merchant Harriston (Freeport), Merchant Terk (Grobb), Spell Archivist (an instance), Spell Archivist (Freeport).
+Immortal Guard is sold by: Merchant Harriston (Freeport), Merchant Terk (Grobb), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Immortal Skin, item
 Immortal Skin: Level required: 60. Classes: Warrior. Flags: LORE (only one at a time), NO TRADE. Value 8,632 tunar.
 
-Immortal Skin is sold by: Merchant Harriston (Freeport), Merchant Terk (Grobb), Spell Archivist (an instance), Spell Archivist (Freeport).
+Immortal Skin is sold by: Merchant Harriston (Freeport), Merchant Terk (Grobb), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Immortal Zweihander, item
 Immortal Zweihander: Slot: Two-handed. Weapon type: 2H Slash. Damage 653. Level required: 49. Classes: Paladin. Races: all races. Stats: +15 STR, +10 DEX, +25 HP, +5 lightning resist. Durability 70. Value 5,005 tunar.
@@ -3119,12 +3119,12 @@ infected wolverine blood: No level requirement. Flags: LORE (only one at a time)
 ## Infectious Aura, item
 Infectious Aura: Level required: 60. Classes: Shadow Knight. Value 5,000 tunar.
 
-Infectious Aura is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Infectious Aura is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Infectious Spray, item
 Infectious Spray: Level required: 60. Classes: Alchemist. Races: Human, Elf, Dark Elf, Gnome, Erudite, Froglok. Value 3,086 tunar.
 
-Infectious Spray is sold by: Alchemist Fromel (Klick'Anon), Chemist Carla (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Infectious Spray is sold by: Alchemist Fromel (Klick'Anon), Chemist Carla (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Infectious Stream, item
 Infectious Stream: Level required: 20. Classes: Necromancer. Value 369 tunar.
@@ -3719,7 +3719,7 @@ Insidious Scythe is a world drop: a random drop in the Arctic biome, from creatu
 ## Insidious Wash, item
 Insidious Wash: Level required: 55. Classes: Necromancer. Value 2,593 tunar.
 
-Insidious Wash is sold by: Merchant Ravnous (Freeport), Necromancer Jex (Oasis), Spell Archivist (an instance), Spell Archivist (Freeport).
+Insidious Wash is sold by: Merchant Ravnous (Freeport), Necromancer Jex (Oasis), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Insight of the Gods, item
 Insight of the Gods: Slot: Neck. Level required: 54. Classes: all classes. Races: all races. Stats: +40 INT, +75 HP, +40 Power, +10 AC. Durability 60. Value 3,447 tunar.
@@ -4566,9 +4566,9 @@ Iron Onyx Ring is made by the recipes: Iron Onyx Ring (Jewel Crafting, trade lev
 ## iron ore, item
 iron ore: No level requirement. Flags: tradeskill material. Stacks to 999. Value 50 tunar.
 
-iron ore is sold by: Artificer Maelis (an instance), baga shopkeeper (Baga Village), Bal Stalker (Muniel's Tea Garden), Beltray Bellfister (Qeynos), Benen O'Leary (Halas), Blixin Kaboom (Freeport), Bloodfoot merchant (Mt. Hatespike), Brokk (the Rathe Mountains), Capwright Chanter (an instance), Carpenter Ferras (Odus), Carpenter Raggs (Odus), Craftsman Pete (Shon-To Monastery), Crunga (the Rathe Mountains), Dok Tartin (Hodstock and Temby), Dominic Sorelli (Highpass Hold), Engineer Balox (Odus), Erung (the Rathe Mountains), faerie merchant (Twisted Tower), froglok merchant (Guk), Grevak (the Rathe Mountains), Guntrik (the Rathe Mountains), Haltak V`Ghen (Neriak, Nektulos), Hidewife Marna (an instance), Horgus (the Rathe Mountains), Hun Qen (Qeynos), Jextalan shopkeeper (Odus), Junker Plim (Klick'Anon), Junor Littlefoot (Bobble-by-Water), Kellie Tinler (Bobble-by-Water), Kelvin Wiskerman (Qeynos), Kimlar Kemly (Bobble-by-Water), Kraznak (Basher's Enclave), Krengr Blockchip (Moradhim), Lampwright Glimmer (an instance), Layana Tartin (Hodstock and Temby), Leelak Hk'Aarr (Neriak, Nektulos), Liztin Misseliania (the Plane of Sky), Lucas Anstol (Freeport), Marda (the Rathe Mountains), Merchant Annee (the Rathe Mountains), Merchant Artessa (Odus), Merchant Balboa (Halas), Merchant Bamdos (Hazinak), Merchant Baryne (Odus), Merchant Beldok (Grobb), Merchant Beldra (Moradhim), Merchant Borga (Highbourne), Merchant Callibourn (Odus), Merchant Celura (Odus), Merchant D'Vinn (Dshinn's Redoubt), Merchant Darkbrew (Highpass Hold), Merchant Delia (Odus), Merchant Dinga (Moradhim), Merchant Draevus (Odus), Merchant Dundwell (Odus), Merchant Efreya (Fayspire), Merchant Faid (Odus), Merchant Fawn (Odus), Merchant Festome (Highpass Hold), Merchant Firetalon (Highpass Hold), Merchant Flamedart (Highpass Hold), Merchant Flayden (Odus), Merchant Folsop (Klick'Anon), Merchant Gaughf (Odus), Merchant Glena (Anu Village), Merchant Granair (Highpass Hold), Merchant Gratin (Hodstock and Temby), Merchant Grener (Fayspire), Merchant Grife (the Rathe Mountains), Merchant Grimlin (Moradhim), Merchant Grog (Kerplunk Outpost), Merchant Grop (the Rathe Mountains), Merchant Grum (Basher's Enclave), Merchant Heladne (Highbourne), Merchant Heshgule (the Rathe Mountains), Merchant Ikalis (Kelinar), Merchant Ilander (Surefall Glade), Merchant Ildrenas (Odus), Merchant Irg (the Rathe Mountains).
+iron ore is sold by: Artificer Maelis (the Homelands), baga shopkeeper (Baga Village), Bal Stalker (Muniel's Tea Garden), Beltray Bellfister (Qeynos), Benen O'Leary (Halas), Blixin Kaboom (Freeport), Bloodfoot merchant (Mt. Hatespike), Brokk (the Rathe Mountains), Capwright Chanter (the Homelands), Carpenter Ferras (Odus), Carpenter Raggs (Odus), Craftsman Pete (Shon-To Monastery), Crunga (the Rathe Mountains), Dok Tartin (Hodstock and Temby), Dominic Sorelli (Highpass Hold), Engineer Balox (Odus), Erung (the Rathe Mountains), faerie merchant (Twisted Tower), froglok merchant (Guk), Grevak (the Rathe Mountains), Guntrik (the Rathe Mountains), Haltak V`Ghen (Neriak, Nektulos), Hidewife Marna (the Homelands), Horgus (the Rathe Mountains), Hun Qen (Qeynos), Jextalan shopkeeper (Odus), Junker Plim (Klick'Anon), Junor Littlefoot (Bobble-by-Water), Kellie Tinler (Bobble-by-Water), Kelvin Wiskerman (Qeynos), Kimlar Kemly (Bobble-by-Water), Kraznak (Basher's Enclave), Krengr Blockchip (Moradhim), Lampwright Glimmer (the Homelands), Layana Tartin (Hodstock and Temby), Leelak Hk'Aarr (Neriak, Nektulos), Liztin Misseliania (the Plane of Sky), Lucas Anstol (Freeport), Marda (the Rathe Mountains), Merchant Annee (the Rathe Mountains), Merchant Artessa (Odus), Merchant Balboa (Halas), Merchant Bamdos (Hazinak), Merchant Baryne (Odus), Merchant Beldok (Grobb), Merchant Beldra (Moradhim), Merchant Borga (Highbourne), Merchant Callibourn (Odus), Merchant Celura (Odus), Merchant D'Vinn (Dshinn's Redoubt), Merchant Darkbrew (Highpass Hold), Merchant Delia (Odus), Merchant Dinga (Moradhim), Merchant Draevus (Odus), Merchant Dundwell (Odus), Merchant Efreya (Fayspire), Merchant Faid (Odus), Merchant Fawn (Odus), Merchant Festome (Highpass Hold), Merchant Firetalon (Highpass Hold), Merchant Flamedart (Highpass Hold), Merchant Flayden (Odus), Merchant Folsop (Klick'Anon), Merchant Gaughf (Odus), Merchant Glena (Anu Village), Merchant Granair (Highpass Hold), Merchant Gratin (Hodstock and Temby), Merchant Grener (Fayspire), Merchant Grife (the Rathe Mountains), Merchant Grimlin (Moradhim), Merchant Grog (Kerplunk Outpost), Merchant Grop (the Rathe Mountains), Merchant Grum (Basher's Enclave), Merchant Heladne (Highbourne), Merchant Heshgule (the Rathe Mountains), Merchant Ikalis (Kelinar), Merchant Ilander (Surefall Glade), Merchant Ildrenas (Odus), Merchant Irg (the Rathe Mountains).
 
-iron ore is sold by (continued): Merchant Issa (Highbourne), Merchant Jasmine (Surefall Glade), Merchant Jega (the Rathe Mountains), Merchant Kaelara (Surefall Glade), Merchant Kelindira (Fayspire), Merchant Kellyna (Odus), Merchant Kole (Qeynos), Merchant Kurron (Halas), Merchant Lelii VII (Klick'Anon), Merchant Leraias (Odus), Merchant Lightscroll (Highpass Hold), Merchant Lopside (Anu Village), Merchant Loubrell (Odus), Merchant Melidore (Odus), Merchant Mintopp (Rivervale), Merchant Moira (Qeynos), Merchant Nelly (Freeport), Merchant Nezzka (Neriak, Nektulos), Merchant Nightfist (Highpass Hold), Merchant Ninny (Highbourne), Merchant Oforn (Kelinar), Merchant Ophania (Odus), Merchant Orf (the Rathe Mountains), Merchant Ottgarr (Muniel's Tea Garden), Merchant Perry (Fort Alliance), Merchant Phenil (Odus), Merchant Pureblade (Highpass Hold), Merchant Rauli (Rivervale), Merchant Renguise (Highpass Hold), Merchant Rokar (Neriak, Nektulos), Merchant Rolento (Freeport), Merchant Rraman (the Rathe Mountains), Merchant Rufo (Hodstock and Temby), Merchant Rugall (Fayspire), Merchant Rugla (Neriak, Nektulos), Merchant Saleira (Odus), Merchant Salumar (Odus), Merchant Samoul (Odus), Merchant Samwe (Klick'Anon), Merchant Shadehand (Highpass Hold), Merchant Shohan (Freeport), Merchant Shudan (Highbourne), Merchant Smidge (the Rathe Mountains), Merchant Strongroot (Highpass Hold), Merchant Strulenor (Kelinar), Merchant T`Von (Neriak, Nektulos), Merchant Taps (Anu Village), Merchant Tarry (Hodstock and Temby), Merchant Tasia (North Kithicor), Merchant Tiptop (Anu Village), Merchant Ukarin (Odus), Merchant Urlant (Castle Lightwolf), Merchant Vilessa (Qeynos), Merchant Warcrest (Highpass Hold), Merchant Wayfar (Forkwatch), Merchant Winterwind (Highpass Hold), Merchant Xei-Sun (Odus), Merchant Yini (Highbourne), Merchant Yirda (Grobb), Merchant Zairella (Neriak, Nektulos), Merchant Zalbot (Klick'Anon), Merchant Zithgash (Grobb), Potter Nylai (Blackwater), Rumas Looky (Bobble-by-Water), Sage Wythin (the Rathe Mountains), Shawndy McKibbin (Halas), Shellwright Pearla (an instance), Shroudmaker Corwen (an instance), Smith Dargha (an instance), Smithy Wella (Qeynos), Soonag (the Rathe Mountains), Sorroian (Bogman Village), Stonemason Aething (Odus), The Traveling Merchant (Odus), Trodgar (the Rathe Mountains), Weaver Shimra (an instance), Weedle Zinktink (Klick'Anon).
+iron ore is sold by (continued): Merchant Issa (Highbourne), Merchant Jasmine (Surefall Glade), Merchant Jega (the Rathe Mountains), Merchant Kaelara (Surefall Glade), Merchant Kelindira (Fayspire), Merchant Kellyna (Odus), Merchant Kole (Qeynos), Merchant Kurron (Halas), Merchant Lelii VII (Klick'Anon), Merchant Leraias (Odus), Merchant Lightscroll (Highpass Hold), Merchant Lopside (Anu Village), Merchant Loubrell (Odus), Merchant Melidore (Odus), Merchant Mintopp (Rivervale), Merchant Moira (Qeynos), Merchant Nelly (Freeport), Merchant Nezzka (Neriak, Nektulos), Merchant Nightfist (Highpass Hold), Merchant Ninny (Highbourne), Merchant Oforn (Kelinar), Merchant Ophania (Odus), Merchant Orf (the Rathe Mountains), Merchant Ottgarr (Muniel's Tea Garden), Merchant Perry (Fort Alliance), Merchant Phenil (Odus), Merchant Pureblade (Highpass Hold), Merchant Rauli (Rivervale), Merchant Renguise (Highpass Hold), Merchant Rokar (Neriak, Nektulos), Merchant Rolento (Freeport), Merchant Rraman (the Rathe Mountains), Merchant Rufo (Hodstock and Temby), Merchant Rugall (Fayspire), Merchant Rugla (Neriak, Nektulos), Merchant Saleira (Odus), Merchant Salumar (Odus), Merchant Samoul (Odus), Merchant Samwe (Klick'Anon), Merchant Shadehand (Highpass Hold), Merchant Shohan (Freeport), Merchant Shudan (Highbourne), Merchant Smidge (the Rathe Mountains), Merchant Strongroot (Highpass Hold), Merchant Strulenor (Kelinar), Merchant T`Von (Neriak, Nektulos), Merchant Taps (Anu Village), Merchant Tarry (Hodstock and Temby), Merchant Tasia (North Kithicor), Merchant Tiptop (Anu Village), Merchant Ukarin (Odus), Merchant Urlant (Castle Lightwolf), Merchant Vilessa (Qeynos), Merchant Warcrest (Highpass Hold), Merchant Wayfar (Forkwatch), Merchant Winterwind (Highpass Hold), Merchant Xei-Sun (Odus), Merchant Yini (Highbourne), Merchant Yirda (Grobb), Merchant Zairella (Neriak, Nektulos), Merchant Zalbot (Klick'Anon), Merchant Zithgash (Grobb), Potter Nylai (Blackwater), Rumas Looky (Bobble-by-Water), Sage Wythin (the Rathe Mountains), Shawndy McKibbin (Halas), Shellwright Pearla (the Homelands), Shroudmaker Corwen (the Homelands), Smith Dargha (the Homelands), Smithy Wella (Qeynos), Soonag (the Rathe Mountains), Sorroian (Bogman Village), Stonemason Aething (Odus), The Traveling Merchant (Odus), Trodgar (the Rathe Mountains), Weaver Shimra (the Homelands), Weedle Zinktink (Klick'Anon).
 
 iron ore is sold by (continued): Wibble Gninogin (the Plane of Sky), Zulort (the Rathe Mountains).
 

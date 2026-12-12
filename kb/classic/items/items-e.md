@@ -545,7 +545,7 @@ Ebonscale Bracelet: Slot: Forearm (bracelet). Level required: 50. Classes: all c
 ## Ebonweave, item
 Ebonweave: Level required: 54. Classes: Necromancer. Value 2,500 tunar.
 
-Ebonweave is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Ebonweave is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Ebonweave drops from: accursed maggot, accursed rat, accursed zombie, ancient drudge, anointed mummy, anointed skeleton, bloodthirsty harpy, gargoyle, gargoyle soldier, gargoyle watcher, kobold scout, kobold shaman, mithril gargoyle, Overseer Durekar, shiran harpy.
 
@@ -819,7 +819,7 @@ Eldrian Ring is a world drop: a random drop in the Rathe Mountains, from creatur
 ## Eldrich Rune, item
 Eldrich Rune: Level required: 60. Classes: Enchanter. Value 5,000 tunar.
 
-Eldrich Rune is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Eldrich Rune is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Electric Phase Staff, item
 Electric Phase Staff: Slot: Two-handed. Weapon type: 2H Blunt. Damage 557. Level required: 46. Classes: Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric, Magician, Necromancer, Enchanter, Wizard, Alchemist. Races: all races. Flags: NO RENT. Durability 50. No vendor value.
@@ -827,7 +827,7 @@ Electric Phase Staff: Slot: Two-handed. Weapon type: 2H Blunt. Damage 557. Level
 ## Electrified Blade, item
 Electrified Blade: Level required: 60. Classes: Rogue. Value 3,086 tunar.
 
-Electrified Blade is sold by: Merchant Morian (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Electrified Blade is sold by: Merchant Morian (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Electrocution, item
 Electrocution: Level required: 44. Classes: Wizard. Races: Human, Elf, Dark Elf, Gnome, Erudite, Froglok. Value 1,663 tunar.
@@ -1760,7 +1760,7 @@ Elven Twill Tunic is made by the recipes: Elven Twill Tunic (Tailoring, trade le
 ## elven wine, item
 elven wine: Level required: 49. Stats: +49 Power regen. Stacks to 50. Value 952 tunar.
 
-elven wine is sold by: Barkeep Dithe (Surefall Glade), Barkeep Florga (the Rathe Mountains), Barkeep Maya (the Rathe Mountains), Barkeep Uta (Grobb), Brewer Dunmar Sootbeard (an instance), Chef Tallik (Wyndhaven), faerie grocer (Twisted Tower), Farmer Phenray (Freeport), Gabble Limpett (Qeynos), Grocer Asyln (Neriak, Nektulos), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Caldwel (Hazinak), Grocer Dela (Rivervale), Grocer Delynn (Forkwatch), Grocer Downly (Bobble-by-Water), Grocer Eghis (Kelinar), Grocer Feran (Freeport), Grocer Figgs (Darvar Manor), Grocer Fren (Forkwatch), Grocer Gera (Qeynos), Grocer Greenwater (Fayspire), Grocer Gujan (Highbourne), Grocer Haegermon (Forkwatch), Grocer Holli (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Keith Newbattle (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lillysnaf (Klick'Anon), Grocer Lindora (Tak 'Xiz South), Grocer Lola (Mariel Village), Grocer Lyrrin (an instance), Grocer Maxwell (Wymondham), Grocer Novak (Oasis), Grocer Patch (Safitzer's House), Grocer Peltham (Fayspire), Grocer Penelope (Murnf), Grocer Poldark (Trail's End), Grocer Pratchett (Highpass Hold), Grocer Puffstool (an instance), Grocer Rythen (Fayspire), Grocer Sala (Odus), Grocer Shortbeard (Gerntar Mines), Grocer Sloan (Blakedown), Grocer Sloan (Misty Thicket), Grocer Spitz (Kara Village), Grocer Stenson (Anu Village), Grocer Strag (Strag's Rest), Grocer Stukthum (Moradhim), Grocer Stumbletoe (Merry-by-Water), Grocer Swiggs (Gerntar Mines), Grocer Tad (Forkwatch), Grocer Talie (Bobble-by-Water), Grocer Tesin (Odus), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Twinkletoes (Merry-by-Water), Grocer Unydae (Kelinar), Grocer Vorlas (Neriak, Nektulos), Grocer Warner (Temple of Light), Grocer Zaranha (Highpass Hold), Innkeeper Halfpint (Wyndhaven), Jack Holson (Freeport), Kilgar Twotoes (Freeport), Merchant Gloresa (Freeport), Ronathan Hamslab (Moradhim).
+elven wine is sold by: Barkeep Dithe (Surefall Glade), Barkeep Florga (the Rathe Mountains), Barkeep Maya (the Rathe Mountains), Barkeep Uta (Grobb), Brewer Dunmar Sootbeard (the Homelands), Chef Tallik (Wyndhaven), faerie grocer (Twisted Tower), Farmer Phenray (Freeport), Gabble Limpett (Qeynos), Grocer Asyln (Neriak, Nektulos), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Caldwel (Hazinak), Grocer Dela (Rivervale), Grocer Delynn (Forkwatch), Grocer Downly (Bobble-by-Water), Grocer Eghis (Kelinar), Grocer Feran (Freeport), Grocer Figgs (Darvar Manor), Grocer Fren (Forkwatch), Grocer Gera (Qeynos), Grocer Greenwater (Fayspire), Grocer Gujan (Highbourne), Grocer Haegermon (Forkwatch), Grocer Holli (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Keith Newbattle (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lillysnaf (Klick'Anon), Grocer Lindora (Tak 'Xiz South), Grocer Lola (Mariel Village), Grocer Lyrrin (the Homelands), Grocer Maxwell (Wymondham), Grocer Novak (Oasis), Grocer Patch (Safitzer's House), Grocer Peltham (Fayspire), Grocer Penelope (Murnf), Grocer Poldark (Trail's End), Grocer Pratchett (Highpass Hold), Grocer Puffstool (the Homelands), Grocer Rythen (Fayspire), Grocer Sala (Odus), Grocer Shortbeard (Gerntar Mines), Grocer Sloan (Blakedown), Grocer Sloan (Misty Thicket), Grocer Spitz (Kara Village), Grocer Stenson (Anu Village), Grocer Strag (Strag's Rest), Grocer Stukthum (Moradhim), Grocer Stumbletoe (Merry-by-Water), Grocer Swiggs (Gerntar Mines), Grocer Tad (Forkwatch), Grocer Talie (Bobble-by-Water), Grocer Tesin (Odus), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Twinkletoes (Merry-by-Water), Grocer Unydae (Kelinar), Grocer Vorlas (Neriak, Nektulos), Grocer Warner (Temple of Light), Grocer Zaranha (Highpass Hold), Innkeeper Halfpint (Wyndhaven), Jack Holson (Freeport), Kilgar Twotoes (Freeport), Merchant Gloresa (Freeport), Ronathan Hamslab (Moradhim).
 
 ## elysian coronet, item
 elysian coronet: Slot: Head. Level required: 48. Classes: all classes. Races: all races. Stats: +12 DEX, +15 WIS, +95 HP, +5 Power regen, +56 AC, +15 poison resist. Durability 50. Value 2,956 tunar.
@@ -2269,7 +2269,7 @@ Enscorcelled Dagger: Slot: Primary. Weapon type: 1H Pierce. Damage 236. Level re
 ## Enshrouding Darkness, item
 Enshrouding Darkness: Level required: 60. Classes: Shadow Knight. Value 3,086 tunar.
 
-Enshrouding Darkness is sold by: Merchant Scurver (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Enshrouding Darkness is sold by: Merchant Scurver (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Ensnare, item
 Ensnare: Level required: 20. Classes: Druid. Value 369 tunar.
@@ -2904,7 +2904,7 @@ Enstatite is a world drop: a modifier random drop anywhere, from creatures level
 ## Entanglement, item
 Entanglement: Level required: 46. Classes: Ranger. Value 1,800 tunar.
 
-Entanglement is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Entanglement is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Entanglement drops from: Himlar, phantom, spirit.
 
@@ -2955,12 +2955,12 @@ Envar Field Armor: No level requirement. Flags: NO TRADE. Stacks to 99. No vendo
 ## Envaric Acension, item
 Envaric Acension: Level required: 60. Classes: Druid, Necromancer, Wizard. Value 5,000 tunar.
 
-Envaric Acension is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Envaric Acension is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Envaric Salve, item
 Envaric Salve: Level required: 55. Classes: Druid, Shaman, Cleric, Necromancer, Alchemist. Value 3,500 tunar.
 
-Envaric Salve is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Envaric Salve is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Envaric Salve drops from: accursed maggot, accursed rat, accursed zombie, anointed mummy, anointed skeleton, High Priest Vorin, Jal'Raeth Bishop, Jal'Raeth commoner, Jal'Raeth Patriarch, Tal'Thir.
 
@@ -4615,7 +4615,7 @@ Executioners Hood: Slot: Head. Level required: 44. Classes: Warrior, Ranger, Pal
 ## Exonerating Ward, item
 Exonerating Ward: Level required: 60. Classes: Paladin. Races: Human, Elf, Dwarf, Erudite, Froglok. Value 3,086 tunar.
 
-Exonerating Ward is sold by: Merchant Gable (Qeynos), Spell Archivist (an instance), Spell Archivist (Freeport).
+Exonerating Ward is sold by: Merchant Gable (Qeynos), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Expansive Bracelet, item
 Expansive Bracelet: Slot: Forearm (bracelet). Level required: 36. Classes: all classes. Races: all races. Stats: +12 STA, +5 DEX, +27 AC, +10 cold resist, +10 lightning resist. Durability 60. Value 2,620 tunar.

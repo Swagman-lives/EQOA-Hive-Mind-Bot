@@ -61,7 +61,7 @@ Shawndy McKibbin is a merchant in Halas.
 Shawndy McKibbin sells: bit of charcoal (49 tunar), bit of ivory (40 tunar), block of ore (50 tunar), dice (53 tunar), fish liver oil (10 tunar), iron ore (50 tunar), lantern oil (25 tunar), leather strip (40 tunar), oilstone (35 tunar), silk cord (25 tunar), wooden shaft (40 tunar), yerg oil (10 tunar).
 
 ## Shellwright Pearla, merchant
-Shellwright Pearla is a merchant in an instance.
+Shellwright Pearla is a merchant in the Homelands.
 
 Shellwright Pearla sells: bit of charcoal (49 tunar), bit of ivory (40 tunar), block of ore (50 tunar), dice (53 tunar), fish liver oil (10 tunar), iron ore (50 tunar), lantern oil (25 tunar), leather strip (40 tunar), oilstone (35 tunar), silk cord (25 tunar), wooden shaft (40 tunar), yerg oil (10 tunar).
 
@@ -131,12 +131,12 @@ Shieldsmith Torkug is a merchant in Grobb.
 Shieldsmith Torkug sells: footman's heater (Shield, level 25, Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Druid, Shaman, Cleric) (1,089 tunar), iron targe (Shield, level 15, Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Druid, Shaman, Cleric) (330 tunar), Light Shield (Shield, level 5, Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Druid, Shaman, Cleric) (63 tunar), mithron heater (Shield, level 30, Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Druid, Shaman, Cleric) (1,521 tunar), steel targe (Shield, level 20, Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Druid, Shaman, Cleric) (642 tunar), Wooden Shield (Shield, level 10, Warrior, Ranger, Paladin, Shadow Knight, Bard, Rogue, Druid, Shaman, Cleric) (186 tunar).
 
 ## Shroudmaker Corwen, merchant
-Shroudmaker Corwen is a merchant in an instance.
+Shroudmaker Corwen is a merchant in the Homelands.
 
 Shroudmaker Corwen sells: bit of charcoal (49 tunar), bit of ivory (40 tunar), block of ore (50 tunar), dice (53 tunar), fish liver oil (10 tunar), iron ore (50 tunar), lantern oil (25 tunar), leather strip (40 tunar), oilstone (35 tunar), silk cord (25 tunar), wooden shaft (40 tunar), yerg oil (10 tunar).
 
 ## Smith Dargha, merchant
-Smith Dargha is a merchant in an instance.
+Smith Dargha is a merchant in the Homelands.
 
 Smith Dargha sells: iron ore (50 tunar).
 
@@ -941,7 +941,7 @@ Sorroian is a merchant in Bogman Village.
 Sorroian sells: bit of charcoal (49 tunar), bit of ivory (40 tunar), block of ore (50 tunar), dice (53 tunar), fish liver oil (10 tunar), iron ore (50 tunar), lantern oil (25 tunar), leather strip (40 tunar), oilstone (35 tunar), silk cord (25 tunar), wooden shaft (40 tunar), yerg oil (10 tunar).
 
 ## Spell Archivist, merchant
-Spell Archivist is a merchant in Freeport and an instance.
+Spell Archivist is a merchant in Freeport and the Homelands.
 
 Spell Archivist sells: Acumen, Agitate (2,593 tunar), Alchemical Hold (3,086 tunar), Allure (2,593 tunar), Ankle Biter (2,593 tunar), Anthem of Conquest (3,086 tunar), Arcane Bonding (1,800 tunar), Arcane Grounding (2,500 tunar), Arch Familiar (8,632 tunar), Avenge (4,589 tunar), Barbiedolls of Karana (8,632 tunar), Barrens Coast Portal (2,480 tunar), Biddleby's Enduring Knack (5,000 tunar), Bladecoat (2,593 tunar), Blaze (3,086 tunar), Blessing of Valentina (5,000 tunar), Blighted Night (2,500 tunar), Blind Man's Lantern (5,000 tunar), Blizzard (3,500 tunar), Boot (2,500 tunar), Briarshield (8,632 tunar), Brute's Mask (3,500 tunar), Burning Blade (1,800 tunar), Call to Victory, Celestial Healing, Censure Death (2,500 tunar), Chaotic Rune (2,593 tunar), Cinder Storm (2,500 tunar), Circle of Barren Coast (2,143 tunar), Circle of Dead Hills (5,000 tunar), Circle of Rathe (2,143 tunar), Circle of Stonebrunt (4,589 tunar), Cleave (1,800 tunar), Concentration (24 tunar), Consume Affliction (2,500 tunar), Cremation (1,800 tunar), Crippled Arms (2,500 tunar), Critical Attack, Cunning Intent (3,086 tunar), Cure Mystical Plague, Curse of Bertoxxulous (5,000 tunar), Cursed Flesh (2,500 tunar), Cursed Kiss (3,500 tunar), Deadly Verses (2,500 tunar), Death's Kiss (3,500 tunar), Deathstrike (3,086 tunar), Deceiver's Mask (2,500 tunar), Demented Visions (3,086 tunar), Destructive Dirge (3,086 tunar), Diligence, Dirge of Succor (3,500 tunar), Divine Touch (3,500 tunar), Djinni Bolt (5,000 tunar), Draw Strength (2,593 tunar), Ebonweave (2,500 tunar), Eldrich Rune (5,000 tunar), Electrified Blade (3,086 tunar), Enshrouding Darkness (3,086 tunar), Entanglement (1,800 tunar), Envaric Acension (5,000 tunar), Envaric Salve (3,500 tunar), Exonerating Ward (3,086 tunar), Fairy's Grace (3,500 tunar), Fierce Strike (1,800 tunar), Fiery Punch (2,593 tunar), Focus (3,086 tunar), Focus & Desire (3,500 tunar), Forage Tuber (2,500 tunar), Force Kick (2,500 tunar), Form of the Great Bear, Form of the Predator (8,632 tunar), Freeze (2,593 tunar), Freezing Mixture (2,785 tunar), Freezing Nova (8,632 tunar), Fungusman Form (1,200 tunar), Fusion (3,086 tunar), Goad (3,086 tunar), Greater Camouflage (2,500 tunar), Greater Energy Storm (1,800 tunar), Group Wolf Form (1,800 tunar), Gymnast's Acuity (2,500 tunar), Hallowed Might (2,500 tunar), Hand of Bertoxxulous (8,632 tunar).
 
@@ -950,17 +950,17 @@ Spell Archivist sells (continued): Harmony (2,593 tunar), Heal (2,500 tunar), He
 Spell Archivist sells (continued): Spikeshield (4,143 tunar), Spirit's boon (2,500 tunar), Stonebrunt Portal (4,589 tunar), Storm of Blades (3,086 tunar), Stormlord's Touch (8,632 tunar), Strangling Hold (2,593 tunar), Striking Couatl (3,086 tunar), Stupefy, Summon Badi (60) (2,593 tunar), Summon: Strawberry Lemonade (2,593 tunar), Sunder (2,500 tunar), Sunstrike, Superior Invisibility (2,500 tunar), Supernova, Swarming Bones (2,593 tunar), Swarming Death (3,086 tunar), Sycamore Circle (5,000 tunar), Teledic's Frozen Heart (5,000 tunar), Thunderbolt, Torture Death (4,589 tunar), Toxic Bolt, Toxxulia Circle (3,500 tunar), Toxxulian Blight (3,086 tunar), Tranquility (3,086 tunar), Tribal Thew (2,500 tunar), Tumult (2,593 tunar), Tunare's Blessing (8,632 tunar), Vessel Spirit, Virulent Blade (8,632 tunar), Virulent Blade Assassin (5,000 tunar), Vital Antidote (4,589 tunar), Vital Curative, Vital Purity (2,593 tunar), Vylinnuza's Merciless Blizzard (5,000 tunar), Vylinnuza's Merciless Inferno, Wasting Mist (2,593 tunar), Wiles (3,086 tunar), Winged Doom (4,589 tunar), Wonderous Vaccination (5,000 tunar), Zealous Defender (3,086 tunar).
 
 ## Spinner Gossamer, merchant
-Spinner Gossamer is a merchant in an instance.
+Spinner Gossamer is a merchant in the Homelands.
 
 Spinner Gossamer sells: Burlap Boots (Feet, level 10, all classes) (89 tunar), Burlap Bracers (Both forearms (bracers), level 10, all classes) (98 tunar), Burlap Cap (Head, level 10, all classes) (87 tunar), Burlap Gloves (Hands, level 10, all classes) (98 tunar), Burlap Pants (Legs, level 10, all classes) (140 tunar), Burlap Tunic (Chest, level 10, all classes) (135 tunar), Cloth Boots (Feet, level 5, all classes) (15 tunar), Cloth Bracers (Both forearms (bracers), level 5, all classes) (13 tunar), Cloth Cap (Head, level 5, all classes) (14 tunar), Cloth Gloves (Hands, level 5, all classes) (13 tunar), cloth leggings (Legs, level 5, all classes) (15 tunar), Cloth Tunic (Chest, level 5, all classes) (19 tunar), Tattered Boots (Feet, level 1, all classes) (18 tunar), Tattered Bracers (Both forearms (bracers), level 1, all classes), Tattered Cap (Head, level 1, all classes) (15 tunar), Tattered Gloves (Hands, level 1, all classes) (8 tunar), Tattered Pants (Legs, level 1, all classes) (30 tunar), tattered tunic (Chest, level 1, all classes).
 
 ## Stitcher Nibb, merchant
-Stitcher Nibb is a merchant in an instance.
+Stitcher Nibb is a merchant in the Homelands.
 
 Stitcher Nibb sells: Cloth Boots (Feet, level 5, all classes) (15 tunar), Cloth Bracers (Both forearms (bracers), level 5, all classes) (13 tunar), Cloth Gloves (Hands, level 5, all classes) (13 tunar), cloth helm (Head, level 5, all classes) (30 tunar), cloth leggings (Legs, level 5, all classes) (15 tunar), Cloth Tunic (Chest, level 5, all classes) (19 tunar), Rawhide Boots (Feet, level 10, Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric, Alchemist) (123 tunar), Rawhide Bracers (Both forearms (bracers), level 10, Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric, Alchemist) (135 tunar), Rawhide Gloves (Hands, level 10, Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric, Alchemist) (135 tunar), Rawhide Helm (Head, level 10, Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric, Alchemist) (117 tunar), rawhide legs (Legs, level 10, Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric, Alchemist) (135 tunar), Rawhide Tunic (Chest, level 10, Warrior, Ranger, Paladin, Shadow Knight, Monk, Bard, Rogue, Druid, Shaman, Cleric, Alchemist) (157 tunar), Tattered Boots (Feet, level 1, all classes) (18 tunar), Tattered Bracers (Both forearms (bracers), level 1, all classes), Tattered Cap (Head, level 1, all classes) (15 tunar), Tattered Pants (Legs, level 1, all classes) (30 tunar), tattered tunic (Chest, level 1, all classes).
 
 ## Stitcher Vikka, merchant
-Stitcher Vikka is a merchant in an instance.
+Stitcher Vikka is a merchant in the Homelands.
 
 Stitcher Vikka sells: acolyte's robe (Robe, level 1, Cleric), Burlap Boots (Feet, level 10, all classes) (89 tunar), Burlap Bracers (Both forearms (bracers), level 10, all classes) (98 tunar), Burlap Cap (Head, level 10, all classes) (87 tunar), Burlap Gloves (Hands, level 10, all classes) (98 tunar), Burlap Pants (Legs, level 10, all classes) (140 tunar), Burlap Tunic (Chest, level 10, all classes) (135 tunar), Cloth Boots (Feet, level 5, all classes) (15 tunar), Cloth Bracers (Both forearms (bracers), level 5, all classes) (13 tunar), Cloth Cap (Head, level 5, all classes) (14 tunar), Cloth Gloves (Hands, level 5, all classes) (13 tunar), cloth leggings (Legs, level 5, all classes) (15 tunar), Cloth Tunic (Chest, level 5, all classes) (19 tunar), Tattered Boots (Feet, level 1, all classes) (18 tunar), Tattered Bracers (Both forearms (bracers), level 1, all classes), Tattered Cap (Head, level 1, all classes) (15 tunar), Tattered Gloves (Hands, level 1, all classes) (8 tunar), Tattered Pants (Legs, level 1, all classes) (30 tunar), tattered robe (Robe, level 1, Necromancer), tattered tunic (Chest, level 1, all classes).
 

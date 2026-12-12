@@ -920,7 +920,7 @@ Deadly Manta Stinger: Slot: Primary. Weapon type: 1H Pierce. Damage 360. Level r
 ## Deadly Verses, item
 Deadly Verses: Level required: 51. Classes: Bard. Value 2,500 tunar.
 
-Deadly Verses is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Deadly Verses is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Deadly Verses drops from: accursed maggot, accursed rat, accursed zombie, anointed mummy, anointed skeleton, Battlewretched Ghoul, Envaric skeleton, Envaric zombie, Fallen Knight, gargoyle servant, Himlar, Ithwutet, Jal'Raeth champion, Jal'Raeth channeler, Jal'Raeth commoner, Jal'Raeth knight, Jal'Raeth noble, The Ancient One, Warspine Champion, Xinnalanagus.
 
@@ -957,7 +957,7 @@ Death's Head: Slot: Head. Level required: 41. Classes: Warrior, Ranger, Paladin,
 ## Death's Kiss, item
 Death's Kiss: Level required: 57. Classes: Shadow Knight. Value 3,500 tunar.
 
-Death's Kiss is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Death's Kiss is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Death's Kiss drops from: ancient drudge, bloodthirsty harpy, child of Xrag, mithril gargoyle, Overlord Xrag, Overseer Durekar, pariah of Xrag, shiran harpy.
 
@@ -996,7 +996,7 @@ Deathstone Ring: Slot: Ring. Level required: 34. Classes: all classes. Races: al
 ## Deathstrike, item
 Deathstrike: Level required: 60. Classes: Shadow Knight. Value 3,086 tunar.
 
-Deathstrike is sold by: Merchant Scurver (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Deathstrike is sold by: Merchant Scurver (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## deathwalker leggings, item
 deathwalker leggings: Slot: Legs. Level required: 15. Classes: Necromancer. Races: all races. Stats: +10 STA, +30 Power, +40 AC. Flags: LORE (only one at a time), NO TRADE. Durability 50. Value 979 tunar.
@@ -1045,7 +1045,7 @@ Decaying Wind is a reward from the quests: "A Bounty in Talons", "A Good Neighbo
 ## Deceiver's Mask, item
 Deceiver's Mask: Level required: 37. Classes: Rogue. Value 2,500 tunar.
 
-Deceiver's Mask is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Deceiver's Mask is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Deceptive Choker, item
 Deceptive Choker: Slot: Neck. Level required: 17. Classes: all classes. Races: all races. Stats: +50 Power, +10 AC. Durability 50. Value 1,569 tunar.
@@ -1281,7 +1281,7 @@ Deluged Tunic is a world drop: a random drop in the Marine biome, from creatures
 ## Demented Visions, item
 Demented Visions: Level required: 60. Classes: Enchanter. Races: Human, Elf, Dark Elf, Gnome, Troll, Barbarian, Halfling, Erudite, Ogre, Froglok. Value 3,086 tunar.
 
-Demented Visions is sold by: Enchanter Driasa (Darvar Manor), Merchant Grizzar (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Demented Visions is sold by: Enchanter Driasa (Darvar Manor), Merchant Grizzar (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Denlar Tunic, item
 Denlar Tunic: Slot: Chest. Level required: 10. Classes: Druid, Shaman, Cleric. Races: all races. Stats: +3 STR, +3 DEX, +16 AC. Durability 50. Value 256 tunar.
@@ -1425,7 +1425,7 @@ destroyed pickclaw sash: No level requirement. Stacks to 999. Value 19 tunar.
 ## Destructive Dirge, item
 Destructive Dirge: Level required: 60. Classes: Bard. Races: Human, Elf, Froglok. Value 3,086 tunar.
 
-Destructive Dirge is sold by: Merchant Cordon (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Destructive Dirge is sold by: Merchant Cordon (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Detonate, item
 Detonate: Level required: 20. Classes: Wizard. Races: Human, Elf, Dark Elf, Gnome, Erudite, Froglok. Value 369 tunar.
@@ -1577,9 +1577,9 @@ Dice Bone Earring: Slot: Earring. Level required: 17. Classes: all classes. Race
 ## dice, item
 dice: No level requirement. Stacks to 999. Value 53 tunar.
 
-dice is sold by: Artificer Maelis (an instance), baga shopkeeper (Baga Village), Bal Stalker (Muniel's Tea Garden), Beltray Bellfister (Qeynos), Benen O'Leary (Halas), Blixin Kaboom (Freeport), Bloodfoot merchant (Mt. Hatespike), Brokk (the Rathe Mountains), Capwright Chanter (an instance), Carpenter Ferras (Odus), Carpenter Raggs (Odus), Craftsman Pete (Shon-To Monastery), Crunga (the Rathe Mountains), Dok Tartin (Hodstock and Temby), Dominic Sorelli (Highpass Hold), Engineer Balox (Odus), Erung (the Rathe Mountains), faerie merchant (Twisted Tower), froglok merchant (Guk), Grevak (the Rathe Mountains), Guntrik (the Rathe Mountains), Haltak V`Ghen (Neriak, Nektulos), Hidewife Marna (an instance), Horgus (the Rathe Mountains), Hun Qen (Qeynos), Jextalan shopkeeper (Odus), Junker Plim (Klick'Anon), Junor Littlefoot (Bobble-by-Water), Kellie Tinler (Bobble-by-Water), Kelvin Wiskerman (Qeynos), Kimlar Kemly (Bobble-by-Water), Kraznak (Basher's Enclave), Krengr Blockchip (Moradhim), Lampwright Glimmer (an instance), Layana Tartin (Hodstock and Temby), Leelak Hk'Aarr (Neriak, Nektulos), Liztin Misseliania (the Plane of Sky), Lucas Anstol (Freeport), Marda (the Rathe Mountains), Merchant Annee (the Rathe Mountains), Merchant Artessa (Odus), Merchant Balboa (Halas), Merchant Bamdos (Hazinak), Merchant Baryne (Odus), Merchant Borga (Highbourne), Merchant Callibourn (Odus), Merchant Celura (Odus), Merchant D'Vinn (Dshinn's Redoubt), Merchant Darkbrew (Highpass Hold), Merchant Delia (Odus), Merchant Dinga (Moradhim), Merchant Draevus (Odus), Merchant Dundwell (Odus), Merchant Faid (Odus), Merchant Fawn (Odus), Merchant Festome (Highpass Hold), Merchant Firetalon (Highpass Hold), Merchant Flamedart (Highpass Hold), Merchant Flayden (Odus), Merchant Gaughf (Odus), Merchant Glena (Anu Village), Merchant Granair (Highpass Hold), Merchant Gratin (Hodstock and Temby), Merchant Grife (the Rathe Mountains), Merchant Grimlin (Moradhim), Merchant Grog (Kerplunk Outpost), Merchant Grum (Basher's Enclave), Merchant Heshgule (the Rathe Mountains), Merchant Ikalis (Kelinar), Merchant Ildrenas (Odus), Merchant Irg (the Rathe Mountains), Merchant Issa (Highbourne), Merchant Jasmine (Surefall Glade), Merchant Jega (the Rathe Mountains), Merchant Kelindira (Fayspire), Merchant Kellyna (Odus), Merchant Kole (Qeynos), Merchant Leraias (Odus), Merchant Lightscroll (Highpass Hold).
+dice is sold by: Artificer Maelis (the Homelands), baga shopkeeper (Baga Village), Bal Stalker (Muniel's Tea Garden), Beltray Bellfister (Qeynos), Benen O'Leary (Halas), Blixin Kaboom (Freeport), Bloodfoot merchant (Mt. Hatespike), Brokk (the Rathe Mountains), Capwright Chanter (the Homelands), Carpenter Ferras (Odus), Carpenter Raggs (Odus), Craftsman Pete (Shon-To Monastery), Crunga (the Rathe Mountains), Dok Tartin (Hodstock and Temby), Dominic Sorelli (Highpass Hold), Engineer Balox (Odus), Erung (the Rathe Mountains), faerie merchant (Twisted Tower), froglok merchant (Guk), Grevak (the Rathe Mountains), Guntrik (the Rathe Mountains), Haltak V`Ghen (Neriak, Nektulos), Hidewife Marna (the Homelands), Horgus (the Rathe Mountains), Hun Qen (Qeynos), Jextalan shopkeeper (Odus), Junker Plim (Klick'Anon), Junor Littlefoot (Bobble-by-Water), Kellie Tinler (Bobble-by-Water), Kelvin Wiskerman (Qeynos), Kimlar Kemly (Bobble-by-Water), Kraznak (Basher's Enclave), Krengr Blockchip (Moradhim), Lampwright Glimmer (the Homelands), Layana Tartin (Hodstock and Temby), Leelak Hk'Aarr (Neriak, Nektulos), Liztin Misseliania (the Plane of Sky), Lucas Anstol (Freeport), Marda (the Rathe Mountains), Merchant Annee (the Rathe Mountains), Merchant Artessa (Odus), Merchant Balboa (Halas), Merchant Bamdos (Hazinak), Merchant Baryne (Odus), Merchant Borga (Highbourne), Merchant Callibourn (Odus), Merchant Celura (Odus), Merchant D'Vinn (Dshinn's Redoubt), Merchant Darkbrew (Highpass Hold), Merchant Delia (Odus), Merchant Dinga (Moradhim), Merchant Draevus (Odus), Merchant Dundwell (Odus), Merchant Faid (Odus), Merchant Fawn (Odus), Merchant Festome (Highpass Hold), Merchant Firetalon (Highpass Hold), Merchant Flamedart (Highpass Hold), Merchant Flayden (Odus), Merchant Gaughf (Odus), Merchant Glena (Anu Village), Merchant Granair (Highpass Hold), Merchant Gratin (Hodstock and Temby), Merchant Grife (the Rathe Mountains), Merchant Grimlin (Moradhim), Merchant Grog (Kerplunk Outpost), Merchant Grum (Basher's Enclave), Merchant Heshgule (the Rathe Mountains), Merchant Ikalis (Kelinar), Merchant Ildrenas (Odus), Merchant Irg (the Rathe Mountains), Merchant Issa (Highbourne), Merchant Jasmine (Surefall Glade), Merchant Jega (the Rathe Mountains), Merchant Kelindira (Fayspire), Merchant Kellyna (Odus), Merchant Kole (Qeynos), Merchant Leraias (Odus), Merchant Lightscroll (Highpass Hold).
 
-dice is sold by (continued): Merchant Lillyfoot (Rivervale), Merchant Lopside (Anu Village), Merchant Loubrell (Odus), Merchant Melidore (Odus), Merchant Mintopp (Rivervale), Merchant Moira (Qeynos), Merchant Nelly (Freeport), Merchant Nezzka (Neriak, Nektulos), Merchant Nightfist (Highpass Hold), Merchant Ninny (Highbourne), Merchant Oforn (Kelinar), Merchant Ophania (Odus), Merchant Ottgarr (Muniel's Tea Garden), Merchant Perry (Fort Alliance), Merchant Phenil (Odus), Merchant Pureblade (Highpass Hold), Merchant Renguise (Highpass Hold), Merchant Rufo (Hodstock and Temby), Merchant Rugla (Neriak, Nektulos), Merchant Saleira (Odus), Merchant Salumar (Odus), Merchant Samoul (Odus), Merchant Samwe (Klick'Anon), Merchant Shadehand (Highpass Hold), Merchant Smidge (the Rathe Mountains), Merchant Strongroot (Highpass Hold), Merchant Strulenor (Kelinar), Merchant T`Von (Neriak, Nektulos), Merchant Taps (Anu Village), Merchant Tarry (Hodstock and Temby), Merchant Tasia (North Kithicor), Merchant Tiptop (Anu Village), Merchant Ukarin (Odus), Merchant Urlant (Castle Lightwolf), Merchant Warcrest (Highpass Hold), Merchant Wayfar (Forkwatch), Merchant Winterwind (Highpass Hold), Merchant Xei-Sun (Odus), Merchant Yini (Highbourne), Merchant Yirda (Grobb), Merchant Zalbot (Klick'Anon), Potter Nylai (Blackwater), Rumas Looky (Bobble-by-Water), Sage Wythin (the Rathe Mountains), Shawndy McKibbin (Halas), Shellwright Pearla (an instance), Shroudmaker Corwen (an instance), Soonag (the Rathe Mountains), Sorroian (Bogman Village), Stonemason Aething (Odus), The Traveling Merchant (Odus), Trodgar (the Rathe Mountains), Weaver Shimra (an instance), Weedle Zinktink (Klick'Anon), Wibble Gninogin (the Plane of Sky), Zulort (the Rathe Mountains).
+dice is sold by (continued): Merchant Lillyfoot (Rivervale), Merchant Lopside (Anu Village), Merchant Loubrell (Odus), Merchant Melidore (Odus), Merchant Mintopp (Rivervale), Merchant Moira (Qeynos), Merchant Nelly (Freeport), Merchant Nezzka (Neriak, Nektulos), Merchant Nightfist (Highpass Hold), Merchant Ninny (Highbourne), Merchant Oforn (Kelinar), Merchant Ophania (Odus), Merchant Ottgarr (Muniel's Tea Garden), Merchant Perry (Fort Alliance), Merchant Phenil (Odus), Merchant Pureblade (Highpass Hold), Merchant Renguise (Highpass Hold), Merchant Rufo (Hodstock and Temby), Merchant Rugla (Neriak, Nektulos), Merchant Saleira (Odus), Merchant Salumar (Odus), Merchant Samoul (Odus), Merchant Samwe (Klick'Anon), Merchant Shadehand (Highpass Hold), Merchant Smidge (the Rathe Mountains), Merchant Strongroot (Highpass Hold), Merchant Strulenor (Kelinar), Merchant T`Von (Neriak, Nektulos), Merchant Taps (Anu Village), Merchant Tarry (Hodstock and Temby), Merchant Tasia (North Kithicor), Merchant Tiptop (Anu Village), Merchant Ukarin (Odus), Merchant Urlant (Castle Lightwolf), Merchant Warcrest (Highpass Hold), Merchant Wayfar (Forkwatch), Merchant Winterwind (Highpass Hold), Merchant Xei-Sun (Odus), Merchant Yini (Highbourne), Merchant Yirda (Grobb), Merchant Zalbot (Klick'Anon), Potter Nylai (Blackwater), Rumas Looky (Bobble-by-Water), Sage Wythin (the Rathe Mountains), Shawndy McKibbin (Halas), Shellwright Pearla (the Homelands), Shroudmaker Corwen (the Homelands), Soonag (the Rathe Mountains), Sorroian (Bogman Village), Stonemason Aething (Odus), The Traveling Merchant (Odus), Trodgar (the Rathe Mountains), Weaver Shimra (the Homelands), Weedle Zinktink (Klick'Anon), Wibble Gninogin (the Plane of Sky), Zulort (the Rathe Mountains).
 
 ## Digested Mushrooms, item
 Digested Mushrooms: No level requirement. Flags: NO TRADE. Stacks to 999. Value 26 tunar.
@@ -1617,7 +1617,7 @@ Dilian's Wonder is a world drop: a random drop in the Arctic biome, from creatur
 ## Diligence, item
 Diligence: Level required: 60. Classes: Warrior. Races: Human, Elf, Dark Elf, Gnome, Dwarf, Troll, Barbarian, Halfling, Ogre, Froglok. No vendor value.
 
-Diligence is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Diligence is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Dillian's Wonder, item
 Dillian's Wonder: Slot: Primary. Weapon type: 1H Blunt. Damage 517. Level required: 50. Classes: Enchanter. Races: all races. Stats: +10 AGI, +20 INT, +10 CHA, +75 Power, +5 Power regen, +15 arcane resist. Flags: LORE (only one at a time). Durability 50. Value 5,005 tunar.
@@ -1684,7 +1684,7 @@ Dirge of Defense is sold by: Merchant Gelsper (Qeynos), Merchant Ilyanna (Freepo
 ## Dirge of Succor, item
 Dirge of Succor: Level required: 57. Classes: Bard. Value 3,500 tunar.
 
-Dirge of Succor is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Dirge of Succor is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Dirge of Succor drops from: ancient drudge, bloodthirsty harpy, child of Xrag, mithril gargoyle, Overlord Xrag, Overseer Durekar, pariah of Xrag, shiran harpy.
 
@@ -1882,7 +1882,7 @@ Divine Thunder Ring is a world drop: a random drop in any biome (generic loot ta
 ## Divine Touch, item
 Divine Touch: Level required: 57. Classes: Paladin. Value 3,500 tunar.
 
-Divine Touch is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Divine Touch is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 Divine Touch drops from: ancient drudge, bloodthirsty harpy, child of Xrag, mithril gargoyle, Overlord Xrag, Overseer Durekar, pariah of Xrag, shiran harpy.
 
@@ -1945,7 +1945,7 @@ Djinn statuette is a world drop: a sky parts random drop in the Plane of Sky, fr
 ## Djinni Bolt, item
 Djinni Bolt: Level required: 60. Classes: Magician. Value 5,000 tunar.
 
-Djinni Bolt is sold by: Spell Archivist (an instance), Spell Archivist (Freeport).
+Djinni Bolt is sold by: Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Do'Nerua's Seal, item
 Do'Nerua's Seal: No level requirement. Flags: NO TRADE. No vendor value.
@@ -3331,7 +3331,7 @@ Dravite is a world drop: a modifier random drop anywhere, from creatures level 1
 ## Draw Strength, item
 Draw Strength: Level required: 55. Classes: Shadow Knight. Value 2,593 tunar.
 
-Draw Strength is sold by: Merchant Scurver (Freeport), Spell Archivist (an instance), Spell Archivist (Freeport).
+Draw Strength is sold by: Merchant Scurver (Freeport), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Drawn Butter, item
 Drawn Butter: Level required: 22. Flags: NO TRADE. Stacks to 50. Value 220 tunar.
@@ -3406,7 +3406,9 @@ Dresk's tome: Level required: 1. Flags: LORE (only one at a time), NO TRADE. Val
 ## dried beef, item
 dried beef: Level required: 2. Stats: +2 HP regen. Stacks to 50. Value 20 tunar.
 
-dried beef is sold by: Barkeep Dunk (Grobb), Bartender Grag (Mt. Hatespike), faerie grocer (Twisted Tower), Grocer Appleby (Qeynos), Grocer Bagby (Forkwatch), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Brassnose (an instance), Grocer Briar (Safitzer's House), Grocer Bulgash (an instance), Grocer Bulka (an instance), Grocer Caldwel (Hazinak), Grocer Calinet (Freeport), Grocer Chopo (Merry-by-Water), Grocer Darkcarver (Gerntar Mines), Grocer Delynn (Forkwatch), Grocer Demelza (Trail's End), Grocer Deorda (Highbourne), Grocer Derg (the Rathe Mountains), Grocer Dewberry (an instance), Grocer Dinkin (Misty Thicket), Grocer Donlo Antala (Merry-by-Water), Grocer Downly (Bobble-by-Water), Grocer Droel (Neriak, Nektulos), Grocer Eghis (Kelinar), Grocer Figgs (Darvar Manor), Grocer Flicker (an instance), Grocer Fren (Forkwatch), Grocer G`Zar (Neriak, Nektulos), Grocer Guzzlewugs (Klick'Anon), Grocer Gwynn (Tak 'Xiz South), Grocer Haegermon (Forkwatch), Grocer Hannibal (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Kelpa (an instance), Grocer Kyoko (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lola (Mariel Village), Grocer Lyrrin (an instance), Grocer Marq (Blakedown), Grocer Marrowby (an instance), Grocer Mary (Surefall Glade), Grocer Maxwell (Wymondham), Grocer Miyanne (an instance), Grocer Modeb (Odus), Grocer Mortinson (Temple of Light), Grocer Mudgrub (an instance), Grocer Nethelia (Fayspire), Grocer Nettlewick (an instance), Grocer Nibbla (an instance), Grocer Novak (Oasis), Grocer Peltham (Fayspire), Grocer Pemmi (an instance), Grocer Penelope (Murnf), Grocer Pilsnay (Odus), Grocer Pippkin (an instance), Grocer Pratchett (Highpass Hold), Grocer Puffstool (an instance), Grocer Quilto (Merry-by-Water), Grocer Redders (Rivervale), Grocer Renold (Strag's Rest), Grocer Saelun (an instance), Grocer Skarn (an instance), Grocer Skreel (an instance), Grocer Slimfinger (Merry-by-Water), Grocer Snaggle (an instance), Grocer Snivvet (an instance), Grocer Spitz (Kara Village), Grocer Sskaya (an instance), Grocer Stenson (Anu Village), Grocer Swiggs (Gerntar Mines), Grocer Talie (Bobble-by-Water), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Unydae (Kelinar), Grocer Willowmere (an instance), Grocer Wolin (Moradhim), Grocer Zaranha (Highpass Hold), Grocer Zurt (the Rathe Mountains).
+dried beef is sold by: Barkeep Dunk (Grobb), Bartender Grag (Mt. Hatespike), faerie grocer (Twisted Tower), Grocer Appleby (Qeynos), Grocer Bagby (Forkwatch), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Brassnose (the Homelands), Grocer Briar (Safitzer's House), Grocer Bulgash (the Homelands), Grocer Bulka (the Homelands), Grocer Caldwel (Hazinak), Grocer Calinet (Freeport), Grocer Chopo (Merry-by-Water), Grocer Darkcarver (Gerntar Mines), Grocer Delynn (Forkwatch), Grocer Demelza (Trail's End), Grocer Deorda (Highbourne), Grocer Derg (the Rathe Mountains), Grocer Dewberry (the Homelands), Grocer Dinkin (Misty Thicket), Grocer Donlo Antala (Merry-by-Water), Grocer Downly (Bobble-by-Water), Grocer Droel (Neriak, Nektulos), Grocer Eghis (Kelinar), Grocer Figgs (Darvar Manor), Grocer Flicker (the Homelands), Grocer Fren (Forkwatch), Grocer G`Zar (Neriak, Nektulos), Grocer Guzzlewugs (Klick'Anon), Grocer Gwynn (Tak 'Xiz South), Grocer Haegermon (Forkwatch), Grocer Hannibal (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Kelpa (the Homelands), Grocer Kyoko (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lola (Mariel Village), Grocer Lyrrin (the Homelands), Grocer Marq (Blakedown), Grocer Marrowby (the Homelands), Grocer Mary (Surefall Glade), Grocer Maxwell (Wymondham), Grocer Miyanne (the Homelands), Grocer Modeb (Odus), Grocer Mortinson (Temple of Light), Grocer Mudgrub (the Homelands), Grocer Nethelia (Fayspire), Grocer Nettlewick (the Homelands), Grocer Nibbla (the Homelands), Grocer Novak (Oasis), Grocer Peltham (Fayspire), Grocer Pemmi (the Homelands), Grocer Penelope (Murnf), Grocer Pilsnay (Odus), Grocer Pippkin (the Homelands), Grocer Pratchett (Highpass Hold), Grocer Puffstool (the Homelands), Grocer Quilto (Merry-by-Water), Grocer Redders (Rivervale), Grocer Renold (Strag's Rest), Grocer Saelun (the Homelands), Grocer Skarn (the Homelands), Grocer Skreel (the Homelands), Grocer Slimfinger (Merry-by-Water), Grocer Snaggle (the Homelands), Grocer Snivvet (the Homelands), Grocer Spitz (Kara Village), Grocer Sskaya (the Homelands), Grocer Stenson (Anu Village), Grocer Swiggs (Gerntar Mines), Grocer Talie (Bobble-by-Water), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Unydae (Kelinar), Grocer Willowmere (the Homelands), Grocer Wolin (Moradhim).
+
+dried beef is sold by (continued): Grocer Zaranha (Highpass Hold), Grocer Zurt (the Rathe Mountains).
 
 ## Dried Honey Fur, item
 Dried Honey Fur: Level required: 1. Flags: NO TRADE. Stacks to 999. Value 25 tunar.
@@ -4012,7 +4014,7 @@ dwarven mineral salts is a reward from the quests: "Torlin's Padded Bracers".
 ## dwarven stout, item
 dwarven stout: Level required: 38. Stats: +38 Power regen. Stacks to 50. Value 638 tunar.
 
-dwarven stout is sold by: Barkeep Dithe (Surefall Glade), Barkeep Florga (the Rathe Mountains), Barkeep Maya (the Rathe Mountains), Barkeep Uta (Grobb), Brewer Dunmar Sootbeard (an instance), Chef Tallik (Wyndhaven), faerie grocer (Twisted Tower), Farmer Phenray (Freeport), Gabble Limpett (Qeynos), Grocer Asyln (Neriak, Nektulos), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Caldwel (Hazinak), Grocer Dela (Rivervale), Grocer Delynn (Forkwatch), Grocer Downly (Bobble-by-Water), Grocer Eghis (Kelinar), Grocer Feran (Freeport), Grocer Figgs (Darvar Manor), Grocer Fren (Forkwatch), Grocer Gera (Qeynos), Grocer Greenwater (Fayspire), Grocer Gujan (Highbourne), Grocer Haegermon (Forkwatch), Grocer Holli (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Keith Newbattle (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lillysnaf (Klick'Anon), Grocer Lindora (Tak 'Xiz South), Grocer Lola (Mariel Village), Grocer Lyrrin (an instance), Grocer Maxwell (Wymondham), Grocer Novak (Oasis), Grocer Patch (Safitzer's House), Grocer Peltham (Fayspire), Grocer Penelope (Murnf), Grocer Poldark (Trail's End), Grocer Pratchett (Highpass Hold), Grocer Puffstool (an instance), Grocer Rythen (Fayspire), Grocer Sala (Odus), Grocer Shortbeard (Gerntar Mines), Grocer Sloan (Blakedown), Grocer Sloan (Misty Thicket), Grocer Spitz (Kara Village), Grocer Stenson (Anu Village), Grocer Strag (Strag's Rest), Grocer Stukthum (Moradhim), Grocer Stumbletoe (Merry-by-Water), Grocer Swiggs (Gerntar Mines), Grocer Tad (Forkwatch), Grocer Talie (Bobble-by-Water), Grocer Tesin (Odus), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Twinkletoes (Merry-by-Water), Grocer Unydae (Kelinar), Grocer Vorlas (Neriak, Nektulos), Grocer Warner (Temple of Light), Grocer Zaranha (Highpass Hold), Innkeeper Halfpint (Wyndhaven), Jack Holson (Freeport), Kilgar Twotoes (Freeport), Merchant Gloresa (Freeport), Ronathan Hamslab (Moradhim).
+dwarven stout is sold by: Barkeep Dithe (Surefall Glade), Barkeep Florga (the Rathe Mountains), Barkeep Maya (the Rathe Mountains), Barkeep Uta (Grobb), Brewer Dunmar Sootbeard (the Homelands), Chef Tallik (Wyndhaven), faerie grocer (Twisted Tower), Farmer Phenray (Freeport), Gabble Limpett (Qeynos), Grocer Asyln (Neriak, Nektulos), Grocer Basil Cumendi (Wyndhaven), Grocer Bells (Zentar's Keep), Grocer Caldwel (Hazinak), Grocer Dela (Rivervale), Grocer Delynn (Forkwatch), Grocer Downly (Bobble-by-Water), Grocer Eghis (Kelinar), Grocer Feran (Freeport), Grocer Figgs (Darvar Manor), Grocer Fren (Forkwatch), Grocer Gera (Qeynos), Grocer Greenwater (Fayspire), Grocer Gujan (Highbourne), Grocer Haegermon (Forkwatch), Grocer Holli (Halas), Grocer Jennings (Diren Village), Grocer Kazanar (Oasis), Grocer Keith Newbattle (Northwestern Ro), Grocer Legguil (Dark Solace), Grocer Lillysnaf (Klick'Anon), Grocer Lindora (Tak 'Xiz South), Grocer Lola (Mariel Village), Grocer Lyrrin (the Homelands), Grocer Maxwell (Wymondham), Grocer Novak (Oasis), Grocer Patch (Safitzer's House), Grocer Peltham (Fayspire), Grocer Penelope (Murnf), Grocer Poldark (Trail's End), Grocer Pratchett (Highpass Hold), Grocer Puffstool (the Homelands), Grocer Rythen (Fayspire), Grocer Sala (Odus), Grocer Shortbeard (Gerntar Mines), Grocer Sloan (Blakedown), Grocer Sloan (Misty Thicket), Grocer Spitz (Kara Village), Grocer Stenson (Anu Village), Grocer Strag (Strag's Rest), Grocer Stukthum (Moradhim), Grocer Stumbletoe (Merry-by-Water), Grocer Swiggs (Gerntar Mines), Grocer Tad (Forkwatch), Grocer Talie (Bobble-by-Water), Grocer Tesin (Odus), Grocer Tralis (Kerplunk Outpost), Grocer Tranks (Castle Lightwolf), Grocer Twinkletoes (Merry-by-Water), Grocer Unydae (Kelinar), Grocer Vorlas (Neriak, Nektulos), Grocer Warner (Temple of Light), Grocer Zaranha (Highpass Hold), Innkeeper Halfpint (Wyndhaven), Jack Holson (Freeport), Kilgar Twotoes (Freeport), Merchant Gloresa (Freeport), Ronathan Hamslab (Moradhim).
 
 ## Dwindel's cure, item
 Dwindel's cure: No level requirement. Flags: LORE (only one at a time), NO TRADE. No vendor value.

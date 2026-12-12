@@ -73,7 +73,7 @@ Zealous Bracers is made by the recipes: zealous bracers (30) (Armor Crafting, tr
 ## Zealous Defender, item
 Zealous Defender: Level required: 55. Classes: Paladin. Races: Human, Elf, Dwarf, Erudite, Froglok. Value 3,086 tunar.
 
-Zealous Defender is sold by: Merchant Gable (Qeynos), Spell Archivist (an instance), Spell Archivist (Freeport).
+Zealous Defender is sold by: Merchant Gable (Qeynos), Spell Archivist (Freeport), Spell Archivist (the Homelands).
 
 ## Zealous Gloves, item
 Zealous Gloves: Slot: Hands. Level required: 30. Classes: Cleric. Races: all races. Stats: +12 WIS, +12 CHA, +91 AC, +9 cold resist. Durability 65. Value 1,831 tunar.
