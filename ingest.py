@@ -10,7 +10,7 @@
 
 Usage: python ingest.py [kb_dir]
 """
-import os, re, sys
+import hashlib, os, re, sys
 import db
 
 MAX_CHARS = 3000
@@ -71,7 +71,7 @@ def chunk_markdown(text):
 
 
 def load(kb_dir="kb"):
-    rows, groups = [], []
+    rows, groups, digest = [], [], hashlib.sha1()
     for server in ("shared",) + db.SERVERS:
         d = os.path.join(kb_dir, server)
         if not os.path.isdir(d):
@@ -82,6 +82,7 @@ def load(kb_dir="kb"):
                     continue
                 path = os.path.join(root, fn)
                 text = open(path, encoding="utf-8").read()
+                digest.update(os.path.relpath(path, kb_dir).replace(os.sep, "/").encode() + b"\0" + text.encode())
                 m = LIC.search(text[:1000])
                 lic = m.group(1) if m else "unspecified"
                 if fn == "glossary.md":
@@ -90,6 +91,7 @@ def load(kb_dir="kb"):
                     rows.append((server, title, body, os.path.relpath(path, kb_dir), lic))
     db.replace_official(rows)
     db.replace_aliases(groups)
+    db.set_meta("kb_files", digest.hexdigest())
     return len(rows)
 
 

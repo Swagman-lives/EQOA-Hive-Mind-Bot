@@ -113,6 +113,7 @@ CREATE TABLE IF NOT EXISTS jobs(
   created_at INTEGER NOT NULL);
 CREATE TABLE IF NOT EXISTS spend_carry(value REAL NOT NULL);
 CREATE TABLE IF NOT EXISTS aliases(term TEXT NOT NULL, grp INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS meta(key TEXT PRIMARY KEY, value TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS reviews(
   id INTEGER PRIMARY KEY, batch_id TEXT, status TEXT NOT NULL, since INTEGER NOT NULL, created_at INTEGER NOT NULL,
   requests TEXT NOT NULL, last_reply INTEGER NOT NULL DEFAULT 0, last_unknown INTEGER NOT NULL DEFAULT 0);
@@ -163,6 +164,7 @@ MIGRATIONS = {  # table -> {column: definition}
     "jobs": {"reply": "TEXT", "sent": "INTEGER NOT NULL DEFAULT 0"},
     "answers": {"outdated_by": "INTEGER"},
     "replies": {"answer": "TEXT"},
+    "reviews": {"kind": "TEXT NOT NULL DEFAULT 'nightly'"},
 }
 
 
@@ -501,11 +503,16 @@ def find_answers(text, statuses, limit=25):
     """Answers in the given statuses whose id, question or text matches, newest first (for command autocomplete)."""
     marks = ",".join("?" * len(statuses))
     t = (text or "").strip()
+    base = (f"SELECT a.id, a.status, a.text, u.id AS uid, u.question, u.server AS qserver FROM answers a "
+            f"JOIN unknowns u ON u.id=a.unknown_id WHERE a.status IN ({marks}) AND ")
+    if t.startswith("#") and t[1:].isdigit():
+        return q(base + "u.id=? ORDER BY a.created_at DESC LIMIT ?", (*statuses, int(t[1:]), limit))
+    if t.isdigit():
+        return q(base + "(a.id=? OR u.question LIKE ? OR a.text LIKE ?) ORDER BY a.id=? DESC, a.created_at DESC LIMIT ?",
+                 (*statuses, int(t), f"%{t}%", f"%{t}%", int(t), limit))
     like = f"%{t}%"
-    return q(f"SELECT a.id, a.status, a.text, u.id AS uid, u.question, u.server AS qserver FROM answers a "
-             f"JOIN unknowns u ON u.id=a.unknown_id WHERE a.status IN ({marks}) AND "
-             f"(?='' OR CAST(a.id AS TEXT)=? OR u.question LIKE ? OR a.text LIKE ? OR CAST(u.id AS TEXT)=?) "
-             f"ORDER BY a.created_at DESC LIMIT ?", (*statuses, t, t, like, like, t.lstrip("#"), limit))
+    return q(base + "(?='' OR u.question LIKE ? OR a.text LIKE ?) ORDER BY a.created_at DESC LIMIT ?",
+             (*statuses, t, like, like, limit))
 
 
 def cast_vote(answer_id, voter_id, guild_id, value, allow_own=False, toggle=False):
@@ -708,10 +715,29 @@ def remove_patch(patch_id):
 
 
 # ---------------- nightly review ----------------
-def add_review(status, since, requests, batch_id=None, last_reply=0, last_unknown=0):
-    return q("INSERT INTO reviews(batch_id,status,since,created_at,requests,last_reply,last_unknown) "
-             "VALUES(?,?,?,?,?,?,?)", (batch_id, status, since, int(time.time()), json.dumps(requests),
-                                       last_reply, last_unknown), write=True)
+def add_review(status, since, requests, batch_id=None, last_reply=0, last_unknown=0, kind="nightly"):
+    return q("INSERT INTO reviews(batch_id,status,since,created_at,requests,last_reply,last_unknown,kind) "
+             "VALUES(?,?,?,?,?,?,?,?)", (batch_id, status, since, int(time.time()), json.dumps(requests),
+                                         last_reply, last_unknown, kind), write=True)
+
+
+def get_meta(key):
+    r = q("SELECT value FROM meta WHERE key=?", (key,), one=True)
+    return r["value"] if r else None
+
+
+def set_meta(key, value):
+    q("INSERT INTO meta VALUES(?,?) ON CONFLICT(key) DO UPDATE SET value=excluded.value", (key, value), write=True)
+
+
+def kb_fingerprint():
+    """Changes whenever the KB's content does: the official files (hashed by ingest) or the promoted answers."""
+    r = q("SELECT COUNT(*) n, COALESCE(MAX(id),0) m FROM answers WHERE status='promoted'", one=True)
+    return f"{get_meta('kb_files') or ''}:{r['n']}:{r['m']}"
+
+
+def all_open_unknowns():
+    return q("SELECT * FROM unknowns WHERE status='open' ORDER BY id")
 
 
 def max_ids():
@@ -723,12 +749,15 @@ def set_review(review_id, status):
     q("UPDATE reviews SET status=? WHERE id=?", (status, review_id), write=True)
 
 
-def submitted_reviews():
+def submitted_reviews(kind=None):
+    if kind:
+        return q("SELECT * FROM reviews WHERE status='submitted' AND kind=? ORDER BY id", (kind,))
     return q("SELECT * FROM reviews WHERE status='submitted' ORDER BY id")
 
 
 def last_review():
-    return q("SELECT * FROM reviews WHERE status IN ('submitted','done') ORDER BY id DESC LIMIT 1", one=True)
+    return q("SELECT * FROM reviews WHERE status IN ('submitted','done') AND kind='nightly' ORDER BY id DESC LIMIT 1",
+             one=True)
 
 
 def replies_to_review(after_id, upto_id, since=0, limit=200):
@@ -772,8 +801,8 @@ def findings_for(review_id):
                                             (review_id,))]
 
 
-def reported(kind, all_status=False):
-    cond = "" if all_status else " AND status IN ('open','dismissed')"
+def reported(kind, all_status=False, waiting_only=False):
+    cond = "" if all_status else " AND status='open'" if waiting_only else " AND status IN ('open','dismissed')"
     return [json.loads(r["data"]) for r in q(f"SELECT data FROM review_findings WHERE kind=?{cond}", (kind,))]
 
 

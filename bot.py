@@ -1549,6 +1549,10 @@ async def setup_hook():
 async def on_ready():
     log.info("logged in as %s in %d guild(s)", bot.user, len(bot.guilds))
     await resume_jobs()
+    try:
+        log.info("kb check: %s", await kb_check())
+    except Exception:
+        log.exception("KB check at startup failed")
     for gid in stale_guilds(db.known_guild_ids(), {g.id for g in bot.guilds}):
         try:
             await bot.fetch_guild(gid)
@@ -1862,9 +1866,15 @@ async def kb_thresholds(interaction: discord.Interaction, server: Optional[app_c
 @kb_grp.command(name="reload", description="Re-ingest the official KB files")
 @is_owner()
 async def kb_reload(interaction: discord.Interaction):
+    await interaction.response.defer(ephemeral=True)
     n = await asyncio.to_thread(ingest.load, KB_DIR)
     terms = sum(len(g) for g in db.alias_groups())
-    await interaction.response.send_message(f"Ingested {n} official chunks and {terms} glossary terms.", ephemeral=True)
+    try:
+        check = await kb_check()
+    except Exception:
+        log.exception("KB check after reload failed")
+        check = "Checking open questions against the KB failed; see the bot's log. The next reload or restart tries again."
+    await interaction.followup.send(f"Ingested {n} official chunks and {terms} glossary terms.\n{check}", ephemeral=True)
 
 
 PATCH_MAX_CHARS = 60000
@@ -2071,8 +2081,14 @@ def build_review(after_reply, after_unknown, upto_reply, upto_unknown, since):
     done = {d["question"] for d in db.reported("answerable")}
     new = [r for s in db.SERVERS for r in db.open_unknowns(s, after_unknown, upto_unknown, since, 100)
            if r["id"] not in done]
-    for i in range(0, len(new), 8):
-        group, parts, entries = new[i:i + 8], [], []
+    return reqs + answerable_requests(new)
+
+
+def answerable_requests(questions):
+    """Ask whether the KB already answers these open questions: 8 a request, each with what a KB search finds."""
+    reqs = []
+    for i in range(0, len(questions), 8):
+        group, parts, entries = questions[i:i + 8], [], []
         for r in group:
             found = []
             for hit in db.search(r["question"], r["server"]):
@@ -2086,6 +2102,32 @@ def build_review(after_reply, after_unknown, upto_reply, upto_unknown, since):
             reqs.append(({"kind": "answerable", "ids": [r["id"] for r in group], "entries": entries},
                          _review_params("answerable", "\n\n".join(parts))))
     return reqs
+
+
+async def kb_check():
+    """When the KB's content has changed since the last check, re-check every open question against it (one batch,
+    half price). Questions already flagged and waiting on the owner are skipped. Returns a line for the owner."""
+    fp = db.kb_fingerprint()
+    if fp == db.get_meta("kb_checked"):
+        return "The KB hasn't changed since the last check of open questions."
+    if db.submitted_reviews("kbcheck"):
+        return "A check of open questions against the KB is still running; the next reload or restart checks again."
+    if budget_block(0):
+        return "The hive is paused, so open questions weren't checked against the KB."
+    waiting = {d["question"] for d in db.reported("answerable", waiting_only=True)}
+    qs = [r for r in db.all_open_unknowns() if r["id"] not in waiting]
+    reqs = answerable_requests(qs)
+    if not reqs:
+        db.set_meta("kb_checked", fp)
+        return "No open questions to check against the KB."
+    batch = await claude.messages.batches.create(requests=[
+        {"custom_id": f"r{i}", "params": params} for i, (_, params) in enumerate(reqs)])
+    db.add_review("submitted", 0, [meta for meta, _ in reqs], batch.id, kind="kbcheck")
+    db.set_meta("kb_checked", fp)
+    msg = (f"The KB changed, so {len(qs)} open question(s) are being checked against it. Any it now answers are "
+           f"posted to the log channel with a Close button when the check finishes.")
+    await log_event("Review", msg)
+    return msg
 
 
 def _review_items(resp):
@@ -2171,7 +2213,7 @@ async def post_findings(review_id):
 
 
 async def run_review(direct):
-    if db.submitted_reviews():
+    if db.submitted_reviews("nightly"):
         return None, "A nightly review is already running. Its results will be posted when it finishes."
     if budget_block(0):
         return None, "The hive is paused, so the review didn't run."
@@ -2221,6 +2263,13 @@ async def collect_review(row):
         made += review_findings(row["id"], metas[i], msg)
     db.set_review(row["id"], "partial" if failed else "done")
     await post_findings(row["id"])
+    if row["kind"] == "kbcheck":
+        if failed:
+            db.set_meta("kb_checked", "")
+        await log_event("Review", f"KB check of open questions finished: {made} finding(s)"
+                        + (f", {failed} request(s) failed, so the next reload or restart checks again" if failed
+                           else "") + ".")
+        return True
     await log_event("Review", f"Nightly review finished: {made} finding(s)"
                     + (f", {failed} request(s) failed, so tomorrow's review covers that range again" if failed
                        else "") + ".")

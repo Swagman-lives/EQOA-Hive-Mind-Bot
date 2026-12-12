@@ -213,7 +213,7 @@ before production.**
 | `/kb merge <question_id> <into_id>` | Combine duplicate questions: askers, answers and votes move to the kept one |
 | `/kb grant <user> <server> <title>` · `/kb ungrant` | Seed or remove a minimum title |
 | `/kb thresholds [server score voters]` | Show or change promotion thresholds |
-| `/kb reload` · `/kb backup` · `/kb usage` | Reload `kb/` · back up now · today's token usage |
+| `/kb reload` · `/kb backup` · `/kb usage` | Reload `kb/` (if it changed, open questions are checked against it and any it now answers are posted to the log with a Close button; also at startup) · back up now · today's token usage |
 | `/kb patch <server> <title> [text] [file]` | Load patch notes. Sonnet flags community answers they make outdated, and those questions reopen |
 | `/kb review` · `/kb reopen <id>` | Run the Sonnet review now instead of tonight · reopen a question closed as already in the KB |
 | `/kb clear [server]` | Delete every open question (or one server's) with its answers, votes and queue posts in every Discord, after a confirm button. For clearing test questions; answered and closed questions and the KB aren't touched |
