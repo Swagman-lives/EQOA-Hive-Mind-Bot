@@ -596,11 +596,15 @@ def resolve(unknown_id):
         cands = {aid: v for aid, v in info.items()
                  if v[0]["status"] == "promoted" or _qualifies(v[0], v[1])}
         keep = set()
-        if cands:
+        picked = {aid for aid, (a, _) in info.items() if a["locked"] and a["status"] == "promoted"}
+        if picked:
+            keep = picked
+        elif cands:
             fresh = {aid: v for aid, v in cands.items() if not v[0]["outdated_by"]} or cands
             top = max(v[1]["net"] for v in fresh.values())
             keep = {aid for aid, (a, t) in cands.items()
                     if a["locked"] or (aid in fresh and top - t["net"] <= CLOSE_MARGIN)}
+        if cands:
             for aid, (a, t) in cands.items():
                 if aid in keep and a["status"] == "pending":
                     _put_chunk(c, a)
@@ -610,7 +614,7 @@ def resolve(unknown_id):
                     c.execute("DELETE FROM chunks WHERE answer_id=?", (aid,))
                     c.execute("UPDATE answers SET status='pending' WHERE id=?", (aid,))
                     events.append((aid, "outvoted"))
-        contested = 1 if len(keep) > 1 else 0
+        contested = 1 if len(keep) > 1 and not picked else 0
         for aid in keep:
             t = cands[aid][1]
             disputed = 1 if t["net"] <= 0 and not cands[aid][0]["locked"] else 0
