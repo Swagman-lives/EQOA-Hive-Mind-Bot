@@ -279,6 +279,12 @@ Rules that make it reliable:
 
 **The prompt rules the model follows:**
 - Search before answering any game question, up to 3 times with different phrasings.
+- Search in the KB's own words (class, race, stat, zone, item, quest and mechanic names), not filler like "good" or
+  "best". Roles are slang: "tank" means the tank archetype, "healer" the priests, so it searches "HP factor archetype"
+  to learn which classes those are, then searches their classes and stats.
+- **Advice questions are answerable from facts.** "Best race for tanking" is answered from the starting stats by race
+  and class and what each stat does, saying it's based on the KB's numbers. It only goes to the queue when those facts
+  aren't in the KB.
 - Answer **only** from search results, never from memory, because the servers differ too much.
 - Official beats community. If they disagree, give the official answer and mention the community disagrees.
 - Patch notes beat both, since they're newest. Name the patch when relying on one. Say so when using an answer

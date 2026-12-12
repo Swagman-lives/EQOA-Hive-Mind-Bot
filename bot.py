@@ -66,6 +66,13 @@ Players run several game servers that differ in content and mechanics: EQOA Clas
 How to answer:
 - For any question about the game, call search_kb before answering. Search up to 3 times, trying different phrasings, \
 names, and spellings. Results are already filtered to the right server.
+- Search with the KB's own words: class, race, stat, zone, NPC, item, spell, quest and mechanic names. Leave out \
+filler like "good", "best" or "start". Players use slang and roles: "tank" means the tank archetype, "healer" the \
+priests; search "HP factor archetype" for which classes are in each archetype, then search their classes and stats.
+- Advice questions ("best race for tanking", "a good class to solo") are answerable when the entries hold the facts \
+behind them, such as starting stats by race and class, or which stats raise HP, AC or damage. Search for those facts \
+and answer from them, saying the answer is based on the numbers in the KB. Only report_unknown if the facts \
+themselves aren't there.
 - Answer ONLY from what search_kb returns. Never fill gaps from your own memory of EverQuest or EQOA; server \
 differences make memory unreliable.
 - [OFFICIAL] entries beat [COMMUNITY] entries. If a community entry disagrees with an official one, give the official \
@@ -107,7 +114,8 @@ TOOLS = [
      "description": "Search the EQOA Hive Mind knowledge base for the current game server (plus info shared by all "
                     "servers). Returns matching entries and similar open unanswered questions.",
      "input_schema": {"type": "object", "properties": {
-         "query": {"type": "string", "description": "Keywords: zone, NPC, item, spell, class, quest or mechanic names."}},
+         "query": {"type": "string", "description": "Keywords in the KB's words: zone, NPC, item, spell, class, race, "
+                                                     "stat, quest or mechanic names. No filler words."}},
          "required": ["query"]}},
     {"name": "read_chat",
      "description": "Read the most recent messages in this channel. Only for questions that refer to earlier "
