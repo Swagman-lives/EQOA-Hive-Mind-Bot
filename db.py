@@ -179,11 +179,6 @@ def _migrate(c):
 
 
 # ---------------- config / server resolution ----------------
-def known_guild_ids():
-    """Every Discord with settings: its channels or a queue."""
-    return [r[0] for r in q("SELECT guild_id FROM config UNION SELECT guild_id FROM queue_subs")]
-
-
 def set_config(guild_id, scope, key, server):
     q("INSERT INTO config VALUES(?,?,?,?) ON CONFLICT(guild_id,scope,key) DO UPDATE SET server=excluded.server",
       (guild_id, scope, str(key), server), write=True)

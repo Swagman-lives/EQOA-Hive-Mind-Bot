@@ -1519,7 +1519,6 @@ async def on_guild_remove(guild):
     log.info("removed from guild %s; its settings were wiped", guild.id)
 
 
-@bot.event
 async def drop_old_dev_commands():
     """A Discord taken out of DEV_GUILD_ID keeps its copied commands, shown twice beside the global ones: empty them
     once. Before command_guilds was kept, every Discord with settings is treated as having had them."""
@@ -1534,6 +1533,7 @@ async def drop_old_dev_commands():
     db.set_meta("command_guilds", json.dumps(DEV_GUILD_IDS))
 
 
+@bot.event
 async def setup_hook():
     db.init()
     if AUTO_INGEST and os.path.isdir(KB_DIR):
