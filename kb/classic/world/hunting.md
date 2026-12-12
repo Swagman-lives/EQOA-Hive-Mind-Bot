@@ -1,0 +1,11499 @@
+<!-- license: unspecified -->
+<!-- Generated from the DabDavis/eqoa-server open database open-db-20261210 (eqoaclassic.com content). Game names belong to their owners. -->
+
+# Classic hunting by level
+
+## Where to hunt at levels 1-5 on Classic (new players, beginners): zones
+Zones with creatures of level 1 to 5 on Classic, most kinds first: Freeport, the Homelands, Surefall Glade, Moradhim, Highbourne, Rivervale, Neriak, Nektulos, Qeynos, Fayspire, Grobb, the Rathe Mountains, Shon-To Monastery, Halas, Klick'Anon, Rogue Clockworks, Kara Village, Murnf, Thedruk, Misty Thicket, Qeynos Prison, Safitzer's House, Temple of Light, Wymondham, Secrets, Whale Hill, Baga Village, Frosteye Valley, Goldfeather Eyrie, Hodstock and Temby, Basher's Enclave, Bobble-by-Water, Brokenskull Rock, Hagley, North Kithicor, Fayspire Gate, Jethro's Cast, Castle Felstar, Collonridge Cemetary, Freezeblood Village, Northern Ro, Crethley Manor, Odus, Runnyeye, Ant Colonies, Diren Village, Forkwatch, Northwestern Ro, Snowfist, Cazic-Thule, Darvar Manor, Druid's Watch, Highpass Hold, Spirit Talker's Wood, Stoneclaw, The Green Rift, Twisted Tower, Greyvax's Caves, Isle of Dread, Mu Lin's Reach, Salt Mine, Sslathis, Bastable Village, Castle Lightwolf, Guk, Honjour, Lavastorm, Moss Mouth Cavern, Muniel's Tea Garden, Saerk Towers, Snowblind Plains, Unkempt North, the Plane of Sky. "Where to hunt at levels 1-5: creatures" names them.
+
+## Where to hunt at levels 6-10 on Classic (new players, beginners): zones
+Zones with creatures of level 6 to 10 on Classic, most kinds first: Freeport, Grobb, Surefall Glade, Moradhim, Neriak, Nektulos, Shon-To Monastery, Klick'Anon, Misty Thicket, Murnf, Highbourne, the Rathe Mountains, Bobble-by-Water, Safitzer's House, Rivervale, Thedruk, Wymondham, Collonridge Cemetary, Moss Mouth Cavern, Rogue Clockworks, Goldfeather Eyrie, Temple of Light, Freezeblood Village, Hodstock and Temby, Jethro's Cast, Halas, Fayspire, North Kithicor, Northern Ro, Castle Felstar, Diren Village, Qeynos, Runnyeye, Baga Village, Crethley Manor, Qeynos Prison, Stoneclaw, Kara Village, Basher's Enclave, Frosteye Valley, Honjour, Hagley, Guk, Mu Lin's Reach, Spirit Talker's Wood, Northwestern Ro, Whale Hill, The Green Rift, the Homelands, Al Karad Ruins, Snowfist, Twisted Tower, Ant Colonies, Druid's Watch, Guardian Forest, Sslathis, Brokenskull Rock, Greyvax's Caves, Highpass Hold, Muniel's Tea Garden. "Where to hunt at levels 6-10: creatures" names them.
+
+## Where to hunt at levels 11-15 on Classic: zones
+Zones with creatures of level 11 to 15 on Classic, most kinds first: Misty Thicket, the Rathe Mountains, Crethley Manor, Northern Ro, Neriak, Nektulos, Grobb, Thedruk, Honjour, Hodstock and Temby, Shon-To Monastery, Bobble-by-Water, Hagley, Runnyeye, Surefall Glade, Temple of Light, Baga Village, Freeport, Whale Hill, Collonridge Cemetary, Goldfeather Eyrie, Kara Village, Qeynos Prison, Wyndhaven, Fayspire Gate, Klick'Anon, North Kithicor, Bear Cave, Castle Felstar, Rogue Clockworks, Safitzer's House, Stoneclaw, Freezeblood Village, Halas, The Green Rift, Jethro's Cast, Druid's Watch, Moradhim, Wymondham, Fayspire, Guk, Mt. Hatespike, Mu Lin's Reach, Northwestern Ro, Qeynos, Basher's Enclave, Diren Village, Merry-by-Water, Moss Mouth Cavern, Murnf, Rivervale, the Homelands, Snowfist, Al Karad Ruins, Frosteye Valley, Greyvax's Caves, Highbourne, Saerk Towers, Blakedown, Guardian Forest, Highpass Hold, Twisted Tower, Aviak Village, Bastable Village, Darvar Manor. "Where to hunt at levels 11-15: creatures" names them.
+
+## Where to hunt at levels 16-20 on Classic: zones
+Zones with creatures of level 16 to 20 on Classic, most kinds first: the Rathe Mountains, Northern Ro, Snowfist, Wyndhaven, Collonridge Cemetary, Goldfeather Eyrie, North Kithicor, Runnyeye, Bear Cave, Qeynos, The Green Rift, Castle Felstar, Crethley Manor, Mu Lin's Reach, Qeynos Prison, Alseop's Wall, Freezeblood Village, Neriak, Nektulos, Northwestern Ro, Baga Village, Darvar Manor, Diren Village, Fayspire Gate, Misty Thicket, Hazinak, Forkwatch, Frosteye Valley, Hagley, Wymondham, Aviak Village, Blackburrow, Bobble-by-Water, Greyvax's Caves, Honjour, Temple of Light, Thedruk, Klick'Anon, Merry-by-Water, Strag's Rest, Druid's Watch, Guardian Forest, Guk, Highbourne, Rogue Clockworks, Saerk Towers, Spider Mine, Stoneclaw, Basher's Enclave, Jethro's Cast, Muniel's Tea Garden, Blakedown, Moradhim, Mt. Hatespike, Safitzer's House, Sslathis, Highpass Hold, Bandit Hills, Kara Village, Mayfly Glade, Tomb of Kings, Whale Hill, Freeport, Gramash Ruins, Grobb, Hodstock and Temby, Moss Mouth Cavern, Rivervale, Shon-To Monastery, Surefall Glade, Anu Village, Salt Mine, the Homelands, Al Karad Ruins, Blackwater, Fayspire, Gerntar Mines, Odus, Urglunt's Wall. "Where to hunt at levels 16-20: creatures" names them.
+
+## Where to hunt at levels 21-25 on Classic: zones
+Zones with creatures of level 21 to 25 on Classic, most kinds first: the Rathe Mountains, Blackburrow, Alseop's Wall, Runnyeye, Highpass Hold, Collonridge Cemetary, Wymondham, Mt. Hatespike, Muniel's Tea Garden, Neriak, Nektulos, Aviak Village, Bandit Hills, Diren Village, Blakedown, Darvar Manor, Strag's Rest, Greyvax's Caves, Al Karad Ruins, Merry-by-Water, Northwestern Ro, Spirit Talker's Wood, Tomb of Kings, Bear Cave, Castle Felstar, Mu Lin's Reach, Sslathis, Baga Village, Snowfist, Spider Mine, Stoneclaw, Wyndhaven, Deathfist Forge, Saerk Towers, Temple of Light, The Green Rift, Hazinak, Highbourne, Freeport, Goldfeather Eyrie, Grobb, Guk, Jethro's Cast, Mayfly Glade, Misty Thicket, Moss Mouth Cavern, Thedruk, the Homelands, Ant Colonies, Bastable Village, Fayspire Gate, Frosteye Valley, Shon-To Monastery, Slithtar Hive, Bobble-by-Water, Gramash Ruins, Hodstock and Temby, Northern Ro, Druid's Watch, Honjour, North Kithicor, Brokenskull Rock, Crethley Manor, Guardian Forest, Kara Village, Odus, Rogue Clockworks, Stone Watchers. "Where to hunt at levels 21-25: creatures" names them.
+
+## Where to hunt at levels 26-30 on Classic: zones
+Zones with creatures of level 26 to 30 on Classic, most kinds first: the Homelands, Qeynos, Highbourne, Blackburrow, Temple of Light, Hodstock and Temby, Muniel's Tea Garden, the Rathe Mountains, Darvar Manor, Mt. Hatespike, North Kithicor, Blakedown, Spider Mine, Bandit Hills, Bobble-by-Water, Diren Village, Merry-by-Water, Bastable Village, Highpass Hold, Moradhim, Rivervale, Alseop's Wall, Aviak Village, Deathfist Forge, Druid's Watch, Freeport, Hazinak, Runnyeye, Trail's End, Zentar's Keep, Odus, The Green Rift, Tomb of Kings, Ant Colonies, Forkwatch, Guk, Al Karad Ruins, Baga Village, Mayfly Glade, Saerk Towers, Slithtar Hive, Dark Solace, Halas, Blackwater, Klick'Anon, Mariel Village, Al Farak Ruins, Brokenskull Rock, Kara Village, Moss Mouth Cavern, Neriak, Nektulos, Sslathis, Urglunt's Wall, Widow's Peak, Centaur Valley, Misty Thicket, Mu Lin's Reach, Qeynos Prison, Strag's Rest, Wyndhaven, Deathfist Citadel, Ferran's Hope, Hagley, Elemental Towers, Fayspire, Grobb, Jethro's Cast, Murnf, Northwestern Ro, Stoneclaw, Bear Cave, Collonridge Cemetary, Fayspire Gate, Greyvax's Caves, Kelinar, Kerplunk Outpost, Northern Ro, Rogue Clockworks, Spirit Talker's Wood, Surefall Glade, Tak 'Xiz South, Wymondham. "Where to hunt at levels 26-30: creatures" names them.
+
+## Where to hunt at levels 31-35 on Classic: zones
+Zones with creatures of level 31 to 35 on Classic, most kinds first: the Rathe Mountains, Fayspire, Rivervale, Guk, Freeport, Mariel Village, Surefall Glade, the Homelands, Tomb of Kings, Blackburrow, Mt. Hatespike, Odus, Klick'Anon, Al Farak Ruins, Moradhim, Neriak, Nektulos, Widow's Peak, Hazinak, Highpass Hold, Oasis, Bogman Village, Merry-by-Water, Bobble-by-Water, Dark Solace, Muniel's Tea Garden, Safitzer's House, Castle Lightwolf, Shon-To Monastery, Darvar Manor, Mayfly Glade, Ant Colonies, Deathfist Citadel, Deathfist Forge, Ferran's Hope, Jethro's Cast, Stone Watchers, Centaur Valley, Forkwatch, Moss Mouth Cavern, Mu Lin's Reach, North Kithicor, Qeynos, Twisted Tower, Wyndhaven, Blackwater, Burial Mounds, Druid's Watch, Gerntar Mines, Grobb, Highbourne, Rogue Clockworks, Saerk Towers, Unkempt Glade, Brokenskull Rock, Elemental Towers, Fort Alliance, Great Waste, Halas, Oggok Gate, Slithtar Hive, Trail's End, Alseop's Wall, Kelinar, Spider Mine, Unkempt North, Desert Hate, Dshinn's Redoubt, Hagley, Sea of Lions, Strag's Rest, Whale Hill, Bandit Hills, Bastable Village, Dinbak, Diren Village, Guardian Forest, Lake Noregard, Qeynos Prison, Sslathis, Zentar's Keep, Blakedown, Castle Felstar, Fayspire Gate, Hodstock and Temby, Runnyeye, Salt Mine, Urglunt's Wall. "Where to hunt at levels 31-35: creatures" names them.
+
+## Where to hunt at levels 36-40 on Classic: zones
+Zones with creatures of level 36 to 40 on Classic, most kinds first: Fayspire, Guk, the Rathe Mountains, Odus, Blackwater, Oasis, Al Farak Ruins, Castle Lightwolf, Neriak, Nektulos, Temple of Light, Unkempt North, Salt Mine, Zentar's Keep, Ferran's Hope, Bogman Village, Deathfist Citadel, Desert Hate, Gerntar Mines, Wktaan's 4th Talon, Deathfist Horde, Kelinar, Murnf, Salisearaneen, Serpent Hills, Twisted Tower, Widow's Peak, Fort Alliance, Kerplunk Outpost, Lake Noregard, Mariel Village, Moradhim, Oggok Gate, Safitzer's House, Surefall Glade, Ant Colonies, Blackburrow, Freeport, Gramash Ruins, Grobb, Moss Mouth Cavern, Stone Watchers, Burial Mounds, Forkwatch, Great Waste, Qeynos, Sea of Lions, Spirit Talker's Wood, Unkempt Glade, Chiktar Hive, Deathfist Forge, Druid's Watch, Dshinn's Redoubt, Eternal Desert, Hazinak, Jethro's Cast, Wyndhaven, Hodstock and Temby, Sslathis, Sycamore Joy's Rest, Takish'Hiz, Centaur Valley, Dark Solace, Dinbak, Elemental Towers, Honjour, Rogue Clockworks, Slithtar Hive, Tak 'Xiv, Trail's End, Urglunt's Wall, Wymondham, Basher's Enclave, Blakedown, Darvar Manor, Elephant Graveyard, Highpass Hold, Mila's Reef, Muniel's Tea Garden, Permafrost, Tak 'Xiz, Tak 'Xiz South, Bastable Village, Bobble-by-Water, Box Canyons, Cazic-Thule, Guardian Forest, Halas, Klick'Anon, Mayfly Glade, Rivervale, Runnyeye, Snowblind Plains, Strag's Rest. "Where to hunt at levels 36-40: creatures" names them.
+
+## Where to hunt at levels 41-45 on Classic: zones
+Zones with creatures of level 41 to 45 on Classic, most kinds first: Odus, Guk, Castle Lightwolf, Anu Village, Sycamore Joy's Rest, Temple of Light, Unkempt North, Kerplunk Outpost, Twisted Tower, the Rathe Mountains, Salisearaneen, Tak 'Xiz South, Takish'Hiz, Elephant Graveyard, Salt Mine, Burial Mounds, Oasis, Lake Noregard, Permafrost, Tak 'Xiz, Zentar's Keep, Dinbak, Great Waste, Murnf, Eternal Desert, Forkwatch, Sea of Lions, Tak 'Xiv, Chiktar Hive, Deathfist Horde, Dshinn's Redoubt, Elemental Towers, Serpent Hills, Unkempt Glade, Wktaan's 4th Talon, Blackwater, Cazic-Thule, Centaur Valley, Desert Hate, Fort Alliance, Box Canyons, Urglunt's Wall, Ferran's Hope, Gramash Ruins, Al Farak Ruins, Deathfist Citadel, Freeport, Kelinar, Neriak, Nektulos, Snowblind Plains, Stone Watchers, Brokenskull Rock, Druid's Watch, Spirit Talker's Wood, Grobb, Mila's Reef, Oggok Gate, Widow's Peak, Bogman Village, Collonridge Cemetary, Darvar Manor, Gerntar Mines, Guardian Forest, Fayspire Gate, Surefall Glade, Bandit Hills, Dark Solace, Deathfist Forge, Highbourne, Highpass Hold, Klick'Anon, Mayfly Glade, Qeynos, Shon-To Monastery, Trail's End. "Where to hunt at levels 41-45: creatures" names them.
+
+## Where to hunt at levels 46-50 on Classic: zones
+Zones with creatures of level 46 to 50 on Classic, most kinds first: Odus, the Rathe Mountains, Highbourne, Qeynos, Freeport, Permafrost, Moradhim, Klick'Anon, Takish'Hiz, Anu Village, Brokenskull Rock, Cazic-Thule, Forkwatch, Castle Lightwolf, Fayspire, Salt Mine, Gerntar Mines, Highpass Hold, Murnf, Basher's Enclave, Neriak, Nektulos, Rivervale, Tak 'Xiv, Box Canyons, Grobb, Dshinn's Redoubt, Salisearaneen, Snowblind Plains, Dark Solace, Eternal Desert, Gramash Ruins, Surefall Glade, Sycamore Joy's Rest, Tak 'Xiz, Chiktar Hive, Deathfist Horde, Halas, Muniel's Tea Garden, Urglunt's Wall, Blackwater, Unkempt North, Darvar Manor, Twisted Tower, Wktaan's 4th Talon, Desert Hate, Qeynos Prison, Serpent Hills, Fort Alliance, Freezeblood Village, Guardian Forest, Kelinar, Kerplunk Outpost, Secrets, Spirit Talker's Wood, Tak 'Xiz South, Centaur Valley, Elemental Towers, Elephant Graveyard, Greyvax's Caves, Oasis, Rogue Clockworks, Bobble-by-Water, Diren Village, Hazinak, North Kithicor, Saerk Towers, Stone Watchers, Temple of Light, Zentar's Keep, Al Farak Ruins, Alseop's Wall, Baga Village, Collonridge Cemetary, Dinbak, Guk, Hagley, Lavastorm, Mila's Reef, Oggok Gate, Unkempt Glade, Wyndhaven, the Homelands. "Where to hunt at levels 46-50: creatures" names them.
+
+## Where to hunt at levels 51-55 on Classic: zones
+Zones with creatures of level 51 to 55 on Classic, most kinds first: Odus, the Rathe Mountains, Permafrost, Dshinn's Redoubt, Secrets, Isle of Dread, Neriak, Nektulos, Snowblind Plains, Anu Village, Stone Watchers, Box Canyons, Freeport, Gerntar Mines, Salt Mine, Takish'Hiz, Blackwater, Elephant Graveyard, Halas, Kelinar, Muniel's Tea Garden, Rogue Clockworks, Salisearaneen, Sycamore Joy's Rest, Zentar's Keep, Eternal Desert, Guardian Forest, Highpass Hold, Moradhim, Runnyeye, The Green Rift, Wktaan's 4th Talon. "Where to hunt at levels 51-55: creatures" names them.
+
+## Where to hunt at levels 56-60 on Classic: zones
+Zones with creatures of level 56 to 60 on Classic, most kinds first: Odus, the Rathe Mountains, Secrets, the Plane of Sky, Freeport, Neriak, Nektulos, Lavastorm, Unkempt North, Elephant Graveyard, Highpass Hold, Dshinn's Redoubt, Halas, Permafrost, Qeynos, Isle of Dread, Darvar Manor, Guardian Forest, Moradhim, Diren Village, Lake Noregard, Snowblind Plains, Centaur Valley, Collonridge Cemetary, Druid's Watch, Elemental Towers, Fayspire, Muniel's Tea Garden, Stone Watchers, Surefall Glade, Wyndhaven, Anu Village, Baga Village, Bandit Hills, Blackwater, Castle Felstar, Eternal Desert, Great Waste, Grobb, Hazinak, Highbourne, Klick'Anon, Merry-by-Water, Mila's Reef, Oggok Gate, Qeynos Prison, Salt Mine, Shon-To Monastery, Tak 'Xiv, The Green Rift, Trail's End, Whale Hill. "Where to hunt at levels 56-60: creatures" names them.
+
+## Where to hunt at levels 1-5: creatures
+Zones with creatures of level 1 to 5 on Classic, and those creatures, most kinds first. Each zone's own entry gives every creature's level.
+
+- Freeport (68 kinds): A dusty tome, a loose rock, ant, ant worker, bat, beetle, Board of Memories, Bolash Bats, borer beetle, Bug Finder Leaderboard, chest, Christmas Tree, city cat, coffin, crow, damselflies, Deathfist runt, diseased rat, dragonflies, drakeflies, Duel Tournament Board, Equipment Dyer, Gilderman Vanks, glittering chest, grass snake, grass viper, Hardcore Leaderboard, Hardlin, harvester ant, hatchling, highwayman, Idea Contributors, Ishan Hajij, Kellina, large bat, large rat, lost and found chest, magpie, Malsis, Memorial of the Fallen, Moogie's Servant, Opanheim, orc pawn, orc scout, pestilence rat, Pet Groomer, pike, prize chest, rabid bat, Real Estate Listings, rook, scavenger, scrub snake, Setham, sign post, signpost, signpost: Midroad, Sivrendesh, spider, spiderling, Tchuy, tiger beetle, tree snake, vulture, vulture chick, Wage Cage, Wage Cage bars, worker ant
+- the Homelands (68 kinds): ash grub, bark beetle, bog beetle, bog gnats, bog rat, bramble rat, brush wasp, camp rat, cave bat, cave beetle, cinder adder, Cindersnap, crag bat, cragside skink, crypt bat, deep road grub, deepway millipede, deepweb spider, dune snake, dusk beetle, Duskpaw, fern viper, glade snake, glade spiderling, Gorespine, Gravelmaw, Greyjaw, Greymuzzle, Grindstone, Gulpjaw, hill badger, Hollow Pilgrim, Hoodscale, isle crab, marsh rat, marsh serpent, mayfly swarm, mead wasp, mine rat, Moradhim tracker, Mother Mossweb, muck roach, mudfang basilisk, Nightpelt, Old Greyback, Old Manylegs, Old Scarback, Old Snapclaw, Old Snapjaw, ore beetle, plateau skink, Razortusk, Redsting, ridge viper, rock badger, rootcoil snake, Rotbark, scree spider, scrub rat, shore crab, strand turtle, thicket beetle, tidewrack crab, tomb beetle, Tomb Robber Sela, tunnel beetle, tunnel rat, valley raven
+- Surefall Glade (40 kinds): ant, badger, bat, beetle, bloodflies, bog serpent, borer beetle, crow, damselflies, diseased rat, dragonflies, drakeflies, emberflies, fire beetle, firebeetle, fireflies, firefly swarm, grass snake, grass viper, harvester ant, hatchling, large bat, large rat, magpie, mosquitos, muck bat, pike, python, rabid badger, rabid bat, rook, small pike, sparkflies, spider, spiderling, swamp bat, tiger beetle, tree snake, worker ant, young badger
+
+- Moradhim (38 kinds): ant worker, badger, bat, borer beetle, chest, city cat, crow, damselflies, diseased rat, dragonflies, drakeflies, fire beetle, frosteye pawn, frosteye runt, frosteye scout, grass snake, grass viper, Guitarhero, harvester ant, large bat, large rat, magpie, rabid badger, rabid bat, rat, RE PC Fire 1, RE PC Fire 2, RE PC Fire 3, Rimli Stoneguard, rook, sparkflies, spider, spiderling, tiger beetle, tree snake, weak spiderling, young badger, young spider
+- Highbourne (37 kinds): A sunbaked stone, ant, ant harvester, ant worker, bat, borer beetle, damselflies, decaying rat, diseased rat, dragonflies, drakeflies, emberflies, fireflies, grass snake, grass viper, hatchling, horn beetle, Kings' Rest, I, Kings' Rest, II, large bat, large rat, magpie, pestilence rat, rabid bat, rat, rhino beetle, Shimmering Portal, signpost, sparkflies, spider, spiderling, spike beetle, tarantula, tarantula hatchling, The Three Tiers, tiger beetle, tree snake
+- Rivervale (37 kinds): Anduon Twotoe, ant worker, badger, bat, Big Carl, borer beetle, crow, diseased rat, dragonflies, drakeflies, emberflies, fire beetle, firebeetle, fireflies, grass snake, grass viper, harvester ant, hatchling, Innkeep Londilo, lake trout, large bat, large rat, magpie, pestilence rat, rabid badger, rabid bat, rat, rook, signpost, small lake trout, sparkflies, spider, spiderling, tiger beetle, tree snake, widow hatchling, young badger
+- Neriak, Nektulos (36 kinds): ant, ant worker, bat, beetle, borer beetle, cave minnow, chest, city cat, crow, damselflies, diseased rat, dragonflies, drakeflies, electric eel, emberflies, fireflies, grass snake, grass viper, harvester ant, hatchling, large bat, large rat, magpie, pestilence rat, pike, rabid bat, rat, raven, rook, sign post, sparkflies, spider, spiderling, tavern rat, tiger beetle, tree snake
+- Qeynos (36 kinds): A dusty tome, A qeynos book, an ancient text, an old scroll, badger, bandit, bat, Big Clock, Bookshelf, chest, dan, diseased rat, firebeetle, gnoll runt, grass snake, grass viper, guild chest, hatchling, large bat, large rat, leatherbound book, Oceangreen, pestilence rat, pickpocket, poacher scout, poacher thug, rabid badger, rabid bat, rat, sign post, signpost, spider, spiderling, treasure chest, tree snake, young badger
+
+- Fayspire (32 kinds): Aros'Thalinor, I, Aros'Thalinor, II, bat, diseased rat, emberflies, emberfly swarm, fireflies, firefly swarm, grass snake, grass viper, hatchling, hatebone lackey, hatebone matron, hatebone mystic, hatebone oracle, hatebone orc, hatebone pawn, hatebone ritualist, hatebone ruffian, hatebone scout, hatebone taskmaster, hatebone warrior, large rat, orc pawn, rabid bat, rat, signpost, sparkflies, spider, spiderling, The Sands of Elddar, tree snake
+- Grobb (32 kinds): ant worker, bat, beetle, black bat, bloodflies, bog serpent, borer beetle, crow, damselflies, diseased rat, dragonflies, drakeflies, froglok fisherman, froglok forager, grass snake, harvester ant, hatchling, large bat, magpie, mosquitos, muck bat, mud snake, python, rook, spider, spiderling, Stone of Grozmok, I, Stone of Grozmok, II, swamp bat, swamp flies, tiger beetle, tree snake
+- the Rathe Mountains (28 kinds): Asogwe Greth, bloodflies, centipede, coffin, Craknek's Burial, crow, diseased rat, dragonflies, drakeflies, grave, Kindred Spirit, large bat, large pike, large rat, lizardman outcast, magpie, mosquitos, muck bat, pestilence rat, Pet Groomer, python, rat, rook, spider, spiderling, swamp bat, tainted rat, young eagle
+- Shon-To Monastery (25 kinds): arcane chest, badger, bat, crow, diseased rat, drakeflies, emberflies, fire beetle, fireflies, grass snake, grass viper, large bat, large rat, magpie, rabid badger, rabid bat, rat, rook, sparkflies, spider, spiderling, tiger beetle, tree snake, young badger, young spider
+- Halas (23 kinds): bat, beehive, Blood of the Bear, I, Blood of the Bear, II, Blood of the Bear, III, chest, crow, diseased rat, Freezeblood frostling, freezeblood goblin, Freezeblood raider, guild chest, large bat, large rat, magpie, rabid bat, rat, rook, small pike, spiderling, weak spiderling, young owl, young spider
+- Klick'Anon (23 kinds): ant, bat, borer beetle, crow, diseased rat, dragonflies, emberflies, firebeetle, fireflies, grass snake, grass viper, harvester ant, hatchling, large bat, large rat, magpie, rabid bat, rat, rook, sparkflies, spider, tiger beetle, tree snake
+
+- Rogue Clockworks (23 kinds): ant, ant worker, borer beetle, crow, diseased rat, dragonflies, drakeflies, emberflies, fireflies, grass snake, grass viper, harvester ant, hatchling, large bat, large rat, rabid bat, rat, rook, sparkflies, spider, spiderling, tiger beetle, tree snake
+- Kara Village (20 kinds): bat, Diplomat Grabble, emberflies, Fibble Gearcharmer, firebeetle, fireflies, grass snake, grass viper, hatchling, Kitty, large bat, large rat, mindwhipper, rabid bat, rat, sparkflies, spider, spiderling, tree snake, Zigbar
+- Murnf (19 kinds): bloodflies, bog serpent, borer beetle, dragonflies, drakeflies, emberflies, fire beetle, firebeetle, fireflies, grass viper, large bat, large rat, python, rabid badger, rook, signpost, spider, swamp bat, widow hatchling
+- Thedruk (18 kinds): bat, crow, dragonflies, emberflies, fireflies, grass snake, grass viper, harvester ant, hatchling, large bat, rabid bat, rat, rook, sparkflies, spider, spiderling, tree snake, widow hatchling
+- Misty Thicket (17 kinds): diseased rat, dragonflies, emberflies, fire beetle, fireflies, goblin brawler, goblin raider, large bat, large rat, pickclaw shaman, rabid bat, rat, rook, spider, tree snake, widow hatchling, young spider
+- Qeynos Prison (17 kinds): ant, bat, dragonflies, emberflies, fire beetle, firebeetle, grass snake, large bat, large rat, rabid bat, rat, sand covered chest, spider, spiderling, tarantula hatchling, tree snake, young badger
+- Safitzer's House (16 kinds): badger, bat, emberflies, grass snake, grass viper, hatchling, lightning bugs, orc scout, rabid badger, rabid bat, rat, sparkflies, spider, spiderling, tiger beetle, young owl
+- Temple of Light (16 kinds): ant, beetle, borer beetle, diseased rat, dragonflies, harvester ant, large bat, large rat, orc scout, rook, scrub snake, spider, spiderling, tiger beetle, tree snake, vulture chick
+- Wymondham (16 kinds): badger, bloodflies, diseased rat, dragonflies, emberflies, fire beetle, firebeetle, fireflies, grass viper, harvester ant, large bat, rabid badger, rook, spider, swamp bat, tree snake
+- Secrets (13 kinds): Akessan Bridge, catapult, fortress post, Grave of the Caster, Grave of the Healer, Grave of the Melee, Grave of the Tank, invisible wall, Sanctuary coffin, Signpost of Zek, Summoning Post, Tallon's ward, ZP1
+
+- Whale Hill (13 kinds): badger, bat, diseased rat, Etheneric Portal, firebeetle, grass snake, grass viper, large bat, rabid bat, rat, spider, tree snake, young badger
+- Baga Village (12 kinds): crow, emberflies, grass viper, harvester ant, large rat, luxury chest, magpie, rabid badger, rook, spiderling, tree snake, young badger
+- Frosteye Valley (12 kinds): bat, crow, Kindred Spirit, large rat, magpie, Parathoir Chest, rabid bat, rook, skeletal dog, snow leopard, spiderling, weak spiderling
+- Goldfeather Eyrie (12 kinds): borer beetle, crow, diseased rat, dragonflies, drakeflies, rat, rook, sparkflies, spider, spiderling, spiritfeather aviak, young spider
+- Hodstock and Temby (12 kinds): beetle, borer beetle, diseased rat, dragonflies, drakeflies, harvester ant, large rat, pike, spider, spiderling, tree snake, worker ant
+- Basher's Enclave (11 kinds): bloodflies, bog serpent, borer beetle, diseased rat, Kindred Spirit, mosquitos, muck bat, python, spider, spiderling, swamp bat
+- Bobble-by-Water (11 kinds): bat, city cat, crow, cursed grave, fireflies, grass viper, Julian Filibert, rabid bat, Seed Stock, signpost, spider
+- Brokenskull Rock (11 kinds): ant, borer beetle, crow, diseased rat, emberflies, grass snake, harvester ant, mosquitos, rook, spiderling, troll skeleton
+- Hagley (11 kinds): bat, diseased rat, firebeetle, grass snake, grass viper, large bat, rabid bat, rat, spider, spiderling, tree snake
+- North Kithicor (11 kinds): bat, crow, dragonflies, emberflies, fireflies, large rat, large spider, rabid bat, rat, spiderling, tree snake
+- Fayspire Gate (8 kinds): bat, emberflies, grass viper, hatchling, large rat, rat, sparkflies, spiderling
+- Jethro's Cast (8 kinds): ant worker, bloodflies, emberflies, firebeetle, fireflies, grass viper, pike, python
+- Castle Felstar (7 kinds): bat, grass viper, hatchling, rabid bat, treasure chest, tree snake, widow hatchling
+- Collonridge Cemetary (7 kinds): borer beetle, coffin, emberflies, large bat, pestilence rat, rat, tree snake
+- Freezeblood Village (7 kinds): bat, crow, diseased rat, dragonflies, large rat, rabid bat, spiderling
+- Northern Ro (7 kinds): ant worker, dragonflies, harvester ant, hatchling, rook, tree snake, vulture chick
+- Crethley Manor (6 kinds): firebeetle, grass viper, large bat, python, spider, tree snake
+- Odus (6 kinds): coffin, Partisan Karlos, rat, Runed Box, target, waterlogged chest
+
+- Runnyeye (6 kinds): bat, fireflies, magpie, rabid bat, rook, treasure chest
+- Ant Colonies (5 kinds): ant, crow, harvester ant, mosquitos, spiderling
+- Diren Village (5 kinds): arctic spider, fire beetle, grass snake, spiderling, young spider
+- Forkwatch (5 kinds): Fisherman Tomlin, golem statue, Helda Suncharmer, Kratos Suncharmer, Nikoli Suncharmer
+- Northwestern Ro (5 kinds): dragonflies, harvester ant, spider, tree snake, waterlogged chest
+- Snowfist (5 kinds): crow, diseased rat, large rat, rabid bat, spiderling
+- Cazic-Thule (4 kinds): Altar of Cazic Thule, orb of light, Pool of Fear, spirit guardian altar
+- Darvar Manor (4 kinds): A leatherbound book, city cat, domestic wild boar, signpost
+- Druid's Watch (4 kinds): grass snake, rabid bat, spiderling, tree snake
+- Highpass Hold (4 kinds): city cat, Model B26, Psahn, Tiny Spiderbot
+- Spirit Talker's Wood (4 kinds): emberflies, fire beetle, fireflies, mosquitos
+- Stoneclaw (4 kinds): ant, dragonflies, rat, tarantula hatchling
+- The Green Rift (4 kinds): Blasphemous box, emberflies, large bat, wailing spirit
+- Twisted Tower (4 kinds): ant worker, badger, firebeetle, grass viper
+- Greyvax's Caves (3 kinds): frosty chest, ice statue, sparkflies
+- Isle of Dread (3 kinds): Graumord signpost, invisible wall, Trial of Celerity
+- Mu Lin's Reach (3 kinds): dragonflies, spider, tree snake
+- Salt Mine (3 kinds): magical chest, mistmoore coffin, stone coffin
+- Sslathis (3 kinds): borer beetle, python, spider
+- Bastable Village (2 kinds): ornate chest, signpost
+- Castle Lightwolf (2 kinds): Wegadas's Children, I, Wegadas's Children, II
+- Guk (2 kinds): bloodflies, borer beetle
+- Honjour (2 kinds): borer beetle, firebeetle
+- Lavastorm (2 kinds): Coffin1, Nagafen Teleport Arrive
+- Moss Mouth Cavern (2 kinds): emberflies, large bat
+- Muniel's Tea Garden (2 kinds): city cat, sand covered chest
+- Saerk Towers (2 kinds): orb of light, signpost
+- Snowblind Plains (2 kinds): Giant Excavation Site, Orc Excavation Site
+- Unkempt North (2 kinds): signpost, unkempt storage chest
+- the Plane of Sky (2 kinds): an unseen wall, wind wall
+
+## Where to hunt at levels 6-10: creatures
+Zones with creatures of level 6 to 10 on Classic, and those creatures, most kinds first. Each zone's own entry gives every creature's level.
+
+- Freeport (49 kinds): ant soldier, Athera, borer beetle, buzzard, chichan eel, Davek Malall, diseased rat, Dockmaster Yarnning, dragonflies, Equipment Dyer, Fisherman Trubin, Ghalic Norwood, giant bat, giant rat, grim rat, harvester ant, Ilenar Crelwin, kingsnake, Kothsius, large bat, large beetle, large spider, mercenary, moss snake, mummified servant, Nianfi, Orc Ransacker, Peltam The Fish Farmer, pestilence rat, Pet Groomer, Priest of Bertoxxulous, raven, red ant, roach, saurianflies, sidewinder, Skeletal Minion, Solenia Freyar, Sparring Dummy, Sparring Dummy x2, spider, Stolfson Krieger, Telina the Dark Witch, Tetha Slaerin, tree snake, William Corufost, wolf cub, Yindrius, young rattler
+- Grobb (37 kinds): ant soldier, bloodflies, borer beetle, diseased rat, fire ant, forglok forager, froglok apprentice, froglok forager, froglok novitiate, Froglok Page, froglok prisoner, froglok raider, froglok scout, froglok squire, Froglok Tactician, giant mosquito, giant mosquitos, giant rat, Grobb Crab, Grubmaster Quorin, harvester ant, Informant Durin, kingsnake, large beetle, large spider, marrow bat, python, raven, saurianflies, spider, star crab, swamp bat, tree snake, vengeful dead, widow spiderling, wolf cub, Zargul
+- Surefall Glade (37 kinds): ant soldier, bixie, bloodflies, borer beetle, dragonflies, emberflies, giant mosquito, giant rat, Gilthar, gnoll champion, gnoll runner, gnoll shaman forager, Gorbrash Strongarm, grim rat, kingsnake, large badger, large bat, large beetle, large spider, lightning bug, marrow bat, Mirgmor Stalker, moss snake, python, rabid badger, raven, rook, saurianflies, scorchflies, spider, Surefall Shambler, swamp bat, tree snake, Vithara Swiftpaw, widow hatchling, widow spiderling, wolf cub
+- Moradhim (34 kinds): ant soldier, Axel The Fish Farmer, bixie, diseased rat, dragonflies, emberflies, frosteye hunter, frosteye shaman, giant bat, giant rat, grim rat, harvester ant, kingsnake, large badger, large bat, large beetle, large spider, Lerda Stoneguard, lightning bug, moss snake, needle fang, owl, rabid badger, Raldir, raven, Red-Eyed Monster, rook, saurianflies, snow crow, spider, tree snake, wolf cub, young owl, young spider
+
+- Neriak, Nektulos (31 kinds): Bloodfeather raven, borer beetle, darkclaw crab, Dazarin U`Enzil, dragonflies, Earth Elementalkin, emberflies, enchanted armor, fire bat, fungus cockroach, giant bat, Grim, harvester ant, Hekzin K`Jral, Jeweler Dreshia, large bat, Lesser Animation, moray eel, moss snake, pestilence rat, raven, rook, scorchflies, spider, Spikeshell crab, tavern rat breeder, tree snake, widow hatchling, widow spiderling, wolf cub, Yazol Th`Lek
+- Shon-To Monastery (31 kinds): ant soldier, bixie, diseased rat, dragonflies, fireflies, giant bat, giant rat, grim rat, harvester ant, kingsnake, large badger, large beetle, lightning bug, lightning bugs, moss snake, orc hunter, orc shaman, owl, pixie nettle, rabid badger, raven, rook, saurianflies, seisen initiate, thicket viper, tomb rat, widow spiderling, wolf cub, wooly spider, young owl, young spider
+- Klick'Anon (30 kinds): ant soldier, blackpaw, borer beetle, coldpaw brawler, coldpaw shaman, coldpaw warrior, emberflies, fire ant, fungus cockroach, giant bat, gorged rat, harvester ant, kingsnake, large beetle, large spider, mindwhipper, mindwhipper drone, Model III, moss snake, raven, Renard Coldpaw, saurianflies, scorchflies, shadow cub, Stily Hornbar, tree snake, widow hatchling, widow spiderling, wolf cub, Zezilbe Veldinox
+- Misty Thicket (29 kinds): ant soldier, bixie, diseased rat, giant bat, giant rat, goblin burglar, goblin courier, goblin hurler, goblin mystic, goblin warrior, Jilo, Kindred Spirit, kingsnake, large badger, large beetle, large spider, lightning bug, moss snake, owl, pickclaw shaman, rabid badger, raven, saurianflies, scorchflies, thicket viper, widow hatchling, widow spiderling, wolf cub, wolf spider
+- Murnf (29 kinds): ant soldier, bixie, bloodflies, borer beetle, Coachwoman Dainei, diseased rat, dragonflies, emberflies, giant mosquito, giant rat, grim rat, harvester ant, kingsnake, large badger, large bat, lightning bug, marrow bat, moss snake, python, rabid badger, raven, rook, saurianflies, scorchflies, spider, swamp bat, widow hatchling, widow spiderling, wolf cub
+
+- Highbourne (28 kinds): ant harvester, ant soldier, banded kingsnake, borer beetle, dragonflies, elusive stone ant, emberflies, giant bat, giant rat, grim rat, kingsnake, large beetle, large spider, lioness cub, moss snake, Nubja, pestilence rat, raven, rogue lion, rook, saurianflies, scorchflies, tomb rat, tree snake, tusk beetle, widow hatchling, widow spiderling, wolf cub
+- the Rathe Mountains (28 kinds): bloodflies, diseased rat, eagle, Farstone miner, giant bat, giant centipede, giant mosquito, giant pike, giant rat, giant spider, hobgoblin skulk, Kindred Spirit, large bat, large pike, large spider, lizardman caitiff, lizardman outcast, marrow bat, mosquitos, python, raven, roach, swamp bat, tainted rat, timber wolf cub, Undead Alchemist, water moccasin, widow spiderling
+- Bobble-by-Water (26 kinds): annoyed raven, ant soldier, black widow, Dolly Gubbins, Donpo Sowser, emberflies, giant bat, giant rat, grim rat, Jens Krim, kingsnake, large beetle, large spider, moray eel, moss snake, Raphy Onetoe, raven, Ren Lightfoot, rook, saurianflies, Tim Hairyfoot, tree snake, widow hatchling, widow spiderling, wolf cub, Zerene Mintopp
+- Safitzer's House (26 kinds): ant soldier, bixie, diseased rat, giant bat, Glorabelle Twisp, grim rat, harvester ant, large badger, large bat, large beetle, large spider, lightning bug, lightning bugs, moss snake, orc shaman, owl, raven, rook, snow leopard cub, Thal Twisp, tree eater, tree snake, wasp harvester, wasp worker, wolf cub, young spider
+- Rivervale (25 kinds): ant soldier, bixie, borer beetle, diseased rat, dragonflies, giant bat, giant rat, grim rat, harvester ant, kingsnake, large badger, large bat, large beetle, lightning bug, moss snake, rabid badger, raven, saurianflies, scorchflies, spider, thicket viper, tree snake, widow hatchling, widow spiderling, wolf cub
+- Thedruk (25 kinds): ant soldier, bixie, giant bat, hatebone mystic, hatebone warrior, large badger, large bat, large beetle, large spider, lightning bug, lightning bugs, moss snake, orc augur, orc henchman, orc spiritist, orc thug, Pestilence Rat, pestilence rat, raven, saurianflies, scorchflies, sunbeetle, thicket viper, widow hatchling, wolf cub
+
+- Wymondham (25 kinds): ant soldier, bixie, bloodflies, diseased rat, dragonflies, emberflies, fire beetle, giant mosquito, giant rat, grim rat, large badger, large spider, lightning bug, marrow bat, moss snake, rabid badger, raven, rook, saurianflies, scorchflies, swamp bat, vampire bat, widow hatchling, widow spiderling, wolf cub
+- Collonridge Cemetary (24 kinds): ant soldier, Arzen, decaying skeleton, diseased rat, emberflies, giant bat, grim rat, harvester ant, large bat, large spider, mindwhipper, moss snake, pestilence rat, raven, scorchflies, shadow cub, skeletal dog, spider, tomb rat, tree snake, widow hatchling, widow spiderling, wolf cub, wolf rat
+- Moss Mouth Cavern (24 kinds): ant soldier, bixie, diseased rat, dragonflies, emberflies, giant bat, giant rat, grim rat, kingsnake, large badger, large bat, large beetle, large spider, lightning bug, moss snake, rabid badger, raven, saurianflies, scorchflies, spider, tree snake, widow hatchling, widow spiderling, wolf cub
+- Rogue Clockworks (24 kinds): ant soldier, Bloodfeather raven, dragonflies, emberflies, fire ant, fungus cockroach, giant bat, giant rat, gorged rat, kingsnake, large bat, large beetle, large spider, mindwhipper, moss snake, raven, rook, saurianflies, scorchflies, spider, tree snake, widow hatchling, widow spiderling, wolf cub
+- Goldfeather Eyrie (23 kinds): ant soldier, bixie, diseased rat, dragonflies, giant bat, giant wasp, grim rat, kingsnake, large badger, large bat, large beetle, lightning bug, moss snake, owl, rabid badger, raven, rook, snow crow, spider, tree snake, wolf cub, young owl, young spider
+- Temple of Light (23 kinds): ant soldier, borer beetle, buzzard, Deathfist pawn, dragonflies, fire ant, giant bat, grim rat, harvester ant, kingsnake, large beetle, large spider, lightning bug, moss snake, orc shaman, raven, red ant, saurianflies, sidewinder, spider, tree snake, wolf cub, young rattler
+- Freezeblood Village (22 kinds): ant soldier, bixie, diseased rat, Freezeblood brawler, freezeblood goblin, Freezeblood grunt, Freezeblood shaman, giant bat, injured polar cub, kingsnake, large badger, large bat, lightning bug, moss snake, needlefang spider, owl, raven, saurianflies, snow crow, spider, tree snake, wolf cub
+
+- Hodstock and Temby (22 kinds): ant soldier, Bandelan, bandit, buzzard, firespew ant, Fisherman Biljoe, giant rat, grim rat, Jimmy Jax, kingsnake, large beetle, large spider, lightning bug, moss snake, orc defender, orc hunter, orc shaman, raven, red ant, Squire Janxt, water rat, wolf cub
+- Jethro's Cast (22 kinds): bixie, bloodflies, diseased rat, dragonflies, emberflies, giant mosquito, giant rat, grim rat, kingsnake, large badger, large beetle, large spider, lightning bug, marrow bat, moss snake, saurianflies, scorchflies, spider, tree snake, widow hatchling, widow spiderling, wolf cub
+- Halas (19 kinds): barbarian slave, Chad The Fish Farmer, Freezeblood brawler, freezeblood goblin, Freezeblood hoarder, Freezeblood Icecrusher, Freezeblood Icemaster, Freezeblood matron, Freezeblood raider, Freezeblood shaman, giant bat, Icefang Spiderling, large bat, needlefang spider, owl, raven, wolf cub, young owl, young spider
+- Fayspire (18 kinds): giant fay serpent, Grethmyrk the Shade, hatebone mystic, hatebone oracle, hatebone orc, hatebone spiritist, hatebone thief, hatebone warrior, large bat, large spider, moss snake, orc burglar, orc lockpicker, orc spiritist, orc witchdoctor, orc wizard, Pestilence Rat, widow spiderling
+- North Kithicor (18 kinds): ant soldier, Apprentice Yohan, bixie, giant bat, giant rat, goblin mystic, grim rat, large badger, large bat, large spider, lightning bug, moss snake, raven, saurianflies, scorchflies, widow hatchling, widow spiderling, wolf cub
+- Northern Ro (18 kinds): ant soldier, borer beetle, buzzard, Deathfist pawn, Deathfist seer, giant bat, grim rat, harvester ant, large beetle, large spider, raven, red ant, sand crab, sidewinder, tree snake, wolf cub, young crab, young rattler
+- Castle Felstar (17 kinds): ant soldier, Denouncer S`Kor, Denouncer T`Crit, grim rat, J'Lisa U`Dedne, large badger, large bat, lightning bug, Myrra, pestilence rat, Quartermaster T`Nak, raven, Risam, saurianflies, scorchflies, Tacklemaster Arlet, widow spiderling
+- Diren Village (17 kinds): barbarian slave, bixie, diseased rat, Freezeblood Alchemist, Freezeblood Sapper, frosteye lurker, giant rat, Goblin Alchemist, Kre MacFenry, large badger, Lendra Hesser, lightning bug, moss snake, owl, rabid badger, spider, tree snake
+
+- Qeynos (17 kinds): Carl The Fish Farmer, Fippy Darkpaw, giant bat, giant rat, gnoll runt, greyflesh pike, large badger, large bat, large spider, Lippy Darkpaw, moss snake, rabid badger, spider, sunbeetle, Tippy Darkpaw, tree snake, Welsish Darkpaw
+- Runnyeye (17 kinds): ant soldier, bixie, giant bat, giant rat, kingsnake, large badger, large beetle, large spider, moss snake, raven, saurianflies, scorchflies, thicket viper, tree snake, widow hatchling, widow spiderling, wolf cub
+- Baga Village (16 kinds): ant soldier, bixie, diseased rat, dragonflies, grim rat, kingsnake, large badger, large bat, large beetle, large spider, lightning bug, moss snake, owl, raven, wolf cub, young owl
+- Crethley Manor (16 kinds): emberflies, giant bat, giant mosquito, giant rat, grim rat, kingsnake, large badger, large spider, lightning bug, marrow bat, moss snake, saurianflies, scorchflies, spider, tree snake, widow spiderling
+- Qeynos Prison (15 kinds): banded kingsnake, bandit, dragonflies, Eeekee, giant bat, giant rat, grim rat, kingsnake, large beetle, oceanic rat, plague wolf, prisoner, scorchflies, widow hatchling, widow spiderling
+- Stoneclaw (15 kinds): dragonflies, elusive stone ant, Ganron Blackart, giant bat, giant rat, grim rat, kingsnake, lance beetle, large beetle, large spider, raven, rogue lion, scorchflies, widow spiderling, wolf cub
+- Kara Village (14 kinds): ant soldier, diseased rat, giant rat, kitty's wolf, lightning bug, Lilara, mindwhipper, mindwhipper drone, mindwhipper wasp, moss snake, orc thief, scorchflies, sunbeetle, widow spiderling
+- Basher's Enclave (12 kinds): ant soldier, froglok scout, giant mosquito, giant mosquitos, giant rat, Grobb Crab, large beetle, lizardman caitiff, marrow bat, python, star crab, widow spiderling
+- Frosteye Valley (12 kinds): a baby dragon, Freezeblood brawler, Freezeblood scavenger, Freezeblood shaman, giant bat, Guntak, Kurnor, needlefang spider, owl, raven, Trukat, wolf cub
+- Honjour (12 kinds): bixie, dragonflies, emberflies, giant mosquito, grim rat, large badger, large spider, lightning bug, marrow bat, scorchflies, widow spiderling, wolf cub
+- Hagley (11 kinds): giant bat, giant rat, large badger, large bat, Lemet, moss snake, screaming beetle, shadow cub, sunbeetle, undead wolf pup, wolf cub
+
+- Guk (9 kinds): froglok raider, giant mosquito, giant mosquitos, Grobb Crab, large spider, marrow bat, star crab, water moccasin, widow spiderling
+- Mu Lin's Reach (9 kinds): giant rat, harvester ant, kingsnake, large beetle, large spider, moss snake, red ant, saurianflies, sidewinder
+- Spirit Talker's Wood (9 kinds): giant bat, giant mosquito, grim rat, large badger, lightning bug, marrow bat, scorchflies, swamp bat, widow spiderling
+- Northwestern Ro (7 kinds): buzzard, large beetle, moss snake, sidewinder, spider, tree snake, young rattler
+- Whale Hill (7 kinds): darkpaw sargeant, druidic cadaver, giant bat, giant rat, large spider, moss snake, tree snake
+- The Green Rift (6 kinds): emberflies, giant bat, harvester ant, large beetle, saurianflies, widow spiderling
+- the Homelands (6 kinds): Brellsworn zealot, drift rat, Moradhim tracker, pale owl, rime spider, snowfield badger
+- Al Karad Ruins (5 kinds): giant mosquito, marrow bat, saurianflies, widow spiderling, wolf cub
+- Snowfist (4 kinds): large bat, raven, wolf cub, young owl
+- Twisted Tower (4 kinds): emberflies, giant mosquito, grim rat, large spider
+- Ant Colonies (3 kinds): ant soldier, giant rat, marrow bat
+- Druid's Watch (3 kinds): grim rat, saurianflies, widow spiderling
+- Guardian Forest (3 kinds): large bat, needlefang spider, wolf cub
+- Sslathis (3 kinds): ant soldier, giant rat, marrow bat
+- Brokenskull Rock (2 kinds): ant soldier, marrow bat
+- Greyvax's Caves (2 kinds): raven, wolf cub
+- Highpass Hold (2 kinds): pickclaw brawler, pickclaw shaman
+- Muniel's Tea Garden (2 kinds): Sparring Dummy, Sparring Dummy x2
+
+## Where to hunt at levels 11-15: creatures
+Zones with creatures of level 11 to 15 on Classic, and those creatures, most kinds first. Each zone's own entry gives every creature's level.
+
+- Misty Thicket (43 kinds): arc bugs, bixie drone, black widow, black wolf cub, brown bear cub, Commander Artheg, Commander Drog, Commander Freek, Commander Griktar, Commander Krilshek, Commander Krolug, copperhead, forger wolf, giant spider, giant wasp, goblin champion, goblin commander, goblin defender, goblin digger, goblin foreman, goblin hurler, goblin lookout, goblin novice, goblin priest, goblin scout, goblin shaman, Goblin Slaver, goblin sneak, goblin thief, goblin warcaster, goblin warrior, goblin witchdoctor, goblin wizard, goblin worg rider, Kindred Spirit, large wolf spider, rabid black bat, raven, suspicious goblin, tree viper, wolf rat, wyrmflies, young wolf
+- the Rathe Mountains (33 kinds): alligator, anaconda, black widow, cockroach, deadly centipede, dwarven drunkard, Farstone miner, fat piranha, Feral Spirit, giant beetle, giant spider, Gruk crab, Head Foreman Wade, hobgoblin initiate, hobgoblin skulk, hobgoblin vandal, jaguar, large spider, lizardman caitiff, lizardman dreg, lizardman forager, lizardman neophyte, lizardman sneak, lowland basilisk, mischievous spirit, Neskar the Deep, Ogre Magi, orge thug, posionous kingsnake, Risen Frada, timber wolf cub, vampire bat, wandering forager
+- Crethley Manor (30 kinds): anaconda, arc bugs, black widow, black wolf cub, brown bear cub, bull ant, cellar bat, crethley maid, crethley servant, Decaying Guardian, Decaying Servant, decaying zombie, drowned farmer, failed experiment, flame crawler, giant beetle, giant mosquito, giant spider, giant wasp, gnoll raider, grave rat, harvaster ant, large badger, reanimated beast, skeleton, Sydnia, tree viper, vampire bat, wolf rat, young wolf
+- Northern Ro (27 kinds): blue raven, bone gnawer, bull ant, copperhead, crab, crypt rat, Deathfist footman, Deathfist seer, decaying skeleton, ferocious anglers, fire ant, Fire Elementaling, giant beetle, giant spider, Nasehir cleric, Nasehir hunter, Nasehir lookout, Nasehir ranger, Nasehir rogue, Nasehir sandcaster, Nasehir warrior, Nasehir wizard, sand skipper, sidewinder, skeletal dog, white-tipped shark, young caiman
+
+- Neriak, Nektulos (26 kinds): Agent Cythani, Animation, black widow, crimson bat, Dark Elf Raider, darkclaw crab, Elf Paladin, Fisherman T'Leana, Frizen C'Luzz, giant beetle, Guryon X`Lottl, Imprisoned Wizard, Jarek's Creation, Jhelan J`Narus, Madam Widow, Mummified Servant, N'Lak The Fish Farmer, Ogre gladiator, Raider Z`Motl, Slezar Y'Ton, Spikeshell crab, Stone Golem, summoned decaying zombie, Valraen V`Ghen, Xeruin Du`Klot, Yolinthi B`Rolis
+- Grobb (24 kinds): anaconda, Argash, Basher Rakguk, black widow, Blacksmith Firedent, Bloodseeker, Brugis, copperhead, fire ant, Fisherman Chumber, froglok knight, giant beetle, Grothmal, Grumgra, Gungar Guglar, Initiate Gron, Krazul, Kreela, Kuthrak, Penkeeper Skwash, Swillmaster Sturg, Ulesh, wolf rat, wyrmflies
+- Thedruk (24 kinds): arc bugs, bixie, black widow, black wolf cub, brown bear cub, copperhead, giant beetle, giant leafcutter ant, giant spider, giant wasp, orc augur, orc brute, orc gatewatcher, orc henchman, orc prophet, orc spiritist, orc war drummer, razorfang piranha, sunflies, tree viper, Vitsh'Sah, wolf rat, young wolf, zapper bug
+- Honjour (21 kinds): alligator, anaconda, arc bugs, black widow, brown bear cub, bull ant, flame crawler, froglok companion, Froglok Elder, froglok seer, giant wasp, gnoll envoy, gnoll shaman, harvaster ant, Jol the Fat, Mordui, troll crusader, troll pilgrim, vampire bat, Watcher Gabnu, wyrmflies
+- Hodstock and Temby (20 kinds): arc bug, bloodfin shark, brown bear cub, Charlik Novandear, copperhead, Domik Novandear, giant beetle, giant spider, Glarik Novandear, green mamba, large rat, Nanik Novandear, Nanik Novander, orc seer, tree viper, water rat, wolf rat, Yilinyaka Novandear, Yilinyeva Novandear, young wolf
+- Shon-To Monastery (20 kinds): arc bugs, bixie drone, black wolf cub, brown bear cub, copperhead, giant beetle, giant pike, giant wasp, large piranha, orc defender, orc seer, seisen disciple, seisen initiate, seisen ironskin, seisen voidfist, water wolf, wolf rat, wooly spider, wyrmflies, young wolf
+- Bobble-by-Water (18 kinds): arc bug, arc bugs, black widow, brown bear cub, bull ant, copperhead, Deke Winggle, giant beetle, giant spider, large rat, Maya Krim, oriote raven, poisonbite anglers, stonefish, tree viper, water wolf, wolf rat, young wolf
+
+- Hagley (17 kinds): Air Elementaling, anaconda, arc bugs, black widow, brown bear cub, flame crawler, Garb, giant beetle, giant wasp, harvaster ant, Maginia the Twisted, Rory Redface, thick coat wolves, tomb rat, tree viper, vampire bat, young wolf
+- Runnyeye (17 kinds): arc bugs, bixie drone, black wolf cub, brown bear cub, copperhead, Feral Spirit, giant beetle, giant spider, goblin defender, goblin lookout, goblin novice, goblin sneak, Kindred Spirit, rabid black bat, tree viper, wolf rat, wyrmflies
+- Surefall Glade (17 kinds): anaconda, black widow, black wolf cub, Blacksmith Hopkins, brown bear cub, bull ant, Drugnun, Fisherman Yilmen, giant beetle, giant wasp, gnoll coward, gnoll runt, harvaster ant, Innkeep Martha, reanimated gnoll, Skeletal Guardian, vampire bat
+- Temple of Light (17 kinds): arc bug, bone gnawer, brown bear cub, bull ant, copperhead, Deathfist footman, Efram, fire ant, giant beetle, giant spider, Helthea, Juresh, Tharn, tree viper, wolf rat, wyrmflies, young wolf
+- Baga Village (15 kinds): alligator, anaconda, arc bugs, black widow, black wolf cub, brown bear cub, copperhead, frost owl, giant spider, rabid black bat, snow leopard cub, wolf rat, wooly spider, wyrmflies, young wolf
+- Freeport (15 kinds): Commander Nothard, copperhead, Dilina McNerian, fire ant, giant beetle, giant spider, Korpus, Onrauld Nothard, Pet Groomer, Seamster Jonns, Spiritcaller, Unessa Agmar, William Nothard, wyrmflies, young wolf
+- Whale Hill (15 kinds): anaconda, arc bugs, darkpaw brute, darkpaw seer, giant spider, gnoll blacksmith, gnoll elder, gnoll mystic, gnoll seer, gnoll warrior, petroleum ooze, Poacher Boss Cyrus, shady poacher, tree viper, young wolf
+- Collonridge Cemetary (14 kinds): black widow, black wolf cub, copperhead, decaying skeleton, final thought, giant beetle, giant spider, lost thought, reanimated sorceress, shadow cub, skeletal dog, tree viper, wolf rat, young wolf
+- Goldfeather Eyrie (14 kinds): arc bugs, bixie, copperhead, Earth Elementaling, freezing gust, frost elemental, frost owl, giant spider, giant wasp, snow leopard cub, wolf rat, wooly spider, wyrmflies, young wolf
+- Kara Village (14 kinds): black widow, black wolf cub, frenzied wasp hunter, green lightning bugs, Hivewhipper, mindwhipper drone, taereg bandit, taereg bandit sorcerer, taereg brigand, taereg cutthroat, taereg jewel thief, taereg lookout, taereg thug, wolf rat
+
+- Qeynos Prison (14 kinds): black widow, black wolf cub, copperhead, Decaying Servant, enraged prisoner, giant beetle, giant spider, gnoll thief, Hagar Loftlin, prisoner, sandshark, tree viper, wolf rat, young wolf
+- Wyndhaven (14 kinds): arc bugs, black wolf cub, Blacksmith Jarn, Blergel the Hunter, brownie thief, Gabin Mey, Greyvan, Lanyie Miller, Lia Landeux, Madam Thlae, Nalej Belzia, tree viper, Tricky Micky, young wolf
+- Fayspire Gate (13 kinds): blue-ribboned snake, brown bear cub, brown recluse, dwarven artisan, dwarven mason, elven artisan, elven mariner, elven mason, giant beetle, giant spider, snow leopard cub, wolf rat, young wolf
+- Klick'Anon (13 kinds): assistant recruiter, black widow, black wolf cub, Corroded Militant, Corroded Saboteur, Gligbin Gearcharmer, Innkeep Yavin, Madam Widow, Pruditoga, Recruiter, shadow cub, strange clockwork, wolf rat
+- North Kithicor (13 kinds): arc bugs, black widow, black wolf cub, blacktoed wolf, brown bear cub, giant beetle, giant leafcutter ant, giant spider, giant wasp, goblin shaman, pestilence rat, wolf rat, young wolf
+- Bear Cave (12 kinds): anaconda, arc bugs, black widow, brown bear cub, fanatic badger, flame crawler, frantic badger, giant wasp, harvaster ant, tree viper, vampire bat, young wolf
+- Castle Felstar (12 kinds): arc bugs, black widow, black wolf cub, boar, giant leafcutter ant, large piranha, pestilence rat, shadow cub, tree viper, water wolf, wolf rat, young wolf
+- Rogue Clockworks (12 kinds): black widow, Camwe Gearcrafter, deadly corrosion, fire ant, fire goblin, Fire Goblin Alchemist, flame crawler, giant spider, Model II PE, model series XXIII, pirate stonemason, young wolf
+- Safitzer's House (12 kinds): arc bugs, arctic wolf cub, brown bear cub, copperhead, giant beetle, giant wasp, Kindred Spirit, orc defender, orc seer, snow leopard cub, wyrmflies, young wolf
+- Stoneclaw (12 kinds): black widow, black wolf cub, bull ant, copperhead, crypt rat, gangrenous zombie, giant beetle, giant spider, ribbed snake, skeletal dog, spotted lion, young lion
+- Freezeblood Village (11 kinds): arc bugs, arctic wolf cub, freezeblood cleric, Freezeblood grunt, Freezeblood mystic, frost owl, giant wasp, Kindred Spirit, snow leopard cub, wolf cub, wooly spider
+
+- Halas (11 kinds): Fisherman Dubonte, Freezeblood brawler, frost owl, Juno Felligan, Marik McPherson, Pet Groomer, Rittia, Shelasse McIntyre, snow leopard cub, the cat, wooly spider
+- The Green Rift (11 kinds): arc bugs, black widow, black wolf cub, brown bear cub, copperhead, decaying skeleton, giant beetle, giant spider, tree viper, wolf rat, young wolf
+- Jethro's Cast (10 kinds): arc bugs, bixie, black widow, black wolf cub, giant beetle, giant spider, giant wasp, thornless treant, tree viper, young wolf
+- Druid's Watch (9 kinds): black widow, black wolf cub, giant beetle, giant spider, harvaster ant, tree viper, wolf rat, wyrmflies, young wolf
+- Moradhim (9 kinds): arc bugs, bull ant, copperhead, Fisherman Chum, giant wasp, Gremdar Alestone, Mildred Blightforge, Trinter Yon, wooly spider
+- Wymondham (9 kinds): arc bugs, black widow, brown bear cub, copperhead, flame crawler, giant wasp, harvaster ant, vampire bat, wyrmflies
+- Fayspire (8 kinds): Blacksmith Fellowith, Blacksmith Silverspear, Filiail Sinthios, hatebone guardian, orc arsonist, orc chemist, Student Pinen, Warlord Blamot
+- Guk (8 kinds): alligator, anaconda, black widow, Bogscraper, copperhead, fire ant, vampire bat, wyrmflies
+- Mt. Hatespike (8 kinds): black widow, frost owl, orc defender, orc raider, orc seer, rabid black bat, snow leopard cub, wooly spider
+- Mu Lin's Reach (8 kinds): arc bug, brown bear cub, copperhead, giant beetle, giant spider, tree viper, wolf rat, young wolf
+- Northwestern Ro (8 kinds): bone gnawer, bull ant, copperhead, Deathfist footman, Feral Spirit, fire ant, giant beetle, giant spider
+- Qeynos (8 kinds): arc bugs, Greyson, Longshanks Fayne, Mechanic Dweezle, Nearlik, stable boy, tree viper, Whitbread Durvan
+- Basher's Enclave (7 kinds): alligator, black widow, fire ant, froglok villager, giant beetle, wolf rat, wyrmflies
+- Diren Village (7 kinds): frost owl, Frosteye Cleric, frosteye marauder, snow leopard, snow leopard cub, Trapmaw, wooly spider
+- Merry-by-Water (7 kinds): bixie drone, black widow, copperhead, rabid black bat, tree viper, wooly spider, wyrmflies
+- Moss Mouth Cavern (7 kinds): black widow, black wolf cub, brown bear cub, bull ant, giant beetle, giant spider, young wolf
+- Murnf (7 kinds): anaconda, black widow, black wolf cub, Blacksmith Duresk, brown bear cub, bull ant, giant beetle
+
+- Rivervale (7 kinds): arc bugs, black widow, copperhead, giant beetle, tree viper, wolf rat, young wolf
+- the Homelands (7 kinds): Brellsworn paladin, frostpaw cub, Old Frostjaw, pale owl, rime elemental, rime spider, Truthbearer Haldric Ironbrow
+- Snowfist (6 kinds): frost owl, Kindred Spirit, snow leopard cub, wolf rat, wooly spider, young wolf
+- Al Karad Ruins (5 kinds): anaconda, black widow, brown bear cub, harvaster ant, vampire bat
+- Frosteye Valley (5 kinds): Freezeblood grunt, frost owl, snow leopard cub, wooly spider, young wolf
+- Greyvax's Caves (5 kinds): frost owl, giant beetle, giant spider, snow leopard cub, young wolf
+- Highbourne (5 kinds): black wolf cub, giant spider, wolf rat, wyrmflies, young wolf
+- Saerk Towers (5 kinds): black widow, black wolf cub, giant beetle, giant leafcutter ant, young wolf
+- Blakedown (4 kinds): anaconda, black widow, brown bear cub, Pavel
+- Guardian Forest (4 kinds): arctic wolf cub, frost owl, snow leopard cub, wooly spider
+- Highpass Hold (4 kinds): blacksmith's assistant, Dusty Shoeman, Elice Lowsong, Fredrik Nothard
+- Twisted Tower (4 kinds): black widow, giant beetle, tree viper, young wolf
+- Aviak Village (2 kinds): giant beetle, Giggen Aviak
+- Bastable Village (2 kinds): Eliene, Grave Robber Laen
+- Darvar Manor (2 kinds): black bear cub, Yeoman Lorne
+
+## Where to hunt at levels 16-20: creatures
+Zones with creatures of level 16 to 20 on Classic, and those creatures, most kinds first. Each zone's own entry gives every creature's level.
+
+- the Rathe Mountains (44 kinds): Ankextet Runner, Aviak Windstrider, basilisk, bonefish, Burdened Mog Thug, Cawtou aviak, Commander Thurim, dire rat, dire wolf, Dwarf Thug, dwarven thug, elder basilisk, electric eel, Farstone worker, filth bug, Fisherman Truggin, Fugi Bactor, Gamor, ghoul, giant spider, harvest beetle, infectious wasp, jaguar, Largemouth Bottlefish, lizardman fanatic, Lokar, Lork, necrapede, ogre thug, orge thug, posioned commander, raging alligator, saw fish, Sergeant Powboom, Sergeant Smegril, Tae Ew shaman, Tae Ew soldier, Tae Ew warder, Tae Ew weaponmaker, tarantula, timber wolf, water wolf, Waterboy, young grizzly bear
+- Northern Ro (32 kinds): ancient mummy, Croc, deadly fire ant, deathfist centurion, decaying skeleton, decaying zombie, desert madman, Driftbone, ember hornet, ferocious anglers, giant moray eel, grave rat, huge beetle, mako shark, Nasehir Bard, Nasehir cleric, Nasehir hunter, Nasehir Kresni, Nasehir ranger, Nasehir rogue, Nasehir wizard, Nasehir Yven, rattle snake, rattlesnake, Roj Eir Sew' Eil, rotting wolf, sand crab, skeletal wolf, skeleton, tame crocodile, tarantula, young crocodile
+- Snowfist (30 kinds): ancient owl, arctic spider, arctic wolf cub, aviak defender, aviak hatcher, aviak ranger, aviak villager, grave rat, huge beetle, large kingsnake, moss viper, snow leopard, snowfist alemaker, snowfist archer, snowfist blacksmith, snowfist cook, snowfist defender, snowfist hordekeeper, snowfist hunter, snowfist scavenger, snowfist scout, snowfist shaman, snowfist skinner, snowfist supplier, Snowfist Totemcarrier, snowfist villager, snowfist warrior, snowfist worker, tarantula, wolf
+- Wyndhaven (27 kinds): Allona Mey, dire rat, Fisherman Bobston, Footman Clover, Footman Dibbs, Footman Faxon, Footman Frenks, Footman Hamby, Footman Jennings, Footman Johnson, Footman Kathman, Footman Sweets, Footman West, giant ant, grave rat, Grenard, huge beetle, Mister Bail, Nuno Metter, Oxbottom, Sergeant Hewitt, Sergeant Phills, Sergeant Reily, Soldier Tribbs, tarantula, Timlin Hussquott, wolf
+- Collonridge Cemetary (22 kinds): black bear cub, black wolf, boar, chaos rat, Courier, Courier B'Malin, Decaying Flesh, dread wolf, giant widow, grave rat, Groundskeeper W'Lai, huge beetle, Mathew, moss viper, putrid skeleton, restless zombie, skeletal servant, skeletal worg, tarantula, Wilting Flesh, wolf, zombie
+
+- Goldfeather Eyrie (21 kinds): ancient owl, arctic spider, arctic wolf cub, aviak basher, aviak thrasher, aviak warrior, Bloodmaw, dire rat, frost elemental, grave rat, guardian wind, huge beetle, Jareth Roanir, Kindred Spirit, large kingsnake, snow leopard, strongtalon aviak, tarantula, timber wolf, wolf, young lioness
+- North Kithicor (20 kinds): Apprentice Becca, black bear cub, black wolf, boar, brown bear cub, Evelyn Green, giant widow, goblin seer, goblin shaman, grave rat, huge beetle, Jess Elias, Kithicor myconid, large kingsnake, Manium Slithertongue, moss viper, Pasnil Elias, Quarra Hawthorne, tarantula, wolf
+- Runnyeye (20 kinds): boar, Companion Spirit, fierce hornet, filth bat, filthbat, giant badger, goblin defender, goblin dirtnapper, goblin hoarder, goblin lookout, goblin miner, goblin novice, goblin sneak, heart spider, lioness stalker, mist wolf, rabid timber wolf, Tesht'uzu, warthog, young bear
+- Bear Cave (19 kinds): Bethany, boar, Christopher Lamb, Damar Crofter, Danur Ironbrow, dire rat, farmer, Feral Spirit, Forthwin Lamb, gnoll spiritpaw, grave rat, huge beetle, moss viper, shadowhand bandit, Susan Crofter, tamed boar, tarantula, wolf, young bear
+- Qeynos (19 kinds): Bardif, Brutus Kaliathon, chamber maid, Chena Junlan, Furdle Nimdar, Horse Pitcher, Horse Pritcher, Ives Radian, Jojo Maclickin, Maid Gretchen, Mergmar, Minor Animation, Noble Grenard, Polly Truvel, Roy Slicks, Sanders Mullin, scruffy, Taliana Quickthimble, Toby Rhett
+- The Green Rift (19 kinds): black bear cub, black wolf, boar, brown bear cub, giant widow, goblin seer, grave rat, haunt, huge beetle, large kingsnake, moss viper, rotting rat, skeletal wolf, skeleton, tarantula, walking dead, wolf, young bear, zombie
+- Castle Felstar (18 kinds): black bear cub, black wolf, boar, Bolash Bat, brown bear cub, Decaying Protector, decaying watchdog, discarded construct, dock master, giant widow, grave rat, Groundskeeper F'Redai, huge beetle, moss viper, restless wanderer, skeleton, tarantula, wolf
+- Crethley Manor (18 kinds): abomination, dark apprentice, Decaying Guardian, enraged servant, failed experiment, Farmer Hops, gnoll raider, grave rat, Gravedigger, groundskeeper, Heretic Biercith, huge beetle, hungry zombie, skeleton, Swineherd Sully, tamed boar, tarantula, wolf
+
+- Mu Lin's Reach (18 kinds): bandit, black bear cub, black wolf, boar, cutthroat, ember hornet, giant widow, huge beetle, large kingsnake, lost soul, moss viper, orc plainsman, orc plainsraider, orc plainstrider, sturdy iron golem, tarantula, wolf, young bear
+- Qeynos Prison (18 kinds): black wolf, blasphemer, convict, corrupter, dark portal, dire rat, enraged prisoner, felon, giant widow, grave rat, Jimmy the Snitch, moss viper, prison rat, prisoner, sandshark, tarantula, Vernon Blackhand, wolf
+- Alseop's Wall (16 kinds): bandit, black bear cub, boar, darkwood drunk, darkwood grunt, darkwood scout, darkwood temptress, Feral Spirit, goblin seer, huge wasp, large kingsnake, lavacrawler, prisoner, Ulria Veshiue, wolf, young bear
+- Freezeblood Village (16 kinds): ancient owl, arctic spider, arctic wolf cub, Freezeblood berserker, Freezeblood berzerker, freezeblood cleric, Freezeblood fisher, Freezeblood ratter, freezeblood scout, Freezeblood serf, Frostbite, ice goblin huntress, ice goblin scout, ice goblin shaman, skeleton, snow leopard
+- Neriak, Nektulos (16 kinds): black wolf, Bouncer Frada, grave rat, huge beetle, Ithvol N'Lsh, Kelthox U'Dedne, Lanys T'Vyl, leech eel, mako shark, Mizzina J`Narus, mummified servant, Nuriaele, Olothal G`Zul, Spectral Servant, Theologist Zevis, Velithax V`Retta
+- Northwestern Ro (16 kinds): ancient mummy, deadly fire ant, deathfist centurion, Deathfist mystic, decaying zombie, ember hornet, Gargantula, grave rat, huge beetle, rattle snake, rattlesnake, rotting wolf, sand crab, skeleton, tarantula, young crocodile
+- Baga Village (15 kinds): baga mystic, baga villager, black bear cub, boar, cave alligator, giant widow, gnoll mystic, gnoll stalker, huge wasp, Kindred Spirit, lavacrawler, skeleton, Trapjaw, troll berserker, wolf
+- Darvar Manor (15 kinds): Apprentice Basil, Apprentice Brak, black bear cub, boar, huge wasp, Jonathan Hesper, lavacrawler, Lesser Animation, raised villager, Supplier Fendrich, timber wolf, tower servant, wolf, young bear, young lioness
+- Diren Village (15 kinds): ancient owl, arctic spider, arctic wolf cub, barbarian slave, Blacksmith Lars, Feral Spirit, Firemaster Drumm, freezefang spider, Grizglurg, Grocer Duken, Karyn Dunlap, salmon, snow leopard, Sven Junsen, Yarn Molsen
+
+- Fayspire Gate (15 kinds): ancient owl, arctic wolf cub, Decaying Guardian, dire rat, grave rat, huge beetle, large kingsnake, Overseer Evief, snow leopard, tarantula, timber wolf, undead soldier, undead war beast, wolf, young lioness
+- Misty Thicket (15 kinds): Bebbin Mossfoot, black wolf, brown bear, Commander Freek, giant widow, goblin defender, goblin lookout, goblin novice, goblin sneak, goblin surveyor, goblin warcaster, goblin worg rider, huge wasp, moss viper, wolf
+- Hazinak (14 kinds): Courier Svex, deadly fire ant, deathfist centurion, Deathfist mystic, ember hornet, Garielle the Supplier, giant moray eel, Hazinak Troll, Kindred Spirit, leech eel, mako shark, mummy, rattle snake, saw fish
+- Forkwatch (13 kinds): Barnaby Priceton, boar, Dedra Klasp, Greta Priceton, huge wasp, large kingsnake, lavacrawler, Mahria Beam, Phillip Volgon, Sondereel Fisherman, Sunny Jim, wolf, young bear
+- Frosteye Valley (13 kinds): ancient owl, arctic spider, arctic wolf cub, artic spider, Freezeblood berserker, freezeblood cleric, Freezeblood mystic, Freezeblood warrior, Kindred Spirit, Numla, skeletal wolf, skeleton, wolf
+- Hagley (13 kinds): dire rat, Donathan Mercelas, Dovre the Unfaithful, Gilen the Dark Piper, grave rat, grave spider, Grend Darkmaw, huge beetle, tamed boar, tarantula, Uzara the Fallen, wolf, Wyna the Hateful
+- Wymondham (13 kinds): Apprentice Klein, Barmaid Terese, Feral Spirit, giant ant, huge wasp, Jack Palbron, Lesser Animation, Loneld, Murnel Darsh, slesher hierophant, slesher scout, slesher warrior, slith tar grub
+- Aviak Village (12 kinds): aviak chick, boar, dire rat, Feral Spirit, giant widow, grave rat, huge wasp, lavacrawler, runefeather aviak, strongtalon aviak, wolf, young bear
+- Blackburrow (12 kinds): black bear cub, boar, Companion Spirit, giant widow, gnoll scout, huge wasp, lavacrawler, orc mystic, slith tar grub, tarantula, wolf, young lioness
+- Bobble-by-Water (11 kinds): albino rat, black bear cub, boar, caiman, copperhead, Dark Elf spoiler, mako shark, Orial Maga, saw fish, skeleton, young crocodile
+- Greyvax's Caves (11 kinds): ancient owl, arctic spider, arctic wolf cub, dire rat, grave rat, huge beetle, large kingsnake, moss viper, snow leopard, tarantula, wolf
+- Honjour (11 kinds): decaying zombie, druid trainee, froglok baz, froglok scout, froglok ton, Froglok Tuk, grave rat, Gugluk, ranger trainee, skeleton, tamed boar
+
+- Temple of Light (11 kinds): boar, deadly fire ant, ember hornet, huge beetle, large kingsnake, moss viper, mummy, rattle snake, tarantula, wolf, young bear
+- Thedruk (11 kinds): erollisian viper, huge beetle, moss viper, orc acolyte, orc brute, orc mystic, orc prophet, orc raider, orc war brute, orcish scout, Snalg the Knower
+- Klick'Anon (10 kinds): black wolf, bot 6635, bot 6636, clockwork worker, Engineer Eagglefoot, Exploring Aid Mixxa, huge beetle, Lithbot, Model MP LX5, moss viper
+- Merry-by-Water (10 kinds): Barnibus Giggletoe, black bear cub, boar, Feral Spirit, gnoll mystic, gnoll stalker, huge wasp, lavacrawler, timber wolf, wolf
+- Strag's Rest (10 kinds): boar, huge wasp, large kingsnake, lavacrawler, lioness stalker, Patron, timber wolf, wolf, young bear, young lioness
+- Druid's Watch (9 kinds): black wolf, dire rat, Farny the Woodcutter, giant widow, Goretusk the Boar, huge beetle, large kingsnake, tamed boar, tarantula
+- Guardian Forest (9 kinds): ancient owl, arctic spider, arctic wolf cub, Feral Spirit, Freezeblood berserker, freezeblood cleric, freezeblood scout, snow leopard, wolf
+- Guk (9 kinds): deadly fire ant, ember hornet, Froglok Questor, frogluk scout, giant widow, infectious wasp, mummy, raging alligator, rattle snake
+- Highbourne (9 kinds): Assistant Jemarin, Cartographer Leianya, Enraged Earth, Geographer Neidrem, Geographer Waelbrum, Minor Animation, pride lioness, Shambling Earth, tarantula
+- Rogue Clockworks (9 kinds): Corroded Rat Clone, Deidre IV, lavacrawler, Lesser Animation, model XIV, Model XJ3 Overdrone, Patrol Droid XJ5, Psova Brinkbar, Tiny Spiderbot
+- Saerk Towers (9 kinds): black bear cub, black wolf, boar, giant widow, goblin seer, huge beetle, Kithicor Thug, large kingsnake, tarantula
+- Spider Mine (9 kinds): boar, dire rat, giant widow, grave rat, huge wasp, tamed boar, tarantula, wolf, young bear
+- Stoneclaw (9 kinds): boar, dire rat, grave rat, huge beetle, huge wasp, large kingsnake, lavacrawler, tarantula, wolf
+- Basher's Enclave (8 kinds): giant widow, lizardman fanatic, Seer Yalgima, Trainee Evrog, Trainee Gogrot, Trainee Olag, Trainee Tardo, troll basher
+- Jethro's Cast (8 kinds): gnoll ovate, gnoll ranger, gnoll scout, gnoll spear fisher, grave rat, huge beetle, tarantula, wolf
+
+- Muniel's Tea Garden (8 kinds): deadly fire ant, huge beetle, rattle snake, rattlesnake, skeleton pirate, tarantula, Training Dummy Lv20, Training Dummy Zombie Lv20
+- Blakedown (7 kinds): boar, grave rat, huge wasp, lavacrawler, tarantula, wolf, young bear
+- Moradhim (7 kinds): arctic spider, freezefang spider, huge beetle, Minewife Dali, Minewife Hali, Minewife Ola, tarantula
+- Mt. Hatespike (7 kinds): black bear cub, giant widow, huge wasp, lava crawler, skeleton, slith tar grub, wolf
+- Safitzer's House (7 kinds): boar, huge beetle, huge wasp, large kingsnake, moss viper, orc plainsraider, tarantula
+- Sslathis (7 kinds): deadly fire ant, decaying servant, ember hornet, giant widow, infectious wasp, rattle snake, Tesarin Moonstrider
+- Highpass Hold (6 kinds): adept pickclaw brawler, adept pickclaw shaman, Animation, pickclaw mystic, pickclaw warrior, timber wolf
+- Bandit Hills (5 kinds): black bear cub, boar, huge wasp, lavacrawler, timber wolf
+- Kara Village (5 kinds): Air Elementalkin, grave rat, taereg bandit sorcerer, taereg cutthroat, taereg thug
+- Mayfly Glade (5 kinds): boar, huge wasp, lavacrawler, wolf, young bear
+- Tomb of Kings (5 kinds): deadly fire ant, ember hornet, huge beetle, moss viper, young bear
+- Whale Hill (5 kinds): grave rat, huge beetle, lavacrawler, tarantula, wolf
+- Freeport (4 kinds): Baloren, Harbormaster Thand, Holiday Elf, Royce Tilsteran
+- Gramash Ruins (4 kinds): ancient owl, arctic wolf cub, freezefang spider, snow leopard
+- Grobb (4 kinds): Chef Blignart, crazed troll, Vigilant Spirit, Yiggua
+- Hodstock and Temby (4 kinds): black wolf, Bloodfin Brood Mother, bloodfin shark, young bear
+- Moss Mouth Cavern (4 kinds): black bear cub, black wolf, boar, giant widow
+- Rivervale (4 kinds): Animation, Fisherman Nollen, Grimble Blimnop, Zale Earblower
+- Shon-To Monastery (4 kinds): Grandmaster Tendai, Ironskin Yusho, tarantula, voidfist Xu Li
+- Surefall Glade (4 kinds): Grenal, Grishinthak, slesher bloodseeker, Velech
+- Anu Village (3 kinds): arctic spider, arctic wolf cub, wolf
+- Salt Mine (3 kinds): enslaved miner, Escaping Slave, slave
+- the Homelands (3 kinds): Goldfeather raider, rime elemental, Rimeheart
+- Al Karad Ruins (2 kinds): grave rat, slith tar grub
+- Blackwater (2 kinds): Companion Spirit, Vigilant Spirit
+- Fayspire (2 kinds): Fisherman Brinton, Fisherman Thorgon
+
+- Gerntar Mines (2 kinds): Blacksmith Firehammer, mine worker
+- Odus (2 kinds): Crazy Contraption, kerran slave
+- Urglunt's Wall (2 kinds): dire rat, lavacrawler
+
+## Where to hunt at levels 21-25: creatures
+Zones with creatures of level 21 to 25 on Classic, and those creatures, most kinds first. Each zone's own entry gives every creature's level.
+
+- the Rathe Mountains (27 kinds): anaconda, Cawtou windstrider, chaos rat, Companion Spirit, dire wolf, Dwarf Thug, elder basilisk, fungusman slave, ghastly kin, great spider, hobgoblin scout, hobgoblin seer, large jaguar, mountain basilisk, plague wasp, reaper beetle, scythe beetle, slitnose alligator, soul escort, Tae Ew commander, Tae Ew shaman, Tae Ew soldier, Tae Ew warder, widowmaker, wisp, young grizzly, young grizzly bear
+- Blackburrow (24 kinds): bear, brown bear, Companion Spirit, fierce hornet, frost leopard, giant badger, gnoll fisherman, gnoll forager, gnoll ruffian, gnoll scout, gnoll shaman, gnoll soldier, great spider, grim badger, lioness stalker, mist wolf, putrid skeleton, raging boar, razorgill, slith tar grub, wild boar, wisp, Yarp Snageltoof, young bear
+- Alseop's Wall (22 kinds): bandit, bandits, darkwood goblin, darkwood grunt, darkwood oracle, darkwood scout, darkwood seer, darkwood spider, darkwood taskmaster, darkwood worg, dire wolf, goblin oracle, goblin summoner, goblin warmaster, Gut Ripper, lioness stalker, Lucariel K'Tral, scarecrow, widowmaker, wild boar, wolf cub, young black bear
+- Runnyeye (22 kinds): Animation, black bear, decaying protector, enthralled halfling, filth bat, giant badger, goblin adept, goblin cutthroat, goblin defender, goblin excavator, goblin miner, goblin skirmisher, goblin veteran, grizzly bear, heart spider, lioness stalker, mist wolf, rabid timber wolf, surly goblin, warthog, wild boar, young grizzly bear
+- Highpass Hold (20 kinds): Adan Stormbear, Ambrose Castor, decaying skeleton, Dunn McCabe, Earth Elementalkin, Fender Crow, giant badger, Gurig, Ishmael Copperback, Jackson Little, Kent Brogar, lioness stalker, Louis Cumberland, Menford Crickle, mist wolf, Myrona Grengim, Smitka, Ugarda Stepple, Viranda Meek, wild boar
+- Collonridge Cemetary (19 kinds): chaos rat, crumbling bones, decaying guardian, decaying minion, decaying zombie, dread wolf, dreadwolf, Elder Gregor, Elder Grott, Elder Jerlusk, Elder William, lesser ghoul, maundering soul, putrid skeleton, restless zombie, skeletal servant, skeletal worg, skeleton, zombie
+
+- Wymondham (18 kinds): brown bear, fierce hornet, giant badger, great spider, lioness stalker, mist wolf, Oracle Feshmar, Reaver Gurgor, slesher hierophant, slesher oracle, slesher reaver, slesher warlord, slesher warrior, slith tar grub, slith tar servant, slith tar warrior, slith tar worker, Warlord Drek
+- Mt. Hatespike (17 kinds): arctic wolf, brown bear, fierce hornet, freezefang spider, frost leopard, giant badger, grim badger, lesser ghoul, mist wolf, muskellunge, putrid skeleton, razor fish, skeleton, slith tar grub, snow bat, wild boar, wisp
+- Muniel's Tea Garden (17 kinds): cinder hornet, crocodile, crypt mummy, death rattler, Deathfist healer, Deathfist legionnaire, deathfist oracle, Feral Spirit, great spider, Nasehir ranger, Nasehir rogue, Nasehir scout, rock crab, sand worm, scarab, Training Dummy Lv25, young scorpion
+- Neriak, Nektulos (17 kinds): Assistant Juran, Bokthez V`Lox, Cecilal X`Lottl, decaying zombie, Dianax Do`Vexis, Durinex U`Dedne, dwarven gladiator, human gladiator, Klotia J`Narus, Krinzek B`Yth, Mazanda P'Fhel, Necromancer Ka`Zuth, Phispha T`Marse, Sydeel B`Doph, troll gladiator, Vissa Ixtax, Yez V`Lax
+- Aviak Village (15 kinds): brown bear, centaur neophyte, dire wolf, giant badger, great spider, Grocer Boots, mist wolf, quickeye aviak, runefeather aviak, scythe beetle, stongtalon aviak, strongtalon aviak, wild boar, young black bear, young grizzly bear
+- Bandit Hills (14 kinds): bandit, dire wolf, fierce hornet, giant badger, lioness stalker, mist wolf, razor fish, small barracuda, widowmaker, wild boar, wisp, young bear, young black bear, young grizzly bear
+- Diren Village (14 kinds): arctic wolf, Feral Spirit, freezefang spider, frost leopard, frosteye alarmist, frosteye fisherman, frosteye raider, frosteye scout, frosteye slayer, frosteye templar, frosteye warlock, mist wolf, Raftmaster Mangresh, snow bat
+- Blakedown (13 kinds): Bloodpaw, brown bear, dire wolf, Fire Elementalkin, ghost, gnoll bloodpaw, great spider, mist wolf, skeleton guardian, skeleton scholar, Wandering Priestess, widowmaker, young black bear
+- Darvar Manor (13 kinds): Animation, bear, Companion Spirit, dire wolf, great spider, Lesser Animation, lioness stalker, mist wolf, slith tar grub, village pet, widowmaker, wild boar, young black bear
+
+- Strag's Rest (13 kinds): dire wolf, dragon eel, dread wolf, giant badger, lesser ghoul, lioness stalker, mist wolf, skeleton, widowmaker, wild boar, young black bear, young grizzly bear, zombie
+- Greyvax's Caves (12 kinds): arctic bandit, arctic wolf cub, chaos rat, decaying skeleton, frost leopard, giant brute skeleton, great spider, iceflesh zombie, mist wolf, scythe beetle, snow bat, zombie
+- Al Karad Ruins (11 kinds): Air Elementalkin, brown bear, decaying minion, dire wolf, great spider, lioness stalker, mist wolf, putrid skeleton, slith tar grub, slitnose alligator, widowmaker
+- Merry-by-Water (11 kinds): fierce hornet, giant badger, gnoll ruffian, gnoll scout, gnoll spiritpaw, lioness stalker, mist wolf, wild boar, wisp, young bear, young grizzly bear
+- Northwestern Ro (11 kinds): cinder hornet, crypt mummy, death rattler, Deathfist healer, Deathfist legionnaire, deathfist oracle, decaying guardian, great spider, orc gatherer, sand worm, scarab
+- Spirit Talker's Wood (11 kinds): arctic wolf, brown bear, fierce hornet, freezefang spider, frost leopard, giant badger, great spider, grim badger, mist wolf, slith tar grub, wild boar
+- Tomb of Kings (11 kinds): cinder hornet, crypt mummy, death rattler, dire wolf, great spider, sand worm, scarab, widowmaker, wild boar, wisp, young black bear
+- Bear Cave (10 kinds): brown bear, Fred, gnoll strongfang, great spider, John, mist wolf, odd farmer, Phaldesh Woulder, Stranglesilk, widowmaker
+- Castle Felstar (10 kinds): Abominus, bone servant, chaos rat, decaying minion, discarded construct, enraged bone servant, enraged construct, flesh fiend, rotting defender, Verghest Felstar
+- Mu Lin's Reach (10 kinds): bandit, Chief Klumox, cutthroat, dire wolf, orc plainsraider, orc plainstrider, wandering herbalist, widowmaker, wild boar, young black bear
+- Sslathis (10 kinds): death rattler, froglok scout, froglok villager, froglok warrior, plague wasp, rattle snake, sand worm, scarab, slitnose alligator, widowmaker
+- Baga Village (9 kinds): arctic wolf, fierce hornet, frost leopard, giant badger, Maguk, mist wolf, skeleton, wild boar, young bear
+- Snowfist (9 kinds): arctic wolf cub, frost leopard, great spider, High Shaman Glup, scythe beetle, snowfist defender, snowfist frostchanter, snowfist shaman, Wagherd Frostspirit
+
+- Spider Mine (9 kinds): brown bear, Companion Spirit, dire wolf, great spider, mist wolf, scythe beetle, widowmaker, wild boar, young black bear
+- Stoneclaw (9 kinds): giant badger, giant stink beetle, great boar, great spider, mist wolf, scythe beetle, shadow puma, wild boar, young grizzly bear
+- Wyndhaven (9 kinds): Blinkbart Bagglebaff, Dertax Redgrin, Grenadier Brawny, Grenadier Lawry, Grenadier Riggly, Grenadier Triggel, Grenadier Waller, Razuam Marus, scythe beetle
+- Deathfist Forge (8 kinds): cinder hornet, crypt mummy, death rattler, dire wolf, great spider, sand worm, scarab, widowmaker
+- Saerk Towers (8 kinds): dire wolf, Goblin Alchemist, goblin bandit, heart spider, widowmaker, wild boar, wisp, young black bear
+- Temple of Light (8 kinds): cinder hornet, death rattler, dire wolf, rattle snake, sand worm, scarab, widowmaker, young black bear
+- The Green Rift (8 kinds): Fire Elementalkin, Gal`Saris dragoon, Gal`Saris knight, Gal`Saris priestess, Gal`Saris scout, haunt, root spirit, walking dead
+- Hazinak (7 kinds): Animation, cinder hornet, crypt mummy, death rattler, deathfist oracle, sand worm, scarab
+- Highbourne (7 kinds): Abyas, Animation, Earth Elementalkin, lost soul, Lost Soul, mist wolf, mountain spirit
+- Freeport (6 kinds): Aloj Tilsteran, Animation, Iulias Maphesti, mercenary, Mummified Guardian, Vahji Shandun
+- Goldfeather Eyrie (6 kinds): aviak heirophant, aviak skylord, aviak warrior, goldfeather aviak, spiritfeather aviak, strongtalon aviak
+- Grobb (6 kinds): Feral Spirit, Frenzied Spirit, Grungug, rattle snake, Vigilant Spirit, Waysender Zapgit
+- Guk (6 kinds): cinder hornet, crypt mummy, death rattler, rattle snake, sand worm, scarab
+- Jethro's Cast (6 kinds): cave widow, gnoll hierophant, gnoll warder, Packlord Sharptooth, scythe beetle, young black bear
+- Mayfly Glade (6 kinds): ancient stone golem, brown bear, dire wolf, scythe beetle, widowmaker, young black bear
+- Misty Thicket (6 kinds): Blacksmith Hairfoot, Ianda Oschba, John Dewey, Milton Bumbletoe, Nena Bimberry, traveling salesman
+- Moss Mouth Cavern (6 kinds): Companion Spirit, dire wolf, widowmaker, wild boar, wisp, young black bear
+- Thedruk (6 kinds): Boss Boltug, Companion Spirit, hatebone elder, Hatebone Totemcarrier, Prophet Grug, Toady Kolop
+- the Homelands (6 kinds): Coachwoman Brenna, Glade watcher, Guk sporeguard, Moss Mouth lookout, Scout Feyla, Tower watcher
+
+- Ant Colonies (5 kinds): black ant carpenter, black ant scout, black ant worker, great spider, scythe beetle
+- Bastable Village (5 kinds): dire wolf, widowmaker, wild boar, wisp, young black bear
+- Fayspire Gate (5 kinds): frost leopard, lioness stalker, mist wolf, Thailav D`yal, undead war beast
+- Frosteye Valley (5 kinds): Freezeblood elite, Freezeblood spiritist, Freezeblood treasurer, Frostmange, Mystic Higik
+- Shon-To Monastery (5 kinds): brown bear cub, large badger, lightning bugs, small piranha, wolf cub
+- Slithtar Hive (5 kinds): cinder hornet, death rattler, sand worm, scarab, slith tar grub
+- Bobble-by-Water (4 kinds): Alleza, Debo Bibin, Nanie Gubbins, Swiftwind Galeehart
+- Gramash Ruins (4 kinds): arctic wolf, frost leopard, mist wolf, snow bat
+- Hodstock and Temby (4 kinds): cracktooth matron, cracktooth orc, cracktooth warrior, Elder Fitzgrott
+- Northern Ro (4 kinds): crocodile, Grebarg, scarab, Troll Mercenary
+- Druid's Watch (3 kinds): great spider, widowmaker, young black bear
+- Honjour (3 kinds): brown bear, great spider, mist wolf
+- North Kithicor (3 kinds): dire wolf, wild griffawn, young black bear
+- Brokenskull Rock (2 kinds): rock crab, scythe beetle
+- Crethley Manor (2 kinds): Elzilor Marbe, Mary Crethley
+- Guardian Forest (2 kinds): Desmodus bat, Doomsayer Krichtnak
+- Kara Village (2 kinds): Thief Granger, Yiprew Yuprew
+- Odus (2 kinds): Companion Spirit, kerran slave
+- Rogue Clockworks (2 kinds): Corroded Rat Original, Unit 1
+- Stone Watchers (2 kinds): great spider, scythe beetle
+
+## Where to hunt at levels 26-30: creatures
+Zones with creatures of level 26 to 30 on Classic, and those creatures, most kinds first. Each zone's own entry gives every creature's level.
+
+- the Homelands (41 kinds): Elder Brightwing, Elder Coralyn, Elder Faintglow, Elder Gorrak, Elder Gorruk, Elder Grawl, Elder Grikkis, Elder Hornbrand, Elder Hoshuk, Elder Hrolmog, Elder Hsslarn, Elder Ithrael, Elder Kraawk, Elder Moldcap, Elder Moonpetal, Elder Ossric, Elder Pannoch, Elder Silverbough, Elder Skritch, Elder Snikkit, Elder Ssharu, Elder Thimbleroot, Hedgewarden Tansy, Hornwarden Tavos, Huntmaster Arrok, Huntmaster Kessrak, Huntress Kazhra, Huntress Thistledown, Packleader Varg, Packleader Yarrk, Pitmaster Grukk, Reedwarden Tsumo, Spiritcaller, Stonehand Borrik, Talonmaster Krall, Thornwarden Briony, Tidewarden Merrow, Tunnelrunner Chisk, Warleader Krugg, Watcher Vaeris, Watchlight Gleam
+- Qeynos (33 kinds): Animation, Blacksmith Helena, Corion Helsear, Crow Darkstride, Equipment Dyer, Falwix, Fingers O Silver, Holana Golwave, Jenny Sweethy, Jon Cripps, Julia Tanner, Krik Menkin, Laressa Nevar, Lars Crumb, Lora Greyson, Machinist Sethlans, Olauf, Old Man, Pet Groomer, Ribs, Ruth Klenns, Samnar, Samuel Lianal, Selathan Weirdling, Shiah Bayle, Sir Archamir, Sister Lania, Sister Raxine, Sly Jack, Snyde Cragsmear, Tarly Thinhairs, Thrush Baird, Trench the blade
+- Highbourne (31 kinds): Animation, Blacksmith Algesh, Caller Arkhad, Carpenter Inmarun, Carpenter Trellus, Dockmaster Thinda, Dockmaster Twallny, Dushaun Anju, Engineer Bauddley, Engineer Kleetie, Fenra Belzia, Garidu Whitefal, Gem Polisher, Helania Keldworth, High Secretary Endin, Historian Bouharm, Historian Kuwaea, Historian Tsali, Lwudras Belladuo, Madam Olda, Madrias Tam, Overseer Zealla, Researcher Davil, Researcher Taruna, Scholar Dafren, Senator Ashler, Senator Jesamar, silvermist wolf, Slyth Urinian, Tilliam Nebaulm, Widow Yourg
+- Blackburrow (30 kinds): Ahsleg, Assasin Delgersh, Assassin Svelir, Assassin Vellef, Bhark Mudpaw, black bear, Dagel Copperbeard, deep scarab, Dersterg, Enforcer Hurgolg, gnoll blackpaw, gnoll enforcer, gnoll forager, gnoll redpaw, gnoll ruffian, gnoll scout, gnoll soldier, gnoll spiritist, gnoll whitepaw, golden bear, great boar, grim badger, Growl Thornpaw, heart spider, Jogald, razorgill, Servant Kaliar, Servant Trolger, silvermist wolf, Yip Snageltoof
+
+- Temple of Light (30 kinds): Blacksmith Yiggins, flame hornet, Justicar Birche, Library Assistant, Maker Grumm, Max Hooper, Misty Windwaler, pincer scarab, Praetor Adelin, Praetor Donley, Praetor Gunner, Praetor Hawisia, Praetor Higgins, Praetor Hughes, Praetor Lamb, Praetor Mariota, Praetor Parvale, Praetor Peterson, Scarlet Grumm, Squire Aleman, Squire Belemy, Squire Bernardus, Squire Browne, Squire Corbet, Squire Coston, Squire Durant, Squire Fellsworth, Squire Illmont, Squire Tembley, Trixxy Dilber
+- Hodstock and Temby (28 kinds): Alan Illmount, Ben Hogan, Biter Cracktooth, Brugga, Cassie Black, cracktooth matron, cracktooth orc, cracktooth warrior, Dagget Klem, Drew Huckert, Dristan Blane, Feria Huckert, Glenda Banwagon, Gravis Candlemarr, Hogin, Ibaggo, Jeb Huskert, Jimbo Huckert, Jimique, Johnny Jorn, Kemper Quillen, Lelalia Shavererll, Maggie Illmount, Nadine, Pete Dupree, Quidox, Sabbine, Yvlir
+- Muniel's Tea Garden (26 kinds): Air Elementalkin, Apprentice Tula, Blacksmith Horris, Chief Kimlosh, Chief Krukmar, crag wisp, Deathfist myrmidon, Deathfist priest, drowned ghoul, dune mummy, Feral Spirit, flame hornet, Nasehir cleric, Nasehir ranger, Nasehir rogue, Nasehir warrior, Nasehir wizard, pincer scarab, saltwater crocodile, sand burrower, sand ghoul, scorpion, stone crab, Training Dummy Lv30, war boar, young scorpion
+- the Rathe Mountains (26 kinds): ankexfen scout, Ankextet Boar, Ankextet caster, Ankextet noble, Ankextet soldier, Azzroth Tzk, Blackblood Trul, frenzied boar, ghastly kin, grizzly bear, heart spider, hobgoblin footman, hobgoblin mystic, hobgoblin worker, Kharatok of Cawtou, rabid timberwolf, rotbone, sapling, Sergeant Rivetbeak, soul escort, Spectral Servant, Thodgar, Trawn Nopsi, unresting knight, will o'wisp, willowisp
+- Darvar Manor (24 kinds): Apprentice Buerma, Blacksmith Joharn, crazed experiment, enraged farmer, enraged villager, Felip Dosier, Feral Spirit, Ferg Beck, Finnus Sodwin, gnoll mystic, gnoll raider, Greble Blackrock, grim badger, Grunnie, Jacob, Jebodan, Ling, Manx, Nemo Eastwich, raised pet, raised villager, Sam, undead farmer, undead shopkeeper
+
+- Mt. Hatespike (23 kinds): Air Elementalkin, black bear, Bloodfoot bandit, Bloodfoot healer, Bloodfoot heavy, Bloodfoot jailor, Bloodfoot mystic, Bloodfoot warlock, Fangs, golden bear, great boar, grim badger, heart spider, Herbert Greentoes, Ilex Glabra, Jalen Malone, Kindred Spirit, polar bear cub, Roerx, sapling, shade wolf, shrubling, Urtica Dioica
+- North Kithicor (22 kinds): Abel Sornson, Darius Green, Dena Sethrin, Faren Mosstone, Fredric Celoon, Gerald Avilin, Harrold Celoon, Kith villager, Kory Sethrin, Meri Avilin, Nathaniel Green, Nyne Barros, Owen Sornson, Paul Elias, Saren Elias, Silla Celoon, tame griffon, Tobias Raan, Willem Barros, Windy Sandstorm, Xavier Jerros, Zera Boster
+- Blakedown (20 kinds): Advisor Janar, black bear, Blacksmith Rockfell, Brutus Antor, Duval Monte, fledgling vampire, Gammyleg Durvan, ghost, Johan Redsen, Johann Greyman, Nelly Grutarr, Priest Rogar, silvermist wolf, skeleton armsman, skeleton curator, skeleton jailer, skeleton scholar, Tobias, Tulla Milkrose, Waitress Kollata
+- Spider Mine (19 kinds): black bear, cave crawler, darkbone, Dwarven miner, golden emberfly, Grimrik scout, Grimrik shadowknight, Grimrik shaman, Grimrik warrior, heart spider, lesser ghoul, Morgugk the Wise, rotbone skeleton, shade wolf, silvermist wolf, skeletal worg, undead wizard, warthog, willowisp
+- Bandit Hills (18 kinds): Allyn Fairfarm, bandit, Cogwhisker, dwarven bandit, Feral Spirit, Franco Windforge, Furious John, gnome bandit, Gregor Skyclad, grizzly bear, halfling bandit, heart spider, Karina Skyclad, rabid timber wolf, serpent guardian, tree spirit, warthog, willowisp
+- Bobble-by-Water (17 kinds): Assistant Warrie, Barly Sowser, Braver Krim, Clory Krim, Deputy Fumbly, Jelor Kimmie, Kayle, Marcy Clanfoot, Margie Fauls, Marly Spiry, Melody Dirkal, Mildred Footsie, Misty Sundy, Pender Prellmoss, Trissen, Welgie Forgol, Wendy Spiry
+- Diren Village (17 kinds): Anya Icebrook, Brianne Nadine, Commander Grimdar, Dorrun Hammerfist, Duncan Scott, Genter Tovald, Imager Grummer, Jakai, Kindred Spirit, Patriarch Krumies, polar bear cub, Pratcher, Shaman Nimbus, Taskmaster Kerr, Venner Frostpine, white drake, Xiva Cumberlin
+
+- Merry-by-Water (17 kinds): black bear, Butler Frodo, Clerk Luzzbil, Denna Jingleberry, heart spider, Huebert Tonlo, Ilscent Jinglebelly, Maid Raynin, Margret Tonlo, rabid timber wolf, Slina Raynin, Stablemaster Sourfoot, Tana Mubbin, Waitress Aleah, Waitress Bartina, Waitress Sarine, Wibble Tonlo
+- Bastable Village (16 kinds): Bella Barnfor, Billy Joseph Robert, black bear, Clayton Oxmeer, Conner Dunn, Crim Arikson, grizzly bear, heart spider, Martha Hagger, Page Joseph Robert, pincer scarab, rabid timber wolf, Reba Oxmeer, shade wolf, warthog, willowisp
+- Highpass Hold (14 kinds): adept pickclaw mystic, black bear, Bolash Bat, Crikston Gundlefop, grizzly bear, heart spider, Leandro Fizzray, pickclaw warrior, rabid timber wolf, savage huntress, shady dealer, shady trafficker, warthog, Yod Moggon
+- Moradhim (14 kinds): Logger Kripps, Miner Greln, Miner Hulgia, Miner Poalder, Miner Soble, Miner Stanya, Miner Tarnin, Miner Trishin, Murin Roastcleaver, Pona Darkroot, Quarry Worker, Snoli Tankardmaker, Ullie Darktoe, Wealth Manager Thorm
+- Rivervale (14 kinds): Burbor Tanglefoot, Deputy Jackson, Deputy Marco, Donpo Risslemit, heart spider, Jono Mugbottom, Kuibob Tanglefoot, Lyliann Brindlespur, Marlo Steeltoe, Papa Ghobber, Ronlo Thistlefoot, Ruba Tanglefoot, Sirnal Baubbletink, Sophie Ghobber
+- Alseop's Wall (13 kinds): Chak'Nar, Cookie, darkwood goblin, darkwood oracle, Feral Spirit, Gib'rah, Gongol, Grimjowl, gypsy, Naola Gathol, Rhum Gathol, scarecrow, Yellowmaw
+- Aviak Village (12 kinds): Elder Bluey, Elder Keav, flame hornet, golden bear, great boar, grim badger, heart spider, quickeye aviak, Regal high priest, savanna lion, silvermist wolf, warthog
+- Deathfist Forge (12 kinds): black bear, Deathfist myrmidon, Deathfist priest, dune mummy, flame hornet, heart spider, pincer scarab, saltwater crocodile, sand burrower, Tarlin, warthog, young scorpion
+- Druid's Watch (12 kinds): black bear, Darkhart, Farmer Moegar, fright wolf, ghost, golden bear, greater ghast, heart spider, restless, silvermist wolf, spectre, zombie
+- Freeport (12 kinds): Aldan Vas, Blacksmith Coalbrick, compelled shade, drunk patron, Eridus, Foreman Finas, Greddy Oldman, Historian Tsali, Parlin Alstief, Toymaker Tinsel, Trapper Kellay, Tresca Goodmorrow
+
+- Hazinak (12 kinds): Brie D`Eleth, Counselor Du`Klot, crag wisp, Deathfist myrmidon, dune mummy, flame hornet, gypsy, Haz explorer, pincer scarab, sand burrower, troll crusader, troll raider
+- Runnyeye (12 kinds): Bruzor, enthralled minotaur, Frak, Frik, goblin champion, goblin gem thief, goblin veteran, goblin witchdoctor, Gurlglug, High Priest Goblin, Oveed the Unwashed, Skulpik
+- Trail's End (12 kinds): black bear, George Warleggan, grizzly bear, heart spider, highway bandit, rabid timber wolf, Selma Dinarn, silvermist alpha, silvermist wolf, Two-Eyed Jack, warthog, Wilfred Dinarn
+- Zentar's Keep (12 kinds): Councilor Avesk, Councilor Druek, Councilor Zresh, Jimmy Roo, John Bruer, Julian MacGibbon, Lisa Lena, Maurice Ninno, Melvin Humly, Prell O'Larn, Trixie Longs, Vigilant Spirit
+- Odus (11 kinds): Alchemist of Arcadia, Blacksmith Ferahn, Drunk, dusty millipede, Fisherman Keasoul, Fisherman Manduell, Fisherman Teliun, Fisherman Yambull, Jextalan craftsman, Jextalan shopkeeper, Kerran Escapee
+- The Green Rift (11 kinds): Decaying Minion, Gal`Saris dragoon, Gal`Saris enchanter, Gal`Saris ghoul, Gal`Saris knight, Gal`Saris magician, Gal`Saris necromancer, Gal`Saris priestess, Lesser Animation, small piranha, Ziliq
+- Tomb of Kings (11 kinds): Animation, black bear, crag wisp, dune mummy, flame hornet, heart spider, pincer scarab, sand burrower, shade wolf, warthog, willowisp
+- Ant Colonies (10 kinds): Companion Spirit, fierce jaguar, flame hornet, giant araneae, jungle spirit, pincer scarab, red ant worker, rock python, sand burrower, warthog
+- Forkwatch (10 kinds): Air Elementalkin, Alanaxia, Brother Halagard, darkbone skeleton, flame hornet, Grocer Fern, Russ Wilson, savanna lion, silvermist wolf, warthog
+- Guk (10 kinds): Ambassador Kreek, Ambassador Luj'Nak, Feral Spirit, flame hornet, large heart spider, pincer scarab, sand burrower, Shuglug, swampwater crocodile, troll prisoner
+- Al Karad Ruins (9 kinds): Al'Karad ghast, Al'Karad ghoul, Cyrene the Bog Wraith, Delkin Darkbriar, Jaelin Salloweyes, putrid skeleton, rotbone skeleton, Saramin Lightsoul, savage bear
+- Baga Village (9 kinds): Commander Kren, Eldemore Barkfire, great boar, Lilly Barkfire, Magluza, Meridia Stonebranch, Nedo Thornspear, Paige Moonbright, Soffo Scuffshuffler
+
+- Mayfly Glade (9 kinds): black bear, darkbone, flame hornet, sacred monarch, sapling, savanna lion, silvermist wolf, warthog, willowisp
+- Saerk Towers (9 kinds): black bear, flame hornet, goblin fanatic, heart spider, pincer scarab, sand burrower, shade wolf, warthog, willowisp
+- Slithtar Hive (9 kinds): crag wisp, dune mummy, flame hornet, pincer scarab, sand burrower, slith tar scout, slith tar servant, slith tar warrior, slith tar worker
+- Dark Solace (8 kinds): centaur archer, firefly swarm, flame hornet, Goblin Messenger, savanna lion, silvermist wolf, warthog, will o'wisp
+- Halas (8 kinds): Blacksmith McPherson, Chris, Ferris McDougal, Gannon Macgibson, Nilmo McPherson, Trista, Udin Kalenn, Waysender O'Conner
+- Blackwater (7 kinds): Blacksmith Junnbie, Cylen, flame hornet, gatorwere, Quartermaster Giblet, silvermist wolf, warthog
+- Klick'Anon (7 kinds): Blacksmith Jan, Engineer Hooversal, Engineer Macklewok, Jarlo Busrobber, Neshki Widdlewick, Student Marrick, Winkle Printstar
+- Mariel Village (7 kinds): Blacksmith Lonard, deep sea ghoul, drowned ghoul, hammerhead shark, saltwater crocodile, spectre, stone crab
+- Al Farak Ruins (6 kinds): Air Elementalkin, flame hornet, pincer scarab, Putrid Flesh, sand burrower, war boar
+- Brokenskull Rock (6 kinds): blood gulper eel, deadly manta, drowned ghoul, razortooth shark, young hammerhead, zombie sailor
+- Kara Village (6 kinds): Banir Vindo, Brother Zigbar, Darela Lightfoot, Drindan Lightfoot, Goben Gernhard, Sawise
+- Moss Mouth Cavern (6 kinds): black bear, heart spider, rabid timber wolf, shade wolf, warthog, willowisp
+- Neriak, Nektulos (6 kinds): Agent Verithax, Historian Tsali, Letala R`Virr, Sollazk T`Pthal, Verina Q`Rasl, Yozgal J`Narus
+- Sslathis (6 kinds): crypt mummy, Festerbeak, flame hornet, pincer scarab, sand burrower, warthog
+- Urglunt's Wall (6 kinds): flame hornet, great boar, savanna lion, silvermist wolf, warthog, willowwisp
+- Widow's Peak (6 kinds): Dimitri Yaroslav, flame hornet, Isabella Yaroslav, savanna lion, silvermist wolf, warthog
+- Centaur Valley (5 kinds): flame hornet, lionwere, savanna lion, silvermist wolf, warthog
+- Misty Thicket (5 kinds): Deputy Dajack, Deputy Hanover, Deputy Jonkers, Deputy Teekin, Ronlo Thistlefoot
+- Mu Lin's Reach (5 kinds): dark chanter, decaying minion, despair, heart spider, warthog
+
+- Qeynos Prison (5 kinds): Abrion Oleken, Lieutenant Windstalker, Mildred Morath, Sir Paerin, Smithy Vorgel
+- Strag's Rest (5 kinds): Blacksmith Bobillin, grizzly bear, heart spider, rabid timber wolf, warthog
+- Wyndhaven (5 kinds): catamount, Corporal Flanders, Corporal Whents, enraged wolf, Sarah Reivley
+- Deathfist Citadel (4 kinds): desert wraith, flame hornet, pincer scarab, sand burrower
+- Ferran's Hope (4 kinds): black bear, heart spider, warthog, wererat
+- Hagley (4 kinds): Brother Pendle, Dilana, heart spider, Sheriff Lordun
+- Elemental Towers (3 kinds): flame hornet, pincer scarab, sand burrower
+- Fayspire (3 kinds): Animation, Earth Elemental, Stone Golem
+- Grobb (3 kinds): Companion Spirit, Innkeep Stram, Nungzsh
+- Jethro's Cast (3 kinds): Aaron Yost, Lynda Elmquist, Old Woman
+- Murnf (3 kinds): Farmer Paul, Farmer Sarah, Farmer Steveson
+- Northwestern Ro (3 kinds): flame hornet, pincer scarab, sand burrower
+- Stoneclaw (3 kinds): golden bear, great boar, Maryan
+- Bear Cave (2 kinds): gnoll strongfang, silvermist wolf
+- Collonridge Cemetary (2 kinds): ghostly mage, Zarej S'Othel
+- Fayspire Gate (2 kinds): lake stalker, Proudfeather
+- Greyvax's Caves (2 kinds): arctic bandit, silvermist wolf
+- Kelinar (2 kinds): Companion Spirit, Familiar
+- Kerplunk Outpost (2 kinds): Farmer Rulug, Vigilant Spirit
+- Northern Ro (2 kinds): Lil'snapa, Terrance
+- Rogue Clockworks (2 kinds): Mummified Guardian, Scout Brinebeak
+- Spirit Talker's Wood (2 kinds): grim badger, polar bear cub
+- Surefall Glade (2 kinds): Huntsman Borim, Yoip Quickarrow
+- Tak 'Xiz South (2 kinds): Recruit Alana, Recruit Tomen
+- Wymondham (2 kinds): Blacksmith Diran, grim badger
+
+## Where to hunt at levels 31-35: creatures
+Zones with creatures of level 31 to 35 on Classic, and those creatures, most kinds first. Each zone's own entry gives every creature's level.
+
+- the Rathe Mountains (65 kinds): animated ankexfen, animated guardian, ankexfen alchemist, Ankexfen Defender, ankexfen knight, ankexfen priest, ankexfen sacrificer, ankexfen soldier, Ankextet caster, Ankextet noble, Ankextet priest, Ankextet servant, Ankextet soldier, Blacksmith Dertreg, Blacksmith Nigel, Bouncer Baka, Bouncer Bilg, Bouncer Bombi, Bouncer Drep, Bouncer Erdui, Bouncer Ferdi, Bouncer Fork, Bouncer Freth, Bouncer Gomg, Bouncer Grak, Bouncer Gresha, Bouncer Igtha, Bouncer Juji, Bouncer Oglio, Bouncer Ogwald, Bouncer Opol, Bouncer Orga, Bouncer Sindi, Bouncer Squa, Bouncer Stera, Bouncer Terg, Bouncer Thad, Bouncer Trod, Bouncer Urgo, Bouncer Wogo, Bouncer Wrongway, Bouncer Yawg, Bouncer Zeni, Coach Rubgar, Enraged Ankexfen, Feral Spirit, hobgoblin centurion, hobgoblin oracle, hobgoblin warrior, Impaler Cong, Impaler Defog, Impaler Goger, Impaler Grosh, Impaler Ijuk, Impaler Jurgur, Kefzahaz, Menkafex, Nazfexah, Necrophex, Vigilant Spirit, Waysender Granitewing, Waysender Hrumgar, Xexhariz, Yazerat, Zermex
+- Fayspire (62 kinds): Adrwyiel Niteshyre, Aemilia, Angelith Silvosin, Archer Straightshot, Arlin Arrowcrafter, Arnanun Redsun, Ayerin Lifespring, Bellia Silkspinner, Bendilla Sorintal, Betilinidi Lakebreeze, Crystin Mistwelder, Dalin Felewell, Dolby, Earom Silverwand, Eleran Greenwater, Erlin Fargrove, Feldar Brightdawn, Felethrin Sorintal, Felithar Treewalker, Fellorn Farspire, Fiera Greenwater, Ghelwin Lightweaver, Gwailen Starmorrow, Hilial Landstrider, Johandar Elthiron, Klyin Pinebramble, Kyliliar Caelael, Kyrini Treebreeze, Laranil Treewalker, Larilia Greenwater, Lilayna Moondancer, Liliya Graysong, Limiri Sinthios, Loriliun Lysaria, Lutherian Dawnsinger, Minister Illithar, Mistrin Silyor, Ninnozip Porter, Piddixdon Porter, Pothlin Navellyan, Priestess Lorithial, Professor Blacklake, Professor Earthbearer, Professor Skysign, Rolethan Arvelinan, Sabila Farlake, Salithal Grassweave, Selia Fargrove, Selin Mistwelder, Sisya Starglimmer, Solanialor Fiwyll, Teleni Treestrider, Thelon Mistwelder, Trulan, Vaelan Wyndsorrow, Venathorn, Waysender Carowyn, Waysender Dewglimmer, Waysender Pellos, Waysender Puffcap, Waysender Skyweaver, Yalori Leresenda
+
+- Rivervale (37 kinds): Blacksmith Broggle, Darm Leafsway, Deputy Aswold, Deputy Bagor, Deputy Carr, Deputy Debby, Deputy Derle, Deputy Drembo, Deputy Ghobber, Deputy Grilsop, Deputy Hansel, Deputy Hiltop, Deputy Hiltot, Deputy Hooten, Deputy Karas, Deputy Lomar, Deputy Prelk, Deputy Quincy, Deputy Riva, Deputy Roglio, Deputy Rosco, Deputy Sara, Deputy Viggo, Deputy Vosnik, Fanny Diggs, Grandma Gubbin, Jonro Gubbin, Lilla, Marshall Soggs, Pet Groomer, Pora Meepup, Waysender Fernkettle, Waysender Tobbu, Waysender Windfoot, Zarene Earblower, Zebek Earblower, Zebel Earblower
+- Guk (29 kinds): Basher Gralit, Basher Gulik, Basher Kwag, Basher Lesheg, Basher Luglo, Basher Raglo, Basher Scrambi, Basher Wala, froglok ghoul caballist, froglok guk forager, froglok tal necromancer, froglok tal shaman, froglok tal wizard, froglok templar, froglok tsu shaman, froglok vis knight, gaz shaman, gaz warrior, lioness matriarch, Mummified Guardian, razorback, scorpion, Smithy Cragis, swampwater crocodile, ton shaman, ton warrior, troll crusader, troll raider, troll villager
+- Freeport (27 kinds): Agent Wilkenson, Angry Patron, Corious Slaerin, Dame Jill Ranaker, Dravin Slaerin, Eliam Remal, Eljin Rindain, Falder Malinar, Grimefod Philch, Grindal, Kaldesh Illinor, Lusciar Mekara, Maeyni Do`Traelix, Marona Jofranka, mercenary, Nefar, Oyuki Sojin, Pa'Trysha Oz'Baern, Pet Groomer, Rathei Slaerin, Renee Hallsong, Sir Danthor Lusk, Spiritbinder Pluto, Stone Golem, Twindle Fizzmop, Waysender Ashgrave, Waysender Sseskal
+- Mariel Village (25 kinds): apparition, bandit, black greatbear, darkbone, Dellia Lillies, doomed, green slime, greenthumb, griffawn, Jenny Unglar, Johnson Heins, Leslie Trails, Marcy Helmson, Nate Wells, Nel the Black Bear, Nimbel Jack, Oprey Brinks, Piercey Wells, rabid black bear, razorback, rock spider, shadow wolf, shredder scarab, spectre, tainted wolf
+- Surefall Glade (22 kinds): Aieari Scoutmaster, Huntsman Kario, Huntsman Redlin, Ranger Caradin, Ranger Crispon, Ranger Filsper, Ranger Forwynd, Ranger Gaffy, Ranger Kjartan, Ranger Morlind, Ranger Perowyn, Ranger Sexton, Ranger Stamdin, Ranger Yerman, Scout Fogtin, Scout Foisden, Scout Johanes, Scout Svinterland, Stannis Domor, Warder Breckidge, Warder Kitchrod, Waysender Galriel
+
+- the Homelands (22 kinds): Gatekeeper Brindle, Gatekeeper Burrowby, Gatekeeper Dimlight, Gatekeeper Dorvan, Gatekeeper Dustcloak, Gatekeeper Gillford, Gatekeeper Kabbo, Gatekeeper Kragg, Gatekeeper Ksarr, Gatekeeper Raszhar, Gatekeeper Ruknar, Gatekeeper Skabber, Gatekeeper Starling, Gatekeeper Stonehoof, Gatekeeper Tavrin, Gatekeeper Thalassa, Gatekeeper Thistlewhirl, Gatekeeper Thornwyn, Gatekeeper Thrakka, Gatekeeper Thundrik, Gatekeeper Vosskar, Gatekeeper Windwhistle
+- Tomb of Kings (21 kinds): Anacryst Starsmith, Dagladar, Excavation Team, fallen treasure hunter, Fire Elemental, Grave Robber Laen, Hociel bureaucrat, Holciel bureaucrat, Holciel commoner, Holciel noble, Leafcloak, Lich Maiden, lost treasure hunter, Nivoel the Lyrist, roaming spirit, romaing spirit, spectral guardian, summoned arcanist, Teir`Dal looter, Tier`Dal looter, Tinael Windstream
+- Blackburrow (20 kinds): Assassin Daegerd, battle priest, blue pawed gnoll, chef mucktail, Chief Assassin Daeld, gnoll blackpaw, gnoll redpaw, Gnoll Totemkeeper, gnoll whitepaw, Ostolger, Pack Master Duriog, Pack Master Kaeldeg, Pack Master Legurf, Pack Master Urgoll, Pack Master Usled, Pack Master Wardelg, Servant Alverdeg, Servant Burfarg, Skarr, Veldergat the Oracle
+- Mt. Hatespike (20 kinds): Baf Silvergap, Bartender, Battlepriest Gunrif, Bloodfoot blacksmith, Bloodfoot heavy, Bloodfoot mystic, Boss Hurg, Burn Greybeard, Chandra Wetstone, Dara Gemcutter, Foreman Sogar, Frenri Slowhammer, Mcayla Evenson, Stablemaster Willie, Sweggy, Tara Sparkbit, Thoria Blowbelly, Vep Drillcap, Waitress Jillian, Waitress Jitzie
+- Odus (19 kinds): dark millipede, devil ray, dusty millipede, elephant, insect swarm, merkan shaman, merkan villager, merkan warrior, murk bone, murk spirit, murkwood boar, murkwood hog, murkwood spider, murky spirit, ooze, rabid brute, savannah lioness, Vigilant Spirit, young cobra
+- Klick'Anon (18 kinds): clockwork watchman, Watchman Bapsad, Watchman Beeple, Watchman Bopple, Watchman Gwen, Watchman Ilsey, Watchman Inspo, Watchman Jenkins, Watchman Kelxok, Watchman Moptop, Watchman Noblit, Watchman Roupe, Watchman Waddel, Watchman Waddlewip, Watchman Yoylok, Waysender Glowbap, Waysender Yipkrag, Wizzrik
+
+- Al Farak Ruins (16 kinds): awakened elf, Deathfist champion, Deathfist cleric, deep sea ghoul, desert crab, desert wraith, Earth Elemental, elven spirit, gharial, Nasehir rogue, Nasehir wizard, rock spider, sand rider, scorpion, shredder scarab, tainted mummy
+- Moradhim (16 kinds): Belgar Karakson, Blacksmith Dolgoni, Corin Darkroot, Crossbowman Awrend, Crossbowman Boltinson, Crossbowman Jargen, Crossbowman Juord, Crossbowman Polli, Crossbowman Rulfson, Crossbowman Swensen, Dreggen Hardtoe, Model LXI, Murien Ironbeard, Tugren Fyrebrand, Waysender Korbinson, Waysender Skrikk
+- Neriak, Nektulos (16 kinds): Adjutant T'Delos, Alaeith N`Voriss, Dragoon L`Pazn, Dragoon V`Ghen, Dragoon V`Sol, Dragoon Vyth, Dragoon X`Mazra, Dragoon Zinon, Drisi V'Lok, Gkrazel L'Krix, Halyni J`Narus, Malan V`Ghern, Oxillina D`Deleth, Waysender Grizzik, Waysender Rakkar, Zenilor E'Torik
+- Widow's Peak (16 kinds): centaur ranger, Companion Spirit, Desmodus bat, doomed, elephant, gnoll fighter, gnoll mystic, gnoll zombie, griffawn, Ivander Yaroslav, lion patriarch, razorback, Tobul, zintec servant, zintec spirit, zintec zombie
+- Hazinak (15 kinds): Daraznak Vekiz, Dockmaster D'Eleth, excavator l, excavator ll, excavator Xll, excavator Xlll, excavator XV, Ipstok's swarming minion, Loren Kells, razorback, rock spider, scorpion, shredder scarab, troll crusader, Unga
+- Highpass Hold (15 kinds): Blacksmith Khord, Corella Bandolenn, Dametrios Velspane, Doro Jaypot, Foonklim, griffawn, Holthis D'Worok, Juresi D'Worok, Leandra Mennin, Menna Hesperian, Pickclaw Warboss, Pwin, Quando Faircoin, Talya Montar, Trenton Flipmont
+- Oasis (15 kinds): Bethi Al`Kar, Blacksmith Benzim, desert wraith, Dorim Velik, Jarak Radi, Jovanosh Yarolek, Karn Salar, Min Gyrind, Rivard Gyrind, rock spider, scorpion, shredder scarab, Thera Al'Gar, Weer Jehsar, Yolanda Ribisi
+- Bogman Village (14 kinds): Animation, apparition, deep sea ghoul, doomed, green slime, greenthumb, griffawn, hammerhead shark, rancidbone troll, razorback, shadow wolf, spectre, strangling squid, young dragon eel
+- Merry-by-Water (14 kinds): Deputy Brighteye, Deputy Crazyeyes, Deputy Doda, Deputy Hutberry, Deputy Mubbin, Deputy Shinebrow, Deputy Wetfoot, Evan Findlebop, Hayle, Marto Mazztop, Merry-by-Water Militia, Merry-by-Water militia, Peter Findlebop, Sabeena Mazztop
+
+- Bobble-by-Water (13 kinds): Bobble-By-Water Militia, Deputy Aleron, Deputy Brady, Deputy Danfur, Deputy Derikk, Deputy Grezel, Deputy Ironfist, Deputy Markus, Deputy Milanin, Deputy Onetoe, Deputy Pendy, Deputy Telly, Tarson Baldfoot
+- Dark Solace (13 kinds): disciple of plague, elephant, firefly swarm, flame hornet, Jehnimo, Lana, lion patriarch, Malldyn, pestilence sentinels, razorback, Rylisa, Waligu, Zando
+- Muniel's Tea Garden (13 kinds): crag wisp, deep sea ghoul, desert crab, Earth Elemental, gharial, Horror, Jolin Tofeph, rock spider, sand rider, scorpion, shredder scarab, tainted mummy, Training Dummy Lv35
+- Safitzer's House (12 kinds): Arachni Twisp, Cornelius Dithery, gnomish astronomer, Kelkor, Pothwin Proudpine, Ranger Pecos, Redroot Treespeaker, Robyn Angelpoise, Siltha, Snafitzer, Sullanna Bloodoak, Tycho Crankenscope
+- Castle Lightwolf (11 kinds): Amanda Ogly, Barbiedolls Paw, bearwere, Deputy Farmor, Flurry, great worm, green goo, Jimyar Ings, Minny Ratts, Quinton, wolfwere
+- Shon-To Monastery (11 kinds): Catalla, Harry Hobblepot, Holger the Bear, Kahzum Splitstone, Kaiaren, Lena, Ninnio, Pho Bei, Shanti Candlewick, voidfist invader, Yullum
+- Darvar Manor (10 kinds): Apprentice Leo, Apprentice Sock, enchanted armor, enraged farmer, Jasper Darvar, Krenshaw Quag, raised villager, tower servant, undead farmer, Witty Dwarf
+- Mayfly Glade (10 kinds): Glinaldal druid, Glinaldal ranger, green slime, griffawn, Kavraith, Keller, razorback, redtusk boar, undead druid, undead ranger
+- Ant Colonies (9 kinds): black ant carpenter, black ant leafcutter, froglok shaman, froglok warrior, red ant carpenter, red ant scout, scorpion, shredder scarab, whiptail scorpion
+- Deathfist Citadel (9 kinds): Deathfist champion, Deathfist cleric, Deathfist rider, desert wraith, rock spider, sand rider, scorpion, shredder scarab, tainted mummy
+- Deathfist Forge (9 kinds): Deathfist champion, Deathfist cleric, Deathfist lookout, green slime, rock spider, scorpion, shadow wolf, shredder scarab, Urtwar
+- Ferran's Hope (9 kinds): green slime, griffawn, Hawkblade mercenary, razorback, rock spider, scorpion, shadow wolf, shredder scarab, wererat
+- Jethro's Cast (9 kinds): Adam Dirthensen, green slime, griffawn, mercenary, rock spider, shadow wolf, shredder scarab, Uliorn, Water Elemental
+
+- Stone Watchers (9 kinds): Companion Spirit, gatorwere, green slime, griffawn, razorback, red ant carpenter, shadow wolf, Tae Ew aggressor, Tae Ew sacrificer
+- Centaur Valley (8 kinds): centaur druid, centaur ranger, griffawn, lion patriarch, lionwere, razorback, shadow wolf, werelion
+- Forkwatch (8 kinds): Blacksmith Steen, darkbone, griffawn, lionwere, rabid black bear, Scout Garsend, Scout Joldesh, Traveler Holmgren
+- Moss Mouth Cavern (8 kinds): dire wolf, goblin brigand, goblin gladiator, goblin scout, goblin seer, goblin shaman, goblin witch doctor, Overseer Gunlak
+- Mu Lin's Reach (8 kinds): dark chanter, dread, evil watcher, frightener, frightmare, Mercenary Quimbly, Tseralith, Yael
+- North Kithicor (8 kinds): Bors Avilin, Jasmine Green, Kandyl Devros, Kith archer, Kith ranger, Laura Green, Mernon Celoon, Quinton Carson
+- Qeynos (8 kinds): disciple of Marr, Julian Tallfellow, Sergeant Thorfore, Waysender Bellflower, Waysender Glimmerlight, Waysender Mrrazha, Waysender Naelarie, Waysender Willowmere
+- Twisted Tower (8 kinds): darkbone, green slime, green thumb, griffawn, razorback, rock spider, shadow wolf, shredder scarab
+- Wyndhaven (8 kinds): boar, Footman Noble, green slime, griffawn, rabid black bear, razorback, Sergeant Troller, shadow wolf
+- Blackwater (7 kinds): Collector Tracy, elephant, gatorwere, griffawn, lion patriarch, razorback, shadow wolf
+- Burial Mounds (7 kinds): griffawn, huge araneae, razorback, red ant carpenter, shredder scarab, undead minion, whiptail scorpion
+- Druid's Watch (7 kinds): Gogra, green slime, griffawn, orc cleric, orc warrior, razorback, shadow wolf
+- Gerntar Mines (7 kinds): Deputy Gemdur, Deputy Hardhand, Deputy Redforge, Deputy Sharpeye, Deputy Surefist, Deputy Truefoot, griffon
+- Grobb (7 kinds): Basher Bonce, Basher Kyrlit, Basher Ragnok, Harbinger Lacra, Rigalig Porter, troll harbinger, Waysender Ironhorn
+- Highbourne (7 kinds): Earth Elemental, Gregor Pyrely, Luthar Yourg, Veldruin Foamstalker, Waysender Ilganis, Waysender Nerissa, Waysender Saelvar
+- Rogue Clockworks (7 kinds): deckhand, Frithar Brittlebeard, Garlor Broadsides, Klockizar Riddik, pirate scout, Waysender Brindel, Waysender Gumwicket
+- Saerk Towers (7 kinds): Ann Devros, Kith archer, Laura Redtree, Marcus Devros, Micha Redtree, Parker Celoon, Will Frewen
+
+- Unkempt Glade (7 kinds): bearwere, great worm, green slime, griffawn, razorback, shadow wolf, wolfwere
+- Brokenskull Rock (6 kinds): green slime, griffawn, razorback, red ant carpenter, shadow wolf, zombie sailor
+- Elemental Towers (6 kinds): desert wraith, rock spider, sand rider, scorpion, shredder scarab, tainted mummy
+- Fort Alliance (6 kinds): Archeologist Tanner, elephant, lion patriarch, Razgut reaver, razorback, Trizzia Newmane
+- Great Waste (6 kinds): desert wraith, rock spider, sand rider, scorpion, shredder scarab, tainted mummy
+- Halas (6 kinds): Cain McHarrin, Dom McMarrin, Fen Odonal, Olga McBryne, Waysender Gruzzak, Waysender Skyquill
+- Oggok Gate (6 kinds): dark drake, dread spirit, dred spirit, griffon, huge araneae, panther
+- Slithtar Hive (6 kinds): razorback, red ant carpenter, rock spider, scorpion, shredder scarab, slith tar defiler prince
+- Trail's End (6 kinds): green slime, griffawn, highway thug, lioness matriarch, razorback, shadow wolf
+- Alseop's Wall (5 kinds): Delin Duamher, Jacob Leytwyl, Kris Leytwyl, Mongrel, Pitchclaw
+- Kelinar (5 kinds): elephant, lion patriarch, lionwere, razorback, savannah lioness
+- Spider Mine (5 kinds): Chief Grimrik, green slime, griffawn, razorback, shadow wolf
+- Unkempt North (5 kinds): bearwere, great worm, Mirin, wolfwere, Zaren
+- Desert Hate (4 kinds): rock spider, scorpion, shadow wolf, shredder scarab
+- Dshinn's Redoubt (4 kinds): griffawn, lioness matriarch, razorback, shadow wolf
+- Hagley (4 kinds): Duchess Olinda Melnorn, Duke Geoff Melnorn, griffawn, Tarnina
+- Sea of Lions (4 kinds): red ant carpenter, rock spider, scorpion, shredder scarab
+- Strag's Rest (4 kinds): eerht, eno, griffawn, owt
+- Whale Hill (4 kinds): barbarian settler, Bim Merryglade, Grandma Merryglade, Tine Merryglade
+- Bandit Hills (3 kinds): Goran's beast, griffawn, Old Man
+- Bastable Village (3 kinds): Dumak Olivarn, griffawn, Jann Olos
+- Dinbak (3 kinds): gatorwere, Julian, red ant carpenter
+- Diren Village (3 kinds): Eli Wolford, frosteye scarecrow, Shaman Kerlane
+- Guardian Forest (3 kinds): dark drake, ebony wolf, Freezeblood Majestic
+- Lake Noregard (3 kinds): dread spirit, red ant carpenter, shredder scarab
+- Qeynos Prison (3 kinds): Foreman Gerald, Master Nuzaon Sivrendal, Wilwalt
+- Sslathis (3 kinds): razorback, red ant carpenter, shredder scarab
+- Zentar's Keep (3 kinds): Corison, great worm, Sundro Stikala
+
+- Blakedown (2 kinds): griffawn, Lorx Wyrm
+- Castle Felstar (2 kinds): Dragoon L'Gor, Dragoon L'Nar
+- Fayspire Gate (2 kinds): Niktuu, Tonshi
+- Hodstock and Temby (2 kinds): Deputy Bastine, Sheriff Farmont
+- Runnyeye (2 kinds): Jongo Quicktoe, prisoner
+- Salt Mine (2 kinds): griffawn, Lionell Redrick
+- Urglunt's Wall (2 kinds): Desmodus bat, razorback
+
+## Where to hunt at levels 36-40: creatures
+Zones with creatures of level 36 to 40 on Classic, and those creatures, most kinds first. Each zone's own entry gives every creature's level.
+
+- Fayspire (52 kinds): Acolyte Highsun, Acolyte Kistlael, Acolyte Lalial, Acolyte Morasend, Acolyte Rylis, Acolyte Silversong, Archer Kelikor, Archer Lathelor, Archer Lyndellor, Arelon Evergreen, Blademaster Orcflayer, Crusader Brightarrow, Crusader Corrasi, Crusader Crylesti, Crusader Eventide, Crusader Kalinon, Crusader Katrion, Crusader Nelinal, Crusader Quelinos, Crusader Ranthilon, Crusader Ritilar, Crusader Rolinan, Crusader Silversword, Felthion Lightleaf, Guardian Anaric, Guardian Crytil, Guardian Elilnalior, Guardian Feywind, Guardian Kisalin, Guardian Lannalin, Guardian Leafcatcher, Guardian Lightsteel, Guardian Lithdithran, Guardian Lovanishin, Guardian Moongazer, Guardian Nimathil, Guardian Sorithil, Guardian Springcaller, Guardian Stargazer, Guardian Thistlethorn, Guardian Whitebrook, Iron Golem, Itheria Silverwind, Lirinia Starfire, Priest Elgares, Priest Lighthand, Ralisal Treeglow, Sir Arastor Lythilar, Vaelma Starbolt, Warder Bladecaller, Warder Skydancer, Warder Whitewater
+- Guk (48 kinds): Agra, crocodile, Crusader Burisp, Crusader Wona, froglok brute, froglok dar shaman, froglok dar warrior, froglok dar wizard, froglok herbalist, froglok tal necromancer, froglok tal shaman, froglok tal warrior, froglok tal wizard, froglok urd necromancer, froglok urd shaman, froglok urd warrior, froglok urd wizard, froglok wan knight, fungal adept, fungal cavalier, fungal devout, fungal diviner, fungal elder, fungal gatherer, fungal hunter, fungal sporecaster, fungal warrior, ghoul channeler, ghoul tal knight, ghoul tal necromancer, ghoul tal necromaner, ghoul tal wizard, ghoul urd wizard, High Shaman Mugwerp, jade hornfly, large heart spider, lioness matriarch, mummified minion, Mystic Holga, piranha, shocking eel, Slayer Klask, spineback, subterranean gator, Summoner Buggup, Swarming Bones, Trub, Vahk'Kiv
+
+- the Rathe Mountains (39 kinds): Atesh-Ah scout, Atesh-Ah spiritist, Atesh-Ah warrior, Bonlarg, Bordag, Bouncer Bonk, Bouncer Bosh, Bouncer Bozlum, Bouncer Glapma, Bouncer Gronk, Bouncer Klob, Bouncer Klunk, Bouncer Lork, Bouncer Mildrag, Bouncer Mooglan, Bouncer Pulp, Bouncer Razgul, Bouncer Ruksa, Bouncer Ryna, Bouncer Smush, Bouncer Spak, Bouncer Tigma, Bouncer Trurg, Bouncer Uglug, Bouncer Ungra, Bouncer Yesh, Clurg, Companion Spirit, cyclops, Doog Hardhide, Dooga, Fuga, Gnomish Intern, Grasten Bootstrutter, Mummified Guardian, rabid great grizzly, Si Pwen Noora, Waca, Yonda Hardhide
+- Odus (35 kinds): a nightmare wolf, Adiliv, Blacksmith Keldroy, Chief Merka, Dockhand Joilkan, Dockmaster Killeron, escaped kappa, Faerilen Ivyfall, giant scarab beetle, giant scythe beetle, hill giant, Hollowhorn, hooded cobra, Jeweler Yilt, Jextalan blacksmith, Jextalan recruit, kappa drudge, Li-Shen, Mayabeth Sparrowhart, murkwood, murkwood boar, nightmare phantom, nightmare spirit, nightmare wolf, Paineel scholar, partisan of Paineel, plains basilisk, Priestess Thiel, savannah lion, savannah matriarch, savannah patriarch, Servant, stone shell tortoise, stoneback tortoise, Thelior Mondrise
+- Blackwater (29 kinds): Chrystal Shanda, Corliss Magemell, Cursed Corliss Magemell, elite fungusman, giant black widow, Gretta V'Wen, griffenne, Henry Stead, James Shanda, Jenny Hintz, Killian Helnes, Liz Boglurker, Liza Milano, Maria Junzo, Markum Jents, Morgan Nenzbin, Morrey Tween, Nells Wilson, Norm Wheatson, Sir Hansel, Sir Hintz, spineback, Tessa Linga, troll zombie, Weeza, Wes Tracks, Willy Blank, worg, Zaryn Boome
+- Oasis (26 kinds): Apothecary Nadira, Assistant Jhevin, Assistant Lorence, Beri Hovan, Cleo Tofan, Dram Corma, fallen mummy, fire drake, Genna Gal'Saris, Gypsy Kiten, Gypsy Leigh, Gypsy Taylor, Jingle, Leo Besi, Meira Tinwhistle, Mummified Guardian, Quatzi, scorched spirit, Servant De'Varik, shredder scarab, stone spider, tainted mummy, Tara Besi, undead servant, whiptail scorpion, Yovarich Serani
+
+- Al Farak Ruins (24 kinds): abyssal ghoul, ancient gharial, awakened elf, Boros Fireeyes, Caelduiel the Sacred, Deathfist reaver, Deathfist slayer, elven spirit, fallen mummy, fire drake, Ganthor Grizzletooth, gharial, Nasehir bandit, Nasehir cleric, Nasehir rogue, Nasehir warrior, Nasehir wizard, Rauntet, scorched spirit, stone spider, trained boar, Water Elementalkin, whiptail scorpion, Zakilis
+- Castle Lightwolf (21 kinds): ancient snow bat, ancient snowbat, black greatbear, blizzard wolf, ebon greatbear, great wasp, great worm, greater ice wasp, green goo, griffenne, ice worm, icebone, jade drake, Junstin Migor, Kiev Bearclaw, Kildar Trustler, night wolf, polar bear, werewolf, wolfwere, worg
+- Neriak, Nektulos (21 kinds): Denouncer V`Thoth, Dethora H`Rugia, Ehalk T'Mak, Initiate Du'Mas, Initiate Ershra, Initiate Ilfaun, Initiate Irigen, Initiate Orina, Initiate Sardun, Initiate Torain, Initiate Tu`Vok, Initiate V`Nas, Mavarn Rj'Ven, Nizen Flangletoggle, Pazin J`Esal, Seamster Linnen, Smithy N`Darg, Tlarin J`Narus, Ugmar Malgus, Ulraz D`Deleth, Vefariss D`Mariji
+- Temple of Light (20 kinds): Despilios, Fist of Marr Recruiter, Justicar Newman, Justicar Thermont, Kipcah, Paladin Freeland, Paragon Alister, Paragon Benedict, Paragon Clement, Paragon Fitzroy, Paragon Francis, Paragon Galahad, Paragon Gareth, Paragon Lamorak, Paragon Lancelot, Paragon Metcalf, Paragon Nelson, Paragon Pius, Paragon Smyth, Paragon Willot
+- Unkempt North (18 kinds): ancient snow bat, bearwere, black greatbear, blizzard wolf, brownie, dark wisp, great worm, greater ice wasp, green goo, griffenne, night wolf, polar bear, treant, unkempt tribesman, wererat, werewolf, witchking cultist, wolfwere
+- Salt Mine (17 kinds): blackscourge brigand, blackscourge buccaneer, blackscourge fryar, blackscourge smuggler, drachnid parasite, glyphed familiar, green goo, griffenne, night wolf, Siloth battlebones, Siloth hound, Siloth knight, Siloth necromancer, Siloth ritualist, Siloth slaver, Slavemaster Hern, spineback
+- Zentar's Keep (17 kinds): ancient snow bat, ancient snowbat, black greatbear, blizzard wolf, Counciler Dreda, great wasp, greater ice wasp, green goo, griffenne, ice worm, icebone worg, night wolf, pixie, polar bear, Sorceress Nime, white drake, withered
+
+- Ferran's Hope (15 kinds): Blacktongue apprenctice, Blacktongue apprentice, Blacktongue disciple, Blacktongue orc, Blacktongue Ravager, green goo, griffenne, lioness matriarch, night wolf, spineback, stone spider, Tarlin's agent, Vigilant Spirit, wererat, whiptail scorpion
+- Bogman Village (14 kinds): Animation, Bilber Dalton, black greatbear, Deputy Allen, Deputy Jacobs, Dockmaster Geben, fire drake, green goo, griffenne, Jenya Gooten, night wolf, pixie, withered, young kraken
+- Deathfist Citadel (12 kinds): Deathfist Fire Weaver, Deathfist prophet, Deathfist reaver, Deathfist slayer, Deathfist trader, fallen mummy, fire drake, giant scarab beetle, scorched spirit, stone spider, Tarlin's agent, whiptail scorpion
+- Desert Hate (11 kinds): Deathfist prophet, Deathfist reaver, Deathfist slayer, fire drake, green goo, griffenne, lioness matriarch, night wolf, spineback, stone spider, whiptail scorpion
+- Gerntar Mines (11 kinds): bull elephant, Cyrlyrn Stonefist, darkwisp, Dismel Blackfist, griffenne, Joyan Stonefist, Moser Blackfist, Rustel Minotaur Scout, spineback, spirit, Tuire Thunderfire
+- Wktaan's 4th Talon (11 kinds): Deathfist prophet, Deathfist reaver, fire drake, green goo, griffenne, night wolf, spineback, Wktaan crafter, Wktaan prophet, Wktaan raider, Wktaan reaver
+- Deathfist Horde (10 kinds): Deathfist mercenary, Deathfist prophet, Deathfist reaver, fire drake, green goo, griffenne, jade drake, night wolf, spineback, stone spider
+- Kelinar (10 kinds): bull elephant, centaur warder, gnoll reaver, gnoll shaman, Greater Familiar, griffenne, Herman Forrestor, spineback, Werehunter, withered
+- Murnf (10 kinds): black greatbear, Clay Golem, greatbear, green goo, griffenne, Huntress Lilly, night wolf, spirit, Stone Golem, wolfwere
+- Salisearaneen (10 kinds): black greatbear, brownie servant, Clay Golem, green goo, griffenne, jade drake, night wolf, nixie, sprite, sprite butler
+- Serpent Hills (10 kinds): green goo, griffenne, night wolf, onu, sert, sod, spineback, Waterspout villager, Wktaan prophet, Wktaan reaver
+- Twisted Tower (10 kinds): black greatbear, fire drake, greatbear, green goo, griffenne, night wolf, vampire hunter, whiptail scorpion, withered, wolfwere
+- Widow's Peak (10 kinds): aviak, Desmodus bat, gnoll berserker, gnoll commander, gnoll shaman, griffenne, spineback, Troi Respin, zintec servant, zintec spirit
+
+- Fort Alliance (9 kinds): bearwere, bull elephant, centaur warder, gnoll, griffenne, lionwere, Razgut shaman, shadowwisp, spineback
+- Kerplunk Outpost (9 kinds): Bleeboz, bolt eel, Da Snapper, dragon eel, griffenne, Kerplunk trainee, spineback, Ulaa, young kraken
+- Lake Noregard (9 kinds): ancient gharial, ebon drake, gatorwere, giant aranach, night griffon, shade panther, shadow panther, thulian wisp, whiptail scorpion
+- Mariel Village (9 kinds): black greatbear, Carrick Reese, Dawn Raylight, fire drake, green goo, night wolf, pixie, whiptail scorpion, withered
+- Moradhim (9 kinds): Deepwarden Korga Ashvein, Doomseeker Faber, Foreman Diggson, Foreman Druza, Foreman Stolgo, Grithmil Darkstone, Pet Groomer, Sergeant Fortug, Shaftwarden Orrik Slagfoot
+- Oggok Gate (9 kinds): ebon drake, Frapz, Fripz, giant aranach, griffenne, Ozmo da Basher, shade panther, spineback, thulian wisp
+- Safitzer's House (9 kinds): Archer Oakbough, Chief Quatzok, Scout Keldark, Scout Mistmoon, Scout Sprucewalker, Veteran Leafwhisper, Veteran Maplebark, Warder Highspruce, Warder Leafwind
+- Surefall Glade (9 kinds): glade wolf, greatbear, green goo, griffenne, night wolf, Professor Earnum, sacred bear, surefall boar, treant
+- Ant Colonies (8 kinds): fire drake, Gnolan Boltratchet, red ant carpenter, red ant leafcutter, red ant warrior, shredder scarab, stone spider, whiptail scorpion
+- Blackburrow (8 kinds): battle priest, Bishop Narn, Commander Curgoth, crossbowman, gnoll shaman, miner, Skolg Kalodrin, Yjuri the Vicious
+- Freeport (8 kinds): Aeric Sparelli, Crying Maiden, Howling Death, Lt. Olikef, Mardtirn Poisontongue, Medaesis, Nascien Vladya, Slagbreath
+- Gramash Ruins (8 kinds): black greatbear, green goo, griffenne, night wolf, spirit, treant, werebear, wraith
+- Grobb (8 kinds): Basher Avisk, Crusader Purlisp, Crusader Tursk, Galoosh, Hierophant Koligo, Pet Groomer, Tracker Jugl, troll basher
+- Moss Mouth Cavern (8 kinds): enthralled goblin, goblin blacksmith, goblin brigand, goblin gladiator, Goblin Hijacker, goblin warrior, goblin witch doctor, Overseer Golwisp
+- Stone Watchers (8 kinds): gatorwere, Mayssa Deathkiss, red ant carpenter, Tae Ew aggressor, Tae Ew destroyer, Tae Ew knight, Tae Ew sacrificer, Tae Ew witchdoctor
+- Burial Mounds (7 kinds): black drake, Chief Graymoon, fire drake, giant aranach, red ant carpenter, shade panther, whiptail scorpion
+
+- Forkwatch (7 kinds): great bear, green goo, griffenne, lionwere, night wolf, spineback, wolfwere
+- Great Waste (7 kinds): fallen mummy, fire drake, Gykard, scorched spirit, stone spider, Tarlin's agent, whiptail scorpion
+- Qeynos (7 kinds): Assassin, Jezia, Josephine Huely, Lieutenant Dan, Lieutenant Geebis, Recruiter Deryn, Wealth Manager Palthos
+- Sea of Lions (7 kinds): fire drake, Lionguard brigand, Lionguard cultist, red ant carpenter, scorched spirit, stone spider, whiptail scorpion
+- Spirit Talker's Wood (7 kinds): black greatbear, green goo, griffenne, night wolf, spirit, treant, wraith
+- Unkempt Glade (7 kinds): black greatbear, fire drake, green goo, griffenne, night wolf, polar bear, whiptail scorpion
+- Chiktar Hive (6 kinds): fire drake, green goo, griffenne, night wolf, stone spider, whiptail scorpion
+- Deathfist Forge (6 kinds): fire drake, griffenne, night wolf, Orish Thulon, stone spider, whiptail scorpion
+- Druid's Watch (6 kinds): Demetricus Olious, Grave Digger Joe, green goo, griffenne, spineback, wraith
+- Dshinn's Redoubt (6 kinds): green goo, green slime, griffenne, night wolf, spectral minion, spineback
+- Eternal Desert (6 kinds): Deathfist mercenary, Deathfist prophet, Deathfist reaver, fire drake, stone spider, whiptail scorpion
+- Hazinak (6 kinds): Darius Fingltotter, fire drake, Lycanthrope Ipstok, Marius Degintar, whiptail scorpion, Zsetikaowa
+- Jethro's Cast (6 kinds): boar, fire drake, green goo, griffenne, Lycanthrope Lynda, night wolf
+- Wyndhaven (6 kinds): black greatbear, boar, fire drake, night wolf, Ricser, Tarlin's bandit
+- Hodstock and Temby (5 kinds): Bucktooth, Lycanthrope Bucktooth, Lycanthrope Svenson, Slick Svenson, Wria Lightningfoot
+- Sslathis (5 kinds): fire drake, red ant carpenter, spineback, stone spider, whiptail scorpion
+- Sycamore Joy's Rest (5 kinds): fire drake, spectral minion, stone spider, weary treant, whiptail scorpion
+- Takish'Hiz (5 kinds): fire drake, spineback, stone spider, Viltharus Battleprayer, whiptail scorpion
+- Centaur Valley (4 kinds): green goo, griffenne, night wolf, spineback
+- Dark Solace (4 kinds): Deiphobus, Desmodus bat, griffenne, Jensen
+- Dinbak (4 kinds): black drake, red ant carpenter, spineback, The Bone Crusher
+- Elemental Towers (4 kinds): fire drake, scorched spirit, stone spider, whiptail scorpion
+- Honjour (4 kinds): Frenzied Spirit, froglok elite, goblin elite, Worfal
+
+- Rogue Clockworks (4 kinds): Glim Plankwalker, Jikor Highseas, Salzar Tidemaster, Scoot Plunderhands
+- Slithtar Hive (4 kinds): fire drake, Slith Tar Reviver, stone spider, whiptail scorpion
+- Tak 'Xiv (4 kinds): fire drake, spineback, stone spider, whiptail scorpion
+- Trail's End (4 kinds): green goo, griffenne, lioness matriarch, Model LXIX
+- Urglunt's Wall (4 kinds): bull elephant, Desmodus bat, griffenne, spineback
+- Wymondham (4 kinds): Commander Glorn, griffenne, Quartermaster Derosh, Sergeant Gimble
+- Basher's Enclave (3 kinds): Basher Rimfat, Basher Vixel, Torgot
+- Blakedown (3 kinds): Argot Bittersteel, Glox Kognik, Katrina Finney
+- Darvar Manor (3 kinds): Apprentice Wode, griffenne, Howling Death
+- Elephant Graveyard (3 kinds): bull elephant, griffenne, spineback
+- Highpass Hold (3 kinds): adept pickclaw warrior, goblin marauder, Rynlek
+- Mila's Reef (3 kinds): griffenne, Siz Coalburner, spineback
+- Muniel's Tea Garden (3 kinds): fire drake, stone spider, whiptail scorpion
+- Permafrost (3 kinds): polar bear, Vigilant Spirit, white drake
+- Tak 'Xiz (3 kinds): fire drake, griffenne, spineback
+- Tak 'Xiz South (3 kinds): Blacksmith Steeltoe, spineback, whiptail scorpion
+- Bastable Village (2 kinds): Elmo Haggar, Phorriun
+- Bobble-by-Water (2 kinds): Brend Groomer, Deputy Fumbly
+- Box Canyons (2 kinds): fire drake, whiptail scorpion
+- Cazic-Thule (2 kinds): spineback, Tae Ew trader
+- Guardian Forest (2 kinds): black greatbear, night wolf
+- Halas (2 kinds): Derry McQuaid, Wealth Manager McCoulle
+- Klick'Anon (2 kinds): Necrologist Quenka, Tinker Z.
+- Mayfly Glade (2 kinds): Desmodus bat, griffenne
+- Rivervale (2 kinds): Gilly Locketoe, Marshall Drake
+- Runnyeye (2 kinds): goblin prisoner, prisoner
+- Snowblind Plains (2 kinds): ancient snow bat, polar bear
+- Strag's Rest (2 kinds): reaver gnoll, Reaver Leader
+
+## Where to hunt at levels 41-45: creatures
+Zones with creatures of level 41 to 45 on Classic, and those creatures, most kinds first. Each zone's own entry gives every creature's level.
+
+- Odus (56 kinds): acolyte faun, acolyte satyr, Allinash, ancient sawtusk, arisen templar, Aristina, Balidos, Cavalier Ovlina, crypt cobra, Dawn Maiden, deadly cloud, faun maiden, Frenzied Spirit, greenback basilisk, grotesque gargoyle, hill giant, Jextalan lieutenant, Jextalan recruiter, Jextalan sergeant, Jextalan soldier, Jextalan strategist, kappa, kappa drudge, leatherback turtle, leering gargoyle, lizardman crusader, lizardman guardian, lizardman scavenger, lizardman shaman, maiden's servant, Maous, Mikti, Naris, nightmare wolf, Paineel scholar, Partisan Jenelle, Partisan Luhkas, partisan of Paineel, Partisan Vennel, plains basilisk, quartermaster, ratman scout, ratman wizard, rhinoceros, rumbling sand, shadow lurker, shadowwisp, singing siren, Squire Dougue, statue guardian, swampfire cobra, sylvan protector, taskmaster, vineweb spiderling, warthog, wyrm
+- Guk (32 kinds): Ambassador Ma'Dalik, Chareek the Tactician, elder spirit, froglok assassin, froglok bonecaster, froglok executioner, froglok guk shaman, froglok guk warrior, froglok guk wizard, froglok invoker, froglok kor shaman, froglok kor warrior, froglok kor wizard, froglok yun shaman, froglok yun warrior, froglok yun wizard, froglok zol knight, fungal hunter, fungal priest, ghoul cabalis, ghoul urd knight, ghoul urd necromancer, ghoul urd wizard, Gnawtooth, Howling Death, Maerik N'Toxis, Rubbip, Shutaki, Spider Poisonspinner, Spider Totemkeeper, the lost froglok, torrid drake
+- Castle Lightwolf (29 kinds): ancient mammoth, Deputy Digen, Deputy Mennix, Deputy Sools, Deputy Zentar, Duke Grayson, Duke Rembley, ebon great bear, ebon greatbear, Hilarn Strongfist, jade drake, savage bear, Sean Warlot, snow drake, snow griffon, Soldier Brigs, Soldier Bunts, Soldier Forben, Soldier Fray, Soldier Happers, Soldier Hicken, Soldier Higgs, Soldier Lighttoe, Soldier Quizen, Soldier Snowden, Soldier West, Soldier Yungs, Tralum Lelam, worg
+
+- Anu Village (28 kinds): ancient mammoth, Blacksmith Wozencraft, Elder Vargilder, Engineer Mila, Engineer Widdle, Frenzied Spirit, great worm, Researcher Gimil, Researcher Iona, savage bear, snow drake, snow griffon, Steely Stoutdale, Vargilder Alfgeir, Vargilder Bronard, Vargilder Farseer, Vargilder Frasier, Vargilder Gerrta, Vargilder Halla, Vargilder Heimydarr, Vargilder Kjarl, Vargilder Northright, Vargilder Runa, Vargilder Souralld, Vargilder Svenalid, Vargilder Tonja, Vargilder Trina, Vargilder Vandrad
+- Sycamore Joy's Rest (26 kinds): crag spider, defiled mummy, emerald drake, mummified minion, Nasehir bandit, Nasehir cleric, Nasehir rogue, Nasehir warrior, Nasehir wizard, Nullo, pox griffon, sandcrawler crab, Selam Blackarrow, shoreline gharial, singetail scorpion, singletail scorpion, spectral guardian, spectral slayer, Stone Golem, stone worm, strong iron golem, Sunbaked Ghoul, Teir'Dal knight, Teir`dal denouncer, torrid drake, Umblag Riany
+- Temple of Light (26 kinds): Dame Fren, Dame Kay, Dame Middelton, Dame Parson, Sir Alexander, Sir Bedivere, Sir Benet, Sir Bixby, Sir Cordon, Sir Dermont, Sir Fairfax, Sir Garwain, Sir Gray, Sir Hatfeld, Sir Jenkins, Sir Lionel, Sir Litewyn, Sir Mixten, Sir Norton, Sir Olander, Sir Oliver, Sir Percy, Sir Trimere, Sir Tristan, Sir Walters, Sir Wymark
+- Unkempt North (25 kinds): bearwere, Chaplain Mulcahy, Chaplain Price, Clay Golem, ebon great bear, faerie druid, faerie wizard, great worm, jade drake, mammoth, Oakhollow, Sarus Midlift, savage bear, Sergeant Bauer, Sergeant Blakesteel, shadow wisp, snow drake, unkempt druid, unkempt ranger, unkempt tribesman, werebear, werelion, wererat, werewolf, witchking cultist
+- Kerplunk Outpost (22 kinds): black drake, glaring argiope, griffon, Guardian Bukel, Guardian Clusa, Guardian Gunga, Guardian Haptoe, Guardian Hoona, Guardian Jobbs, Guardian Julia, Guardian Juzz, Guardian Lumpa, Guardian Nubbs, Guardian Oggie, Guardian Seena, Guardian Weepa, hollow, night griffon, shadow panther, Tae Ew crusader, Tae Ew devastator, Tae Ew hierophant
+- Twisted Tower (21 kinds): charbone, ebon greatbear, faerie blacksmith, faerie druid, faerie scout, faerie wizard, forces of nature, garou, Garou Red Claws, green jelly, griffon, hexbone, jade drake, Kaila Jaeger, marionette, Sept Elder Sesh, Spectral Servant, spectre, terror, thrall, worg
+
+- the Rathe Mountains (21 kinds): Assistant of Growth, Atesh-Ah embalmer, Atesh-Ah fisher, Atesh-Ah ritualist, Atesh-Ah scout, Atesh-Ah soldier, Atesh-Ah spiritist, Atesh-Ah warrior, Cawtou archer, Cawtou corruptor, Cawtou myrmidon, Cawtou spiritist, cyclops, cyclops seer, cyclops warder, electric basilisk, Frenzied Spirit, ironhorn rhinoceros, Octoravager, rabid great bear, rabid great grizzly
+- Salisearaneen (18 kinds): bearwere, brownie, brownie elder, Clay Golem, ebon great bear, ebon greatbear, Emeraldine drake, faerie druid, faerie wizard, green jelly, griffon, jade drake, night wolf, nixie, pixie druid, pixie wizard, sylvan, worg
+- Tak 'Xiz South (18 kinds): ancient sawtusk, black drake, chaos hound, crag spider, griffon, Growthor, inferno drake, night griffon, pox griffon, shadow panther, shriek, singetail scorpion, Tae Ew crusader, Tae Ew devastator, Tae Ew hierophant, Tae Ew hoarder, Tae Ew scavenger, torrid drake
+- Takish'Hiz (18 kinds): chaos hound, cinder cat, corrupted elven spirit, crag spider, cursed armor, Ealin the Mad, Ghilan, ghost of the past, night griffon, plague stalker, pox griffon, reanimated armor, singetail scorpion, Teir'Dal brigadier, Teir'Dal dragoon, Teir'Dal sorcerer, Truearrow scout, Truearrow warrior
+- Elephant Graveyard (17 kinds): ancient sawtusk, black drake, centaur elder, centaur warder, great werelion, griffon, hollow, night griffon, shade, shadow panther, shadowisp, shadowwisp, shriek, Tae Ew crusader, Tae Ew devastator, Tae Ew hierophant, werebear
+- Salt Mine (17 kinds): Briggs, dire worg, drachnid gorger, drachnid lurker, drachnid stalker, ebon great bear, green goo, green jelly, griffon, jade drake, rabid great bear, Rackton the Red, Siloth battlebones, Siloth knight, Siloth ritualist, Siloth slaver, Vampire Tserrina
+- Burial Mounds (16 kinds): black drake, chaos hound, crag spider, griffon, Gypsy Treheart, night griffon, pox griffon, shadow panther, Taksehir cleric, Taksehir Craftsman, Taksehir ranger, Taksehir scout, Taksehir warrior, Taksehir wizard, terror, torrid drake
+- Oasis (15 kinds): Advisor Brunjo, Advisor Gerahl, Advisor Nilarha, Advisor Sanne, Advisor Tihmpra, Advisor Wanda, crag spider, defiled mummy, Djivan Mertshak, pox griffon, singetail scorpion, Svenle Dormio, torrid drake, undead slave, Verin Dormio
+
+- Lake Noregard (14 kinds): ancient gharial, black drake, chaos hound, crag spider, griffon, night griffon, pox griffon, shadow panther, singetail scorpion, Tae Ew crusader, Tae Ew devastator, Tae Ew hierophant, torrid drake, Vigilant Spirit
+- Permafrost (14 kinds): ancient mammoth, Efreet, frost hound, Frostborn III, Glacier, great worm, hungry serpant, ice goblin shaman, Ice goblin warrior, Ice goblin wizard, Karis McDonogh, mammoth, savage bear, snow drake
+- Tak 'Xiz (14 kinds): ancient sawtusk, chaos hound, crag spider, ebon great bear, green jelly, griffon, jade drake, Jebdo Stikala, pox griffon, shadow panther, shriek, singetail scorpion, torrid drake, worg
+- Zentar's Keep (14 kinds): fierce hammerhead shark, fierce shark, great worm, hexbone, jade drake, kraken, large dragon eel, mammoth, Mystic Horga, savage bear, snow drake, snow griffon, Warlord Honan, Zipnick
+- Dinbak (13 kinds): black drake, Champion Skark, chaos hound, deadwood, griffon, Hierophant Thresh, Hulthu the Dark, night griffon, shadow panther, Tae Ew crusader, Tae Ew devastator, Tae Ew hierophant, Urthax Fleshrend
+- Great Waste (13 kinds): crag spider, defiled mummy, Drelk Trunkfist, golem of strength, pox griffon, singetail scorpion, Taksehir cleric, Taksehir lookout, Taksehir ranger, Taksehir scout, Taksehir warrior, Taksehir wizard, torrid drake
+- Murnf (13 kinds): Air Elemental, brownie elder, ebon greatbear, forest night wolf, ghoul, green jelly, griffon, jade drake, nixie, shriek, treant, werewolf, worg
+- Eternal Desert (12 kinds): crag spider, Monk Harmon, Monk Sunwhisper, pox griffon, singetail scorpion, singletail scorpion, Taksehir cleric, Taksehir ranger, Taksehir scout, Taksehir warrior, Taksehir wizard, torrid drake
+- Forkwatch (12 kinds): barrow cultist, barrow ghast, barrow ghoul, bile rat, Cultist Akuion, ebon great bear, Forkwatch Force, green goo, green jelly, griffon, Lothaxe, rabid great bear
+- Sea of Lions (12 kinds): Alchemist Talanzar, antlion, antlion larva, chaos hound, Kithrin, Lionguard brigand, Lionguard cultist, Nasehir poisonkeeper, Overseer Gennan, pox griffon, singetail scorpion, torrid drake
+- Tak 'Xiv (12 kinds): ancient sawtusk, chaos hound, crag spider, ebon great bear, griffon, jade drake, pox griffon, singetail scorpion, Teir'Dal dragoon, Teir'Dal knight, torrid drake, worg
+
+- Chiktar Hive (11 kinds): chiktar drone, chiktar worker, crag spider, ebon great bear, green jelly, griffon, jade drake, pox griffon, singetail scorpion, torrid drake, worg
+- Deathfist Horde (11 kinds): Basher Kruga, crag spider, Deathfist prophet, Duke Famin, ebon great bear, jade drake, pox griffon, singetail scorpion, torrid drake, worg, Yrin Croto
+- Dshinn's Redoubt (11 kinds): crag spider, dshinn necromancer, ebon great bear, griffon, house dshinn cleric, house dshinn knight, house dshinn ritualist, pox griffon, rabid great bear, singetail scorpion, torrid drake
+- Elemental Towers (11 kinds): crag spider, crag titan, cyclone behemoth, Earth Elemental, elemental mage, Fire Elemental, flame elemental, lava titan, pox griffon, rock elemental, wind elemental
+- Serpent Hills (11 kinds): ancient gharial, ancient sawtusk, ebon great bear, green jelly, griffon, jade drake, reaver gnoll, Reaver Leader, singetail scorpion, Waterspout villager, worg
+- Unkempt Glade (11 kinds): ebon great bear, ebon greatbear, faerie druid, faerie wizard, green jelly, green racer snake, griffon, jade drake, unkempt druid, wood faerie, worg
+- Wktaan's 4th Talon (11 kinds): crag spider, ebon great bear, green jelly, griffon, jade drake, pox griffon, shriek, singetail scorpion, torrid drake, Warchief Wktaan, worg
+- Blackwater (10 kinds): ancient sawtusk, ebon great bear, emerald drake, Frio, green jelly, griffon, Hinka, Julio, shadow wisp, worg
+- Cazic-Thule (10 kinds): black drake, griffon, night griffon, shadow panther, Tae Ew champion, Tae Ew crusader, Tae Ew devastator, Tae Ew Flamekeeper, Tae Ew hierophant, Tae Ew templar
+- Centaur Valley (10 kinds): ancient sawtusk, crag spider, ebon great bear, green jelly, griffon, jade drake, rabid great bear, singetail scorpion, torrid drake, worg
+- Desert Hate (10 kinds): ancient protector, crag spider, ebon great bear, green jelly, griffon, Ironclaw, pox griffon, singetail scorpion, torrid drake, worg
+- Fort Alliance (10 kinds): ancient sawtusk, centaur elder, defiled mummy, hill giant, Razgut reaver, Razgut shaman, Razgut warrior, shadow wisp, singetail scorpion, warboar
+- Box Canyons (9 kinds): crag spider, defiled mummy, pox griffon, singetail scorpion, Taksehir bandit, Taksehir cleric, Taksehir rogue, Taksehir wizard, torrid drake
+
+- Urglunt's Wall (9 kinds): ancient sawtusk, bull elephant, Chief Doonba, cyclops, cyclops warder, cyclops watcher, griffon, rabid great bear, Vigilant Spirit
+- Ferran's Hope (8 kinds): Blacktongue, Blacktongue agent, Blacktongue orc, ebon great bear, green jelly, griffon, jade drake, worg
+- Gramash Ruins (8 kinds): bearwere, ebon greatbear, green jelly, griffon, hexbone, shriek, werebear, worg
+- Al Farak Ruins (7 kinds): crag spider, Nasehir cleric, Nasehir rogue, pox griffon, singetail scorpion, singletail scorpion, torrid drake
+- Deathfist Citadel (7 kinds): crag spider, Golgareht, pox griffon, singetail scorpion, Slayer K'zhar, torrid drake, Zabu
+- Freeport (7 kinds): Ambassador Vu'Malik, Azlynn, Draeg Kuthra, Equipment Dyer, Nathiria Selas, Pet Groomer, Sir Jason Vogelle
+- Kelinar (7 kinds): ancient sawtusk, Blacksmith Grelore, Crazy Larry, Earth Elemental, hill giant, Iron Golem, werebear
+- Neriak, Nektulos (7 kinds): Balithus R'Virr, Dominary K`Jartan, Felath K`Dorr, Josthani U`Dedne, Metilosh U'Dedne, Pet Groomer, Yazlin F`Tir
+- Snowblind Plains (7 kinds): ancient mammoth, Frost Fur, great worm, mammoth, savage bear, snow drake, snow griffon
+- Stone Watchers (7 kinds): black drake, chaos hound, charbone, golem of station, Magifent the Unliving, night griffon, shadow panther
+- Brokenskull Rock (6 kinds): ancient gharial, hexbone skeleton, shadow panther, Tae Ew shaman, Tae Ew soldier, void panther
+- Druid's Watch (6 kinds): ebon great bear, green jelly, griffon, hexbone, jade drake, worg
+- Spirit Talker's Wood (6 kinds): ebon greatbear, green jelly, griffon, jade drake, werebear, worg
+- Grobb (5 kinds): Basher Klar, Basher Rastin, Basher Ruxx, Big Basher Biggum, Crusader Torgash
+- Mila's Reef (5 kinds): black drake, griffon, Marrow Maw, night griffon, shadow panther
+- Oggok Gate (5 kinds): black drake, bonecrusher, griffon, night griffon, shadow panther
+- Widow's Peak (5 kinds): aggravated spirit, ancient sawtusk, aviak, aviak scouter, Lizza Tailfeather
+- Bogman Village (4 kinds): Fred Treels, Kayla Treels, Officer Jerron Gooten, Seymore Beaks
+- Collonridge Cemetary (4 kinds): Ancient Death, Necromancer Worpheus, Rover, Spirit of Rolyat Haley
+- Darvar Manor (4 kinds): Ambassador Do'Nerua, crazed mage, Doobes Assistant, Storinson Darvar
+- Gerntar Mines (4 kinds): griffon, night griffon, Rustel Minotaur, Stone Golem
+
+- Guardian Forest (4 kinds): ebon greatbear, green jelly, griffon, worg
+- Fayspire Gate (3 kinds): Elder Beaker, Elder Treely, Whitefeather
+- Surefall Glade (3 kinds): jade drake, Jasmine, Trapper McGee
+- Bandit Hills (2 kinds): Arjinn Jais, Malisarisent
+- Dark Solace (2 kinds): golem of greed, Stone Golem
+- Deathfist Forge (2 kinds): golem of fear, green jelly
+- Highbourne (2 kinds): Air Elemental, Stone Golem
+- Highpass Hold (2 kinds): Frenzied Spirit, Historian Hesslen
+- Klick'Anon (2 kinds): Gedwin, Magus Niska
+- Mayfly Glade (2 kinds): ebon great bear, Martin Flicker
+- Qeynos (2 kinds): Esmirique, Snylvia
+- Shon-To Monastery (2 kinds): Watcher Glintbrow, Watcher Lightbeard
+- Trail's End (2 kinds): ebon great bear, green jelly
+
+## Where to hunt at levels 46-50: creatures
+Zones with creatures of level 46 to 50 on Classic, and those creatures, most kinds first. Each zone's own entry gives every creature's level.
+
+- Odus (123 kinds): Advisor Kellum, Ancient Death, ancient scaleback, Arch Familiar, Archon Delibar, arisen templar, armored rhinoceros, Athaegia Stormblade, Barry The Fish Farmer, Beedala Cloudbrook, blackhide rhinoceros, Blade Swarm, Cedric, clan kolbok scout, clan kolbok shaman, clan kolbok warrior, Costume Maker Leboi, crumbling sand, Daughwen Kewail, Dockmaster Bibbin, Dockmaster Resset, Douglas Aren, dryad, elder lionwere, elder spirit, elder werebear, elder weregator, elder werelion, elemental worker, elite ratman, Erud, fierce hammerhead, firestorm basilisk, Foreman Laricint, forest dryad, forest shambling, gargoyle, gargoyle soldier, gargoyle watcher, Garhuuga, General Talya, Gil Swimmerbee, Gildkreb Neddleworth, Golem Worker, great werelion, Hajyd Golemon, Handmaiden's Animation, Handyman Hilty, Healer Ometoj, henchman, hill giant, hingedback tortoise, Historian Musafik, Illik Varkive, Informant Liarah, jungle stalker, kappa defiler, Kaytin Mowler, kobold scout, kobold shaman, large millipede, leering gargoyle, Lieutenant Amin, malign wisp, man hunter, manticore, Master Craftsman Lervak, Master Rhianna, Master Umanka, merman, Militia Recruiter, noxious basilisk, Oakbrow, Partisan Bicnay, Partisan Lamaz, Partisan Milik, Partisan Milos, Partisan Qaren, Partisan Rae, Partisan Tonos, phantom, Plagued Hydra, plagued insect cloud, Primal Spirit, raging rhinoceros, rampaging rhinoceros, ratman fighter, ratman scavenger, ratman spiritist, ratman warrior, ratman wizard, reed cobra, sabretooth huntress, sand dryad, Shadza Letwin, Sir Garidrel, snapping tortoise, spirit, Splynter, Stonemason Krued, superior brute, sylvan faun, sylvan satyr, tempest panther, Tendora-Buki amir, Tendora-Buki fisherman, Tendora-Buki ghulam, Tendora-Buki ispusar, Tendora-Buki mamluk, Tendora-Buki pasdar, Tendora-Buki puzhal, Tendora-Buki spahi, Tendora-Buki villager, Toomba, toxic cobra, Toxxulia outpost blacksmith, Velarum Kehar, vineweb recluse, Waysender Mazaran, Waysender Yuresh, Wergan Varkive, Werp Juglre, young anaconda
+
+- the Rathe Mountains (46 kinds): Assistant Urtoe, Battlewretched Ghoul, Bertriza Porter, Blackblood Ursh, Companion Spirit, cyclops elder, cyclops scout, cyclops warder, Door to Oggok Gate, Door to Urglunt's Wall, Elder Thorg, elder wererat, Envaric Orb, Equipment Dyer, Fallen Knight, firestorm basilisk, frenzied protectors, Gatekeeper Kuggin, Gatekeeper Wavar, Grede, Greenblood Yurgat, Gunthak, hobgoblin mercenary, Klug, malign wisp, Northeast Altar of Envar, Oligan, Pet Groomer, Provisioner Mogdunk, Qualga, rabid great bear, Ragna, Rax, revenant, Shimmering Portal, Southwest Altar of Envar, Tactician Glognar, tortured elemental, tortured guardian, toxic mist, Warlord Brogar, Warrior Fergi, Warrior Olor, Warspine Champion, Weapon Enchanter, Zombie #22
+- Highbourne (39 kinds): Arch Bishop Erah, Bishop Felkahn, Bishop Kolshen, Desh the Harvester, Diviner Yamballi, Duke Morthalis, Equipment Dyer, Fathomwalker Vernun, Galesh Clearspring, Grand Historian Kortha, Gullio Porter, Indoran Veshiue, Lutharius Delain, Master Delar, Master Rayne, Master Veljhan, Melina Quiscellin, Overseer Lousdrel, Overseer Xalithik, Pet Groomer, Retainer Alishai, Sata Currand, Scholar of Shadows, Senator Colis, Senator Grace Ilara, Senator Grace Kahn, Senator Jadin, Senator Kalduran, Senator Karae, Senator Keliara, Senator Londiu, Sprexy Lionhunter, Truborne Jaegir, Ulana Stillmind, Veldin Fathomstal, Wavestrider Felumas, Wavestrider Sedoria, Weapon Enchanter, Zulan Sunshield
+- Qeynos (32 kinds): Advisor Amichevole, Ambassador Feldan, Ammathor Lithkin, Antonious Bayle ll, Arinox, Brother Harlin, Celedonicus, Dalius Toziuf, Dame Erica Woosley, Equipment Dyer, Felicia Potterson, Gadenon Flamefist, Iron Golem, Jargan Nicks, Jergish Anaebarum, Kaelron Uldaras, Kelin, Lancet Carroll, Master T`an Chen, Mu Nan, Pet Groomer, Roger Stoutheart, Salzor, Shiassa Radian, Sir Eldrin Pencrest, Sir Hanst Breach, Sir Sturl Thornchild, Togue Danvers, Vedilion Brithstar, Weapon Enchanter, William Codder, Zaraznia
+
+- Freeport (31 kinds): Blitzen, Brother Jhalek, Comet, Cupid, Dancer, Dasher, Donner, Durgrim Oathbreaker, elder orc sapper, Head Engineer Farni, mercenary, orc marauder, Orc Sapper, orc seigemaster, orc strategist, Piker Yeovalech, Prancer, Professor Ceryk, Rudolph, Santa Claus, Santa's Sleigh, Scholar Narielle, Sir Ebon Mizer, Sister Falhelm, Skerg, Training Dummy Jib Lv50, Training Dummy Lv50, Training Dummy Zombie Lv50, Vixen, Wealth Manager Kalbor, Weapon Enchanter
+- Permafrost (31 kinds): ancient mammoth, ancient worm, avalanche worm, Blacksmith Khorge, frost hound, frost howler, frost worm, glacial bear, glacier worm, guardian serpant, houndmaster prek, Houndsman Prek, ice drake, ice giant, Ice giant elite, Ice giant healer, Ice giant priest, Ice giant warder, Ice Goblin Melder, Ice goblin priest, ice goblin shaman, Ice goblin thief, Ice goblin warrior, Ice goblin wizard, Iceclaw, iceclaw bear, Old Man, pearlescent drake, snow griffon, Snowfeather, Voxite mage
+- Moradhim (29 kinds): Bishop Gundar, Doomseeker Bron, Doomseeker Damdal, Doomseeker Ghlom, Doomseeker Goladah, Doomseeker Imolsen, Doomseeker Kodon, Doomseeker Oldestern, Doomwalker Foria, Doomwalker Gazad, Equipment Dyer, Field General Oxfist, Gerbles, Gromdin Axewind, Lieutenant Adessa, Mining Chief Zollit, Nadrin Stoneblood, Pet Groomer, Protector Boderson, Protector Dolsea, Protector Freya, Protector Koal, Quarrymaster Kilgur, Sergeant Gordison, Sergeant Jurdi, Spellsmith Doldanaf, Spellsmith Huldor, Ungrist the Prophet, Weapon Enchanter
+- Klick'Anon (27 kinds): Bal Noonittle, Burfuzzik Porter, Covelbun Andelfoof, Efreet, Elder Mysidia, Equipment Dyer, Grear Hosrottle, Hosco Brixwak, Klockizar Sizzick, Lanlin Ogledmaggen, Ludvick Undogeem, Master Micah, Mistress Briva, Pet Groomer, Prof. Cranslip, Prof. Dandersoft, Prof. Pansoof, Prof. Temwiddle, Prof. Valespin, Recon Wecon, Sergeant Grem, Steel Tempest, Stone Golem, Teka Harnswoof, Vuldrek Undogeem, Weapon Enchanter, Werlib Quackook
+
+- Takish'Hiz (24 kinds): arachnalith, Archmagus Terathin, chaos hound, cinder cat, cursed armor, Doombringer Koradin, granite golem, inferno drake, magus of the moon, magus of the stars, magus of the sun, Nolram Barro, plague griffon, plague stalker, reanimated armor, Teir'Dal elite dragoon, Teir'Dal knight, Teir'Dal sorcerer, Teir`dal denouncer, The Dead Acolyte, Truearrow ranger, Truearrow scout, Truearrow warrior, Twizzletwig
+- Anu Village (22 kinds): ancient mammoth, ancient worm, avalanche worm, blizzard dervish, Bram Kolsson, Freygerd Milldottir, Giant Slayer Derkev, Head Engineer Silos, ice drake, ice giant, iceclaw bear, icetomb archer, icetomb guardian, icetomb warrior, Olivia Mcfadden, snow griffon, Svala Galtidottir, Sven Winterland, Thora Svandottir, Ulfar Styrkarson, Varchief Steinoff, Vigilant Spirit
+- Brokenskull Rock (21 kinds): Hermit Washburn, hollow tyrant, Skullbreaker Barsow, Skullbreaker Bnalg, Skullbreaker Frogs, Skullbreaker Igrmor, Skullbreaker Mokkot, Skullbreaker Mrak, Skullbreaker Noam, Skullbreaker Onnolu, Skullbreaker Plgsti, Skullbreaker Rarsh, Skullbreaker Ressur, Skullbreaker Urret, Skullbreaker Wrom, Skullseer Blorf, Skullseer Dramp, Skullseer Poghek, Tae Ew shaman, Tae Ew soldier, Trick Trune
+- Cazic-Thule (20 kinds): dark elf miner, Hand of Thule, High Priest Siblis, Inspector Xelebb, iron guardian, orb of light, spirit guardian, stone guardian, Tae Ew Archon, Tae Ew champion, Tae Ew chosen, Tae Ew devastator, Tae Ew excavator, Tae Ew hierophant, Tae Ew templar, Tae Ew Tunneler, Tae Ew zealot, Thulian maneater, Thulian watcher, Yaymz Searingtouch
+- Forkwatch (20 kinds): Amandon, Arios the Battered, Bridgekeeper Aldos, Burgomaster Delvin, Caravan Master Glen, Corindas, Elowyn Dawnspring, Erilous Skypyre, Gertrude Ross, ghoul reaver, Iron Golem, Katerina Suncharmer, Lothaxae, Maxwell Reiger, Seargent Strugol, Sir Arik Lightfire, Stub, Thenon the Wise, Thumgrin Stoutshield, Wrenwise
+- Castle Lightwolf (19 kinds): Ambassador Kizden G'Lux, ancient mammoth, ancient worm, avalanche worm, Brother Norton, dire worg, Dixxon Tristar, Duke Housern, emerald drake, Fryda Lightwolf, ice drake, Juno Inhop, Norvander, Pandrig Fultin, Sissy Harper, snow griffon, Soldier Yeates, Trillon Zeber, Warrior Bruden
+
+- Fayspire (19 kinds): Aalean Marcum, Casalandria Lyssia, Dawnseer Mistwelder, Eben Everspring, Equipment Dyer, Eterin Nitegazer, Fethinar Silspin, Helisia Thorncarver, Laurentha, Lyriam Kaelean, Lythen Trueshot, Pet Groomer, Scout Greenbranch, Silnea Aesiowe, Sir Lothwin Galiel, Tearis Thex, Tessarina Starshimmer, Torenia Eaglesong, Weapon Enchanter
+- Salt Mine (19 kinds): dire worg, Drachnid Body Snatcher, drachnid spinner, drachnid stalker, emerald drake, Faz, Fengzel, green jelly, Grosp, Hezphire, jade drake, Kezmire, Melanzalan, Siloth battlebones, Siloth hound, Siloth knight, Siloth necromancer, Siloth ritualist, Thelanzelan
+- Gerntar Mines (17 kinds): Bareen Coalcarver, Beigen Darkaxe, Bruun Coalcarver, Degan Frostdagger, Deputy Darkaxe, Foreman Darkaxe, Foreman Rageforce, Foreman Thurderfire, Gatekeeper Furyfoot, Gerntar Twotoes, Head Foreman Zeke, Inspector Blackfist, Inspector Gemfire, Inspector Ragefist, Khelmarak, Nickton, Quartermaster Malda
+- Highpass Hold (17 kinds): Arcanist Ghibkin, assistant recruiter, Brindy Roro, Dixie Morgss, Feldink Shortquill, Kentle Brooks, Laenilos Ukartha, Lance Corps, Lily Roro, pickclaw elder, pickclaw soldier, Priestess Nadya, Ravarld, Razel Marks, Rin Tintoggle, Treasure Hunter Eric, Trixie Roro
+- Murnf (16 kinds): Archdruid Kalae, Daresh, dire worg, Druid Thesh, emerald drake, Fali Rugger, gargantuan shadowwisp, geist, green ooze, Greigor, Jean Christophe, Kazadar Hamhock, Keneto Barillo, Larn Yolger, revenant, Torgias Bullow
+- Basher's Enclave (13 kinds): ???, Basher Dasuh, Basher Fases, Basher Javyn, Basher Jirm, Basher Rakash, Basher Seji, Basher Wegrot, Basher Worgum, Basher Yavo, first spirit, second spirit, third spirit
+- Neriak, Nektulos (13 kinds): Balia V`Retta, Forgun E`Phet, Itryli Do`Vexis, Jarek N`Toxis, Pet Groomer, Porlani R'Kes, Raemiss D`Mariji, Scornblade Vo`Dleth, Valcaron O'Rothl, Vendela G`Kal, Verina Kixl, Wealth Manager N'Tyr, Weapon Enchanter
+- Rivervale (13 kinds): Deke Gabbins, Equipment Dyer, Gigwigle Porter, Pet Groomer, Potter Giles, Ren Deeppockets, Sheriff Hopper, Syrus Galestride, Thom Gubbin, Tonrin Fopfoot, Walt Deeppockets, Weapon Enchanter, Wendle Greenthumb
+
+- Tak 'Xiv (13 kinds): arachnalith, chaos hound, Death Weaver, dire worg, ebon great bear, emerald drake, golem protector, inferno drake, plague griffon, Teir'Dal sorcerer, Thulite Golem, Truearrow scout, Truearrow warrior
+- Box Canyons (12 kinds): calescent ant, cipher guardian, inferno drake, Lantik, Majorkahn giant, malign wisp, Overlord Frank, plague griffon, sand giant, Taksehir rogue, Taksehir warrior, wretched mummy
+- Grobb (12 kinds): Basher Churn, Basher Crost, Basher Durik, Basher Grilnik, Basher Grunch, Basher Skilmp, Basher Snurt, Basher Xinerg, Equipment Dyer, Pet Groomer, Underlord Solthe, Weapon Enchanter
+- Dshinn's Redoubt (11 kinds): Amanda Johns, arachnalith, dire worg, emerald drake, inferno drake, Jenni Johnson, Jimmy Johns, plague griffon, Scotty Lear, singetail scorpion, Timmy Johns
+- Salisearaneen (11 kinds): Deathknight Bileheart, dire worg, emerald drake, faerie protector, Jilop Brown Brown, Mirea, Scaloz the Verdant, sylvan, sylvan druid, sylvan ranger, The Slar
+- Snowblind Plains (11 kinds): ancient mammoth, ancient worm, avalanche worm, blizzard dervish, frosteye mine shaman, glacier worm, ice drake, ice giant, iceclaw bear, Orinas, snow griffon
+- Dark Solace (10 kinds): Belran Nightrift, Elder Courin, Elder Hoalg, Elder Vertes, Gribble Greencog, Priest of Plague, Talknar, Thalnix D`Rinas, Windle Geraprofit, Zlitmin Zlignot
+- Eternal Desert (10 kinds): Broyce Sandstalker, calescent ant, Elimandared, inferno drake, Joyce Sandstalker, plague griffon, Poisonweaver, Royce Sandstalker, Terrorantula, Yulil Ashebrooke
+- Gramash Ruins (10 kinds): Apprentice Yavim, Bearcis, dire worg, Faercis, Faercis' Assistant, Grimm Brellhand, hexbone, Margun Leafstrider, Radavex Planeswalker, shriek
+- Surefall Glade (10 kinds): Druid Gregor, Druid Kristene, Falwyn Breen, Harg Wildwood, Jwiggop Porter, Lurk Pathmaker, Pet Groomer, Shiol` Amara, Sigmor Fallbourne, Weapon Enchanter
+- Sycamore Joy's Rest (10 kinds): dryad, emerald drake, house n'ryt knight, inferno drake, Lyria Whitepaw, malign wisp, n'ryt necromancer, Nightseer Kevros, nymph, revenant
+- Tak 'Xiz (10 kinds): arachnalith, chaos hound, Death Spitter, dire worg, emerald drake, inferno drake, plague griffon, torrid drake, Truearrow scout, Truearrow warrior
+- Chiktar Hive (9 kinds): Chikik, dire worg, emerald drake, Hazak, inferno drake, Krikik, plague griffon, pox griffon, torrid drake
+
+- Deathfist Horde (9 kinds): calescent ant, crag spider, dire worg, emerald drake, Grug Ironhead, inferno drake, plague griffon, Ser Thesrick, skeletal watchman
+- Halas (9 kinds): Beril O'Leary, Elder Felligan, Garl Grimson, Goran the Strong, Iron Eagle, Pet Groomer, Riddletic Porter, Thurgrid McRaith, Weapon Enchanter
+- Muniel's Tea Garden (9 kinds): Cambrick Scott, Historian Ilena, Muniel, Rolby Rumblebelly, Serrani Herayi, Talvin Cinderbrush, Teamaster Ree, Teamaster Yismay, Training Dummy Lv50
+- Urglunt's Wall (9 kinds): cyclops elder, cyclops warder, Door to Urglunt's Gate, elite cyclops warder, Guh Stonthro, Kyha Flintnails, Nunnie, rabid great bear, Ungla
+- Blackwater (8 kinds): Blackwater Enforcer, Commander Bing, Commander Trells, emerald drake, green jelly, mirrored soul, Mog, Mog Thug
+- Unkempt North (8 kinds): Commander Pearson, Dresden Windstalker, ice drake, ice giant refugee, ice giant renegade, malign wisp, Tuggrin Bigeye, Werebear Witchking
+- Darvar Manor (7 kinds): Bim Rintoggle, Blade Swarm, Iron Golem, Jared, Lumat Arlian, Nalis Dorimar, Onil Blanik
+- Twisted Tower (7 kinds): Deputy Sools, Greg Avery, Jaeger Mansion Statue, Jaeger Statue, Magus Nethal, Mugwort, Sprinkletine
+- Wktaan's 4th Talon (7 kinds): Bulbor, calescent ant, emerald drake, hill giant, inferno drake, plague griffon, singetail scorpion
+- Desert Hate (6 kinds): arachnalith, dire worg, emerald drake, inferno drake, Rian Johns, singetail scorpion
+- Qeynos Prison (6 kinds): Brother Felian, Brother Restlan, Defender Morlon, Erudite Courier, Father Tenin, Sister Halij
+- Serpent Hills (6 kinds): dire worg, emerald drake, griffon elder, griffon nest protector, griffon warrior, Windtuft
+- Fort Alliance (5 kinds): arachnalith, Commander Romar, hill giant, master centaur, reaver gnoll
+- Freezeblood Village (5 kinds): abominable bear, Bison, Scratch, Tinder, Yarn Icefrost
+- Guardian Forest (5 kinds): ancient mammoth, avalanche worm, dire worg, ice drake, snow griffon
+- Kelinar (5 kinds): arachnalith, ebony recluse, Faelial Elminiea, hill giant, Master Dhogrus
+- Kerplunk Outpost (5 kinds): Bibs Nan, Elder Pugnug, Junnzo Repps, metus griffon, Provisioner Oomgig
+- Secrets (5 kinds): Fatima Ubel, Medelonia Virel, Morduk, Rebo Chilins, Weaver
+- Spirit Talker's Wood (5 kinds): Cloud Racer, Eidolon of Malice, great eagle, Spirit Talker's Portal, vengeance spirit
+
+- Tak 'Xiz South (5 kinds): arachnalith, chaos hound, inferno drake, plague griffon, sandstone drake
+- Centaur Valley (4 kinds): dire worg, emerald drake, rabid great bear, singetail scorpion
+- Elemental Towers (4 kinds): Malitor Weatherskin, Spirit of Lythorian, Spirit of Marjellen, Spirit of Zellon
+- Elephant Graveyard (4 kinds): ancient sawtusk, arachnalith, Archaeologist Duggan, hill giant
+- Greyvax's Caves (4 kinds): Bram D'Lizo, Esme D'Lizo, Halzo D'Lizo, Pelsia D'Lizo
+- Oasis (4 kinds): arachnalith, Count Luvincius, inferno drake, plague griffon
+- Rogue Clockworks (4 kinds): Recon Eacon, Recon Lecon, Recon Recon, shiny clockwork
+- Bobble-by-Water (3 kinds): Acolyte of Bristlebane, Delwin Stitchfinger, Shadus O`Yardle
+- Diren Village (3 kinds): Jarvan Tember, Nuvak McGregor, Vigilant Spirit
+- Hazinak (3 kinds): Judicial Advisor Lot, Scornblade J`Narus, Taszin K'Ven
+- North Kithicor (3 kinds): Garret Farseer, Hamaer Devros, Hyacinth
+- Saerk Towers (3 kinds): Duminven, Saerk, Vaeloficint
+- Stone Watchers (3 kinds): chaos hound, shadow panther, Watcher Mironar
+- Temple of Light (3 kinds): Chief Justicar Godfrey, Leandro Novan, Sir Roger Rodgers
+- Zentar's Keep (3 kinds): Director Holman, Elder Squeeks, Old Red
+- Al Farak Ruins (2 kinds): calescent ant, plague griffon
+- Alseop's Wall (2 kinds): Enrique Reynold, Mia Topegrafth
+- Baga Village (2 kinds): Luxury Storyteller Merc, The Storyteller
+- Collonridge Cemetary (2 kinds): Assistant Shakidwyn, Necromancer Warpheus
+- Dinbak (2 kinds): chaos hound, shadow panther
+- Guk (2 kinds): ancient crocodile, froglok channeler
+- Hagley (2 kinds): Ingrid Adder, Nolius Adder
+- Lavastorm (2 kinds): Blacksmith Kadeshi, Rubilent drake
+- Mila's Reef (2 kinds): Old Man Antiok, Professor Ceryk
+- Oggok Gate (2 kinds): Door to Moggok's Gate, Gatekeeper Threm
+- Unkempt Glade (2 kinds): dire worg, Leiah Leafprancer
+- Wyndhaven (2 kinds): Delvar Rivers, gust
+- the Homelands (2 kinds): Bonecaller Sigrun Coalmourn, Oathbreaker Thrain Blackvein
+
+## Where to hunt at levels 51-55: creatures
+Zones with creatures of level 51 to 55 on Classic, and those creatures, most kinds first. Each zone's own entry gives every creature's level.
+
+- Odus (101 kinds): Abrosian snapper, Ancient Deepmare, ancient elephant, Ancient Swampfire Cobra, ancient warthog, arclight hydra, beast, blackwater shark, charging rhinoceros, Chief Terican, clan kolbok cleric, clan kolbok hunter, clan kolbok mystic, clan kolbok outcast, clan kolbok scout, clan kolbok shaman, clan kolbok warrior, corroded clockwork, darkswamp piranha, deep mare, deep plains basilisk, elder bearwere, elder elephant, elder gatorwere, elder lionwere, elder werebear, elder weregator, elder werewolf, elder wolfwere, elite ratman, fetid hydra, firestorm basilisk, Fishmaster Ratman, giant anaconda, great bearwere, great eagle, great gatorwere, great lionwere, great wolfwere, guardian of bardag, guardian of thulgrr, hama dryad, Himlar, indigo pirate, kappa skinner, kappa slave, karba'nai brute, kerran fisherman, kerran mage, kerran priest, kerran shaman, kerran soldier, kerran villager, kerran warrior, kerran wizard, kobold augur, kobold hunter, Ks'or, man hunter, mermaid, noxious millipede, pestiferous spider, phantom, Pirate Graverobber, plagued insect cloud, primal panther, Primal Spirit, primordial bear, primordial tortoise, rancid murkwood, rare giant skuttlespike, ratman augur, ratman channeler, ratman spiritist, ratman warrior, ratman wizard, reed cobra, sabretooth huntress, sabretooth jaguar, sabretooth panther, sand wasp, shambling hulk, singing siren, spirit, swampfire cobra, Swarming Death, tempest panther, Ti'Rizeth artisan, Ti'Rizeth guardian, twisted hippocampus, ty'rizeth artisan, ty'rizeth bodyguard, ty'rizeth guardian, ty'rizeth scavenger, ty'rizeth scout, ty'rizeth soulcaller, vercozian wyrm, warthog, welahi-Nai jaguar, welahi-Nai serpent, Yevran Ty'Rizeth
+
+- the Rathe Mountains (54 kinds): accursed maggot, accursed rat, accursed zombie, ancestor spirit, ancient basilisk, ancient drudge, ancient spirit, anointed mummy, anointed skeleton, Chancellor's Servant, cyclops oracle, Dead Hills spider, death's head beetle, derelict mummy, derelict skeleton, derelict zombie, Earth Elementalkin, Earth Primeval Portal, elder wererat, Envaric skeleton, Envaric zombie, Fendren the Forgotten, Fire Elementalkin, Fire Primeval Portal, gargoyle servant, Gorvak One-Eye, Jal Raeth Librarian, Jal'Raeth champion, Jal'Raeth channeler, Jal'Raeth commoner, Jal'Raeth knight, Jal'Raeth noble, Mausoleum Portal, mithril gargoyle, mummified ogre, Necrologist Xeptip, Necrologist Zizclank, Portal down from Aereth, Portal down from Earth, Portal down from Fire, Portal down from Vetash, Portal to Archon Aereth, Portal to Archon Vetash, Primal Spirit, pyre ash elemental, Servant of Vorin, skeletal giant, spectral slayer, tomb serpent, tomb spirit, treant, wandering wisp, Water Elementalkin, Xalakharx
+- Permafrost (29 kinds): frost drake, frost howler, Frostborn II, General Frostbeard, glacial bear, glacier worm, Grilmesh Frostcackle, Growltooth, hailstorm dervish, Ice giant elite, Ice giant priest, Ice Giant Tomekeeper, Ice giant warder, ice giant wizard, Ice goblin priest, Ice goblin thief, icefall mammoth, icefloe worm, Icewing, Mage Crakill, Priestess Lagertha, Relk Icemapper, Smithy Gemma, Snowgrin, Snowshard, storm griffon, tempest drake, Voxite mage, Warlord Kraven
+- Dshinn's Redoubt (21 kinds): arachnalith, Brandon Lear, dire worg, emerald drake, Fido, Heather Johns, Jenny Black, Jonny Lear, Karne Johns, Ken Black, Krystal Lear, lightning eel, plague griffon, Rex, Scout Hindtoes, Scout Sandthistle, Scout Wisen, Shanda Lear, skeletal blacksmith, skeletal hound, skeletal smithy
+- Secrets (21 kinds): Bonefisher Chklurgl, Honcho Oozlgurgle, Last House Healer, Last House Orderly, Last House Pharmacist, locust larva, mantis larva, millipede larva, moth larva, Oozing Portal, Overseer Yurgulch, plague jelly, plague piranha, Pluxklez, Portal to the Dead Hills, scourge rat, scuzz toad, surgeon's zombie, Tuskmaster Helgley, Watchful Orderly, Witchdoctor Muglchlur
+
+- Isle of Dread (20 kinds): Bloodletter, breath stealer, Contagion, dead rider, devourer, dread rot, Festering Jack, flesh crawler, Impale, imprisoned soul, manta rays, ray of agony, Reaver of Graumord, regan piranha, Rotting Disease, siren, thoughtbleeder, virulent blade, wicker man, Zin the Desiccator
+- Neriak, Nektulos (13 kinds): Assistant Kalan, Denouncer G`Efia, Elementalist R`Virr, Forgemaster M'Gzar, ghoul servant, Krizon Ry`Keth, Myrkl Do`Vexis, Pet Groomer, Scornmaster U`Dedne, Stranger, The Dead Guardian, Waysender Ti`Thox, Zelthil J`Narus
+- Snowblind Plains (8 kinds): frosteye centurion, frosteye miner, frosteye patroller, Halsfur Whitepaw, Kindred Spirit, Oransan, Parathior, Warlord Treg
+- Anu Village (6 kinds): dreadnaught, Ganron Lorebane, Grimki Darkrider, Khazgar Dwarfbane, Skaldi Runehoof, Tolo Grimsteel
+- Stone Watchers (5 kinds): Bloodstone drake, dnoces, driht, reaver gnoll, tsrif
+- Box Canyons (4 kinds): Lenwe Nenharma, Majorkahn giant, Pasha Majorkahn, Skahyir
+- Freeport (4 kinds): Brigand's Henchman, Craigwold, Freeport Sailor, Training Dummy Jib Lv55
+- Gerntar Mines (4 kinds): Arifr Beguile, Bribro Mino, Gilthirn Ironhoof, Rustel Elder Bribro
+- Salt Mine (4 kinds): Collin Ilbeth, emerald drake, Maestro of Rancor, Mayong Mistmoore
+- Takish'Hiz (4 kinds): Deathknight Endraval, moon wraith, star knight, sunstar
+- Blackwater (3 kinds): dragon worshipper, high priest, Pomus Magemell
+- Elephant Graveyard (3 kinds): ancient sawtusk, dragon worshipper, Pamus Magemell
+- Halas (3 kinds): Saren Thefison, Snow Guardian Clouwe, Walt Felligan
+- Kelinar (3 kinds): Kalen Falder, Llinior Orinial, Lomal Hindel
+- Muniel's Tea Garden (3 kinds): Businessman Lure, Regular Dummy Lv55, Training Dummy Lv55
+- Rogue Clockworks (3 kinds): ancient eel, Corroded Warlord, corroded wisp
+- Salisearaneen (3 kinds): Baylor, Creepyman, Oppydna
+- Sycamore Joy's Rest (3 kinds): house n'ryt knight, n'ryt necromancer, Xannasu
+- Zentar's Keep (3 kinds): Sorceress G'Nera, Student Timmock, Zentar Reese
+- Eternal Desert (2 kinds): corroded clockwork, Tubrenzalana
+- Guardian Forest (2 kinds): Frenzied Spirit, treant diviner
+- Highpass Hold (2 kinds): Oransan, Pickclaw Chieftain
+- Moradhim (2 kinds): Hogarth Bartholomew, Shepherd Brook
+- Runnyeye (2 kinds): superior head jailor, superior jailor
+- The Green Rift (2 kinds): Pilgrim Apostle, Pilgrim Disciple
+
+- Wktaan's 4th Talon (2 kinds): hill giant, plague griffon
+
+## Where to hunt at levels 56-60: creatures
+Zones with creatures of level 56 to 60 on Classic, and those creatures, most kinds first. Each zone's own entry gives every creature's level.
+
+- Odus (134 kinds): alluring sea wisp, altar guardian, ancient bearwere, ancient gatorwere, ancient manticore, ancient weregator, ancient werelion, ancient wererat, ancient werewolf, Arcadin Priest, Blacksmith Kratak, bloodthirsty harpy, Chamberlain, Chamberlain Xentak, Clan Kolbok Battlemaster, clan kolbok elite, clan kolbok hunter, clan kolbok mystic, clan kolbok royal, clan kolbok sorcerer, clump of slime, Commander Jack, Dark Ritualist Scout, diseased manticore, diseased tempest panthe, diseased tempest panther, Diseased Welahi'nai Brute, elder bearwere, Elder Garfeg, elder gatorwere, elder werebear, elder weregator, elder werelion, elder wererat, elder werewolf, enchanting siren, forest wyrm, Gal The Fish Farmer, General, ghost of Synder, giant rockcrusher crab, Gil Swimmerbee, great war bear, grizz mage, grizz shaman, grizz slayer, grizz warrior, guardian of saftemoot, haliai sorceress, Harbormaster Jerah, Headmaster Sedrae, Healer Ometoj, Healer Yemev, indigo artifact smuggler, indigo pirate, Ithwutet, kappa brute, kappa shaman, kappa slave, kappa warrior, kappa wizard, kappa worker, kejekan amir, Kejekan ispusar, Kejekan pasdar, kejekan warrior, kerran fisherman, kerran mage, kerran myrmidon, kerran priest, kerran villager, kerran warrior, kerran wizard, Klack, Klick, kobold augur, Krend Catsbane, Krrgar the Defiler, marionette, merman, merman noble, Messik, Minion of Krrgar, monstrous rhino, monstrous rhinoceros, noxious millipede, Othmet, paradise basilisk, pestiferous spider quee, plagued fungusman scout, plagued millipede, Plagued Siren, plagued soldier, primordial bear, prophet of rolfron, Quintashi's guardian, Quintashi's Handmaiden, raging rhinoceros, ratman augur, ratman channeler, ratman diviner, Ratman Plaguespreader, ratman slayer, ratman sorcerer, ratman trickster, renegade merman, returned indigo pirate, Rip Claw, Ryzzich, sand wasp, sea nymph, shiran harpy, Shrixiv, soldier, spirit, spirit of Syndar, stoneshell seaturtle, The Ancient One, Thornmage Lirial, toxic breath, Undead Kerrath Master, vagrant faun, vagrant satyr, volcanic dervish, Waysender Iskan, Waysender Kurah, welahi-nai amir, welahi-nai fisherman, welahi-nai mage, welahi-nai myrmidon, welahi-nai priestess, Welahi-nai puzhal, whitebolt hydra, Xinnalanagus
+
+- the Rathe Mountains (62 kinds): Agent of Growth, Agent of War, Alexandraphex, ancient ratwere, ancient wererat, Arcanablade Zerin, Coach Rubgar, construct of earth, construct of fire, Construct of Vorin, cyclops visionary, derelict mummy, derelict skeleton, derelict zombie, Dresk the Lost, earthen dryad, elder ratwere, elder wererat, Envaric skeleton, Fethranathos, granite guardian, grave usher, Grundle, Haunting Death, High Priest Vorin, Jal Raeth Chancellor, Jal'Raeth Bishop, Jal'Raeth champion, Jal'Raeth channeler, Jal'Raeth commoner, Jal'Raeth knight, Jal'Raeth noble, Jal'Raeth Patriarch, magma guardian, Master Landaar, Mercenary Recruitment, mercurial construct, monarch of flame, monarch of stone, obsidian assassin, Overseer Durekar, portal guardian, rainbow magic guardian, Rallosian Brawler, Rallosian Cleric, Rallosian Conjurer, Rallosian Portal, red derelict mummy, Red Swarming Death, Sektamoot, Servant of Tal'Thir, spectral rallosian, Spirit of Tellainain, Starn the Aimless, Tal'thex knight, Tal'thex soldier, Tal'thex sorcerer, Tal'Thir, terran caretaker, Tree of Life, vicious wolfwere, Zombie #18
+- Secrets (59 kinds): Akessan Agent, Akessan Collector, Akessan Defector, Akessan Emissary, Akessan Envoy, Akessan Liason, Akessan traveller, Arios the Battered, Blood Thirsty Minion, Bloody Portal, bolash bat, cyanea virullata, deadwood arborian, Fallen Zaoran, Field Reporter Cygled, filth squid, Fleshripper, Fuming Portal, Grum, huge black widow, Krognar, Last House Physician, Last House Surgeon, last house toxicologist, last house zombie, Lich Overlord, Lieutenant Jenkavs, Lieutenant Noblig, Lieutenant Ugmar, Master Spellsmith, Master Surgeon, Merkym, Open Bloody Portal, Operative of Marr, patron of Bertoxxulous, plague eel, plague swine, plague wasp, Plateau Envoy, Poisoned Akessan, Portal of Rallos, Portal of the Twins, Portal to the Cauldron, Portal to the Lake, pusling lacer, Rallius Rattican, Rallosian Arbiter, Rallosian Arcanist, Simmons, Special Ops Leader, Sthlumchoxius, Throne of Bertoxxulous, toxic pollutive slime, undead stallion, viscera scavenger, wailing ghost, Whirling Portal, Zaoran war boar, Zek initiate
+
+- the Plane of Sky (46 kinds): Arigalia Narveou, Artiokanis, astral essence, aviak elder, aviak villager, Creature Tamer Ani, demion, elemental worker, essence of day, essence of desolation, essence of night, essence of rain, essence of snow, essence of sun, flesh fiend, flesh maggot, forest qex, Ghizilanve, ghost of Magi'Kot, guardian gargoyle, Guenzi, Island of Wonder, Kaglanor, Madam Watrya, Magi'Kot, Manifestation of Dreams, manifestation of rain, Mark of Desolation, Mark of the Frigid, Mark of the Majestic, Master Fiharaz, Master Lizzlen, Mistress Sanchez, Night Maiden, pristine drake, Ryini, Sartheret, Singe Burnfeathers, Stark Goldencrest, Sterie Glitterlight, Tamis, Toi Razorbeak, Trixie Longwings, Verna Goldencrest, Voice of the Ancients, whispering wind
+- Freeport (28 kinds): Agead, Binder Colessa, Bruce Buffer, Dabrish, Denouncer Alshea, Desert Brigand, Dockmaster Endol, Heroic Dungeons, Heroic Raids, Khal Infantry, Khal Templar, Malethai Crimsonhand, Mercenary Recruitment, Metal Moogie, Metal Moogie V2, Metal Moogie V3, Metal Moogie V4, Metal Moogie V5, Moogie Gearling, Nebur Hael, Necorik the Ghost, Pet Groomer, PvP Events, Shinlos, Smiling Demon, The Warrior (Freeport), Training Dummy Jib Lv60, Waysender Abodai
+- Neriak, Nektulos (21 kinds): Adrassya V`Kar, Animation, Derezin T'Ali, Equipment Dyer, Initiate Dirax, Kizdean Gix, Lanthu Do`Vexis, Madam Du`Klot, Marox U'Dedne, Mephiloth G'Norr, Mercenary Recruitment, Necromancer D`Unarr, Pet Groomer, Potter Torug, Sir Thelox U`Dedne, Sythonis U`Dedne, Theologist S`Tai, Tilvyis S`Lynx, Unsayra N`Voriss, Vannos B`Dyor, Wizard S`Kor
+- Lavastorm (19 kinds): animated lava, Chef Lukkif, death beetle, Explorer Springa, fire goblin champion, fire goblin defrauder, fire goblin evoker, fire goblin general, fire goblin shaman, fire imp, Ifrit, iron crawler, lava duct crawler, Mtika, Oracle Frish, sonic bat, stone spider, Subdued Magus, Warlord Broga
+- Unkempt North (14 kinds): Boris Dawnrumble, Dawn tribesman, Dorandas, Edward Duskrender, Elaryness, Gregory Dawnripper, Gretta Dawntender, Levandius, Lillie Duskprowler, Moon tribesman, Night Reaper Omega, Renald Duskhowler, Tawnisa Duskchaser, Ward of Dawn Minor
+- Elephant Graveyard (10 kinds): Bolash daemon, bone hunter, child of Xrag, evil eye, flesh trampler, gelatinous cube, giant skeleton, Siliskor, Sphere of Annihilation, sphere of annihilation
+
+- Highpass Hold (8 kinds): adept pickclaw elder, adept pickclaw soldier, Enchanter Kerina, Investigator Ishal, Polinee Hirbo, The Warrior (Highpass), Udrik Lazow, Yalie Keylotta
+- Dshinn's Redoubt (7 kinds): infected wolverine, Lerod Damonus, Mecei Lostaud, Osrad Martanius, Tommy Lear, Ustelum Devoy, Yarn Blackport
+- Halas (7 kinds): Agent of Honor, Elder Joram, Mercenary Recruitment, Rianba Oschba, Ryonta Oschba, Torren Hallowglen, Trevor McNair
+- Permafrost (7 kinds): elite ice guardian, Heroic Raids, ice giant reaver, Magnar the Skald, tenacious frost giant, Test Heroic Raids, Ualdius's ghost
+- Qeynos (7 kinds): High Druid Postmanjim, High Priestess Jahnda, High Shaman Bradue, Mercenary Recruitment, Priest of Marr, Rudro Balenthorpe, The Warrior (Qeynos)
+- Isle of Dread (6 kinds): Dread, enraged phantasm, Fright, Graumaud Ritualist, Kithgrin, Terror
+- Darvar Manor (5 kinds): cleric of Rodcet Nife, Doctor Doobes, Mervol, paladin of Rodcet Nife, Villager
+- Guardian Forest (5 kinds): goblin assassin, goblin soothsayer, treant defender, treant diviner, treant elder
+- Moradhim (5 kinds): Brunsgill, Gemmaster Thoren, Mercenary Recruitment, Miner Kerlox, Omiziki Porter
+- Diren Village (4 kinds): a disciple, Amber, Dhia Shieldstone, frosteye alarmist
+- Lake Noregard (4 kinds): Ally, Korakiz Bloodmaw, Ma Gator, Swampjaw
+- Snowblind Plains (4 kinds): frosteye centurion, frosteye patroller, Prophet Olvadr Korskr, tenacious frost giant
+- Centaur Valley (3 kinds): wandering ghast, wandering ghost, wandering spectre
+- Collonridge Cemetary (3 kinds): Master Oggoup, mourner, unsettled bones
+- Druid's Watch (3 kinds): Bolash daemon, Exemplar Alesthenies, Inquiladius Expica
+- Elemental Towers (3 kinds): Magi'Kot, rune dervish, terran caretaker
+- Fayspire (3 kinds): Gelledyn, Mercenary Recruitment, Thalioren Vaerwyn
+- Muniel's Tea Garden (3 kinds): Regular Dummy Lv60, Training Dummy Lv60, Training Dummy Zombie Lv60
+- Stone Watchers (3 kinds): gelatinous cube, Magifent, wandering ghast
+- Surefall Glade (3 kinds): Mercenary Recruitment, unsettled bones, Urisai
+- Wyndhaven (3 kinds): Higgy, Leeanna, zealot
+- Anu Village (2 kinds): frost fairy, sly ice giant
+- Baga Village (2 kinds): fell beast, frozen soul
+- Bandit Hills (2 kinds): Goran's pet, unjust bandit
+- Blackwater (2 kinds): Siliskor, Sora
+- Castle Felstar (2 kinds): Ghost of Madrias, Vhi'zan Kaah
+
+- Eternal Desert (2 kinds): sky guardian, Sky Portal
+- Great Waste (2 kinds): Taksehir crystal runner, Taksehir miner
+- Grobb (2 kinds): Mercenary Recruitment, Underlord Bugrish
+- Hazinak (2 kinds): Denouncer R`Noxt, Pulanga
+- Highbourne (2 kinds): Assassin of Khal, Mercenary Recruitment
+- Klick'Anon (2 kinds): Hanaianga Oschba, Mercenary Recruitment
+- Merry-by-Water (2 kinds): Beam Brightray, Sunshine Brightray
+- Mila's Reef (2 kinds): Julaech, Kratas
+- Oggok Gate (2 kinds): bandit thug, Ragh Skulcrak
+- Qeynos Prison (2 kinds): Calidux, Sensei Melinus
+- Salt Mine (2 kinds): Portal of Zek, Zek scout
+- Shon-To Monastery (2 kinds): Agent of Tranquility, Gaulin
+- Tak 'Xiv (2 kinds): desert henchman, desert pillager
+- The Green Rift (2 kinds): Animator Jen`Tylis, Miasma Malignus
+- Trail's End (2 kinds): Akista Sind, Urglauh the Foul
+- Whale Hill (2 kinds): Dynmath the Tyrant, minion of Dynmath
+
+## Al Farak Ruins level range on Classic
+Creatures in Al Farak Ruins on Classic are mostly level 31 to 43 (levels 24 to 49 in all), 49 kinds. "Al Farak Ruins: creatures and their levels" lists each.
+
+## Al Farak Ruins: creatures and their levels
+Creatures in Al Farak Ruins on Classic are mostly level 31 to 43 (levels 24 to 49 in all). Each creature and its level:
+
+- Rotting Flesh: level 24
+- Air Elementalkin: level 26
+- flame hornet: level 27 to 29
+- pincer scarab: level 27 to 29
+- sand burrower: level 28
+- war boar: level 28
+- Putrid Flesh: level 30
+- desert crab: level 31 to 35
+- desert wraith: level 31 to 33
+- Earth Elemental: level 31
+- sand rider: level 31 to 35
+- scorpion: level 31 to 34
+- deep sea ghoul: level 32 to 35
+- rock spider: level 32 to 35
+- gharial: level 33 to 37
+- shredder scarab: level 33 to 35
+- tainted mummy: level 33 to 35
+- Deathfist cleric: level 34 to 35
+- awakened elf: level 35 to 36
+- Deathfist champion: level 35
+- elven spirit: level 35 to 36
+- Nasehir rogue: level 35 to 43
+- Nasehir wizard: level 35 to 38
+- abyssal ghoul: level 36 to 38
+- ancient gharial: level 36 to 39
+- Caelduiel the Sacred: level 36
+- fire drake: level 36 to 40
+- Nasehir bandit: level 36
+- Nasehir cleric: level 36 to 43
+- Nasehir warrior: level 36 to 38
+- stone spider: level 36 to 39
+- Water Elementalkin: level 36
+- whiptail scorpion: level 36 to 40
+- Deathfist reaver: level 37 to 40
+- Deathfist slayer: level 37 to 38
+- fallen mummy: level 37 to 38
+- scorched spirit: level 38 to 40
+- trained boar: level 38
+- Zakilis: level 38
+- Boros Fireeyes: level 39
+- Ganthor Grizzletooth: level 40
+- Rauntet: level 40
+- crag spider: level 41 to 43
+- pox griffon: level 42 to 45
+- singetail scorpion: level 42 to 43
+- torrid drake: level 42 to 45
+- singletail scorpion: level 44
+- calescent ant: level 48
+- plague griffon: level 49
+
+## Al Karad Ruins level range on Classic
+Creatures in Al Karad Ruins on Classic are mostly level 8 to 28 (levels 5 to 32 in all), 31 kinds. "Al Karad Ruins: creatures and their levels" lists each.
+
+## Al Karad Ruins: creatures and their levels
+Creatures in Al Karad Ruins on Classic are mostly level 8 to 28 (levels 5 to 32 in all). Each creature and its level:
+
+- emberflies: level 5
+- saurianflies: level 7
+- wolf cub: level 7
+- giant mosquito: level 8 to 9
+- marrow bat: level 8
+- widow spiderling: level 8
+- brown bear cub: level 11 to 13
+- vampire bat: level 12 to 14
+- anaconda: level 13 to 14
+- black widow: level 13 to 14
+- harvaster ant: level 13
+- grave rat: level 16 to 19
+- slith tar grub: level 20 to 22
+- brown bear: level 21 to 24
+- dire wolf: level 21 to 24
+- great spider: level 21 to 23
+- mist wolf: level 22 to 24
+- widowmaker: level 22 to 23
+- lioness stalker: level 23 to 25
+- putrid skeleton: level 23 to 27
+- slitnose alligator: level 23
+- Air Elementalkin: level 25
+- decaying minion: level 25
+- Al'Karad ghoul: level 27
+- rotbone skeleton: level 27
+- Al'Karad ghast: level 28 to 29
+- Cyrene the Bog Wraith: level 28
+- Delkin Darkbriar: level 28
+- Saramin Lightsoul: level 28
+- Jaelin Salloweyes: level 30
+- savage bear: level 30 to 32
+
+## Alseop's Wall level range on Classic
+Creatures in Alseop's Wall on Classic are mostly level 17 to 30 (levels 1 to 50 in all), 53 kinds. "Alseop's Wall: creatures and their levels" lists each.
+
+## Alseop's Wall: creatures and their levels
+Creatures in Alseop's Wall on Classic are mostly level 17 to 30 (levels 1 to 50 in all). Each creature and its level:
+
+- signpost: level 1
+- wolf cub: level 10 to 25
+- gypsy scout: level 15
+- black bear cub: level 16 to 19
+- darkwood temptress: level 16
+- boar: level 17 to 19
+- Feral Spirit: level 17 to 27
+- huge wasp: level 17 to 19
+- large kingsnake: level 17 to 19
+- lavacrawler: level 17 to 19
+- wolf: level 17 to 19
+- goblin seer: level 18
+- young bear: level 18 to 19
+- bandit: level 20 to 25
+- darkwood drunk: level 20
+- darkwood grunt: level 20 to 22
+- darkwood scout: level 20 to 21
+- prisoner: level 20
+- Ulria Veshiue: level 20
+- darkwood seer: level 21 to 23
+- darkwood taskmaster: level 21 to 24
+- darkwood worg: level 22 to 23
+- dire wolf: level 22 to 24
+- Lucariel K'Tral: level 22
+- scarecrow: level 22 to 29
+- widowmaker: level 22 to 23
+- young black bear: level 22 to 24
+- goblin oracle: level 23
+- goblin warmaster: level 23
+- lioness stalker: level 23
+- wild boar: level 23
+- goblin summoner: level 24
+- bandits: level 25
+- darkwood goblin: level 25 to 26
+- darkwood oracle: level 25 to 27
+- darkwood spider: level 25
+- Gut Ripper: level 25
+- Yellowmaw: level 27
+- Grimjowl: level 29
+- Chak'Nar: level 30
+- Cookie: level 30
+- Gib'rah: level 30
+- Gongol: level 30
+- gypsy: level 30
+- Naola Gathol: level 30
+- Rhum Gathol: level 30
+- Pitchclaw: level 31
+- Mongrel: level 32
+- Delin Duamher: level 35
+- Jacob Leytwyl: level 35
+- Kris Leytwyl: level 35
+- Enrique Reynold: level 50
+- Mia Topegrafth: level 50
+
+## Ant Colonies level range on Classic
+Creatures in Ant Colonies on Classic are mostly level 8 to 38 (levels 1 to 58 in all), 38 kinds. "Ant Colonies: creatures and their levels" lists each.
+
+## Ant Colonies: creatures and their levels
+Creatures in Ant Colonies on Classic are mostly level 8 to 38 (levels 1 to 58 in all). Each creature and its level:
+
+- ant: level 1
+- mosquitos: level 2 to 3
+- spiderling: level 2
+- crow: level 3
+- harvester ant: level 4
+- marrow bat: level 8
+- ant soldier: level 9 to 10
+- giant rat: level 9
+- scythe beetle: level 23 to 25
+- great spider: level 24 to 25
+- black ant carpenter: level 25 to 32
+- black ant scout: level 25
+- black ant worker: level 25
+- warthog: level 26 to 27
+- sand burrower: level 27
+- flame hornet: level 28
+- Companion Spirit: level 29
+- pincer scarab: level 29
+- fierce jaguar: level 30
+- giant araneae: level 30
+- jungle spirit: level 30
+- red ant worker: level 30
+- rock python: level 30
+- froglok warrior: level 31 to 33
+- black ant leafcutter: level 32
+- froglok shaman: level 32 to 33
+- scorpion: level 32
+- red ant scout: level 33
+- red ant carpenter: level 34 to 36
+- shredder scarab: level 34 to 37
+- whiptail scorpion: level 35 to 37
+- fire drake: level 36 to 39
+- stone spider: level 36 to 38
+- red ant warrior: level 38
+- Gnolan Boltratchet: level 40
+- red ant leafcutter: level 40
+- chaos hound: level 46
+- Maryela Firetongue: level 58
+
+## Anu Village level range on Classic
+Creatures in Anu Village on Classic are mostly level 44 to 51 (levels 17 to 60 in all), 59 kinds. "Anu Village: creatures and their levels" lists each.
+
+## Anu Village: creatures and their levels
+Creatures in Anu Village on Classic are mostly level 44 to 51 (levels 17 to 60 in all). Each creature and its level:
+
+- wolf: level 17 to 19
+- arctic spider: level 18 to 19
+- arctic wolf cub: level 19
+- savage bear: level 42 to 44
+- ancient mammoth: level 44 to 47
+- great worm: level 44
+- snow drake: level 44
+- snow griffon: level 44 to 47
+- Blacksmith Wozencraft: level 45
+- Elder Vargilder: level 45
+- Engineer Mila: level 45
+- Engineer Widdle: level 45
+- Frenzied Spirit: level 45
+- Researcher Gimil: level 45
+- Researcher Iona: level 45
+- Steely Stoutdale: level 45
+- Vargilder Alfgeir: level 45
+- Vargilder Bronard: level 45
+- Vargilder Farseer: level 45
+- Vargilder Frasier: level 45
+- Vargilder Gerrta: level 45
+- Vargilder Halla: level 45
+- Vargilder Heimydarr: level 45
+- Vargilder Kjarl: level 45
+- Vargilder Northright: level 45
+- Vargilder Runa: level 45
+- Vargilder Souralld: level 45
+- Vargilder Svenalid: level 45
+- Vargilder Tonja: level 45
+- Vargilder Trina: level 45
+- Vargilder Vandrad: level 45
+- icetomb archer: level 46 to 47
+- icetomb warrior: level 46 to 47
+- Olivia Mcfadden: level 46
+- ancient worm: level 47 to 49
+- ice drake: level 47 to 49
+- Vigilant Spirit: level 47
+- avalanche worm: level 48 to 49
+- blizzard dervish: level 48
+- ice giant: level 48
+- iceclaw bear: level 48
+- icetomb guardian: level 48 to 49
+- Bram Kolsson: level 50
+- Freygerd Milldottir: level 50
+- Giant Slayer Derkev: level 50
+- Head Engineer Silos: level 50
+- Svala Galtidottir: level 50
+- Sven Winterland: level 50
+- Thora Svandottir: level 50
+- Ulfar Styrkarson: level 50
+- Varchief Steinoff: level 50
+- Grimki Darkrider: level 51
+- Khazgar Dwarfbane: level 51
+- Ganron Lorebane: level 52
+- Skaldi Runehoof: level 52
+- Tolo Grimsteel: level 52
+- dreadnaught: level 55
+- sly ice giant: level 59
+- frost fairy: level 60
+
+## Aviak Village level range on Classic
+Creatures in Aviak Village on Classic are mostly level 19 to 28 (levels 14 to 55 in all), 39 kinds. "Aviak Village: creatures and their levels" lists each.
+
+## Aviak Village: creatures and their levels
+Creatures in Aviak Village on Classic are mostly level 19 to 28 (levels 14 to 55 in all). Each creature and its level:
+
+- giant beetle: level 14
+- Giggen Aviak: level 15
+- aviak chick: level 18
+- boar: level 18 to 20
+- Feral Spirit: level 18
+- grave rat: level 18 to 20
+- young bear: level 18
+- dire rat: level 19 to 20
+- giant widow: level 19 to 20
+- huge wasp: level 19 to 20
+- lavacrawler: level 19 to 20
+- wolf: level 19 to 20
+- runefeather aviak: level 20 to 23
+- strongtalon aviak: level 20 to 24
+- dire wolf: level 21
+- giant badger: level 21 to 22
+- mist wolf: level 21 to 25
+- quickeye aviak: level 21 to 26
+- stongtalon aviak: level 21
+- wild boar: level 21 to 24
+- brown bear: level 22 to 24
+- great spider: level 22 to 23
+- young black bear: level 22
+- young grizzly bear: level 22
+- scythe beetle: level 23 to 24
+- centaur neophyte: level 25
+- Grocer Boots: level 25
+- golden bear: level 26 to 27
+- great boar: level 26 to 27
+- grim badger: level 26 to 28
+- heart spider: level 26
+- Regal high priest: level 26
+- silvermist wolf: level 26 to 30
+- warthog: level 26 to 30
+- flame hornet: level 27 to 29
+- savanna lion: level 27 to 29
+- Elder Bluey: level 28
+- Elder Keav: level 28
+- Nelytu: level 55
+
+## Baga Village level range on Classic
+Creatures in Baga Village on Classic are mostly level 6 to 28 (levels 1 to 60 in all), 79 kinds. "Baga Village: creatures and their levels" lists each.
+
+## Baga Village: creatures and their levels
+Creatures in Baga Village on Classic are mostly level 6 to 28 (levels 1 to 60 in all). Each creature and its level:
+
+- luxury chest: level 1
+- magpie: level 1
+- young badger: level 1
+- crow: level 2
+- spiderling: level 2
+- grass viper: level 3
+- large rat: level 3
+- rook: level 4
+- emberflies: level 5
+- harvester ant: level 5
+- rabid badger: level 5
+- tree snake: level 5
+- diseased rat: level 6
+- dragonflies: level 6
+- large bat: level 6
+- young owl: level 6
+- ant soldier: level 7 to 8
+- large beetle: level 7 to 9
+- large spider: level 7 to 9
+- wolf cub: level 7 to 8
+- bixie: level 8 to 9
+- kingsnake: level 8
+- large badger: level 8
+- lightning bug: level 8 to 10
+- owl: level 8
+- raven: level 8
+- moss snake: level 9
+- grim rat: level 10
+- anaconda: level 11 to 14
+- arc bugs: level 11 to 12
+- black widow: level 11 to 14
+- black wolf cub: level 11 to 13
+- rabid black bat: level 11 to 14
+- snow leopard cub: level 11 to 14
+- wolf rat: level 11
+- wooly spider: level 11 to 13
+- young wolf: level 11
+- copperhead: level 12 to 14
+- wyrmflies: level 12 to 14
+- alligator: level 13
+- brown bear cub: level 13
+- frost owl: level 13 to 14
+- giant spider: level 13
+- boar: level 17 to 19
+- giant widow: level 17 to 18
+- gnoll mystic: level 17 to 20
+- gnoll stalker: level 17 to 20
+- huge wasp: level 17 to 19
+- Kindred Spirit: level 17 to 19
+- troll berserker: level 17
+- wolf: level 17 to 19
+- black bear cub: level 18
+- lavacrawler: level 18
+- cave alligator: level 19
+- skeleton: level 19 to 21
+- baga mystic: level 20
+- baga villager: level 20
+- Trapjaw: level 20
+- arctic wolf: level 22 to 25
+- frost leopard: level 22 to 23
+- giant badger: level 22 to 24
+- Maguk: level 22
+- wild boar: level 22
+- fierce hornet: level 23
+- mist wolf: level 23 to 24
+- young bear: level 23
+- great boar: level 28
+- Commander Kren: level 30
+- Eldemore Barkfire: level 30
+- Lilly Barkfire: level 30
+- Magluza: level 30
+- Meridia Stonebranch: level 30
+- Nedo Thornspear: level 30
+- Paige Moonbright: level 30
+- Soffo Scuffshuffler: level 30
+- Luxury Storyteller Merc: level 50
+- The Storyteller: level 50
+- frozen soul: level 57
+- fell beast: level 60
+
+## Bandit Hills level range on Classic
+Creatures in Bandit Hills on Classic are mostly level 19 to 30 (levels 15 to 58 in all), 45 kinds. "Bandit Hills: creatures and their levels" lists each.
+
+## Bandit Hills: creatures and their levels
+Creatures in Bandit Hills on Classic are mostly level 19 to 30 (levels 15 to 58 in all). Each creature and its level:
+
+- young lioness: level 15
+- lavacrawler: level 17 to 19
+- timber wolf: level 17 to 19
+- black bear cub: level 18 to 20
+- huge wasp: level 18
+- boar: level 19
+- bandit: level 21 to 30
+- giant badger: level 21 to 25
+- lioness stalker: level 21 to 24
+- mist wolf: level 21 to 25
+- wild boar: level 21 to 25
+- young grizzly bear: level 21 to 23
+- widowmaker: level 22 to 23
+- dire wolf: level 23
+- fierce hornet: level 23
+- wisp: level 23
+- young black bear: level 23
+- young bear: level 24
+- razor fish: level 25
+- small barracuda: level 25
+- dwarven bandit: level 27
+- Feral Spirit: level 27
+- Furious John: level 27
+- grizzly bear: level 27 to 29
+- halfling bandit: level 27
+- heart spider: level 27 to 29
+- rabid timber wolf: level 27 to 29
+- warthog: level 27 to 29
+- Cogwhisker: level 28
+- serpent guardian: level 28
+- willowisp: level 28
+- Allyn Fairfarm: level 29
+- Franco Windforge: level 29
+- Gregor Skyclad: level 29
+- Karina Skyclad: level 29
+- gnome bandit: level 30
+- tree spirit: level 30
+- griffawn: level 32
+- Goran's beast: level 35
+- Old Man: level 35
+- Arjinn Jais: level 45
+- Malisarisent: level 45
+- Lairt'tsal: level 55
+- Goran's pet: level 58
+- unjust bandit: level 58
+
+## Basher's Enclave level range on Classic
+Creatures in Basher's Enclave on Classic are mostly level 4 to 50 (levels 2 to 62 in all), 55 kinds. "Basher's Enclave: creatures and their levels" lists each.
+
+## Basher's Enclave: creatures and their levels
+Creatures in Basher's Enclave on Classic are mostly level 4 to 50 (levels 2 to 62 in all). Each creature and its level:
+
+- bog serpent: level 2 to 3
+- mosquitos: level 2 to 3
+- muck bat: level 3
+- spiderling: level 3
+- diseased rat: level 4
+- python: level 4 to 6
+- spider: level 4 to 5
+- swamp bat: level 4 to 5
+- bloodflies: level 5
+- borer beetle: level 5
+- Kindred Spirit: level 5
+- giant mosquito: level 7 to 8
+- giant mosquitos: level 7 to 8
+- Grobb Crab: level 7
+- star crab: level 7
+- large beetle: level 8
+- marrow bat: level 8 to 10
+- widow spiderling: level 8 to 9
+- ant soldier: level 10
+- froglok scout: level 10
+- giant rat: level 10
+- lizardman caitiff: level 10
+- black widow: level 11
+- fire ant: level 11 to 14
+- giant beetle: level 11
+- wolf rat: level 11
+- froglok villager: level 12
+- wyrmflies: level 12 to 13
+- alligator: level 14
+- lizardman fanatic: level 16
+- giant widow: level 17 to 19
+- Seer Yalgima: level 20
+- Trainee Evrog: level 20
+- Trainee Gogrot: level 20
+- Trainee Olag: level 20
+- Trainee Tardo: level 20
+- troll basher: level 20 to 30
+- Basher Rimfat: level 40
+- Basher Vixel: level 40
+- Torgot: level 40
+- Basher Wegrot: level 48
+- ???: level 50
+- Basher Dasuh: level 50
+- Basher Fases: level 50
+- Basher Javyn: level 50
+- Basher Jirm: level 50
+- Basher Rakash: level 50
+- Basher Seji: level 50
+- Basher Worgum: level 50
+- Basher Yavo: level 50
+- first spirit: level 50
+- second spirit: level 50
+- third spirit: level 50
+- An Ancient Corpse: level 62
+- ancient soul: level 62
+
+## Bastable Village level range on Classic
+Creatures in Bastable Village on Classic are mostly level 15 to 35 (levels 1 to 37 in all), 32 kinds. "Bastable Village: creatures and their levels" lists each.
+
+## Bastable Village: creatures and their levels
+Creatures in Bastable Village on Classic are mostly level 15 to 35 (levels 1 to 37 in all). Each creature and its level:
+
+- ornate chest: level 1
+- signpost: level 1
+- Yipper: level 10
+- Eliene: level 13
+- Grave Robber Laen: level 15
+- Glixin: level 20
+- dire wolf: level 22 to 24
+- widowmaker: level 22 to 23
+- wild boar: level 22 to 24
+- young black bear: level 22 to 24
+- wisp: level 23
+- black bear: level 27 to 29
+- grizzly bear: level 27 to 28
+- heart spider: level 27 to 29
+- warthog: level 27 to 30
+- pincer scarab: level 28
+- rabid timber wolf: level 28 to 29
+- shade wolf: level 28
+- willowisp: level 28
+- Bella Barnfor: level 30
+- Billy Joseph Robert: level 30
+- Clayton Oxmeer: level 30
+- Conner Dunn: level 30
+- Crim Arikson: level 30
+- Martha Hagger: level 30
+- Page Joseph Robert: level 30
+- Reba Oxmeer: level 30
+- Dumak Olivarn: level 35
+- griffawn: level 35
+- Jann Olos: level 35
+- Elmo Haggar: level 37
+- Phorriun: level 37
+
+## Bear Cave level range on Classic
+Creatures in Bear Cave on Classic are mostly level 12 to 25 (levels 11 to 65 in all), 44 kinds. "Bear Cave: creatures and their levels" lists each.
+
+## Bear Cave: creatures and their levels
+Creatures in Bear Cave on Classic are mostly level 12 to 25 (levels 11 to 65 in all). Each creature and its level:
+
+- brown bear cub: level 11 to 14
+- anaconda: level 12 to 15
+- arc bugs: level 12 to 14
+- black widow: level 12 to 15
+- flame crawler: level 12 to 14
+- giant wasp: level 12 to 13
+- harvaster ant: level 12 to 14
+- tree viper: level 12
+- vampire bat: level 12 to 15
+- young wolf: level 14
+- fanatic badger: level 15
+- frantic badger: level 15
+- grave rat: level 16 to 20
+- moss viper: level 16
+- shadowhand bandit: level 16
+- dire rat: level 17 to 18
+- Feral Spirit: level 17
+- tamed boar: level 17 to 18
+- wolf: level 17 to 20
+- boar: level 18
+- huge beetle: level 18
+- young bear: level 18
+- tarantula: level 19 to 20
+- Bethany: level 20
+- Christopher Lamb: level 20
+- Damar Crofter: level 20
+- Danur Ironbrow: level 20
+- farmer: level 20
+- Forthwin Lamb: level 20
+- gnoll spiritpaw: level 20
+- Susan Crofter: level 20
+- brown bear: level 21 to 23
+- gnoll strongfang: level 23 to 27
+- mist wolf: level 23
+- odd farmer: level 23 to 24
+- widowmaker: level 23 to 25
+- great spider: level 24
+- Fred: level 25
+- John: level 25
+- Phaldesh Woulder: level 25
+- Stranglesilk: level 25
+- silvermist wolf: level 28
+- Gertrude: level 45
+- Enraged Gertrude: level 65
+
+## Blackburrow level range on Classic
+Creatures in Blackburrow on Classic are mostly level 19 to 35 (levels 12 to 44 in all), 82 kinds. "Blackburrow: creatures and their levels" lists each.
+
+## Blackburrow: creatures and their levels
+Creatures in Blackburrow on Classic are mostly level 19 to 35 (levels 12 to 44 in all). Each creature and its level:
+
+- Feral Spirit: level 12
+- lavacrawler: level 16 to 19
+- boar: level 17 to 19
+- Companion Spirit: level 17 to 24
+- huge wasp: level 17 to 19
+- tarantula: level 17
+- wolf: level 17 to 19
+- black bear cub: level 18 to 20
+- giant widow: level 18
+- orc mystic: level 18
+- young lioness: level 18 to 20
+- gnoll scout: level 20 to 27
+- slith tar grub: level 20 to 22
+- gnoll ruffian: level 21 to 26
+- great spider: level 21 to 22
+- lioness stalker: level 21 to 24
+- brown bear: level 22 to 24
+- fierce hornet: level 22 to 24
+- frost leopard: level 22
+- mist wolf: level 22 to 25
+- wild boar: level 22 to 24
+- young bear: level 22 to 23
+- bear: level 23
+- giant badger: level 23
+- gnoll shaman: level 23 to 38
+- putrid skeleton: level 23
+- wisp: level 23
+- gnoll forager: level 24 to 27
+- grim badger: level 24 to 29
+- raging boar: level 24
+- gnoll fisherman: level 25
+- gnoll soldier: level 25 to 29
+- razorgill: level 25 to 26
+- Yarp Snageltoof: level 25
+- gnoll enforcer: level 26 to 28
+- gnoll redpaw: level 26 to 31
+- Yip Snageltoof: level 26
+- Bhark Mudpaw: level 27
+- Growl Thornpaw: level 27
+- heart spider: level 27 to 29
+- black bear: level 28 to 29
+- Ahsleg: level 29
+- Assasin Delgersh: level 29
+- Assassin Svelir: level 29
+- Assassin Vellef: level 29
+- Dagel Copperbeard: level 29
+- deep scarab: level 29
+- Enforcer Hurgolg: level 29
+- gnoll blackpaw: level 29 to 31
+- gnoll spiritist: level 29 to 30
+- gnoll whitepaw: level 29 to 32
+- golden bear: level 29
+- great boar: level 29
+- Servant Kaliar: level 29
+- Dersterg: level 30
+- Jogald: level 30
+- Servant Trolger: level 30
+- silvermist wolf: level 30
+- Assassin Daegerd: level 31
+- Servant Alverdeg: level 31
+- Servant Burfarg: level 31
+- Ostolger: level 32
+- Skarr: level 32
+- Veldergat the Oracle: level 32
+- Pack Master Duriog: level 33
+- Pack Master Kaeldeg: level 33
+- Pack Master Legurf: level 33
+- Pack Master Urgoll: level 33
+- Pack Master Usled: level 33
+- Pack Master Wardelg: level 33
+- battle priest: level 35 to 40
+- blue pawed gnoll: level 35
+- chef mucktail: level 35
+- Chief Assassin Daeld: level 35
+- Gnoll Totemkeeper: level 35
+- Yjuri the Vicious: level 36
+- Bishop Narn: level 37
+- Commander Curgoth: level 37
+- miner: level 37
+- crossbowman: level 40
+- Skolg Kalodrin: level 40
+- Abyssaxis: level 44
+
+## Blackwater level range on Classic
+Creatures in Blackwater on Classic are mostly level 30 to 47 (levels 1 to 65 in all), 67 kinds. "Blackwater: creatures and their levels" lists each.
+
+## Blackwater: creatures and their levels
+Creatures in Blackwater on Classic are mostly level 30 to 47 (levels 1 to 65 in all). Each creature and its level:
+
+- Tradesman Ralis: level 1
+- Blacksmith Yangor: level 15
+- Companion Spirit: level 19
+- Vigilant Spirit: level 19
+- warthog: level 27 to 28
+- silvermist wolf: level 28
+- flame hornet: level 29 to 30
+- Blacksmith Junnbie: level 30
+- Cylen: level 30
+- gatorwere: level 30 to 32
+- Quartermaster Giblet: level 30
+- elephant: level 32 to 34
+- lion patriarch: level 32 to 34
+- razorback: level 32 to 35
+- shadow wolf: level 34
+- Collector Tracy: level 35
+- griffawn: level 35
+- elite fungusman: level 36 to 40
+- Sir Hansel: level 37
+- spineback: level 37 to 40
+- Chrystal Shanda: level 38
+- Gretta V'Wen: level 38
+- griffenne: level 38 to 40
+- Jenny Hintz: level 38
+- Liz Boglurker: level 38
+- Liza Milano: level 38
+- Maria Junzo: level 38
+- Tessa Linga: level 38
+- troll zombie: level 38
+- Henry Stead: level 39
+- James Shanda: level 39
+- Killian Helnes: level 39
+- Markum Jents: level 39
+- Morgan Nenzbin: level 39
+- Nells Wilson: level 39
+- Norm Wheatson: level 39
+- Sir Hintz: level 39
+- Willy Blank: level 39
+- Zaryn Boome: level 39
+- Corliss Magemell: level 40
+- Cursed Corliss Magemell: level 40
+- giant black widow: level 40
+- Morrey Tween: level 40
+- Weeza: level 40
+- Wes Tracks: level 40
+- worg: level 40 to 45
+- griffon: level 41 to 44
+- ancient sawtusk: level 42 to 44
+- Frio: level 42
+- Hinka: level 42
+- Julio: level 42
+- shadow wisp: level 43
+- ebon great bear: level 45
+- emerald drake: level 45 to 47
+- green jelly: level 45 to 46
+- Blackwater Enforcer: level 46 to 47
+- Commander Bing: level 46
+- Mog: level 46
+- Mog Thug: level 46
+- Commander Trells: level 47
+- mirrored soul: level 50
+- dragon worshipper: level 53 to 54
+- high priest: level 54
+- Pomus Magemell: level 55
+- Siliskor: level 57
+- Sora: level 60
+- Yhafiran: level 65
+
+## Blakedown level range on Classic
+Creatures in Blakedown on Classic are mostly level 14 to 30 (levels 1 to 50 in all), 50 kinds. "Blakedown: creatures and their levels" lists each.
+
+## Blakedown: creatures and their levels
+Creatures in Blakedown on Classic are mostly level 14 to 30 (levels 1 to 50 in all). Each creature and its level:
+
+- signpost: level 1
+- wolf cub: level 10
+- black widow: level 12 to 14
+- anaconda: level 13 to 14
+- brown bear cub: level 13
+- Pavel: level 14
+- boar: level 17 to 19
+- wolf: level 17 to 20
+- young bear: level 17 to 19
+- grave rat: level 18 to 20
+- huge wasp: level 18
+- lavacrawler: level 18 to 19
+- tarantula: level 20
+- brown bear: level 21 to 23
+- Wandering Priestess: level 21
+- Bloodpaw: level 22
+- dire wolf: level 22 to 24
+- gnoll bloodpaw: level 22
+- great spider: level 22 to 23
+- mist wolf: level 22 to 25
+- widowmaker: level 22 to 23
+- young black bear: level 23
+- Fire Elementalkin: level 24
+- ghost: level 25 to 27
+- skeleton guardian: level 25
+- skeleton scholar: level 25 to 27
+- Advisor Janar: level 27
+- skeleton armsman: level 27
+- skeleton curator: level 27
+- skeleton jailer: level 27
+- Priest Rogar: level 28
+- black bear: level 29
+- Tobias: level 29
+- Blacksmith Rockfell: level 30
+- Brutus Antor: level 30
+- Duval Monte: level 30
+- fledgling vampire: level 30
+- Gammyleg Durvan: level 30
+- Johan Redsen: level 30
+- Johann Greyman: level 30
+- Nelly Grutarr: level 30
+- silvermist wolf: level 30
+- Tulla Milkrose: level 30
+- Waitress Kollata: level 30
+- griffawn: level 31
+- Lorx Wyrm: level 34
+- Argot Bittersteel: level 40
+- Glox Kognik: level 40
+- Katrina Finney: level 40
+- Father Manstien: level 50
+
+## Bobble-by-Water level range on Classic
+Creatures in Bobble-by-Water on Classic are mostly level 6 to 35 (levels 1 to 60 in all), 103 kinds. "Bobble-by-Water: creatures and their levels" lists each.
+
+## Bobble-by-Water: creatures and their levels
+Creatures in Bobble-by-Water on Classic are mostly level 6 to 35 (levels 1 to 60 in all). Each creature and its level:
+
+- bat: level 1
+- city cat: level 1
+- cursed grave: level 1
+- Seed Stock: level 1
+- signpost: level 1
+- crow: level 2 to 3
+- grass viper: level 2
+- fireflies: level 3
+- rabid bat: level 3
+- Julian Filibert: level 5
+- spider: level 5
+- emberflies: level 6
+- rook: level 6
+- tree snake: level 6
+- widow hatchling: level 6
+- ant soldier: level 7
+- giant rat: level 7 to 8
+- raven: level 7 to 8
+- widow spiderling: level 7 to 10
+- giant bat: level 8
+- kingsnake: level 8
+- large beetle: level 8
+- large spider: level 8
+- moray eel: level 8 to 10
+- moss snake: level 8
+- Raphy Onetoe: level 8
+- saurianflies: level 8
+- wolf cub: level 8 to 10
+- Zerene Mintopp: level 8
+- annoyed raven: level 10
+- black widow: level 10 to 15
+- Dolly Gubbins: level 10
+- Donpo Sowser: level 10
+- grim rat: level 10
+- Jens Krim: level 10
+- Ren Lightfoot: level 10
+- Tim Hairyfoot: level 10
+- arc bugs: level 11 to 15
+- brown bear cub: level 11 to 15
+- bull ant: level 11
+- copperhead: level 11 to 20
+- Deke Winggle: level 11
+- giant beetle: level 11 to 15
+- giant spider: level 11 to 14
+- Maya Krim: level 11
+- stonefish: level 11 to 15
+- water wolf: level 11 to 15
+- wolf rat: level 11 to 15
+- young wolf: level 11 to 15
+- poisonbite anglers: level 12
+- arc bug: level 13
+- large rat: level 13
+- tree viper: level 13
+- oriote raven: level 15
+- albino rat: level 16
+- saw fish: level 17 to 20
+- skeleton: level 18
+- black bear cub: level 19
+- boar: level 19
+- caiman: level 19
+- Dark Elf spoiler: level 20
+- mako shark: level 20
+- Orial Maga: level 20
+- young crocodile: level 20
+- Alleza: level 22
+- Swiftwind Galeehart: level 22
+- Debo Bibin: level 23
+- Nanie Gubbins: level 25
+- Assistant Warrie: level 30
+- Barly Sowser: level 30
+- Braver Krim: level 30
+- Clory Krim: level 30
+- Deputy Fumbly: level 30 to 40
+- Jelor Kimmie: level 30
+- Kayle: level 30
+- Marcy Clanfoot: level 30
+- Margie Fauls: level 30
+- Marly Spiry: level 30
+- Melody Dirkal: level 30
+- Mildred Footsie: level 30
+- Misty Sundy: level 30
+- Pender Prellmoss: level 30
+- Trissen: level 30
+- Welgie Forgol: level 30
+- Wendy Spiry: level 30
+- Bobble-By-Water Militia: level 35
+- Deputy Aleron: level 35
+- Deputy Brady: level 35
+- Deputy Danfur: level 35
+- Deputy Derikk: level 35
+- Deputy Grezel: level 35
+- Deputy Ironfist: level 35
+- Deputy Markus: level 35
+- Deputy Milanin: level 35
+- Deputy Onetoe: level 35
+- Deputy Pendy: level 35
+
+- Deputy Telly: level 35
+- Tarson Baldfoot: level 35
+- Brend Groomer: level 40
+- Acolyte of Bristlebane: level 50
+- Delwin Stitchfinger: level 50
+- Shadus O`Yardle: level 50
+- Agent of Spite: level 60
+
+## Bogman Village level range on Classic
+Creatures in Bogman Village on Classic are mostly level 33 to 45 (levels 1 to 60 in all), 35 kinds. "Bogman Village: creatures and their levels" lists each.
+
+## Bogman Village: creatures and their levels
+Creatures in Bogman Village on Classic are mostly level 33 to 45 (levels 1 to 60 in all). Each creature and its level:
+
+- signpost: level 1
+- Wess Hicks: level 30
+- green slime: level 32 to 33
+- griffawn: level 32 to 34
+- razorback: level 32 to 34
+- apparition: level 33
+- deep sea ghoul: level 33
+- doomed: level 33
+- greenthumb: level 33
+- hammerhead shark: level 33
+- shadow wolf: level 33 to 34
+- spectre: level 33
+- strangling squid: level 33
+- young dragon eel: level 33
+- rancidbone troll: level 34
+- Animation: level 35 to 40
+- black greatbear: level 37 to 40
+- green goo: level 37 to 39
+- griffenne: level 37 to 39
+- night wolf: level 38 to 39
+- pixie: level 38
+- withered: level 38
+- young kraken: level 38
+- fire drake: level 39
+- Bilber Dalton: level 40
+- Deputy Allen: level 40
+- Deputy Jacobs: level 40
+- Dockmaster Geben: level 40
+- Jenya Gooten: level 40
+- Fred Treels: level 45
+- Kayla Treels: level 45
+- Officer Jerron Gooten: level 45
+- Seymore Beaks: level 45
+- Nivaan D'Tarin: level 55
+- Tarlin: level 60
+
+## Box Canyons level range on Classic
+Creatures in Box Canyons on Classic are mostly level 42 to 50 (levels 37 to 58 in all), 26 kinds. "Box Canyons: creatures and their levels" lists each.
+
+## Box Canyons: creatures and their levels
+Creatures in Box Canyons on Classic are mostly level 42 to 50 (levels 37 to 58 in all). Each creature and its level:
+
+- whiptail scorpion: level 37
+- fire drake: level 39
+- pox griffon: level 41 to 45
+- singetail scorpion: level 41 to 45
+- crag spider: level 42 to 45
+- defiled mummy: level 42 to 45
+- torrid drake: level 42 to 45
+- Taksehir rogue: level 44 to 46
+- Taksehir wizard: level 44
+- Taksehir bandit: level 45
+- Taksehir cleric: level 45
+- Taksehir warrior: level 46
+- wretched mummy: level 46 to 50
+- inferno drake: level 47 to 50
+- malign wisp: level 47 to 50
+- plague griffon: level 47 to 50
+- sand giant: level 47 to 50
+- calescent ant: level 48 to 49
+- Lantik: level 49
+- Majorkahn giant: level 49 to 51
+- cipher guardian: level 50
+- Overlord Frank: level 50
+- Pasha Majorkahn: level 53
+- Lenwe Nenharma: level 55
+- Skahyir: level 55
+- Armis: level 58
+
+## Brokenskull Rock level range on Classic
+Creatures in Brokenskull Rock on Classic are mostly level 3 to 50 (levels 1 to 70 in all), 54 kinds. "Brokenskull Rock: creatures and their levels" lists each.
+
+## Brokenskull Rock: creatures and their levels
+Creatures in Brokenskull Rock on Classic are mostly level 3 to 50 (levels 1 to 70 in all). Each creature and its level:
+
+- ant: level 1
+- grass snake: level 1
+- crow: level 2 to 3
+- mosquitos: level 2 to 3
+- spiderling: level 2 to 3
+- troll skeleton: level 3
+- diseased rat: level 4 to 5
+- emberflies: level 4 to 5
+- harvester ant: level 4 to 5
+- rook: level 4 to 5
+- borer beetle: level 5
+- marrow bat: level 7 to 9
+- ant soldier: level 10
+- anaconda: level 11
+- rock crab: level 23
+- scythe beetle: level 25
+- drowned ghoul: level 28 to 30
+- zombie sailor: level 29 to 31
+- blood gulper eel: level 30
+- deadly manta: level 30
+- razortooth shark: level 30
+- young hammerhead: level 30
+- green slime: level 31
+- griffawn: level 31 to 32
+- razorback: level 31 to 32
+- shadow wolf: level 31 to 32
+- red ant carpenter: level 34 to 35
+- crocodile: level 37
+- ancient gharial: level 42
+- Tae Ew soldier: level 42 to 46
+- Tae Ew shaman: level 43 to 47
+- hexbone skeleton: level 45
+- shadow panther: level 45
+- void panther: level 45
+- hollow tyrant: level 46
+- Skullbreaker Barsow: level 47
+- Skullbreaker Noam: level 47
+- Skullbreaker Rarsh: level 47
+- Skullbreaker Urret: level 47
+- Skullseer Blorf: level 47
+- Skullseer Dramp: level 47
+- Skullseer Poghek: level 47
+- Hermit Washburn: level 50
+- Skullbreaker Bnalg: level 50
+- Skullbreaker Frogs: level 50
+- Skullbreaker Igrmor: level 50
+- Skullbreaker Mokkot: level 50
+- Skullbreaker Mrak: level 50
+- Skullbreaker Onnolu: level 50
+- Skullbreaker Plgsti: level 50
+- Skullbreaker Ressur: level 50
+- Skullbreaker Wrom: level 50
+- Trick Trune: level 50
+- Lieutenant Silvaren: level 70
+
+## Burial Mounds level range on Classic
+Creatures in Burial Mounds on Classic are mostly level 35 to 61 (levels 31 to 63 in all), 30 kinds. "Burial Mounds: creatures and their levels" lists each.
+
+## Burial Mounds: creatures and their levels
+Creatures in Burial Mounds on Classic are mostly level 35 to 61 (levels 31 to 63 in all). Each creature and its level:
+
+- razorback: level 31
+- griffawn: level 32
+- red ant carpenter: level 33 to 36
+- shredder scarab: level 34 to 35
+- huge araneae: level 35
+- undead minion: level 35
+- whiptail scorpion: level 35 to 38
+- fire drake: level 37
+- giant aranach: level 37
+- Chief Graymoon: level 38
+- shade panther: level 38
+- black drake: level 40 to 43
+- griffon: level 41 to 42
+- pox griffon: level 41 to 43
+- shadow panther: level 41 to 44
+- crag spider: level 42
+- night griffon: level 42 to 43
+- torrid drake: level 42 to 43
+- Taksehir ranger: level 43 to 45
+- Taksehir scout: level 43 to 44
+- Taksehir warrior: level 43 to 45
+- Taksehir wizard: level 43 to 44
+- chaos hound: level 44 to 46
+- Taksehir cleric: level 44 to 45
+- terror: level 44
+- Gypsy Treheart: level 45
+- Taksehir Craftsman: level 45
+- Froglok Inquisitor: level 60 to 62
+- froglok slayer: level 61 to 63
+- Froglok Invader: level 63
+
+## Castle Felstar level range on Classic
+Creatures in Castle Felstar on Classic are mostly level 7 to 24 (levels 1 to 70 in all), 68 kinds. "Castle Felstar: creatures and their levels" lists each.
+
+## Castle Felstar: creatures and their levels
+Creatures in Castle Felstar on Classic are mostly level 7 to 24 (levels 1 to 70 in all). Each creature and its level:
+
+- bat: level 1
+- hatchling: level 1
+- treasure chest: level 1
+- grass viper: level 2
+- rabid bat: level 3
+- tree snake: level 5
+- widow hatchling: level 5
+- large bat: level 6
+- lightning bug: level 7
+- raven: level 7 to 9
+- scorchflies: level 7 to 8
+- grim rat: level 8
+- large badger: level 9
+- pestilence rat: level 9 to 11
+- widow spiderling: level 9
+- ant soldier: level 10
+- Denouncer S`Kor: level 10
+- Denouncer T`Crit: level 10
+- J'Lisa U`Dedne: level 10
+- Myrra: level 10
+- Quartermaster T`Nak: level 10
+- Risam: level 10
+- saurianflies: level 10
+- Tacklemaster Arlet: level 10
+- arc bugs: level 11
+- large piranha: level 11 to 14
+- shadow cub: level 11 to 12
+- wolf rat: level 11 to 14
+- black widow: level 12 to 14
+- black wolf cub: level 12 to 13
+- young wolf: level 12 to 14
+- giant leafcutter ant: level 13
+- tree viper: level 13
+- water wolf: level 14
+- boar: level 15 to 18
+- black wolf: level 16 to 19
+- decaying watchdog: level 16
+- restless wanderer: level 16 to 20
+- skeleton: level 16 to 17
+- wolf: level 16 to 17
+- black bear cub: level 17 to 18
+- Bolash Bat: level 17
+- huge beetle: level 17 to 20
+- brown bear cub: level 18
+- giant widow: level 18 to 19
+- moss viper: level 18 to 20
+- Decaying Protector: level 19
+- grave rat: level 19 to 20
+- tarantula: level 19
+- discarded construct: level 20 to 23
+- dock master: level 20
+- Groundskeeper F'Redai: level 20
+- chaos rat: level 21
+- enraged construct: level 21 to 24
+- bone servant: level 22
+- decaying minion: level 22
+- enraged bone servant: level 24
+- rotting defender: level 24
+- Abominus: level 25
+- flesh fiend: level 25
+- Verghest Felstar: level 25
+- Dragoon L'Gor: level 35
+- Dragoon L'Nar: level 35
+- Dragoon N'Lak: level 50
+- Minion of Vhi'zan: level 52
+- Ghost of Madrias: level 60
+- Vhi'zan Kaah: level 60
+- Innoruuk: level 70
+
+## Castle Lightwolf level range on Classic
+Creatures in Castle Lightwolf on Classic are mostly level 35 to 50 (levels 1 to 60 in all), 77 kinds. "Castle Lightwolf: creatures and their levels" lists each.
+
+## Castle Lightwolf: creatures and their levels
+Creatures in Castle Lightwolf on Classic are mostly level 35 to 50 (levels 1 to 60 in all). Each creature and its level:
+
+- Wegadas's Children, I: level 1
+- Wegadas's Children, II: level 1
+- Blacksmith Yates: level 15
+- Sissy Hasper: level 20
+- bearwere: level 33 to 35
+- wolfwere: level 33 to 40
+- Flurry: level 34
+- Amanda Ogly: level 35
+- Barbiedolls Paw: level 35
+- Deputy Farmor: level 35
+- great worm: level 35 to 36
+- green goo: level 35 to 39
+- Jimyar Ings: level 35
+- Minny Ratts: level 35
+- Quinton: level 35
+- ancient snow bat: level 37 to 39
+- black greatbear: level 37
+- night wolf: level 37 to 39
+- polar bear: level 37 to 38
+- ancient snowbat: level 38
+- blizzard wolf: level 38
+- great wasp: level 38
+- greater ice wasp: level 38 to 39
+- griffenne: level 38
+- ice worm: level 38
+- ebon greatbear: level 40 to 43
+- icebone: level 40
+- jade drake: level 40 to 44
+- Junstin Migor: level 40
+- Kiev Bearclaw: level 40
+- Kildar Trustler: level 40
+- werewolf: level 40
+- worg: level 40 to 42
+- savage bear: level 42 to 44
+- snow drake: level 42 to 44
+- ebon great bear: level 43
+- snow griffon: level 43 to 46
+- ancient mammoth: level 44 to 47
+- Deputy Digen: level 45
+- Deputy Mennix: level 45
+- Deputy Sools: level 45
+- Deputy Zentar: level 45
+- Duke Grayson: level 45
+- Duke Rembley: level 45
+- Hilarn Strongfist: level 45
+- Sean Warlot: level 45
+- Soldier Brigs: level 45
+- Soldier Bunts: level 45
+- Soldier Forben: level 45
+- Soldier Fray: level 45
+- Soldier Happers: level 45
+- Soldier Hicken: level 45
+- Soldier Higgs: level 45
+- Soldier Lighttoe: level 45
+- Soldier Quizen: level 45
+- Soldier Snowden: level 45
+- Soldier West: level 45
+- Soldier Yungs: level 45
+- Tralum Lelam: level 45
+- avalanche worm: level 46 to 49
+- dire worg: level 46 to 49
+- emerald drake: level 46 to 47
+- ice drake: level 47 to 50
+- ancient worm: level 48 to 50
+- Ambassador Kizden G'Lux: level 50
+- Brother Norton: level 50
+- Dixxon Tristar: level 50
+- Duke Housern: level 50
+- Fryda Lightwolf: level 50
+- Juno Inhop: level 50
+- Norvander: level 50
+- Pandrig Fultin: level 50
+- Sissy Harper: level 50
+- Soldier Yeates: level 50
+- Trillon Zeber: level 50
+- Warrior Bruden: level 50
+- Black Gate of Muan`Diel: level 60
+
+## Cazic-Thule level range on Classic
+Creatures in Cazic-Thule on Classic are mostly level 37 to 50 (levels 1 to 63 in all), 33 kinds. "Cazic-Thule: creatures and their levels" lists each.
+
+## Cazic-Thule: creatures and their levels
+Creatures in Cazic-Thule on Classic are mostly level 37 to 50 (levels 1 to 63 in all). Each creature and its level:
+
+- Altar of Cazic Thule: level 1
+- orb of light: level 1 to 50
+- Pool of Fear: level 1
+- spirit guardian altar: level 1
+- spineback: level 36 to 38
+- Tae Ew trader: level 40
+- black drake: level 41 to 43
+- griffon: level 41 to 42
+- shadow panther: level 41 to 45
+- night griffon: level 42 to 44
+- Tae Ew crusader: level 42 to 44
+- Tae Ew hierophant: level 42 to 46
+- Tae Ew devastator: level 43 to 46
+- Tae Ew Flamekeeper: level 43
+- Tae Ew champion: level 44 to 47
+- Tae Ew templar: level 45 to 48
+- High Priest Siblis: level 47
+- Tae Ew Tunneler: level 47
+- Yaymz Searingtouch: level 47
+- Tae Ew excavator: level 48
+- Tae Ew zealot: level 48 to 49
+- dark elf miner: level 49
+- Hand of Thule: level 49
+- Tae Ew Archon: level 49
+- Tae Ew chosen: level 49
+- Thulian maneater: level 49
+- Inspector Xelebb: level 50
+- iron guardian: level 50
+- spirit guardian: level 50
+- stone guardian: level 50
+- Thulian watcher: level 50
+- Avatar of Fear: level 58
+- Norach: level 63
+
+## Centaur Valley level range on Classic
+Creatures in Centaur Valley on Classic are mostly level 29 to 49 (levels 27 to 63 in all), 32 kinds. "Centaur Valley: creatures and their levels" lists each.
+
+## Centaur Valley: creatures and their levels
+Creatures in Centaur Valley on Classic are mostly level 29 to 49 (levels 27 to 63 in all). Each creature and its level:
+
+- flame hornet: level 27 to 30
+- silvermist wolf: level 27 to 30
+- warthog: level 27 to 30
+- savanna lion: level 28 to 29
+- lionwere: level 30 to 34
+- razorback: level 31 to 35
+- lion patriarch: level 32 to 33
+- centaur druid: level 33
+- centaur ranger: level 33
+- werelion: level 33
+- griffawn: level 34
+- shadow wolf: level 34 to 35
+- griffenne: level 37 to 40
+- night wolf: level 37 to 40
+- green goo: level 40
+- spineback: level 40
+- green jelly: level 41 to 45
+- griffon: level 41 to 45
+- jade drake: level 41 to 45
+- worg: level 41 to 42
+- ancient sawtusk: level 42
+- crag spider: level 43
+- rabid great bear: level 44 to 46
+- ebon great bear: level 45
+- singetail scorpion: level 45 to 46
+- torrid drake: level 45
+- dire worg: level 46
+- emerald drake: level 46 to 50
+- wandering ghast: level 60 to 61
+- wandering ghost: level 60 to 61
+- wandering spectre: level 60
+- Spectre's soul: level 63
+
+## Chiktar Hive level range on Classic
+Creatures in Chiktar Hive on Classic are mostly level 39 to 49 (levels 37 to 50 in all), 24 kinds. "Chiktar Hive: creatures and their levels" lists each.
+
+## Chiktar Hive: creatures and their levels
+Creatures in Chiktar Hive on Classic are mostly level 39 to 49 (levels 37 to 50 in all). Each creature and its level:
+
+- fire drake: level 37 to 40
+- stone spider: level 37 to 39
+- whiptail scorpion: level 37 to 39
+- green goo: level 39
+- griffenne: level 40
+- night wolf: level 40
+- jade drake: level 41 to 45
+- worg: level 41 to 45
+- singetail scorpion: level 42 to 43
+- chiktar drone: level 43 to 45
+- chiktar worker: level 43 to 45
+- crag spider: level 43 to 45
+- pox griffon: level 43 to 46
+- torrid drake: level 43 to 46
+- ebon great bear: level 44 to 45
+- green jelly: level 44 to 45
+- griffon: level 44 to 45
+- dire worg: level 46 to 49
+- emerald drake: level 46 to 49
+- Chikik: level 47
+- Krikik: level 47
+- plague griffon: level 47 to 50
+- Hazak: level 49
+- inferno drake: level 49 to 50
+
+## Collonridge Cemetary level range on Classic
+Creatures in Collonridge Cemetary on Classic are mostly level 7 to 25 (levels 1 to 60 in all), 85 kinds. "Collonridge Cemetary: creatures and their levels" lists each.
+
+## Collonridge Cemetary: creatures and their levels
+Creatures in Collonridge Cemetary on Classic are mostly level 7 to 25 (levels 1 to 60 in all). Each creature and its level:
+
+- coffin: level 1
+- borer beetle: level 4 to 5
+- emberflies: level 4 to 6
+- rat: level 4
+- large bat: level 5 to 6
+- pestilence rat: level 5 to 6
+- tree snake: level 5 to 6
+- diseased rat: level 6
+- harvester ant: level 6
+- spider: level 6
+- widow hatchling: level 6
+- wolf cub: level 6
+- giant bat: level 7 to 9
+- raven: level 7 to 8
+- scorchflies: level 7 to 9
+- widow spiderling: level 7 to 10
+- grim rat: level 8
+- mindwhipper: level 8
+- ant soldier: level 9
+- large spider: level 9
+- moss snake: level 9
+- Arzen: level 10
+- decaying skeleton: level 10 to 14
+- shadow cub: level 10 to 14
+- skeletal dog: level 10 to 14
+- tomb rat: level 10
+- wolf rat: level 10 to 14
+- black widow: level 11 to 14
+- black wolf cub: level 11
+- copperhead: level 11 to 13
+- giant beetle: level 11 to 13
+- lost thought: level 11 to 15
+- reanimated sorceress: level 11
+- tree viper: level 11 to 13
+- young wolf: level 12 to 14
+- giant spider: level 13
+- final thought: level 15
+- black bear cub: level 16 to 20
+- black wolf: level 16 to 20
+- boar: level 16 to 17
+- giant widow: level 16 to 20
+- grave rat: level 16 to 20
+- huge beetle: level 16 to 20
+- moss viper: level 16 to 20
+- wolf: level 16 to 17
+- chaos rat: level 17 to 21
+- Courier B'Malin: level 17
+- skeletal worg: level 17 to 21
+- tarantula: level 18 to 19
+- Wilting Flesh: level 18
+- zombie: level 18 to 21
+- dread wolf: level 19 to 21
+- Courier: level 20
+- Decaying Flesh: level 20
+- Groundskeeper W'Lai: level 20
+- Mathew: level 20
+- putrid skeleton: level 20 to 24
+- restless zombie: level 20 to 25
+- skeletal servant: level 20 to 22
+- crumbling bones: level 21
+- decaying guardian: level 21 to 22
+- decaying minion: level 21 to 25
+- decaying zombie: level 21
+- dreadwolf: level 21
+- skeleton: level 21 to 25
+- maundering soul: level 22
+- Elder Gregor: level 23
+- Elder Grott: level 23
+- Elder Jerlusk: level 23
+- Elder William: level 23
+- lesser ghoul: level 23 to 25
+- Zarej S'Othel: level 26
+- ghostly mage: level 30
+- Dragoon X`Talin: level 35
+- Terison Eydillo: level 40
+- Ancient Death: level 45
+- Necromancer Worpheus: level 45
+- Rover: level 45
+- Spirit of Rolyat Haley: level 45
+- Assistant Shakidwyn: level 50
+- Necromancer Warpheus: level 50
+- Rhizele: level 55
+- mourner: level 57
+- unsettled bones: level 58
+- Master Oggoup: level 60
+
+## Crethley Manor level range on Classic
+Creatures in Crethley Manor on Classic are mostly level 7 to 19 (levels 3 to 63 in all), 65 kinds. "Crethley Manor: creatures and their levels" lists each.
+
+## Crethley Manor: creatures and their levels
+Creatures in Crethley Manor on Classic are mostly level 7 to 19 (levels 3 to 63 in all). Each creature and its level:
+
+- grass viper: level 3
+- firebeetle: level 4 to 5
+- large bat: level 5
+- python: level 5
+- spider: level 5 to 6
+- tree snake: level 5 to 6
+- emberflies: level 6
+- large badger: level 7 to 11
+- lightning bug: level 7
+- saurianflies: level 7 to 9
+- giant rat: level 8
+- marrow bat: level 8 to 9
+- widow spiderling: level 8 to 9
+- giant bat: level 9
+- giant mosquito: level 9 to 11
+- grim rat: level 9
+- kingsnake: level 9
+- large spider: level 9
+- moss snake: level 9
+- scorchflies: level 9
+- anaconda: level 11 to 13
+- black widow: level 11 to 14
+- brown bear cub: level 11 to 14
+- bull ant: level 11
+- Decaying Servant: level 11 to 15
+- giant beetle: level 11 to 14
+- giant spider: level 11 to 12
+- tree viper: level 11 to 13
+- arc bugs: level 12 to 14
+- black wolf cub: level 12
+- flame crawler: level 12 to 14
+- giant wasp: level 12 to 13
+- harvaster ant: level 12 to 14
+- vampire bat: level 12 to 13
+- grave rat: level 13 to 17
+- crethley servant: level 14 to 15
+- Decaying Guardian: level 14 to 20
+- decaying zombie: level 14 to 15
+- drowned farmer: level 14 to 15
+- gnoll raider: level 14 to 17
+- skeleton: level 14 to 16
+- young wolf: level 14 to 15
+- cellar bat: level 15
+- crethley maid: level 15
+- failed experiment: level 15 to 17
+- reanimated beast: level 15
+- Sydnia: level 15
+- wolf rat: level 15
+- dark apprentice: level 16 to 20
+- huge beetle: level 16
+- Swineherd Sully: level 16
+- hungry zombie: level 17
+- tamed boar: level 17 to 20
+- tarantula: level 17
+- wolf: level 17
+- enraged servant: level 18
+- Gravedigger: level 18
+- groundskeeper: level 18 to 19
+- Farmer Hops: level 19
+- abomination: level 20
+- Heretic Biercith: level 20
+- Mary Crethley: level 22
+- Elzilor Marbe: level 25
+- golden gnoll: level 45
+- a Tormented Eidolon: level 63
+
+## Dark Solace level range on Classic
+Creatures in Dark Solace on Classic are mostly level 28 to 50 (levels 27 to 50 in all), 35 kinds. "Dark Solace: creatures and their levels" lists each.
+
+## Dark Solace: creatures and their levels
+Creatures in Dark Solace on Classic are mostly level 28 to 50 (levels 27 to 50 in all). Each creature and its level:
+
+- flame hornet: level 27 to 32
+- silvermist wolf: level 27 to 30
+- warthog: level 27 to 29
+- centaur archer: level 28
+- savanna lion: level 28 to 29
+- will o'wisp: level 28
+- firefly swarm: level 30 to 32
+- Goblin Messenger: level 30
+- elephant: level 32
+- lion patriarch: level 32 to 33
+- razorback: level 32 to 34
+- disciple of plague: level 35
+- Jehnimo: level 35
+- Lana: level 35
+- Malldyn: level 35
+- pestilence sentinels: level 35
+- Rylisa: level 35
+- Waligu: level 35
+- Zando: level 35
+- Desmodus bat: level 36
+- Jensen: level 36
+- Deiphobus: level 37
+- griffenne: level 40
+- Stone Golem: level 41
+- golem of greed: level 42
+- Belran Nightrift: level 50
+- Elder Courin: level 50
+- Elder Hoalg: level 50
+- Elder Vertes: level 50
+- Gribble Greencog: level 50
+- Priest of Plague: level 50
+- Talknar: level 50
+- Thalnix D`Rinas: level 50
+- Windle Geraprofit: level 50
+- Zlitmin Zlignot: level 50
+
+## Darvar Manor level range on Classic
+Creatures in Darvar Manor on Classic are mostly level 17 to 47 (levels 1 to 60 in all), 81 kinds. "Darvar Manor: creatures and their levels" lists each.
+
+## Darvar Manor: creatures and their levels
+Creatures in Darvar Manor on Classic are mostly level 17 to 47 (levels 1 to 60 in all). Each creature and its level:
+
+- A leatherbound book: level 1
+- city cat: level 1
+- signpost: level 1
+- domestic wild boar: level 4
+- black bear cub: level 15 to 20
+- Yeoman Lorne: level 15
+- timber wolf: level 16 to 20
+- young lioness: level 16 to 19
+- boar: level 17 to 20
+- huge wasp: level 17 to 18
+- Jonathan Hesper: level 17
+- lavacrawler: level 17 to 19
+- Lesser Animation: level 17 to 24
+- young bear: level 17 to 18
+- wolf: level 18
+- Apprentice Basil: level 20
+- Apprentice Brak: level 20
+- raised villager: level 20 to 32
+- Supplier Fendrich: level 20
+- tower servant: level 20 to 35
+- great spider: level 21 to 23
+- lioness stalker: level 21 to 23
+- dire wolf: level 22 to 24
+- mist wolf: level 22 to 25
+- slith tar grub: level 22
+- widowmaker: level 22 to 24
+- wild boar: level 22 to 24
+- young black bear: level 22 to 24
+- bear: level 23
+- Companion Spirit: level 24
+- village pet: level 24
+- Animation: level 25
+- grim badger: level 26 to 28
+- enraged farmer: level 27 to 32
+- Feral Spirit: level 27
+- undead farmer: level 27 to 32
+- crazed experiment: level 28
+- Apprentice Buerma: level 30
+- Blacksmith Joharn: level 30
+- enraged villager: level 30
+- Felip Dosier: level 30
+- Ferg Beck: level 30
+- Finnus Sodwin: level 30
+- gnoll mystic: level 30
+- gnoll raider: level 30
+- Greble Blackrock: level 30
+- Grunnie: level 30
+- Jacob: level 30
+- Jebodan: level 30
+- Ling: level 30
+- Manx: level 30
+- Nemo Eastwich: level 30
+- raised pet: level 30
+- Sam: level 30
+- undead shopkeeper: level 30
+- Apprentice Leo: level 35
+- Apprentice Sock: level 35
+- enchanted armor: level 35
+- Jasper Darvar: level 35
+- Krenshaw Quag: level 35
+- Witty Dwarf: level 35
+- griffenne: level 36 to 37
+- Howling Death: level 39
+- Apprentice Wode: level 40
+- Ambassador Do'Nerua: level 45
+- crazed mage: level 45
+- Doobes Assistant: level 45
+- Storinson Darvar: level 45
+- Iron Golem: level 47
+- Blade Swarm: level 49
+- Bim Rintoggle: level 50
+- Jared: level 50
+- Lumat Arlian: level 50
+- Nalis Dorimar: level 50
+- Onil Blanik: level 50
+- Irlynn Poe: level 55
+- Villager: level 57
+- cleric of Rodcet Nife: level 58
+- paladin of Rodcet Nife: level 58
+- Doctor Doobes: level 60
+- Mervol: level 60
+
+## Deathfist Citadel level range on Classic
+Creatures in Deathfist Citadel on Classic are mostly level 29 to 44 (levels 27 to 64 in all), 34 kinds. "Deathfist Citadel: creatures and their levels" lists each.
+
+## Deathfist Citadel: creatures and their levels
+Creatures in Deathfist Citadel on Classic are mostly level 29 to 44 (levels 27 to 64 in all). Each creature and its level:
+
+- pincer scarab: level 27 to 29
+- sand burrower: level 27 to 30
+- desert wraith: level 28 to 35
+- flame hornet: level 29
+- Deathfist champion: level 31 to 35
+- Deathfist cleric: level 31 to 35
+- Deathfist rider: level 31 to 33
+- rock spider: level 32 to 33
+- sand rider: level 32 to 33
+- scorpion: level 32 to 33
+- shredder scarab: level 32 to 35
+- tainted mummy: level 33 to 34
+- Deathfist trader: level 36
+- fallen mummy: level 36 to 38
+- Deathfist Fire Weaver: level 37
+- Deathfist slayer: level 37 to 39
+- fire drake: level 37 to 39
+- giant scarab beetle: level 37
+- stone spider: level 37 to 39
+- whiptail scorpion: level 37 to 38
+- Deathfist prophet: level 38 to 39
+- Deathfist reaver: level 38 to 40
+- scorched spirit: level 38 to 40
+- Tarlin's agent: level 40
+- pox griffon: level 42 to 45
+- singetail scorpion: level 43 to 44
+- torrid drake: level 43 to 45
+- Zabu: level 43
+- crag spider: level 44 to 45
+- Golgareht: level 44
+- Slayer K'zhar: level 44
+- Portal of Tallon: level 60
+- Zek troop: level 63
+- Zek Sergeant: level 64
+
+## Deathfist Forge level range on Classic
+Creatures in Deathfist Forge on Classic are mostly level 23 to 38 (levels 21 to 50 in all), 38 kinds. "Deathfist Forge: creatures and their levels" lists each.
+
+## Deathfist Forge: creatures and their levels
+Creatures in Deathfist Forge on Classic are mostly level 23 to 38 (levels 21 to 50 in all). Each creature and its level:
+
+- cinder hornet: level 21 to 25
+- crypt mummy: level 21
+- death rattler: level 22 to 25
+- great spider: level 22 to 23
+- sand worm: level 22 to 24
+- dire wolf: level 23 to 24
+- scarab: level 23 to 24
+- widowmaker: level 23 to 24
+- pincer scarab: level 26 to 29
+- black bear: level 27 to 29
+- Deathfist myrmidon: level 27 to 30
+- Deathfist priest: level 27 to 30
+- dune mummy: level 27
+- heart spider: level 27 to 29
+- sand burrower: level 27 to 30
+- warthog: level 27 to 30
+- flame hornet: level 28 to 30
+- saltwater crocodile: level 28
+- young scorpion: level 28
+- Tarlin: level 30
+- Deathfist lookout: level 31
+- shredder scarab: level 31 to 35
+- Deathfist champion: level 32 to 33
+- Deathfist cleric: level 32 to 33
+- rock spider: level 32 to 33
+- scorpion: level 32 to 33
+- Urtwar: level 33
+- green slime: level 34
+- shadow wolf: level 35
+- stone spider: level 36 to 39
+- fire drake: level 37 to 39
+- night wolf: level 37
+- griffenne: level 38
+- whiptail scorpion: level 38 to 39
+- Orish Thulon: level 40
+- golem of fear: level 42
+- green jelly: level 42
+- Tilmiraen: level 50
+
+## Deathfist Horde level range on Classic
+Creatures in Deathfist Horde on Classic are mostly level 38 to 48 (levels 37 to 50 in all), 27 kinds. "Deathfist Horde: creatures and their levels" lists each.
+
+## Deathfist Horde: creatures and their levels
+Creatures in Deathfist Horde on Classic are mostly level 38 to 48 (levels 37 to 50 in all). Each creature and its level:
+
+- fire drake: level 37 to 39
+- griffenne: level 37 to 40
+- Deathfist mercenary: level 38 to 40
+- Deathfist prophet: level 38 to 41
+- Deathfist reaver: level 38 to 40
+- night wolf: level 38 to 40
+- spineback: level 38
+- green goo: level 39 to 40
+- stone spider: level 39
+- jade drake: level 40 to 42
+- singetail scorpion: level 41 to 45
+- worg: level 41 to 43
+- torrid drake: level 42 to 45
+- crag spider: level 43 to 46
+- pox griffon: level 43 to 45
+- Basher Kruga: level 44
+- ebon great bear: level 44
+- Duke Famin: level 45
+- Yrin Croto: level 45
+- plague griffon: level 46 to 49
+- skeletal watchman: level 46 to 49
+- Grug Ironhead: level 47
+- calescent ant: level 48 to 49
+- emerald drake: level 48
+- inferno drake: level 48 to 49
+- dire worg: level 50
+- Ser Thesrick: level 50
+
+## Desert Hate level range on Classic
+Creatures in Desert Hate on Classic are mostly level 34 to 48 (levels 31 to 51 in all), 31 kinds. "Desert Hate: creatures and their levels" lists each.
+
+## Desert Hate: creatures and their levels
+Creatures in Desert Hate on Classic are mostly level 34 to 48 (levels 31 to 51 in all). Each creature and its level:
+
+- scorpion: level 31 to 33
+- rock spider: level 32 to 34
+- shredder scarab: level 32 to 34
+- shadow wolf: level 35
+- Deathfist slayer: level 37 to 40
+- fire drake: level 37 to 39
+- lioness matriarch: level 37 to 40
+- night wolf: level 37 to 40
+- stone spider: level 37 to 40
+- whiptail scorpion: level 37 to 40
+- Deathfist prophet: level 38 to 40
+- Deathfist reaver: level 38 to 40
+- green goo: level 38 to 40
+- griffenne: level 39 to 40
+- spineback: level 39 to 40
+- ebon great bear: level 41 to 42
+- green jelly: level 41 to 42
+- griffon: level 41
+- Ironclaw: level 41
+- singetail scorpion: level 41 to 46
+- worg: level 41 to 42
+- torrid drake: level 42 to 44
+- pox griffon: level 43 to 45
+- ancient protector: level 44
+- crag spider: level 44 to 45
+- arachnalith: level 48 to 50
+- inferno drake: level 48
+- Rian Johns: level 48
+- dire worg: level 50
+- emerald drake: level 50
+- plague griffon: level 51
+
+## Dinbak level range on Classic
+Creatures in Dinbak on Classic are mostly level 34 to 45 (levels 30 to 47 in all), 18 kinds. "Dinbak: creatures and their levels" lists each.
+
+## Dinbak: creatures and their levels
+Creatures in Dinbak on Classic are mostly level 34 to 45 (levels 30 to 47 in all). Each creature and its level:
+
+- gatorwere: level 30 to 33
+- red ant carpenter: level 33 to 36
+- Julian: level 34
+- spineback: level 37 to 38
+- black drake: level 40 to 43
+- The Bone Crusher: level 40
+- griffon: level 41 to 42
+- shadow panther: level 41 to 47
+- Tae Ew crusader: level 41 to 44
+- Tae Ew devastator: level 41 to 44
+- night griffon: level 42 to 45
+- Tae Ew hierophant: level 42 to 44
+- deadwood: level 44
+- Champion Skark: level 45
+- chaos hound: level 45 to 46
+- Hierophant Thresh: level 45
+- Hulthu the Dark: level 45
+- Urthax Fleshrend: level 45
+
+## Diren Village level range on Classic
+Creatures in Diren Village on Classic are mostly level 9 to 32 (levels 1 to 63 in all), 81 kinds. "Diren Village: creatures and their levels" lists each.
+
+## Diren Village: creatures and their levels
+Creatures in Diren Village on Classic are mostly level 9 to 32 (levels 1 to 63 in all). Each creature and its level:
+
+- grass snake: level 1
+- arctic spider: level 2 to 19
+- spiderling: level 3
+- young spider: level 4
+- fire beetle: level 5
+- diseased rat: level 6
+- spider: level 6
+- tree snake: level 6
+- rabid badger: level 7
+- giant rat: level 8
+- bixie: level 9
+- large badger: level 9
+- lightning bug: level 9
+- moss snake: level 9
+- owl: level 9
+- barbarian slave: level 10 to 20
+- Freezeblood Alchemist: level 10
+- Freezeblood Sapper: level 10
+- frosteye lurker: level 10
+- Goblin Alchemist: level 10
+- Kre MacFenry: level 10
+- Lendra Hesser: level 10
+- Frosteye Cleric: level 11
+- frosteye marauder: level 11
+- snow leopard cub: level 12 to 14
+- frost owl: level 13
+- snow leopard: level 13 to 19
+- Trapmaw: level 14
+- wooly spider: level 14
+- arctic wolf cub: level 16 to 19
+- ancient owl: level 17 to 19
+- Feral Spirit: level 17 to 24
+- freezefang spider: level 17 to 24
+- Grizglurg: level 17
+- Blacksmith Lars: level 20
+- Firemaster Drumm: level 20
+- Grocer Duken: level 20
+- Karyn Dunlap: level 20
+- salmon: level 20
+- Sven Junsen: level 20
+- Yarn Molsen: level 20
+- arctic wolf: level 22 to 23
+- frost leopard: level 22 to 24
+- frosteye alarmist: level 22 to 60
+- frosteye fisherman: level 22
+- frosteye raider: level 22 to 23
+- frosteye scout: level 22 to 23
+- mist wolf: level 22 to 24
+- snow bat: level 22 to 24
+- frosteye templar: level 23 to 24
+- frosteye slayer: level 25
+- frosteye warlock: level 25
+- Raftmaster Mangresh: level 25
+- Commander Grimdar: level 27
+- Kindred Spirit: level 27
+- Patriarch Krumies: level 27
+- Taskmaster Kerr: level 27
+- polar bear cub: level 28 to 29
+- Anya Icebrook: level 30
+- Brianne Nadine: level 30
+- Dorrun Hammerfist: level 30
+- Duncan Scott: level 30
+- Genter Tovald: level 30
+- Imager Grummer: level 30
+- Jakai: level 30
+- Pratcher: level 30
+- Shaman Nimbus: level 30
+- Venner Frostpine: level 30
+- white drake: level 30
+- Xiva Cumberlin: level 30
+- frosteye scarecrow: level 32
+- Eli Wolford: level 35
+- Shaman Kerlane: level 35
+- Brenn Raven: level 40
+- Vigilant Spirit: level 47
+- Jarvan Tember: level 50
+- Nuvak McGregor: level 50
+- a disciple: level 60
+- Amber: level 60
+- Dhia Shieldstone: level 60
+- Zarakiel: level 63
+
+## Druid's Watch level range on Classic
+Creatures in Druid's Watch on Classic are mostly level 11 to 42 (levels 1 to 60 in all), 62 kinds. "Druid's Watch: creatures and their levels" lists each.
+
+## Druid's Watch: creatures and their levels
+Creatures in Druid's Watch on Classic are mostly level 11 to 42 (levels 1 to 60 in all). Each creature and its level:
+
+- grass snake: level 1
+- rabid bat: level 2
+- spiderling: level 2
+- tree snake: level 4 to 5
+- grim rat: level 8
+- saurianflies: level 8
+- widow spiderling: level 8
+- black wolf cub: level 11 to 12
+- tree viper: level 11 to 14
+- black widow: level 12
+- harvaster ant: level 12
+- young wolf: level 13 to 15
+- giant beetle: level 14 to 15
+- wyrmflies: level 14 to 15
+- giant spider: level 15
+- wolf rat: level 15
+- black wolf: level 16
+- large kingsnake: level 16 to 17
+- tarantula: level 16
+- dire rat: level 17 to 19
+- giant widow: level 18
+- huge beetle: level 18 to 20
+- tamed boar: level 18
+- Farny the Woodcutter: level 20
+- Goretusk the Boar: level 20
+- widowmaker: level 21
+- young black bear: level 21
+- great spider: level 22 to 23
+- fright wolf: level 27 to 28
+- ghost: level 27 to 28
+- golden bear: level 27
+- greater ghast: level 27
+- restless: level 27
+- silvermist wolf: level 27 to 30
+- zombie: level 27
+- black bear: level 28 to 30
+- Darkhart: level 28
+- spectre: level 28
+- Farmer Moegar: level 30
+- heart spider: level 30
+- green slime: level 31
+- griffawn: level 31 to 32
+- orc cleric: level 31
+- orc warrior: level 31
+- razorback: level 31 to 32
+- shadow wolf: level 31 to 33
+- Gogra: level 33
+- Grave Digger Joe: level 36
+- green goo: level 38 to 40
+- griffenne: level 39 to 40
+- spineback: level 39 to 40
+- Demetricus Olious: level 40
+- wraith: level 40
+- green jelly: level 41 to 42
+- griffon: level 41 to 43
+- hexbone: level 41 to 42
+- jade drake: level 41 to 42
+- worg: level 41
+- ebon great bear: level 42 to 43
+- Bolash daemon: level 60
+- Exemplar Alesthenies: level 60
+- Inquiladius Expica: level 60
+
+## Dshinn's Redoubt level range on Classic
+Creatures in Dshinn's Redoubt on Classic are mostly level 38 to 60 (levels 31 to 62 in all), 59 kinds. "Dshinn's Redoubt: creatures and their levels" lists each.
+
+## Dshinn's Redoubt: creatures and their levels
+Creatures in Dshinn's Redoubt on Classic are mostly level 38 to 60 (levels 31 to 62 in all). Each creature and its level:
+
+- griffawn: level 31 to 33
+- lioness matriarch: level 34 to 35
+- razorback: level 34
+- shadow wolf: level 34
+- green slime: level 36
+- griffenne: level 37 to 40
+- green goo: level 38 to 40
+- spectral minion: level 39
+- night wolf: level 40
+- spineback: level 40
+- ebon great bear: level 41 to 42
+- griffon: level 41 to 45
+- house dshinn cleric: level 42 to 45
+- house dshinn knight: level 42 to 43
+- torrid drake: level 42 to 44
+- crag spider: level 43 to 44
+- dshinn necromancer: level 43
+- house dshinn ritualist: level 43
+- pox griffon: level 43 to 45
+- singetail scorpion: level 43 to 46
+- rabid great bear: level 44 to 45
+- inferno drake: level 47 to 49
+- emerald drake: level 48 to 51
+- arachnalith: level 49 to 51
+- dire worg: level 49 to 51
+- plague griffon: level 49 to 51
+- Amanda Johns: level 50
+- Jenni Johnson: level 50
+- Jimmy Johns: level 50
+- Scotty Lear: level 50
+- Timmy Johns: level 50
+- lightning eel: level 51
+- skeletal hound: level 53
+- Brandon Lear: level 54
+- Fido: level 54
+- Rex: level 54
+- Heather Johns: level 55
+- Jenny Black: level 55
+- Jonny Lear: level 55
+- Karne Johns: level 55
+- Ken Black: level 55
+- Krystal Lear: level 55
+- Scout Hindtoes: level 55
+- Scout Sandthistle: level 55
+- Scout Wisen: level 55
+- Shanda Lear: level 55
+- skeletal blacksmith: level 55
+- skeletal smithy: level 55
+- Tommy Lear: level 57
+- infected wolverine: level 60
+- Lerod Damonus: level 60
+- Mecei Lostaud: level 60
+- Osrad Martanius: level 60
+- Ustelum Devoy: level 60
+- Yarn Blackport: level 60
+- forsaken soul: level 61
+- lost soul: level 61
+- wandering soul: level 61
+- Master: level 62
+
+## Elemental Towers level range on Classic
+Creatures in Elemental Towers on Classic are mostly level 33 to 50 (levels 28 to 63 in all), 32 kinds. "Elemental Towers: creatures and their levels" lists each.
+
+## Elemental Towers: creatures and their levels
+Creatures in Elemental Towers on Classic are mostly level 33 to 50 (levels 28 to 63 in all). Each creature and its level:
+
+- flame hornet: level 28
+- pincer scarab: level 28
+- sand burrower: level 29
+- shredder scarab: level 32 to 33
+- desert wraith: level 33
+- rock spider: level 33
+- sand rider: level 33
+- scorpion: level 33
+- tainted mummy: level 33
+- fire drake: level 37 to 39
+- stone spider: level 37 to 39
+- whiptail scorpion: level 37 to 39
+- scorched spirit: level 38
+- Earth Elemental: level 42 to 43
+- Fire Elemental: level 42
+- flame elemental: level 42
+- pox griffon: level 42 to 44
+- rock elemental: level 42
+- wind elemental: level 42
+- crag spider: level 43
+- crag titan: level 44 to 45
+- cyclone behemoth: level 44 to 45
+- lava titan: level 44 to 45
+- elemental mage: level 45
+- Malitor Weatherskin: level 50
+- Spirit of Lythorian: level 50
+- Spirit of Marjellen: level 50
+- Spirit of Zellon: level 50
+- rune dervish: level 56
+- Magi'Kot: level 60
+- terran caretaker: level 60
+- Vylinnuza of the Tide: level 63
+
+## Elephant Graveyard level range on Classic
+Creatures in Elephant Graveyard on Classic are mostly level 41 to 61 (levels 36 to 66 in all), 38 kinds. "Elephant Graveyard: creatures and their levels" lists each.
+
+## Elephant Graveyard: creatures and their levels
+Creatures in Elephant Graveyard on Classic are mostly level 41 to 61 (levels 36 to 66 in all). Each creature and its level:
+
+- spineback: level 36 to 38
+- bull elephant: level 37 to 38
+- griffenne: level 37 to 39
+- black drake: level 41 to 44
+- griffon: level 41 to 44
+- hollow: level 41 to 44
+- night griffon: level 41 to 44
+- shadow panther: level 41 to 44
+- Tae Ew crusader: level 41 to 44
+- Tae Ew devastator: level 41 to 44
+- ancient sawtusk: level 42 to 54
+- centaur warder: level 42 to 44
+- great werelion: level 42 to 44
+- shade: level 42 to 45
+- shriek: level 42 to 45
+- Tae Ew hierophant: level 42 to 44
+- werebear: level 42 to 44
+- centaur elder: level 43 to 45
+- shadowisp: level 43
+- shadowwisp: level 43 to 45
+- arachnalith: level 46 to 47
+- Archaeologist Duggan: level 50
+- hill giant: level 50
+- dragon worshipper: level 53
+- Pamus Magemell: level 53
+- flesh trampler: level 57
+- giant skeleton: level 57
+- Siliskor: level 57
+- bone hunter: level 58 to 59
+- evil eye: level 58
+- Bolash daemon: level 60
+- child of Xrag: level 60 to 64
+- gelatinous cube: level 60
+- Sphere of Annihilation: level 60 to 62
+- sphere of annihilation: level 60 to 63
+- pariah of Xrag: level 61 to 64
+- lost centaur: level 62
+- Overlord Xrag: level 66
+
+## Eternal Desert level range on Classic
+Creatures in Eternal Desert on Classic are mostly level 38 to 50 (levels 33 to 60 in all), 33 kinds. "Eternal Desert: creatures and their levels" lists each.
+
+## Eternal Desert: creatures and their levels
+Creatures in Eternal Desert on Classic are mostly level 38 to 50 (levels 33 to 60 in all). Each creature and its level:
+
+- rock spider: level 33
+- fire drake: level 37 to 40
+- stone spider: level 37 to 40
+- whiptail scorpion: level 37 to 39
+- Deathfist mercenary: level 38 to 40
+- Deathfist prophet: level 38 to 40
+- Deathfist reaver: level 38 to 40
+- pox griffon: level 41 to 45
+- singetail scorpion: level 41 to 45
+- crag spider: level 42 to 45
+- torrid drake: level 42 to 45
+- singletail scorpion: level 44
+- Taksehir ranger: level 44
+- Taksehir scout: level 44
+- Taksehir wizard: level 44
+- Monk Harmon: level 45
+- Monk Sunwhisper: level 45
+- Taksehir cleric: level 45
+- Taksehir warrior: level 45
+- calescent ant: level 48
+- plague griffon: level 48 to 50
+- inferno drake: level 49 to 50
+- Broyce Sandstalker: level 50
+- Elimandared: level 50
+- Joyce Sandstalker: level 50
+- Poisonweaver: level 50
+- Royce Sandstalker: level 50
+- Terrorantula: level 50
+- Yulil Ashebrooke: level 50
+- corroded clockwork: level 51 to 53
+- Tubrenzalana: level 52
+- sky guardian: level 60
+- Sky Portal: level 60
+
+## Fayspire level range on Classic
+Creatures in Fayspire on Classic are mostly level 2 to 50 (levels 1 to 65 in all), 201 kinds. "Fayspire: creatures and their levels" lists each.
+
+## Fayspire: creatures and their levels
+Creatures in Fayspire on Classic are mostly level 2 to 50 (levels 1 to 65 in all). Each creature and its level:
+
+- Aros'Thalinor, I: level 1
+- Aros'Thalinor, II: level 1
+- bat: level 1 to 4
+- emberflies: level 1 to 5
+- fireflies: level 1 to 4
+- grass snake: level 1 to 4
+- grass viper: level 1 to 4
+- hatchling: level 1 to 4
+- hatebone lackey: level 1 to 2
+- hatebone pawn: level 1
+- large rat: level 1 to 4
+- rabid bat: level 1 to 4
+- rat: level 1 to 4
+- signpost: level 1
+- sparkflies: level 1 to 4
+- spiderling: level 1 to 4
+- The Sands of Elddar: level 1
+- orc pawn: level 2
+- hatebone orc: level 3 to 6
+- hatebone ritualist: level 3 to 5
+- hatebone ruffian: level 3
+- tree snake: level 3 to 5
+- hatebone matron: level 4
+- hatebone mystic: level 4 to 8
+- hatebone oracle: level 4 to 6
+- hatebone scout: level 4
+- hatebone warrior: level 4 to 6
+- spider: level 4
+- diseased rat: level 5
+- emberfly swarm: level 5
+- firefly swarm: level 5
+- hatebone taskmaster: level 5
+- large bat: level 6
+- Grethmyrk the Shade: level 7
+- hatebone spiritist: level 7
+- large spider: level 7
+- moss snake: level 7
+- orc burglar: level 7
+- orc lockpicker: level 7 to 8
+- orc spiritist: level 7 to 8
+- hatebone thief: level 8
+- widow spiderling: level 8
+- giant fay serpent: level 10
+- orc witchdoctor: level 10
+- orc wizard: level 10
+- Pestilence Rat: level 10
+- hatebone guardian: level 11 to 12
+- orc arsonist: level 11
+- orc chemist: level 12
+- Warlord Blamot: level 13
+- Blacksmith Fellowith: level 15
+- Blacksmith Silverspear: level 15
+- Filiail Sinthios: level 15
+- Student Pinen: level 15
+- Fisherman Brinton: level 20
+- Fisherman Thorgon: level 20
+- Arion Redmoon: level 25
+- Earth Elemental: level 29
+- Stone Golem: level 29
+- Animation: level 30
+- Adrwyiel Niteshyre: level 35
+- Aemilia: level 35
+- Angelith Silvosin: level 35
+- Archer Straightshot: level 35
+- Arlin Arrowcrafter: level 35
+- Arnanun Redsun: level 35
+- Ayerin Lifespring: level 35
+- Bellia Silkspinner: level 35
+- Bendilla Sorintal: level 35
+- Betilinidi Lakebreeze: level 35
+- Crystin Mistwelder: level 35
+- Dalin Felewell: level 35
+- Dolby: level 35
+- Earom Silverwand: level 35
+- Eleran Greenwater: level 35
+- Erlin Fargrove: level 35
+- Feldar Brightdawn: level 35
+- Felethrin Sorintal: level 35
+- Felithar Treewalker: level 35
+- Fellorn Farspire: level 35
+- Fiera Greenwater: level 35
+- Ghelwin Lightweaver: level 35
+- Gwailen Starmorrow: level 35
+- Hilial Landstrider: level 35
+- Johandar Elthiron: level 35
+- Klyin Pinebramble: level 35
+
+- Kyliliar Caelael: level 35
+- Kyrini Treebreeze: level 35
+- Laranil Treewalker: level 35
+- Larilia Greenwater: level 35
+- Lilayna Moondancer: level 35
+- Liliya Graysong: level 35
+- Limiri Sinthios: level 35
+- Loriliun Lysaria: level 35
+- Lutherian Dawnsinger: level 35
+- Minister Illithar: level 35
+- Mistrin Silyor: level 35
+- Ninnozip Porter: level 35
+- Piddixdon Porter: level 35
+- Pothlin Navellyan: level 35
+- Priestess Lorithial: level 35
+- Professor Blacklake: level 35
+- Professor Earthbearer: level 35
+- Professor Skysign: level 35
+- Rolethan Arvelinan: level 35
+- Sabila Farlake: level 35
+- Salithal Grassweave: level 35
+- Selia Fargrove: level 35
+- Selin Mistwelder: level 35
+- Sisya Starglimmer: level 35
+- Solanialor Fiwyll: level 35
+- Teleni Treestrider: level 35
+- Thelon Mistwelder: level 35
+- Trulan: level 35
+- Vaelan Wyndsorrow: level 35
+- Venathorn: level 35
+- Waysender Carowyn: level 35
+- Waysender Dewglimmer: level 35
+- Waysender Pellos: level 35
+- Waysender Puffcap: level 35
+- Waysender Skyweaver: level 35
+- Yalori Leresenda: level 35
+- Iron Golem: level 39
+- Acolyte Highsun: level 40
+- Acolyte Kistlael: level 40
+- Acolyte Lalial: level 40
+- Acolyte Morasend: level 40
+- Acolyte Rylis: level 40
+- Acolyte Silversong: level 40
+- Archer Kelikor: level 40
+- Archer Lathelor: level 40
+- Archer Lyndellor: level 40
+- Arelon Evergreen: level 40
+- Blademaster Orcflayer: level 40
+- Crusader Brightarrow: level 40
+- Crusader Corrasi: level 40
+- Crusader Crylesti: level 40
+- Crusader Eventide: level 40
+- Crusader Kalinon: level 40
+- Crusader Katrion: level 40
+- Crusader Nelinal: level 40
+- Crusader Quelinos: level 40
+- Crusader Ranthilon: level 40
+- Crusader Ritilar: level 40
+- Crusader Rolinan: level 40
+- Crusader Silversword: level 40
+- Felthion Lightleaf: level 40
+- Guardian Anaric: level 40
+- Guardian Crytil: level 40
+- Guardian Elilnalior: level 40
+- Guardian Feywind: level 40
+- Guardian Kisalin: level 40
+- Guardian Lannalin: level 40
+- Guardian Leafcatcher: level 40
+- Guardian Lightsteel: level 40
+- Guardian Lithdithran: level 40
+- Guardian Lovanishin: level 40
+- Guardian Moongazer: level 40
+- Guardian Nimathil: level 40
+- Guardian Sorithil: level 40
+- Guardian Springcaller: level 40
+- Guardian Stargazer: level 40
+- Guardian Thistlethorn: level 40
+- Guardian Whitebrook: level 40
+- Itheria Silverwind: level 40
+- Lirinia Starfire: level 40
+
+- Priest Elgares: level 40
+- Priest Lighthand: level 40
+- Ralisal Treeglow: level 40
+- Sir Arastor Lythilar: level 40
+- Vaelma Starbolt: level 40
+- Warder Bladecaller: level 40
+- Warder Skydancer: level 40
+- Warder Whitewater: level 40
+- Aalean Marcum: level 50
+- Casalandria Lyssia: level 50
+- Dawnseer Mistwelder: level 50
+- Eben Everspring: level 50
+- Equipment Dyer: level 50
+- Eterin Nitegazer: level 50
+- Fethinar Silspin: level 50
+- Helisia Thorncarver: level 50
+- Laurentha: level 50
+- Lyriam Kaelean: level 50
+- Lythen Trueshot: level 50
+- Pet Groomer: level 50
+- Scout Greenbranch: level 50
+- Silnea Aesiowe: level 50
+- Sir Lothwin Galiel: level 50
+- Tearis Thex: level 50
+- Tessarina Starshimmer: level 50
+- Torenia Eaglesong: level 50
+- Weapon Enchanter: level 50
+- Gelledyn: level 60
+- Mercenary Recruitment: level 60
+- Thalioren Vaerwyn: level 60
+- Hunter Vaeril: level 62
+- Lirael Fernshade: level 62
+- Archer Melodia: level 63
+- Maryalla Everspring: level 63
+- Hunter Lyraeth: level 65
+
+## Fayspire Gate level range on Classic
+Creatures in Fayspire Gate on Classic are mostly level 3 to 33 (levels 1 to 65 in all), 52 kinds. "Fayspire Gate: creatures and their levels" lists each.
+
+## Fayspire Gate: creatures and their levels
+Creatures in Fayspire Gate on Classic are mostly level 3 to 33 (levels 1 to 65 in all). Each creature and its level:
+
+- bat: level 1
+- emberflies: level 1 to 3
+- hatchling: level 1
+- sparkflies: level 1
+- grass viper: level 2 to 3
+- rat: level 2 to 3
+- large rat: level 3
+- spiderling: level 3
+- shalebone wolf: level 9
+- giant spider: level 13 to 15
+- giant beetle: level 14
+- wolf rat: level 14 to 15
+- young wolf: level 14 to 15
+- blue-ribboned snake: level 15
+- brown bear cub: level 15
+- brown recluse: level 15
+- dwarven artisan: level 15
+- dwarven mason: level 15
+- elven artisan: level 15
+- elven mariner: level 15
+- elven mason: level 15
+- snow leopard cub: level 15
+- undead soldier: level 16 to 20
+- wolf: level 16 to 20
+- ancient owl: level 17 to 18
+- huge beetle: level 17 to 20
+- timber wolf: level 17 to 19
+- arctic wolf cub: level 18 to 20
+- Decaying Guardian: level 18
+- young lioness: level 18 to 19
+- grave rat: level 19 to 20
+- dire rat: level 20
+- large kingsnake: level 20
+- Overseer Evief: level 20
+- snow leopard: level 20
+- tarantula: level 20
+- undead war beast: level 20 to 22
+- frost leopard: level 21 to 22
+- mist wolf: level 21 to 22
+- lioness stalker: level 22
+- Thailav D`yal: level 22
+- Proudfeather: level 27
+- lake stalker: level 28
+- Niktuu: level 33
+- Tonshi: level 34
+- Elder Beaker: level 44
+- Elder Treely: level 44
+- Whitefeather: level 45
+- Arctic Adept: level 62
+- Assistant Madock: level 63
+- Master Brothwick: level 63
+- ravenous bear: level 65
+
+## Ferran's Hope level range on Classic
+Creatures in Ferran's Hope on Classic are mostly level 29 to 42 (levels 27 to 43 in all), 33 kinds. "Ferran's Hope: creatures and their levels" lists each.
+
+## Ferran's Hope: creatures and their levels
+Creatures in Ferran's Hope on Classic are mostly level 29 to 42 (levels 27 to 43 in all). Each creature and its level:
+
+- black bear: level 27 to 29
+- heart spider: level 27 to 29
+- warthog: level 27 to 29
+- wererat: level 30 to 38
+- shredder scarab: level 31 to 34
+- rock spider: level 32 to 35
+- scorpion: level 32 to 34
+- Hawkblade mercenary: level 33
+- razorback: level 33
+- green slime: level 34 to 35
+- shadow wolf: level 34 to 35
+- griffawn: level 35
+- Blacktongue disciple: level 37 to 40
+- Blacktongue Ravager: level 37
+- night wolf: level 37 to 40
+- whiptail scorpion: level 37 to 40
+- Blacktongue apprenctice: level 38 to 39
+- Blacktongue apprentice: level 38 to 40
+- green goo: level 38 to 40
+- griffenne: level 38 to 39
+- lioness matriarch: level 38 to 39
+- Blacktongue orc: level 39 to 42
+- spineback: level 39 to 40
+- stone spider: level 39
+- Vigilant Spirit: level 39
+- Tarlin's agent: level 40
+- ebon great bear: level 41 to 42
+- green jelly: level 41 to 43
+- griffon: level 41 to 42
+- jade drake: level 41 to 43
+- worg: level 41
+- Blacktongue: level 42
+- Blacktongue agent: level 42
+
+## Forkwatch level range on Classic
+Creatures in Forkwatch on Classic are mostly level 17 to 50 (levels 2 to 65 in all), 77 kinds. "Forkwatch: creatures and their levels" lists each.
+
+## Forkwatch: creatures and their levels
+Creatures in Forkwatch on Classic are mostly level 17 to 50 (levels 2 to 65 in all). Each creature and its level:
+
+- Fisherman Tomlin: level 2
+- golem statue: level 2
+- Helda Suncharmer: level 2
+- Kratos Suncharmer: level 2
+- Nikoli Suncharmer: level 2
+- Coachwoman Holly: level 10
+- Zara Blacksheaf: level 14
+- wolf: level 16 to 19
+- huge wasp: level 17 to 19
+- large kingsnake: level 17 to 18
+- lavacrawler: level 17 to 19
+- young bear: level 17 to 19
+- boar: level 18 to 19
+- Barnaby Priceton: level 20
+- Dedra Klasp: level 20
+- Greta Priceton: level 20
+- Mahria Beam: level 20
+- Phillip Volgon: level 20
+- Sondereel Fisherman: level 20
+- Sunny Jim: level 20
+- flame hornet: level 26 to 29
+- silvermist wolf: level 26 to 29
+- Air Elementalkin: level 27
+- warthog: level 27 to 29
+- darkbone skeleton: level 28
+- savanna lion: level 28
+- Alanaxia: level 30
+- Brother Halagard: level 30
+- Grocer Fern: level 30
+- Russ Wilson: level 30
+- griffawn: level 31 to 33
+- darkbone: level 33
+- lionwere: level 33 to 36
+- rabid black bear: level 34
+- Blacksmith Steen: level 35
+- Scout Garsend: level 35
+- Scout Joldesh: level 35
+- Traveler Holmgren: level 35
+- wolfwere: level 36 to 40
+- great bear: level 38
+- griffenne: level 38 to 40
+- spineback: level 38 to 40
+- green goo: level 40 to 41
+- night wolf: level 40
+- barrow cultist: level 41 to 43
+- griffon: level 41 to 43
+- barrow ghoul: level 44
+- bile rat: level 44
+- barrow ghast: level 45
+- Cultist Akuion: level 45
+- ebon great bear: level 45
+- Forkwatch Force: level 45
+- green jelly: level 45
+- Lothaxe: level 45
+- rabid great bear: level 45
+- Amandon: level 46
+- ghoul reaver: level 46
+- Iron Golem: level 47
+- Lothaxae: level 47
+- Arios the Battered: level 50
+- Bridgekeeper Aldos: level 50
+- Burgomaster Delvin: level 50
+- Caravan Master Glen: level 50
+- Corindas: level 50
+- Elowyn Dawnspring: level 50
+- Erilous Skypyre: level 50
+- Gertrude Ross: level 50
+- Katerina Suncharmer: level 50
+- Maxwell Reiger: level 50
+- Seargent Strugol: level 50
+- Sir Arik Lightfire: level 50
+- Stub: level 50
+- Thenon the Wise: level 50
+- Thumgrin Stoutshield: level 50
+- Wrenwise: level 50
+- Acolyte Jelef: level 60
+- Ionza Oschba: level 65
+
+## Fort Alliance level range on Classic
+Creatures in Fort Alliance on Classic are mostly level 35 to 48 (levels 32 to 60 in all), 28 kinds. "Fort Alliance: creatures and their levels" lists each.
+
+## Fort Alliance: creatures and their levels
+Creatures in Fort Alliance on Classic are mostly level 35 to 48 (levels 32 to 60 in all). Each creature and its level:
+
+- elephant: level 32
+- lion patriarch: level 32
+- razorback: level 32 to 33
+- Archeologist Tanner: level 35
+- Razgut reaver: level 35 to 45
+- Trizzia Newmane: level 35
+- bearwere: level 36 to 38
+- centaur warder: level 36
+- spineback: level 36 to 40
+- bull elephant: level 37 to 38
+- griffenne: level 37 to 40
+- lionwere: level 37 to 40
+- shadowwisp: level 38
+- gnoll: level 40
+- Razgut shaman: level 40 to 45
+- defiled mummy: level 41 to 43
+- ancient sawtusk: level 42 to 44
+- centaur elder: level 42
+- shadow wisp: level 42 to 45
+- warboar: level 43
+- hill giant: level 44 to 48
+- Razgut warrior: level 45
+- singetail scorpion: level 45
+- arachnalith: level 47 to 48
+- Commander Romar: level 50
+- master centaur: level 50
+- reaver gnoll: level 50
+- Deathknight Halik: level 60
+
+## Freeport level range on Classic
+Creatures in Freeport on Classic are mostly level 1 to 60 (levels 1 to 80 in all), 271 kinds. "Freeport: creatures and their levels" lists each.
+
+## Freeport: creatures and their levels
+Creatures in Freeport on Classic are mostly level 1 to 60 (levels 1 to 80 in all). Each creature and its level:
+
+- A dusty tome: level 1
+- a loose rock: level 1
+- ant: level 1
+- bat: level 1
+- beetle: level 1
+- Board of Memories: level 1
+- Bolash Bats: level 1
+- Bug Finder Leaderboard: level 1
+- chest: level 1
+- Christmas Tree: level 1
+- city cat: level 1
+- coffin: level 1
+- damselflies: level 1
+- Deathfist runt: level 1 to 3
+- Duel Tournament Board: level 1
+- glittering chest: level 1
+- grass snake: level 1
+- Hardcore Leaderboard: level 1
+- Hardlin: level 1
+- hatchling: level 1 to 2
+- Idea Contributors: level 1
+- lost and found chest: level 1
+- magpie: level 1
+- Memorial of the Fallen: level 1
+- Moogie's Servant: level 1
+- prize chest: level 1
+- Real Estate Listings: level 1
+- scrub snake: level 1 to 3
+- Setham: level 1
+- sign post: level 1
+- signpost: level 1
+- signpost: Midroad: level 1
+- Tchuy: level 1
+- vulture chick: level 1
+- Wage Cage: level 1
+- Wage Cage bars: level 1
+- ant worker: level 2
+- drakeflies: level 2 to 3
+- grass viper: level 2 to 3
+- large rat: level 2 to 3
+- rabid bat: level 2 to 3
+- scavenger: level 2 to 3
+- spiderling: level 2 to 3
+- tiger beetle: level 2 to 3
+- crow: level 3
+- dragonflies: level 3 to 6
+- orc pawn: level 3
+- pike: level 3
+- worker ant: level 3
+- borer beetle: level 4 to 6
+- diseased rat: level 4 to 6
+- harvester ant: level 4 to 6
+- large bat: level 4 to 6
+- rook: level 4 to 5
+- spider: level 4 to 6
+- tree snake: level 4 to 6
+- Equipment Dyer: level 5 to 45
+- Gilderman Vanks: level 5
+- highwayman: level 5
+- Ishan Hajij: level 5
+- Kellina: level 5
+- Malsis: level 5
+- Opanheim: level 5
+- orc scout: level 5
+- pestilence rat: level 5 to 7
+- Pet Groomer: level 5 to 60
+- Sivrendesh: level 5
+- vulture: level 5
+- buzzard: level 6 to 9
+- red ant: level 6 to 10
+- wolf cub: level 6 to 10
+- ant soldier: level 7 to 10
+- giant bat: level 7 to 10
+- grim rat: level 7 to 10
+- kingsnake: level 7 to 10
+- large beetle: level 7 to 8
+- large spider: level 7 to 10
+- raven: level 7 to 10
+- saurianflies: level 7 to 10
+- chichan eel: level 8
+- sidewinder: level 8 to 10
+- Skeletal Minion: level 8
+- young rattler: level 8 to 9
+- moss snake: level 9
+- Athera: level 10
+- Davek Malall: level 10
+- Dockmaster Yarnning: level 10
+- Fisherman Trubin: level 10
+- Ghalic Norwood: level 10
+- giant rat: level 10
+- Ilenar Crelwin: level 10
+- Kothsius: level 10
+- mercenary: level 10 to 48
+- mummified servant: level 10
+- Nianfi: level 10
+- Orc Ransacker: level 10
+
+- Peltam The Fish Farmer: level 10
+- Priest of Bertoxxulous: level 10
+- roach: level 10
+- Solenia Freyar: level 10
+- Sparring Dummy: level 10
+- Sparring Dummy x2: level 10
+- Stolfson Krieger: level 10
+- Telina the Dark Witch: level 10
+- Tetha Slaerin: level 10
+- William Corufost: level 10
+- Yindrius: level 10
+- copperhead: level 11
+- fire ant: level 11
+- giant beetle: level 11
+- giant spider: level 11
+- Korpus: level 11
+- wyrmflies: level 11
+- young wolf: level 11
+- Commander Nothard: level 15
+- Dilina McNerian: level 15
+- Onrauld Nothard: level 15
+- Seamster Jonns: level 15
+- Spiritcaller: level 15
+- Unessa Agmar: level 15
+- William Nothard: level 15
+- Baloren: level 20
+- Harbormaster Thand: level 20
+- Holiday Elf: level 20
+- Royce Tilsteran: level 20
+- Vahji Shandun: level 21
+- Animation: level 22
+- Aloj Tilsteran: level 25
+- Iulias Maphesti: level 25
+- Mummified Guardian: level 25
+- Aldan Vas: level 30
+- Blacksmith Coalbrick: level 30
+- compelled shade: level 30
+- drunk patron: level 30
+- Eridus: level 30
+- Foreman Finas: level 30
+- Greddy Oldman: level 30
+- Historian Tsali: level 30
+- Parlin Alstief: level 30
+- Toymaker Tinsel: level 30
+- Trapper Kellay: level 30
+- Tresca Goodmorrow: level 30
+- Falder Malinar: level 31
+- Grimefod Philch: level 31
+- Stone Golem: level 31
+- Eljin Rindain: level 33
+- Agent Wilkenson: level 35
+- Angry Patron: level 35
+- Corious Slaerin: level 35
+- Dame Jill Ranaker: level 35
+- Dravin Slaerin: level 35
+- Eliam Remal: level 35
+- Grindal: level 35
+- Kaldesh Illinor: level 35
+- Lusciar Mekara: level 35
+- Maeyni Do`Traelix: level 35
+- Marona Jofranka: level 35
+- Nefar: level 35
+- Oyuki Sojin: level 35
+- Pa'Trysha Oz'Baern: level 35
+- Rathei Slaerin: level 35
+- Renee Hallsong: level 35
+- Sir Danthor Lusk: level 35
+- Spiritbinder Pluto: level 35
+- Twindle Fizzmop: level 35
+- Waysender Ashgrave: level 35
+- Waysender Sseskal: level 35
+- Mardtirn Poisontongue: level 37
+- Howling Death: level 39
+- Aeric Sparelli: level 40
+- Crying Maiden: level 40
+- Lt. Olikef: level 40
+- Medaesis: level 40
+- Nascien Vladya: level 40
+- Slagbreath: level 40
+- Ambassador Vu'Malik: level 45
+- Azlynn: level 45
+- Draeg Kuthra: level 45
+- Nathiria Selas: level 45
+- Sir Jason Vogelle: level 45
+- Brother Jhalek: level 48
+- orc marauder: level 48
+- Orc Sapper: level 48
+- orc strategist: level 48
+- Sister Falhelm: level 49
+- Blitzen: level 50
+- Comet: level 50
+
+- Cupid: level 50
+- Dancer: level 50
+- Dasher: level 50
+- Donner: level 50
+- Durgrim Oathbreaker: level 50
+- elder orc sapper: level 50
+- Head Engineer Farni: level 50
+- orc seigemaster: level 50
+- Piker Yeovalech: level 50
+- Prancer: level 50
+- Professor Ceryk: level 50
+- Rudolph: level 50
+- Santa Claus: level 50
+- Santa's Sleigh: level 50
+- Scholar Narielle: level 50
+- Sir Ebon Mizer: level 50
+- Skerg: level 50
+- Training Dummy Jib Lv50: level 50
+- Training Dummy Lv50: level 50
+- Training Dummy Zombie Lv50: level 50
+- Vixen: level 50
+- Wealth Manager Kalbor: level 50
+- Weapon Enchanter: level 50
+- Freeport Sailor: level 53
+- Craigwold: level 54
+- Brigand's Henchman: level 55
+- Training Dummy Jib Lv55: level 55
+- Khal Infantry: level 56
+- Khal Templar: level 58
+- Agead: level 60
+- Binder Colessa: level 60
+- Bruce Buffer: level 60
+- Dabrish: level 60
+- Denouncer Alshea: level 60
+- Desert Brigand: level 60
+- Dockmaster Endol: level 60
+- Heroic Dungeons: level 60
+- Heroic Raids: level 60
+- Malethai Crimsonhand: level 60
+- Mercenary Recruitment: level 60
+- Metal Moogie: level 60
+- Metal Moogie V2: level 60
+- Metal Moogie V3: level 60
+- Metal Moogie V4: level 60
+- Metal Moogie V5: level 60
+- Moogie Gearling: level 60
+- Nebur Hael: level 60
+- Necorik the Ghost: level 60
+- PvP Events: level 60
+- Shinlos: level 60
+- Smiling Demon: level 60
+- The Warrior (Freeport): level 60
+- Training Dummy Jib Lv60: level 60
+- Waysender Abodai: level 60
+- assistant recruiter: level 62
+- Gnadriin (Freeport): level 62
+- Hydilla: level 62
+- Khal Cavalry (Freeport): level 62
+- Khal Spy: level 62
+- Rea Nekchev: level 62
+- Recruiter: level 62
+- Severupidus: level 62
+- Training Master: level 62
+- Leftovers: level 64
+- Mini Grinch: level 64
+- Santa Claus of Freeport: level 64
+- The Grinch: level 64
+- Dr. Killian: level 65
+- Grace of the Mother: level 65
+- Gylod Ungrim: level 65
+- Kradesh Du'Klot: level 65
+- Nalzik P`Thek: level 65
+- Rianba Oschba: level 65
+- Servant of Moogie: level 65
+- Shersam Cor: level 65
+- Training Dummy Jib Lv65: level 65
+- Training Dummy Zombie Lv65: level 65
+- Wrath of the Mother: level 65
+- Krilel Cor: level 70
+- Mithaniel Marr: level 70
+- Training Dummy Jib Lv70: level 70
+- Training Dummy Zombie Lv70: level 70
+- Tunare: level 70
+- Mr. Moogie: level 80
+
+## Freezeblood Village level range on Classic
+Creatures in Freezeblood Village on Classic are mostly level 6 to 20 (levels 1 to 50 in all), 59 kinds. "Freezeblood Village: creatures and their levels" lists each.
+
+## Freezeblood Village: creatures and their levels
+Creatures in Freezeblood Village on Classic are mostly level 6 to 20 (levels 1 to 50 in all). Each creature and its level:
+
+- bat: level 1
+- crow: level 2
+- large rat: level 2 to 3
+- rabid bat: level 2
+- spiderling: level 2 to 3
+- dragonflies: level 4
+- diseased rat: level 5 to 6
+- freezeblood goblin: level 6
+- large bat: level 6 to 8
+- spider: level 6
+- tree snake: level 6
+- Freezeblood grunt: level 7 to 13
+- injured polar cub: level 7
+- lightning bug: level 7
+- needlefang spider: level 7 to 8
+- owl: level 7 to 9
+- raven: level 7 to 9
+- ant soldier: level 8
+- bixie: level 8 to 9
+- Freezeblood brawler: level 8
+- Freezeblood shaman: level 8
+- giant bat: level 8
+- large badger: level 8
+- wolf cub: level 8 to 13
+- moss snake: level 9
+- kingsnake: level 10
+- saurianflies: level 10
+- snow crow: level 10
+- arc bugs: level 11
+- frost owl: level 11 to 14
+- giant wasp: level 11
+- wooly spider: level 11 to 14
+- snow leopard cub: level 12 to 14
+- arctic wolf cub: level 13 to 19
+- freezeblood cleric: level 13 to 19
+- Freezeblood mystic: level 13
+- Kindred Spirit: level 13
+- ancient owl: level 17 to 18
+- arctic spider: level 17 to 19
+- Freezeblood fisher: level 17 to 18
+- Freezeblood ratter: level 17
+- freezeblood scout: level 17 to 18
+- ice goblin scout: level 17
+- snow leopard: level 17 to 19
+- Freezeblood berserker: level 18 to 20
+- Freezeblood berzerker: level 18 to 20
+- skeleton: level 18 to 19
+- Freezeblood serf: level 19
+- ice goblin huntress: level 19
+- Frostbite: level 20
+- ice goblin shaman: level 20
+- Tak Frostbiter: level 21
+- John Lightwolf: level 35
+- savage bear: level 45
+- Scratch: level 47
+- Tinder: level 47
+- abominable bear: level 50
+- Bison: level 50
+- Yarn Icefrost: level 50
+
+## Frosteye Valley level range on Classic
+Creatures in Frosteye Valley on Classic are mostly level 3 to 20 (levels 1 to 55 in all), 47 kinds. "Frosteye Valley: creatures and their levels" lists each.
+
+## Frosteye Valley: creatures and their levels
+Creatures in Frosteye Valley on Classic are mostly level 3 to 20 (levels 1 to 55 in all). Each creature and its level:
+
+- bat: level 1
+- magpie: level 1
+- weak spiderling: level 1
+- crow: level 2
+- Parathoir Chest: level 2
+- skeletal dog: level 2
+- snow leopard: level 2
+- spiderling: level 2
+- large rat: level 3
+- rabid bat: level 3
+- Kindred Spirit: level 4 to 17
+- rook: level 4 to 5
+- Freezeblood brawler: level 7 to 10
+- Freezeblood shaman: level 7 to 10
+- giant bat: level 7 to 9
+- needlefang spider: level 7 to 8
+- owl: level 7 to 8
+- raven: level 7 to 8
+- wolf cub: level 7 to 9
+- Freezeblood scavenger: level 8
+- a baby dragon: level 10
+- Guntak: level 10
+- Kurnor: level 10
+- Trukat: level 10
+- frost owl: level 12 to 13
+- snow leopard cub: level 12 to 14
+- wooly spider: level 12 to 15
+- Freezeblood grunt: level 13
+- young wolf: level 13
+- ancient owl: level 17
+- arctic spider: level 17 to 20
+- arctic wolf cub: level 17 to 19
+- Numla: level 17
+- wolf: level 17 to 18
+- artic spider: level 18 to 19
+- Freezeblood berserker: level 18 to 20
+- freezeblood cleric: level 18 to 20
+- Freezeblood mystic: level 18 to 20
+- skeletal wolf: level 18
+- skeleton: level 18
+- Freezeblood warrior: level 20
+- Freezeblood elite: level 21 to 22
+- Freezeblood spiritist: level 21
+- Freezeblood treasurer: level 22
+- Frostmange: level 22
+- Mystic Higik: level 23
+- Enchanter Nanyea: level 55
+
+## Gerntar Mines level range on Classic
+Creatures in Gerntar Mines on Classic are mostly level 35 to 50 (levels 20 to 52 in all), 45 kinds. "Gerntar Mines: creatures and their levels" lists each.
+
+## Gerntar Mines: creatures and their levels
+Creatures in Gerntar Mines on Classic are mostly level 35 to 50 (levels 20 to 52 in all). Each creature and its level:
+
+- Blacksmith Firehammer: level 20
+- mine worker: level 20
+- Kibenza: level 30
+- Deputy Gemdur: level 35
+- Deputy Hardhand: level 35
+- Deputy Redforge: level 35
+- Deputy Sharpeye: level 35
+- Deputy Surefist: level 35
+- Deputy Truefoot: level 35
+- griffon: level 35 to 42
+- griffenne: level 36 to 39
+- spineback: level 36 to 38
+- bull elephant: level 38 to 39
+- darkwisp: level 38
+- Cyrlyrn Stonefist: level 40
+- Dismel Blackfist: level 40
+- Joyan Stonefist: level 40
+- Moser Blackfist: level 40
+- Rustel Minotaur Scout: level 40
+- spirit: level 40
+- Tuire Thunderfire: level 40
+- Rustel Minotaur: level 41 to 43
+- night griffon: level 43
+- Stone Golem: level 44
+- Khelmarak: level 48
+- Bareen Coalcarver: level 50
+- Beigen Darkaxe: level 50
+- Bruun Coalcarver: level 50
+- Degan Frostdagger: level 50
+- Deputy Darkaxe: level 50
+- Foreman Darkaxe: level 50
+- Foreman Rageforce: level 50
+- Foreman Thurderfire: level 50
+- Gatekeeper Furyfoot: level 50
+- Gerntar Twotoes: level 50
+- Head Foreman Zeke: level 50
+- Inspector Blackfist: level 50
+- Inspector Gemfire: level 50
+- Inspector Ragefist: level 50
+- Nickton: level 50
+- Quartermaster Malda: level 50
+- Arifr Beguile: level 52
+- Bribro Mino: level 52
+- Gilthirn Ironhoof: level 52
+- Rustel Elder Bribro: level 52
+
+## Goldfeather Eyrie level range on Classic
+Creatures in Goldfeather Eyrie on Classic are mostly level 6 to 20 (levels 2 to 23 in all), 65 kinds. "Goldfeather Eyrie: creatures and their levels" lists each.
+
+## Goldfeather Eyrie: creatures and their levels
+Creatures in Goldfeather Eyrie on Classic are mostly level 6 to 20 (levels 2 to 23 in all). Each creature and its level:
+
+- drakeflies: level 2
+- crow: level 3
+- spiderling: level 3
+- rat: level 4
+- sparkflies: level 4
+- borer beetle: level 5
+- diseased rat: level 5 to 6
+- dragonflies: level 5 to 6
+- rook: level 5 to 6
+- spider: level 5 to 6
+- spiritfeather aviak: level 5 to 22
+- young spider: level 5 to 6
+- bixie: level 6 to 11
+- large bat: level 6
+- lightning bug: level 6 to 10
+- rabid badger: level 6
+- tree snake: level 6
+- young owl: level 6
+- ant soldier: level 7 to 9
+- large badger: level 7 to 10
+- owl: level 7 to 10
+- raven: level 7 to 8
+- wolf cub: level 7 to 10
+- giant bat: level 8
+- grim rat: level 8 to 10
+- kingsnake: level 8 to 10
+- moss snake: level 9
+- snow crow: level 9
+- giant wasp: level 10 to 11
+- large beetle: level 10
+- arc bugs: level 11
+- copperhead: level 11
+- frost owl: level 11 to 15
+- giant spider: level 11
+- snow leopard cub: level 11 to 15
+- wolf rat: level 11
+- wooly spider: level 11 to 14
+- wyrmflies: level 11
+- freezing gust: level 13 to 14
+- young wolf: level 13 to 15
+- Earth Elementaling: level 15
+- frost elemental: level 15 to 17
+- arctic wolf cub: level 16 to 18
+- large kingsnake: level 16
+- tarantula: level 16 to 18
+- ancient owl: level 17 to 19
+- arctic spider: level 17 to 20
+- huge beetle: level 17 to 18
+- Kindred Spirit: level 17
+- young lioness: level 17 to 19
+- guardian wind: level 18
+- snow leopard: level 18
+- timber wolf: level 18 to 19
+- Bloodmaw: level 19
+- aviak basher: level 20
+- aviak thrasher: level 20
+- aviak warrior: level 20 to 21
+- dire rat: level 20
+- grave rat: level 20
+- Jareth Roanir: level 20
+- strongtalon aviak: level 20 to 21
+- wolf: level 20
+- goldfeather aviak: level 22
+- aviak heirophant: level 23
+- aviak skylord: level 23
+
+## Gramash Ruins level range on Classic
+Creatures in Gramash Ruins on Classic are mostly level 18 to 49 (levels 1 to 50 in all), 33 kinds. "Gramash Ruins: creatures and their levels" lists each.
+
+## Gramash Ruins: creatures and their levels
+Creatures in Gramash Ruins on Classic are mostly level 18 to 49 (levels 1 to 50 in all). Each creature and its level:
+
+- Teleportation Orb: level 1
+- wolf cub: level 10
+- arctic wolf cub: level 15 to 16
+- ancient owl: level 18 to 19
+- freezefang spider: level 18 to 19
+- snow leopard: level 18 to 19
+- arctic wolf: level 23 to 24
+- frost leopard: level 23
+- mist wolf: level 23 to 24
+- snow bat: level 23 to 24
+- black greatbear: level 37 to 38
+- green goo: level 37 to 39
+- griffenne: level 37 to 39
+- night wolf: level 37 to 40
+- spirit: level 38
+- treant: level 38
+- werebear: level 38 to 43
+- wraith: level 38
+- ebon greatbear: level 42 to 44
+- green jelly: level 42 to 44
+- griffon: level 42 to 44
+- worg: level 42 to 44
+- bearwere: level 43
+- shriek: level 43 to 46
+- hexbone: level 44 to 46
+- dire worg: level 46 to 49
+- Apprentice Yavim: level 49
+- Bearcis: level 50
+- Faercis: level 50
+- Faercis' Assistant: level 50
+- Grimm Brellhand: level 50
+- Margun Leafstrider: level 50
+- Radavex Planeswalker: level 50
+
+## Great Waste level range on Classic
+Creatures in Great Waste on Classic are mostly level 33 to 45 (levels 28 to 63 in all), 31 kinds. "Great Waste: creatures and their levels" lists each.
+
+## Great Waste: creatures and their levels
+Creatures in Great Waste on Classic are mostly level 33 to 45 (levels 28 to 63 in all). Each creature and its level:
+
+- pincer scarab: level 28
+- rock spider: level 32 to 33
+- scorpion: level 32 to 33
+- shredder scarab: level 32 to 35
+- desert wraith: level 33
+- sand rider: level 33
+- tainted mummy: level 33
+- stone spider: level 36 to 39
+- whiptail scorpion: level 36 to 39
+- fire drake: level 37 to 39
+- Gykard: level 37
+- fallen mummy: level 38
+- scorched spirit: level 38
+- Tarlin's agent: level 40
+- Drelk Trunkfist: level 41
+- crag spider: level 42 to 43
+- golem of strength: level 42
+- pox griffon: level 42 to 44
+- torrid drake: level 42 to 44
+- defiled mummy: level 43
+- singetail scorpion: level 43 to 44
+- Taksehir ranger: level 43 to 44
+- Taksehir scout: level 43
+- Taksehir wizard: level 43 to 45
+- Taksehir cleric: level 44 to 45
+- Taksehir lookout: level 44
+- Taksehir warrior: level 44 to 45
+- emerald drake: level 46
+- Taksehir crystal runner: level 60
+- Taksehir miner: level 60
+- Taksehir foreman: level 63
+
+## Greyvax's Caves level range on Classic
+Creatures in Greyvax's Caves on Classic are mostly level 12 to 35 (levels 1 to 65 in all), 41 kinds. "Greyvax's Caves: creatures and their levels" lists each.
+
+## Greyvax's Caves: creatures and their levels
+Creatures in Greyvax's Caves on Classic are mostly level 12 to 35 (levels 1 to 65 in all). Each creature and its level:
+
+- frosty chest: level 1
+- ice statue: level 1
+- sparkflies: level 4
+- raven: level 8 to 10
+- wolf cub: level 10
+- giant beetle: level 12
+- snow leopard cub: level 12
+- frost owl: level 14 to 15
+- young wolf: level 14 to 15
+- giant spider: level 15
+- arctic spider: level 16 to 20
+- arctic wolf cub: level 16 to 23
+- tarantula: level 17 to 20
+- ancient owl: level 18 to 20
+- huge beetle: level 18 to 20
+- moss viper: level 18 to 20
+- dire rat: level 19 to 20
+- grave rat: level 19 to 20
+- large kingsnake: level 19 to 20
+- snow leopard: level 19 to 20
+- wolf: level 19 to 20
+- arctic bandit: level 21 to 26
+- scythe beetle: level 21
+- decaying skeleton: level 22 to 24
+- frost leopard: level 22 to 25
+- great spider: level 22 to 23
+- mist wolf: level 22
+- snow bat: level 22 to 24
+- iceflesh zombie: level 23 to 25
+- chaos rat: level 24
+- giant brute skeleton: level 25
+- zombie: level 25
+- silvermist wolf: level 27 to 28
+- gypsy: level 35
+- Bram D'Lizo: level 50
+- Esme D'Lizo: level 50
+- Halzo D'Lizo: level 50
+- Pelsia D'Lizo: level 50
+- Raldarith: level 63
+- Randarith: level 63
+- Quil'Eyne: level 65
+
+## Grobb level range on Classic
+Creatures in Grobb on Classic are mostly level 3 to 50 (levels 1 to 65 in all), 130 kinds. "Grobb: creatures and their levels" lists each.
+
+## Grobb: creatures and their levels
+Creatures in Grobb on Classic are mostly level 3 to 50 (levels 1 to 65 in all). Each creature and its level:
+
+- bat: level 1
+- beetle: level 1
+- black bat: level 1
+- damselflies: level 1
+- grass snake: level 1
+- hatchling: level 1
+- magpie: level 1
+- mud snake: level 1
+- Stone of Grozmok, I: level 1
+- Stone of Grozmok, II: level 1
+- swamp flies: level 1
+- bog serpent: level 2 to 3
+- crow: level 2 to 3
+- drakeflies: level 2
+- mosquitos: level 2 to 3
+- muck bat: level 2 to 3
+- tiger beetle: level 2 to 3
+- ant worker: level 3
+- froglok fisherman: level 3 to 5
+- spiderling: level 3
+- bloodflies: level 4 to 6
+- diseased rat: level 4 to 6
+- dragonflies: level 4 to 5
+- froglok forager: level 4 to 8
+- harvester ant: level 4 to 6
+- large bat: level 4 to 5
+- python: level 4 to 6
+- rook: level 4 to 5
+- spider: level 4 to 6
+- swamp bat: level 4 to 6
+- tree snake: level 4 to 6
+- borer beetle: level 5 to 6
+- froglok novitiate: level 6 to 7
+- widow spiderling: level 6 to 9
+- wolf cub: level 6
+- ant soldier: level 7
+- froglok apprentice: level 7
+- froglok raider: level 7 to 9
+- froglok scout: level 7
+- froglok squire: level 7
+- giant mosquito: level 7 to 10
+- giant rat: level 7 to 8
+- Grobb Crab: level 7
+- Grubmaster Quorin: level 7
+- kingsnake: level 7
+- large beetle: level 7 to 9
+- marrow bat: level 7 to 10
+- raven: level 7
+- star crab: level 7
+- forglok forager: level 8
+- Froglok Page: level 8
+- Froglok Tactician: level 8
+- giant mosquitos: level 8
+- saurianflies: level 8
+- vengeful dead: level 8
+- large spider: level 9
+- fire ant: level 10 to 11
+- froglok prisoner: level 10
+- Informant Durin: level 10
+- Zargul: level 10
+- anaconda: level 11
+- black widow: level 11
+- copperhead: level 11
+- froglok knight: level 11
+- giant beetle: level 11
+- Grothmal: level 11
+- Krazul: level 11
+- wolf rat: level 11
+- wyrmflies: level 11
+- Argash: level 15
+- Basher Rakguk: level 15
+- Blacksmith Firedent: level 15
+- Bloodseeker: level 15
+- Brugis: level 15
+- Fisherman Chumber: level 15
+- Grumgra: level 15
+- Gungar Guglar: level 15
+- Initiate Gron: level 15
+- Kreela: level 15
+- Kuthrak: level 15
+- Penkeeper Skwash: level 15
+- Swillmaster Sturg: level 15
+- Ulesh: level 15
+- Chef Blignart: level 20
+- crazed troll: level 20
+- Vigilant Spirit: level 20 to 25
+- Yiggua: level 20
+- rattle snake: level 23
+- Feral Spirit: level 25
+- Frenzied Spirit: level 25
+- Grungug: level 25
+- Waysender Zapgit: level 25
+- Companion Spirit: level 30
+- Innkeep Stram: level 30
+- Nungzsh: level 30
+- troll harbinger: level 33
+
+- Basher Bonce: level 35
+- Basher Kyrlit: level 35
+- Basher Ragnok: level 35
+- Harbinger Lacra: level 35
+- Rigalig Porter: level 35
+- Waysender Ironhorn: level 35
+- Basher Avisk: level 40
+- Crusader Purlisp: level 40
+- Crusader Tursk: level 40
+- Galoosh: level 40
+- Hierophant Koligo: level 40
+- Pet Groomer: level 40 to 65
+- Tracker Jugl: level 40
+- troll basher: level 40
+- Basher Klar: level 45
+- Basher Rastin: level 45
+- Basher Ruxx: level 45
+- Big Basher Biggum: level 45
+- Crusader Torgash: level 45
+- Basher Churn: level 50
+- Basher Crost: level 50
+- Basher Durik: level 50
+- Basher Grilnik: level 50
+- Basher Grunch: level 50
+- Basher Skilmp: level 50
+- Basher Snurt: level 50
+- Basher Xinerg: level 50
+- Equipment Dyer: level 50 to 65
+- Underlord Solthe: level 50
+- Weapon Enchanter: level 50
+- Underlord Krullik: level 55
+- Mercenary Recruitment: level 60
+- Underlord Bugrish: level 60
+- Warlord Jurglash: level 65
+
+## Guardian Forest level range on Classic
+Creatures in Guardian Forest on Classic are mostly level 13 to 60 (levels 6 to 87 in all), 40 kinds. "Guardian Forest: creatures and their levels" lists each.
+
+## Guardian Forest: creatures and their levels
+Creatures in Guardian Forest on Classic are mostly level 13 to 60 (levels 6 to 87 in all). Each creature and its level:
+
+- large bat: level 6
+- needlefang spider: level 8
+- wolf cub: level 9 to 10
+- snow leopard cub: level 11 to 14
+- arctic wolf cub: level 12 to 19
+- wooly spider: level 12 to 15
+- frost owl: level 13 to 15
+- arctic spider: level 16 to 19
+- ancient owl: level 17 to 19
+- Feral Spirit: level 17
+- freezeblood scout: level 17 to 18
+- wolf: level 17 to 19
+- Freezeblood berserker: level 18 to 20
+- snow leopard: level 18 to 19
+- freezeblood cleric: level 20
+- Doomsayer Krichtnak: level 21
+- Desmodus bat: level 25 to 26
+- dark drake: level 32
+- ebony wolf: level 32
+- Freezeblood Majestic: level 32
+- black greatbear: level 37 to 38
+- night wolf: level 37 to 40
+- green jelly: level 42 to 43
+- griffon: level 42 to 44
+- worg: level 42 to 44
+- ebon greatbear: level 43 to 44
+- ancient mammoth: level 46
+- dire worg: level 46 to 49
+- ice drake: level 46 to 48
+- snow griffon: level 46
+- avalanche worm: level 47 to 50
+- Frenzied Spirit: level 55
+- treant diviner: level 55 to 61
+- treant defender: level 56 to 61
+- goblin assassin: level 59 to 61
+- goblin soothsayer: level 59 to 61
+- treant elder: level 60 to 65
+- Elder Gabgug: level 62
+- goblin elder: level 65
+- Chef Lukkif: level 87
+
+## Guk level range on Classic
+Creatures in Guk on Classic are mostly level 13 to 45 (levels 5 to 64 in all), 155 kinds. "Guk: creatures and their levels" lists each.
+
+## Guk: creatures and their levels
+Creatures in Guk on Classic are mostly level 13 to 45 (levels 5 to 64 in all). Each creature and its level:
+
+- bloodflies: level 5
+- borer beetle: level 5
+- giant mosquito: level 7 to 8
+- Grobb Crab: level 7
+- star crab: level 7
+- froglok raider: level 8
+- giant mosquitos: level 8
+- marrow bat: level 8
+- water moccasin: level 8
+- widow spiderling: level 8
+- large spider: level 10
+- anaconda: level 11 to 13
+- copperhead: level 12
+- wyrmflies: level 12 to 13
+- alligator: level 13
+- black widow: level 13
+- fire ant: level 13
+- vampire bat: level 13 to 14
+- Bogscraper: level 15
+- infectious wasp: level 16 to 18
+- deadly fire ant: level 18
+- ember hornet: level 18
+- frogluk scout: level 18
+- giant widow: level 18
+- mummy: level 18
+- raging alligator: level 18
+- rattle snake: level 18 to 23
+- Froglok Questor: level 19
+- scarab: level 22 to 23
+- cinder hornet: level 23
+- crypt mummy: level 23
+- death rattler: level 23
+- sand worm: level 23
+- Ambassador Kreek: level 26
+- Ambassador Luj'Nak: level 26
+- flame hornet: level 28
+- pincer scarab: level 28 to 30
+- sand burrower: level 28 to 29
+- Feral Spirit: level 29
+- large heart spider: level 30 to 37
+- Shuglug: level 30
+- swampwater crocodile: level 30 to 35
+- troll prisoner: level 30
+- gaz shaman: level 32
+- gaz warrior: level 32
+- ton shaman: level 32
+- ton warrior: level 32
+- froglok tal shaman: level 33 to 38
+- froglok tal wizard: level 33 to 39
+- froglok tsu shaman: level 33
+- razorback: level 33 to 35
+- troll crusader: level 33 to 34
+- troll raider: level 33
+- froglok guk forager: level 34
+- froglok templar: level 34
+- froglok vis knight: level 34
+- lioness matriarch: level 34 to 36
+- Mummified Guardian: level 34
+- scorpion: level 34 to 35
+- Basher Gralit: level 35
+- Basher Gulik: level 35
+- Basher Kwag: level 35
+- Basher Lesheg: level 35
+- Basher Luglo: level 35
+- Basher Raglo: level 35
+- Basher Scrambi: level 35
+- Basher Wala: level 35
+- froglok ghoul caballist: level 35
+- froglok tal necromancer: level 35 to 37
+- Smithy Cragis: level 35
+- troll villager: level 35
+- spineback: level 36 to 37
+- Trub: level 36
+- crocodile: level 37
+- froglok wan knight: level 37 to 38
+- fungal adept: level 37 to 38
+- fungal diviner: level 37 to 40
+- fungal elder: level 37 to 40
+- fungal warrior: level 37 to 38
+- High Shaman Mugwerp: level 37
+- mummified minion: level 37
+- piranha: level 37
+- froglok dar wizard: level 38 to 40
+- froglok tal warrior: level 38
+- froglok urd warrior: level 38 to 39
+- froglok urd wizard: level 38
+
+- fungal cavalier: level 38 to 40
+- fungal sporecaster: level 38
+- ghoul tal wizard: level 38
+- jade hornfly: level 38
+- froglok urd necromancer: level 39 to 40
+- froglok urd shaman: level 39
+- fungal gatherer: level 39
+- ghoul tal knight: level 39
+- ghoul tal necromancer: level 39
+- ghoul tal necromaner: level 39
+- Swarming Bones: level 39
+- Agra: level 40
+- Crusader Burisp: level 40
+- Crusader Wona: level 40
+- froglok brute: level 40
+- froglok dar shaman: level 40
+- froglok dar warrior: level 40
+- froglok herbalist: level 40
+- fungal devout: level 40
+- fungal hunter: level 40 to 45
+- ghoul channeler: level 40
+- ghoul urd wizard: level 40 to 43
+- Mystic Holga: level 40
+- shocking eel: level 40
+- Slayer Klask: level 40
+- subterranean gator: level 40
+- Summoner Buggup: level 40
+- Vahk'Kiv: level 40
+- elder spirit: level 41
+- froglok invoker: level 41
+- froglok kor shaman: level 41
+- froglok kor wizard: level 41
+- ghoul urd necromancer: level 41 to 43
+- Howling Death: level 41
+- Shutaki: level 41
+- Chareek the Tactician: level 42
+- froglok bonecaster: level 42
+- froglok kor warrior: level 42
+- Gnawtooth: level 42
+- torrid drake: level 42 to 43
+- froglok yun warrior: level 43
+- froglok yun wizard: level 43
+- ghoul cabalis: level 43
+- ghoul urd knight: level 43
+- froglok assassin: level 44
+- froglok executioner: level 44
+- froglok yun shaman: level 44
+- froglok zol knight: level 44
+- Rubbip: level 44
+- Ambassador Ma'Dalik: level 45
+- froglok guk shaman: level 45
+- froglok guk warrior: level 45
+- froglok guk wizard: level 45
+- fungal priest: level 45
+- Maerik N'Toxis: level 45
+- Spider Poisonspinner: level 45
+- Spider Totemkeeper: level 45
+- the lost froglok: level 45
+- froglok channeler: level 49
+- ancient crocodile: level 50
+- froglok watchman: level 53
+- high shaman: level 60
+- froglok lookout: level 61
+- Elder Froglok Guk Diviner: level 62
+- Elder Froglok Guk Mystic: level 62
+- Elder Fungal Cavalier: level 62
+- Froglok Bloodletter: level 62
+- froglok scout: level 63
+- froglok bouncer: level 64
+
+## Hagley level range on Classic
+Creatures in Hagley on Classic are mostly level 4 to 30 (levels 1 to 50 in all), 62 kinds. "Hagley: creatures and their levels" lists each.
+
+## Hagley: creatures and their levels
+Creatures in Hagley on Classic are mostly level 4 to 30 (levels 1 to 50 in all). Each creature and its level:
+
+- bat: level 1
+- grass snake: level 1
+- grass viper: level 2
+- rabid bat: level 2 to 3
+- rat: level 2
+- spiderling: level 2 to 3
+- firebeetle: level 4 to 5
+- large bat: level 4 to 6
+- spider: level 4 to 5
+- tree snake: level 4 to 5
+- diseased rat: level 5
+- giant rat: level 7 to 9
+- screaming beetle: level 8
+- undead wolf pup: level 8
+- wolf cub: level 8
+- large badger: level 9
+- Lemet: level 9
+- moss snake: level 9
+- shadow cub: level 9 to 10
+- giant bat: level 10
+- sunbeetle: level 10
+- Air Elementaling: level 11
+- black widow: level 11 to 15
+- brown bear cub: level 11 to 14
+- flame crawler: level 11 to 14
+- thick coat wolves: level 11
+- tree viper: level 11 to 15
+- vampire bat: level 11 to 13
+- anaconda: level 12 to 13
+- harvaster ant: level 12 to 14
+- Rory Redface: level 12
+- young wolf: level 12 to 14
+- arc bugs: level 13
+- Garb: level 13
+- giant wasp: level 13 to 15
+- giant beetle: level 15
+- Maginia the Twisted: level 15
+- tomb rat: level 15
+- grave rat: level 16
+- dire rat: level 17 to 18
+- grave spider: level 17
+- tamed boar: level 17 to 19
+- huge beetle: level 18 to 20
+- Uzara the Fallen: level 18
+- wolf: level 18 to 19
+- Wyna the Hateful: level 18
+- Dovre the Unfaithful: level 19
+- Gilen the Dark Piper: level 19
+- Grend Darkmaw: level 19
+- Donathan Mercelas: level 20
+- tarantula: level 20
+- great spider: level 24
+- Brother Pendle: level 30
+- Dilana: level 30
+- heart spider: level 30
+- Sheriff Lordun: level 30
+- griffawn: level 31
+- Duchess Olinda Melnorn: level 35
+- Duke Geoff Melnorn: level 35
+- Tarnina: level 35
+- Ingrid Adder: level 50
+- Nolius Adder: level 50
+
+## Halas level range on Classic
+Creatures in Halas on Classic are mostly level 1 to 55 (levels 1 to 65 in all), 85 kinds. "Halas: creatures and their levels" lists each.
+
+## Halas: creatures and their levels
+Creatures in Halas on Classic are mostly level 1 to 55 (levels 1 to 65 in all). Each creature and its level:
+
+- bat: level 1 to 2
+- beehive: level 1
+- Blood of the Bear, I: level 1
+- Blood of the Bear, II: level 1
+- Blood of the Bear, III: level 1
+- chest: level 1
+- guild chest: level 1
+- large rat: level 1 to 3
+- magpie: level 1 to 2
+- rat: level 1 to 3
+- small pike: level 1
+- spiderling: level 1 to 3
+- weak spiderling: level 1
+- crow: level 2 to 3
+- rabid bat: level 2 to 4
+- Freezeblood frostling: level 3
+- rook: level 4 to 5
+- diseased rat: level 5
+- freezeblood goblin: level 5 to 6
+- Freezeblood raider: level 5 to 6
+- large bat: level 5 to 19
+- young owl: level 5 to 6
+- young spider: level 5 to 6
+- owl: level 6 to 9
+- Freezeblood brawler: level 7 to 12
+- Freezeblood Icecrusher: level 7
+- Freezeblood Icemaster: level 7
+- Freezeblood shaman: level 7 to 9
+- giant bat: level 7 to 8
+- needlefang spider: level 7 to 8
+- wolf cub: level 7 to 10
+- Freezeblood hoarder: level 8 to 9
+- Freezeblood matron: level 8
+- raven: level 8 to 9
+- Icefang Spiderling: level 9
+- barbarian slave: level 10
+- Chad The Fish Farmer: level 10
+- frost owl: level 13 to 14
+- snow leopard cub: level 13
+- wooly spider: level 13 to 15
+- Fisherman Dubonte: level 15
+- Juno Felligan: level 15
+- Marik McPherson: level 15
+- Pet Groomer: level 15 to 50
+- Rittia: level 15
+- Shelasse McIntyre: level 15
+- the cat: level 15
+- Jiver: level 23
+- Blacksmith McPherson: level 27
+- Chris: level 30
+- Ferris McDougal: level 30
+- Gannon Macgibson: level 30
+- Nilmo McPherson: level 30
+- Trista: level 30
+- Udin Kalenn: level 30
+- Waysender O'Conner: level 30
+- Olga McBryne: level 34
+- Cain McHarrin: level 35
+- Dom McMarrin: level 35
+- Fen Odonal: level 35
+- Waysender Gruzzak: level 35
+- Waysender Skyquill: level 35
+- Derry McQuaid: level 38
+- Wealth Manager McCoulle: level 40
+- Beril O'Leary: level 50
+- Elder Felligan: level 50
+- Garl Grimson: level 50
+- Goran the Strong: level 50
+- Iron Eagle: level 50
+- Riddletic Porter: level 50
+- Thurgrid McRaith: level 50
+- Weapon Enchanter: level 50
+- Saren Thefison: level 55
+- Snow Guardian Clouwe: level 55
+- Walt Felligan: level 55
+- Agent of Honor: level 60
+- Elder Joram: level 60
+- Mercenary Recruitment: level 60
+- Rianba Oschba: level 60
+- Ryonta Oschba: level 60
+- Torren Hallowglen: level 60
+- Trevor McNair: level 60
+- Bane McCann: level 65
+- Hunter Thorran: level 65
+- Mac O'Danos: level 65
+
+## Hazinak level range on Classic
+Creatures in Hazinak on Classic are mostly level 19 to 40 (levels 17 to 65 in all), 61 kinds. "Hazinak: creatures and their levels" lists each.
+
+## Hazinak: creatures and their levels
+Creatures in Hazinak on Classic are mostly level 19 to 40 (levels 17 to 65 in all). Each creature and its level:
+
+- rattle snake: level 17 to 18
+- deadly fire ant: level 18 to 19
+- deathfist centurion: level 18
+- Deathfist mystic: level 18
+- ember hornet: level 18 to 19
+- mummy: level 18
+- giant moray eel: level 19
+- saw fish: level 19
+- Courier Svex: level 20
+- Garielle the Supplier: level 20
+- Hazinak Troll: level 20
+- Kindred Spirit: level 20
+- leech eel: level 20
+- mako shark: level 20
+- cinder hornet: level 21 to 24
+- death rattler: level 22 to 24
+- sand worm: level 22 to 24
+- scarab: level 22 to 24
+- crypt mummy: level 23
+- deathfist oracle: level 23
+- Animation: level 24
+- sand burrower: level 26 to 29
+- flame hornet: level 27 to 29
+- pincer scarab: level 27 to 29
+- crag wisp: level 28
+- Deathfist myrmidon: level 28
+- dune mummy: level 28
+- Brie D`Eleth: level 29
+- Counselor Du`Klot: level 29
+- gypsy: level 30
+- Haz explorer: level 30
+- troll crusader: level 30 to 31
+- troll raider: level 30
+- Daraznak Vekiz: level 31
+- scorpion: level 31 to 35
+- Unga: level 31
+- Ipstok's swarming minion: level 33
+- rock spider: level 33
+- shredder scarab: level 33 to 34
+- razorback: level 34
+- Dockmaster D'Eleth: level 35
+- excavator l: level 35
+- excavator ll: level 35
+- excavator Xll: level 35
+- excavator Xlll: level 35
+- excavator XV: level 35
+- Loren Kells: level 35
+- fire drake: level 37
+- whiptail scorpion: level 38
+- Zsetikaowa: level 39
+- Darius Fingltotter: level 40
+- Lycanthrope Ipstok: level 40
+- Marius Degintar: level 40
+- Judicial Advisor Lot: level 50
+- Scornblade J`Narus: level 50
+- Taszin K'Ven: level 50
+- sand giant siegemaster: level 52
+- Denouncer R`Noxt: level 60
+- Pulanga: level 60
+- Ionma Oschba: level 65
+- Necrologist Ipstok: level 65
+
+## Highbourne level range on Classic
+Creatures in Highbourne on Classic are mostly level 2 to 50 (levels 1 to 65 in all), 164 kinds. "Highbourne: creatures and their levels" lists each.
+
+## Highbourne: creatures and their levels
+Creatures in Highbourne on Classic are mostly level 2 to 50 (levels 1 to 65 in all). Each creature and its level:
+
+- A sunbaked stone: level 1
+- ant: level 1
+- bat: level 1
+- damselflies: level 1
+- grass snake: level 1
+- hatchling: level 1
+- Kings' Rest, I: level 1
+- Kings' Rest, II: level 1
+- magpie: level 1
+- rat: level 1 to 4
+- Shimmering Portal: level 1
+- signpost: level 1
+- sparkflies: level 1
+- spike beetle: level 1
+- The Three Tiers: level 1
+- ant worker: level 2 to 3
+- drakeflies: level 2
+- fireflies: level 2 to 3
+- grass viper: level 2
+- horn beetle: level 2
+- rabid bat: level 2
+- tiger beetle: level 2 to 3
+- decaying rat: level 3
+- dragonflies: level 3 to 6
+- large rat: level 3
+- spiderling: level 3
+- tarantula: level 3 to 16
+- tarantula hatchling: level 3
+- ant harvester: level 4 to 6
+- borer beetle: level 4 to 6
+- diseased rat: level 4 to 5
+- emberflies: level 4 to 6
+- large bat: level 4 to 5
+- rhino beetle: level 4
+- spider: level 4 to 5
+- tree snake: level 4 to 6
+- pestilence rat: level 5 to 6
+- banded kingsnake: level 6 to 7
+- lioness cub: level 6
+- rook: level 6
+- widow hatchling: level 6
+- wolf cub: level 6 to 8
+- ant soldier: level 7 to 10
+- giant bat: level 7 to 9
+- giant rat: level 7 to 8
+- grim rat: level 7 to 9
+- kingsnake: level 7 to 9
+- large beetle: level 7 to 10
+- large spider: level 7 to 8
+- raven: level 7 to 8
+- scorchflies: level 7 to 10
+- tomb rat: level 7
+- tusk beetle: level 7
+- widow spiderling: level 7 to 10
+- Nubja: level 8
+- rogue lion: level 8
+- saurianflies: level 8 to 10
+- moss snake: level 9
+- elusive stone ant: level 10
+- black wolf cub: level 11 to 12
+- giant spider: level 11
+- wolf rat: level 11
+- wyrmflies: level 11
+- young wolf: level 11
+- Minor Animation: level 17
+- Assistant Jemarin: level 20
+- Cartographer Leianya: level 20
+- Enraged Earth: level 20
+- Geographer Neidrem: level 20
+- Geographer Waelbrum: level 20
+- pride lioness: level 20
+- Shambling Earth: level 20
+- Abyas: level 22
+- mist wolf: level 22
+- mountain spirit: level 22
+- Animation: level 25 to 27
+- Earth Elementalkin: level 25
+- lost soul: level 25
+- Lost Soul: level 25
+- silvermist wolf: level 27
+- Blacksmith Algesh: level 30
+- Caller Arkhad: level 30
+- Carpenter Inmarun: level 30
+- Carpenter Trellus: level 30
+- Dockmaster Thinda: level 30
+- Dockmaster Twallny: level 30
+- Dushaun Anju: level 30
+- Engineer Bauddley: level 30
+- Engineer Kleetie: level 30
+- Fenra Belzia: level 30
+- Garidu Whitefal: level 30
+- Gem Polisher: level 30
+- Helania Keldworth: level 30
+
+- High Secretary Endin: level 30
+- Historian Bouharm: level 30
+- Historian Kuwaea: level 30
+- Historian Tsali: level 30
+- Lwudras Belladuo: level 30
+- Madam Olda: level 30
+- Madrias Tam: level 30
+- Overseer Zealla: level 30
+- Researcher Davil: level 30
+- Researcher Taruna: level 30
+- Scholar Dafren: level 30
+- Senator Ashler: level 30
+- Senator Jesamar: level 30
+- Slyth Urinian: level 30
+- Tilliam Nebaulm: level 30
+- Widow Yourg: level 30
+- Luthar Yourg: level 33
+- Earth Elemental: level 35
+- Gregor Pyrely: level 35
+- Veldruin Foamstalker: level 35
+- Waysender Ilganis: level 35
+- Waysender Nerissa: level 35
+- Waysender Saelvar: level 35
+- prexan crab: level 40
+- Air Elemental: level 45
+- Stone Golem: level 45
+- Arch Bishop Erah: level 50
+- Bishop Felkahn: level 50
+- Bishop Kolshen: level 50
+- Desh the Harvester: level 50
+- Diviner Yamballi: level 50
+- Duke Morthalis: level 50
+- Equipment Dyer: level 50
+- Fathomwalker Vernun: level 50
+- Galesh Clearspring: level 50
+- Grand Historian Kortha: level 50
+- Gullio Porter: level 50
+- Indoran Veshiue: level 50
+- Lutharius Delain: level 50
+- Master Delar: level 50
+- Master Rayne: level 50
+- Master Veljhan: level 50
+- Melina Quiscellin: level 50
+- Overseer Lousdrel: level 50
+- Overseer Xalithik: level 50
+- Pet Groomer: level 50
+- Retainer Alishai: level 50
+- Sata Currand: level 50
+- Scholar of Shadows: level 50
+- Senator Colis: level 50
+- Senator Grace Ilara: level 50
+- Senator Grace Kahn: level 50
+- Senator Jadin: level 50
+- Senator Kalduran: level 50
+- Senator Karae: level 50
+- Senator Keliara: level 50
+- Senator Londiu: level 50
+- Sprexy Lionhunter: level 50
+- Truborne Jaegir: level 50
+- Ulana Stillmind: level 50
+- Veldin Fathomstal: level 50
+- Wavestrider Felumas: level 50
+- Wavestrider Sedoria: level 50
+- Weapon Enchanter: level 50
+- Zulan Sunshield: level 50
+- Salin: level 55
+- Assassin of Khal: level 58
+- Mercenary Recruitment: level 60
+- Serelion Dawnweaver: level 62
+- wind of the plains: level 63
+- Hunter Aelthrin: level 65
+
+## Highpass Hold level range on Classic
+Creatures in Highpass Hold on Classic are mostly level 18 to 58 (levels 1 to 70 in all), 102 kinds. "Highpass Hold: creatures and their levels" lists each.
+
+## Highpass Hold: creatures and their levels
+Creatures in Highpass Hold on Classic are mostly level 18 to 58 (levels 1 to 70 in all). Each creature and its level:
+
+- city cat: level 1
+- Model B26: level 1
+- Psahn: level 1
+- Tiny Spiderbot: level 5
+- pickclaw brawler: level 8 to 9
+- pickclaw shaman: level 8 to 9
+- blacksmith's assistant: level 15
+- Dusty Shoeman: level 15
+- Elice Lowsong: level 15
+- Fredrik Nothard: level 15
+- adept pickclaw brawler: level 18 to 19
+- adept pickclaw shaman: level 18 to 19
+- Animation: level 19
+- pickclaw warrior: level 19 to 29
+- timber wolf: level 19
+- pickclaw mystic: level 20
+- Earth Elementalkin: level 22
+- lioness stalker: level 22
+- wild boar: level 22 to 24
+- decaying skeleton: level 23
+- giant badger: level 23
+- Gurig: level 23
+- mist wolf: level 24 to 25
+- Adan Stormbear: level 25
+- Ambrose Castor: level 25
+- Dunn McCabe: level 25
+- Fender Crow: level 25
+- Ishmael Copperback: level 25
+- Jackson Little: level 25
+- Kent Brogar: level 25
+- Louis Cumberland: level 25
+- Menford Crickle: level 25
+- Myrona Grengim: level 25
+- Smitka: level 25
+- Ugarda Stepple: level 25
+- Viranda Meek: level 25
+- black bear: level 27 to 28
+- grizzly bear: level 27 to 29
+- heart spider: level 27 to 29
+- rabid timber wolf: level 27 to 29
+- warthog: level 27 to 29
+- Bolash Bat: level 28
+- savage huntress: level 28 to 29
+- Crikston Gundlefop: level 29
+- adept pickclaw mystic: level 30
+- Leandro Fizzray: level 30
+- shady dealer: level 30
+- shady trafficker: level 30
+- Yod Moggon: level 30
+- Pickclaw Warboss: level 31
+- griffawn: level 32
+- Blacksmith Khord: level 35
+- Corella Bandolenn: level 35
+- Dametrios Velspane: level 35
+- Doro Jaypot: level 35
+- Foonklim: level 35
+- Holthis D'Worok: level 35
+- Juresi D'Worok: level 35
+- Leandra Mennin: level 35
+- Menna Hesperian: level 35
+- Pwin: level 35
+- Quando Faircoin: level 35
+- Talya Montar: level 35
+- Trenton Flipmont: level 35
+- goblin marauder: level 36
+- adept pickclaw warrior: level 39
+- Rynlek: level 40
+- Frenzied Spirit: level 43
+- Historian Hesslen: level 45
+- pickclaw elder: level 48
+- pickclaw soldier: level 48
+- Treasure Hunter Eric: level 49
+- Arcanist Ghibkin: level 50
+- assistant recruiter: level 50
+- Brindy Roro: level 50
+- Dixie Morgss: level 50
+- Feldink Shortquill: level 50
+- Kentle Brooks: level 50
+- Laenilos Ukartha: level 50
+- Lance Corps: level 50
+- Lily Roro: level 50
+- Priestess Nadya: level 50
+- Ravarld: level 50
+- Razel Marks: level 50
+- Rin Tintoggle: level 50
+- Trixie Roro: level 50
+- Pickclaw Chieftain: level 51
+- Oransan: level 52
+
+- adept pickclaw elder: level 58
+- adept pickclaw soldier: level 58
+- Enchanter Kerina: level 60
+- Investigator Ishal: level 60
+- Polinee Hirbo: level 60
+- The Warrior (Highpass): level 60
+- Udrik Lazow: level 60
+- Yalie Keylotta: level 60
+- Delosh Yevknik: level 62
+- Gnadriin (Highpass): level 62
+- Khal Cavalry (Highpass): level 62
+- Khal Spy: level 62
+- Yanra Oschba: level 65
+- Gnomicus Prime: level 70
+
+## Hodstock and Temby level range on Classic
+Creatures in Hodstock and Temby on Classic are mostly level 5 to 30 (levels 1 to 60 in all), 93 kinds. "Hodstock and Temby: creatures and their levels" lists each.
+
+## Hodstock and Temby: creatures and their levels
+Creatures in Hodstock and Temby on Classic are mostly level 5 to 30 (levels 1 to 60 in all). Each creature and its level:
+
+- beetle: level 1
+- pike: level 1 to 4
+- drakeflies: level 3
+- large rat: level 3 to 13
+- spiderling: level 3
+- worker ant: level 3
+- borer beetle: level 4
+- diseased rat: level 4 to 5
+- dragonflies: level 4 to 5
+- tree snake: level 4 to 5
+- harvester ant: level 5
+- spider: level 5
+- Fisherman Biljoe: level 6
+- Jimmy Jax: level 6
+- ant soldier: level 7 to 8
+- buzzard: level 7
+- kingsnake: level 7 to 9
+- large beetle: level 7 to 9
+- large spider: level 7 to 8
+- lightning bug: level 7 to 8
+- wolf cub: level 7 to 9
+- Bandelan: level 8
+- bandit: level 8 to 9
+- firespew ant: level 8
+- moss snake: level 8 to 9
+- orc defender: level 8
+- orc hunter: level 8
+- orc shaman: level 8
+- Squire Janxt: level 8
+- grim rat: level 9
+- raven: level 9
+- red ant: level 9
+- giant rat: level 10
+- water rat: level 10 to 13
+- Charlik Novandear: level 11
+- Domik Novandear: level 11
+- Glarik Novandear: level 11
+- Nanik Novandear: level 11
+- Nanik Novander: level 11
+- Yilinyaka Novandear: level 11
+- Yilinyeva Novandear: level 11
+- arc bug: level 12 to 13
+- copperhead: level 12 to 14
+- giant beetle: level 12 to 14
+- giant spider: level 12 to 13
+- young wolf: level 12 to 15
+- brown bear cub: level 13
+- green mamba: level 13
+- orc seer: level 13
+- tree viper: level 13
+- wolf rat: level 13
+- bloodfin shark: level 15 to 18
+- Bloodfin Brood Mother: level 16
+- black wolf: level 19
+- young bear: level 19
+- cracktooth orc: level 21 to 28
+- cracktooth warrior: level 21 to 28
+- cracktooth matron: level 23 to 28
+- Elder Fitzgrott: level 25
+- Alan Illmount: level 30
+- Ben Hogan: level 30
+- Biter Cracktooth: level 30
+- Brugga: level 30
+- Cassie Black: level 30
+- Dagget Klem: level 30
+- Drew Huckert: level 30
+- Dristan Blane: level 30
+- Feria Huckert: level 30
+- Glenda Banwagon: level 30
+- Gravis Candlemarr: level 30
+- Hogin: level 30
+- Ibaggo: level 30
+- Jeb Huskert: level 30
+- Jimbo Huckert: level 30
+- Jimique: level 30
+- Johnny Jorn: level 30
+- Kemper Quillen: level 30
+- Lelalia Shavererll: level 30
+- Maggie Illmount: level 30
+- Nadine: level 30
+- Pete Dupree: level 30
+- Quidox: level 30
+- Sabbine: level 30
+- Yvlir: level 30
+- Deputy Bastine: level 35
+- Sheriff Farmont: level 35
+- Bucktooth: level 38
+- Lycanthrope Bucktooth: level 38
+- Lycanthrope Svenson: level 38
+- Slick Svenson: level 38
+- Wria Lightningfoot: level 40
+- Shady Swashbuckler: level 50
+- Zeke the Broker: level 60
+
+## Honjour level range on Classic
+Creatures in Honjour on Classic are mostly level 8 to 23 (levels 3 to 55 in all), 57 kinds. "Honjour: creatures and their levels" lists each.
+
+## Honjour: creatures and their levels
+Creatures in Honjour on Classic are mostly level 8 to 23 (levels 3 to 55 in all). Each creature and its level:
+
+- firebeetle: level 3 to 5
+- borer beetle: level 5
+- dragonflies: level 6
+- emberflies: level 7
+- large spider: level 7 to 8
+- marrow bat: level 7 to 10
+- scorchflies: level 7 to 10
+- grim rat: level 8
+- lightning bug: level 8 to 10
+- wolf cub: level 8 to 10
+- giant mosquito: level 9 to 10
+- large badger: level 9 to 10
+- bixie: level 10
+- widow spiderling: level 10
+- arc bugs: level 11 to 14
+- black widow: level 11 to 14
+- bull ant: level 11
+- froglok companion: level 11
+- giant wasp: level 11 to 14
+- vampire bat: level 11 to 14
+- wyrmflies: level 11
+- anaconda: level 12 to 14
+- brown bear cub: level 12 to 14
+- troll crusader: level 12
+- troll pilgrim: level 12 to 14
+- Watcher Gabnu: level 12
+- alligator: level 13 to 15
+- flame crawler: level 13
+- froglok seer: level 13
+- gnoll envoy: level 13
+- gnoll shaman: level 13
+- harvaster ant: level 13
+- Froglok Elder: level 15
+- Jol the Fat: level 15
+- Mordui: level 15
+- decaying zombie: level 16 to 18
+- grave rat: level 16 to 19
+- skeleton: level 16 to 18
+- druid trainee: level 18
+- froglok scout: level 18 to 19
+- ranger trainee: level 18
+- tamed boar: level 19
+- froglok baz: level 20
+- froglok ton: level 20
+- Froglok Tuk: level 20
+- Gugluk: level 20
+- brown bear: level 21 to 23
+- great spider: level 23
+- mist wolf: level 24
+- Grugnik Blackface: level 30
+- Blacksmith Dimmah: level 35
+- Frenzied Spirit: level 39
+- froglok elite: level 40
+- goblin elite: level 40
+- Worfal: level 40
+- Seer Crelga: level 50
+- Gobzen: level 55
+
+## Isle of Dread level range on Classic
+Creatures in Isle of Dread on Classic are mostly level 53 to 65 (levels 1 to 70 in all), 40 kinds. "Isle of Dread: creatures and their levels" lists each.
+
+## Isle of Dread: creatures and their levels
+Creatures in Isle of Dread on Classic are mostly level 53 to 65 (levels 1 to 70 in all). Each creature and its level:
+
+- Graumord signpost: level 1
+- invisible wall: level 1
+- Trial of Celerity: level 1
+- rook: level 6
+- breath stealer: level 53
+- dead rider: level 53
+- devourer: level 53
+- dread rot: level 53 to 55
+- flesh crawler: level 53
+- imprisoned soul: level 53
+- manta rays: level 53
+- ray of agony: level 53
+- regan piranha: level 53
+- siren: level 53
+- virulent blade: level 53
+- wicker man: level 53
+- Bloodletter: level 55 to 63
+- Contagion: level 55 to 63
+- Festering Jack: level 55 to 63
+- Impale: level 55 to 63
+- Reaver of Graumord: level 55
+- Rotting Disease: level 55
+- thoughtbleeder: level 55
+- Zin the Desiccator: level 55 to 63
+- Dread: level 60
+- enraged phantasm: level 60
+- Fright: level 60
+- Graumaud Ritualist: level 60
+- Kithgrin: level 60
+- Terror: level 60
+- Reaver of Graumaud: level 62
+- The Guardian: level 62
+- The Watchman: level 62
+- The Watchmen: level 62
+- Qual'Tin: level 63
+- CazicThule: level 65
+- Megaladon: level 65
+- Megaladon2: level 65
+- Statue of Cazic Thule: level 65
+- Dracoliche: level 70
+
+## Jethro's Cast level range on Classic
+Creatures in Jethro's Cast on Classic are mostly level 6 to 34 (levels 2 to 39 in all), 69 kinds. "Jethro's Cast: creatures and their levels" lists each.
+
+## Jethro's Cast: creatures and their levels
+Creatures in Jethro's Cast on Classic are mostly level 6 to 34 (levels 2 to 39 in all). Each creature and its level:
+
+- fireflies: level 2
+- ant worker: level 3
+- grass viper: level 3
+- emberflies: level 4 to 6
+- firebeetle: level 4 to 5
+- pike: level 4
+- python: level 4
+- bloodflies: level 5 to 6
+- diseased rat: level 6
+- dragonflies: level 6
+- lightning bug: level 6 to 7
+- spider: level 6
+- tree snake: level 6
+- widow hatchling: level 6
+- giant mosquito: level 7 to 9
+- giant rat: level 7
+- grim rat: level 7 to 9
+- large badger: level 7 to 10
+- saurianflies: level 7 to 8
+- scorchflies: level 7 to 10
+- widow spiderling: level 7 to 9
+- wolf cub: level 7 to 10
+- bixie: level 8 to 11
+- large beetle: level 8 to 9
+- marrow bat: level 8 to 10
+- kingsnake: level 9 to 10
+- large spider: level 9 to 10
+- moss snake: level 9
+- black widow: level 11 to 14
+- giant beetle: level 11 to 14
+- giant spider: level 11
+- giant wasp: level 11
+- tree viper: level 11 to 14
+- young wolf: level 11 to 14
+- arc bugs: level 12
+- black wolf cub: level 12 to 14
+- thornless treant: level 15
+- grave rat: level 16 to 17
+- huge beetle: level 16 to 18
+- tarantula: level 17
+- wolf: level 17 to 19
+- gnoll scout: level 19 to 20
+- gnoll spear fisher: level 19 to 20
+- gnoll ovate: level 20
+- gnoll ranger: level 20
+- gnoll hierophant: level 21 to 22
+- gnoll warder: level 21 to 22
+- young black bear: level 21
+- scythe beetle: level 22 to 25
+- cave widow: level 23
+- Packlord Sharptooth: level 24
+- Aaron Yost: level 30
+- Lynda Elmquist: level 30
+- Old Woman: level 30
+- green slime: level 32
+- shredder scarab: level 32 to 33
+- Water Elemental: level 32
+- shadow wolf: level 33
+- griffawn: level 34
+- rock spider: level 34
+- Adam Dirthensen: level 35
+- mercenary: level 35
+- Uliorn: level 35
+- night wolf: level 36 to 39
+- boar: level 37
+- fire drake: level 38
+- green goo: level 38
+- griffenne: level 38
+- Lycanthrope Lynda: level 38
+
+## Kara Village level range on Classic
+Creatures in Kara Village on Classic are mostly level 2 to 21 (levels 1 to 40 in all), 57 kinds. "Kara Village: creatures and their levels" lists each.
+
+## Kara Village: creatures and their levels
+Creatures in Kara Village on Classic are mostly level 2 to 21 (levels 1 to 40 in all). Each creature and its level:
+
+- bat: level 1
+- firebeetle: level 1 to 3
+- grass snake: level 1
+- hatchling: level 1
+- rat: level 1 to 4
+- sparkflies: level 1
+- Diplomat Grabble: level 2
+- Fibble Gearcharmer: level 2
+- fireflies: level 2 to 3
+- grass viper: level 2 to 3
+- large rat: level 2 to 3
+- rabid bat: level 2 to 3
+- spiderling: level 2 to 3
+- Zigbar: level 2
+- emberflies: level 4 to 5
+- Kitty: level 5
+- large bat: level 5
+- mindwhipper: level 5 to 8
+- spider: level 5
+- tree snake: level 5
+- diseased rat: level 6
+- kitty's wolf: level 6
+- ant soldier: level 7
+- lightning bug: level 7
+- moss snake: level 7 to 9
+- giant rat: level 8
+- mindwhipper wasp: level 8
+- orc thief: level 8
+- widow spiderling: level 8 to 9
+- Lilara: level 10
+- mindwhipper drone: level 10 to 11
+- scorchflies: level 10
+- sunbeetle: level 10
+- black wolf cub: level 11
+- wolf rat: level 11 to 12
+- frenzied wasp hunter: level 12
+- black widow: level 13
+- taereg bandit: level 13 to 15
+- taereg lookout: level 13 to 14
+- green lightning bugs: level 14
+- taereg bandit sorcerer: level 14 to 16
+- taereg brigand: level 14
+- taereg jewel thief: level 14
+- Hivewhipper: level 15
+- taereg cutthroat: level 15 to 16
+- taereg thug: level 15 to 16
+- Air Elementalkin: level 17
+- grave rat: level 18 to 19
+- Thief Granger: level 21
+- Yiprew Yuprew: level 23
+- Banir Vindo: level 30
+- Brother Zigbar: level 30
+- Darela Lightfoot: level 30
+- Drindan Lightfoot: level 30
+- Goben Gernhard: level 30
+- Sawise: level 30
+- Reek: level 40
+
+## Kelinar level range on Classic
+Creatures in Kelinar on Classic are mostly level 32 to 50 (levels 26 to 60 in all), 32 kinds. "Kelinar: creatures and their levels" lists each.
+
+## Kelinar: creatures and their levels
+Creatures in Kelinar on Classic are mostly level 32 to 50 (levels 26 to 60 in all). Each creature and its level:
+
+- Familiar: level 26
+- Companion Spirit: level 30
+- elephant: level 32 to 33
+- lionwere: level 32 to 35
+- savannah lioness: level 32
+- lion patriarch: level 33 to 34
+- razorback: level 33 to 34
+- Greater Familiar: level 36
+- spineback: level 36 to 38
+- griffenne: level 37 to 40
+- Werehunter: level 37
+- bull elephant: level 38 to 39
+- centaur warder: level 38
+- gnoll shaman: level 38
+- withered: level 38
+- gnoll reaver: level 39
+- Herman Forrestor: level 40
+- Earth Elemental: level 41
+- werebear: level 42
+- ancient sawtusk: level 43
+- hill giant: level 43 to 49
+- Iron Golem: level 44
+- Blacksmith Grelore: level 45
+- Crazy Larry: level 45
+- arachnalith: level 47
+- Faelial Elminiea: level 49
+- ebony recluse: level 50
+- Master Dhogrus: level 50
+- Kalen Falder: level 51
+- Llinior Orinial: level 51
+- Lomal Hindel: level 51
+- High Sorcerer Coolade: level 60
+
+## Kerplunk Outpost level range on Classic
+Creatures in Kerplunk Outpost on Classic are mostly level 36 to 45 (levels 16 to 50 in all), 40 kinds. "Kerplunk Outpost: creatures and their levels" lists each.
+
+## Kerplunk Outpost: creatures and their levels
+Creatures in Kerplunk Outpost on Classic are mostly level 36 to 45 (levels 16 to 50 in all). Each creature and its level:
+
+- Weary Troll Raider: level 16 to 17
+- Vigilant Spirit: level 29
+- Farmer Rulug: level 30
+- Blacksmith Ferts: level 35
+- bolt eel: level 36
+- dragon eel: level 36
+- spineback: level 36 to 38
+- young kraken: level 38
+- griffenne: level 39
+- Bleeboz: level 40
+- Da Snapper: level 40
+- Kerplunk trainee: level 40
+- Ulaa: level 40
+- black drake: level 41 to 44
+- griffon: level 41 to 43
+- shadow panther: level 41 to 44
+- Tae Ew crusader: level 41 to 43
+- Tae Ew devastator: level 41 to 44
+- glaring argiope: level 42
+- night griffon: level 42 to 45
+- Tae Ew hierophant: level 42 to 43
+- hollow: level 44
+- Guardian Bukel: level 45
+- Guardian Clusa: level 45
+- Guardian Gunga: level 45
+- Guardian Haptoe: level 45
+- Guardian Hoona: level 45
+- Guardian Jobbs: level 45
+- Guardian Julia: level 45
+- Guardian Juzz: level 45
+- Guardian Lumpa: level 45
+- Guardian Nubbs: level 45
+- Guardian Oggie: level 45
+- Guardian Seena: level 45
+- Guardian Weepa: level 45
+- metus griffon: level 46
+- Bibs Nan: level 50
+- Elder Pugnug: level 50
+- Junnzo Repps: level 50
+- Provisioner Oomgig: level 50
+
+## Klick'Anon level range on Classic
+Creatures in Klick'Anon on Classic are mostly level 2 to 50 (levels 1 to 65 in all), 133 kinds. "Klick'Anon: creatures and their levels" lists each.
+
+## Klick'Anon: creatures and their levels
+Creatures in Klick'Anon on Classic are mostly level 2 to 50 (levels 1 to 65 in all). Each creature and its level:
+
+- ant: level 1 to 2
+- bat: level 1 to 3
+- firebeetle: level 1 to 4
+- fireflies: level 1 to 3
+- grass snake: level 1 to 3
+- hatchling: level 1
+- magpie: level 1
+- rat: level 1 to 4
+- sparkflies: level 1
+- crow: level 2
+- grass viper: level 2 to 3
+- large rat: level 2 to 3
+- rabid bat: level 2
+- tiger beetle: level 2 to 3
+- borer beetle: level 4 to 6
+- dragonflies: level 4
+- emberflies: level 4 to 6
+- large bat: level 4 to 5
+- rook: level 4 to 5
+- spider: level 4 to 5
+- tree snake: level 4 to 6
+- diseased rat: level 5
+- harvester ant: level 5 to 6
+- coldpaw brawler: level 6 to 10
+- coldpaw shaman: level 6 to 8
+- fungus cockroach: level 6 to 8
+- mindwhipper: level 6 to 8
+- widow hatchling: level 6
+- wolf cub: level 6
+- ant soldier: level 7 to 10
+- coldpaw warrior: level 7 to 8
+- giant bat: level 7 to 9
+- kingsnake: level 7 to 8
+- large spider: level 7 to 10
+- Model III: level 7
+- saurianflies: level 7 to 10
+- scorchflies: level 7 to 10
+- widow spiderling: level 7 to 10
+- blackpaw: level 8
+- fire ant: level 8 to 10
+- large beetle: level 8 to 9
+- raven: level 8
+- Zezilbe Veldinox: level 8
+- gorged rat: level 9
+- moss snake: level 9
+- mindwhipper drone: level 10
+- Renard Coldpaw: level 10
+- shadow cub: level 10 to 11
+- Stily Hornbar: level 10
+- black widow: level 11
+- black wolf cub: level 11
+- Madam Widow: level 11
+- strange clockwork: level 11
+- wolf rat: level 11 to 13
+- Corroded Militant: level 12
+- Corroded Saboteur: level 12
+- assistant recruiter: level 15
+- Gligbin Gearcharmer: level 15
+- Innkeep Yavin: level 15
+- Pruditoga: level 15
+- Recruiter: level 15
+- black wolf: level 17
+- huge beetle: level 17 to 20
+- moss viper: level 17
+- bot 6635: level 20
+- bot 6636: level 20
+- clockwork worker: level 20
+- Engineer Eagglefoot: level 20
+- Exploring Aid Mixxa: level 20
+- Lithbot: level 20
+- Model MP LX5: level 20
+- Watchman Prit: level 25
+- Blacksmith Jan: level 30
+- Engineer Hooversal: level 30
+- Engineer Macklewok: level 30
+- Jarlo Busrobber: level 30
+- Neshki Widdlewick: level 30
+- Student Marrick: level 30
+- Winkle Printstar: level 30
+- clockwork watchman: level 35
+- Watchman Bapsad: level 35
+- Watchman Beeple: level 35
+- Watchman Bopple: level 35
+- Watchman Gwen: level 35
+- Watchman Ilsey: level 35
+- Watchman Inspo: level 35
+- Watchman Jenkins: level 35
+- Watchman Kelxok: level 35
+- Watchman Moptop: level 35
+- Watchman Noblit: level 35
+
+- Watchman Roupe: level 35
+- Watchman Waddel: level 35
+- Watchman Waddlewip: level 35
+- Watchman Yoylok: level 35
+- Waysender Glowbap: level 35
+- Waysender Yipkrag: level 35
+- Wizzrik: level 35
+- Necrologist Quenka: level 40
+- Tinker Z.: level 40
+- Gedwin: level 45
+- Magus Niska: level 45
+- Efreet: level 47
+- Steel Tempest: level 47
+- Stone Golem: level 47
+- Bal Noonittle: level 50
+- Burfuzzik Porter: level 50
+- Covelbun Andelfoof: level 50
+- Elder Mysidia: level 50
+- Equipment Dyer: level 50
+- Grear Hosrottle: level 50
+- Hosco Brixwak: level 50
+- Klockizar Sizzick: level 50
+- Lanlin Ogledmaggen: level 50
+- Ludvick Undogeem: level 50
+- Master Micah: level 50
+- Mistress Briva: level 50
+- Pet Groomer: level 50
+- Prof. Cranslip: level 50
+- Prof. Dandersoft: level 50
+- Prof. Pansoof: level 50
+- Prof. Temwiddle: level 50
+- Prof. Valespin: level 50
+- Recon Wecon: level 50
+- Sergeant Grem: level 50
+- Teka Harnswoof: level 50
+- Vuldrek Undogeem: level 50
+- Weapon Enchanter: level 50
+- Werlib Quackook: level 50
+- Hanaianga Oschba: level 60
+- Mercenary Recruitment: level 60
+- Tivra Gearspindle: level 62
+- ancient clockwork: level 63
+- Hunter Quindle: level 65
+
+## Lake Noregard level range on Classic
+Creatures in Lake Noregard on Classic are mostly level 35 to 45 (levels 28 to 60 in all), 29 kinds. "Lake Noregard: creatures and their levels" lists each.
+
+## Lake Noregard: creatures and their levels
+Creatures in Lake Noregard on Classic are mostly level 35 to 45 (levels 28 to 60 in all). Each creature and its level:
+
+- darkbone: level 28
+- red ant carpenter: level 33 to 35
+- shredder scarab: level 34 to 35
+- dread spirit: level 35
+- ebon drake: level 36
+- gatorwere: level 37 to 39
+- giant aranach: level 37
+- whiptail scorpion: level 37 to 40
+- shade panther: level 38
+- ancient gharial: level 40 to 42
+- night griffon: level 40 to 44
+- shadow panther: level 40 to 44
+- thulian wisp: level 40
+- black drake: level 41 to 43
+- crag spider: level 41 to 42
+- griffon: level 41 to 44
+- pox griffon: level 41 to 42
+- singetail scorpion: level 41 to 43
+- Tae Ew crusader: level 41 to 44
+- Tae Ew devastator: level 41 to 43
+- Tae Ew hierophant: level 41 to 44
+- torrid drake: level 41 to 43
+- Vigilant Spirit: level 41
+- chaos hound: level 44 to 46
+- Crocosaurus: level 55
+- Ally: level 60
+- Korakiz Bloodmaw: level 60
+- Ma Gator: level 60
+- Swampjaw: level 60
+
+## Lavastorm level range on Classic
+Creatures in Lavastorm on Classic are mostly level 58 to 65 (levels 1 to 65 in all), 78 kinds. "Lavastorm: creatures and their levels" lists each.
+
+## Lavastorm: creatures and their levels
+Creatures in Lavastorm on Classic are mostly level 58 to 65 (levels 1 to 65 in all). Each creature and its level:
+
+- Coffin1: level 1
+- Nagafen Teleport Arrive: level 2
+- Blacksmith Kadeshi: level 50
+- Rubilent drake: level 50
+- lava centipede: level 54
+- stone spider: level 56
+- sonic bat: level 57
+- death beetle: level 58
+- lava duct crawler: level 58
+- Oracle Frish: level 58
+- fire goblin champion: level 59 to 61
+- fire goblin defrauder: level 59 to 61
+- fire goblin evoker: level 59 to 61
+- fire goblin shaman: level 59 to 61
+- iron crawler: level 59
+- animated lava: level 60 to 63
+- Chef Lukkif: level 60
+- Explorer Springa: level 60
+- fire goblin general: level 60
+- fire imp: level 60
+- Ifrit: level 60
+- Mtika: level 60
+- Subdued Magus: level 60
+- Warlord Broga: level 60
+- fire goblin bridgekeepe: level 61
+- fire goblin patrolman: level 61 to 62
+- fire goblin poacher: level 61 to 62
+- fire goblin watchman: level 61 to 62
+- Fizzlegrup: level 61
+- Minastikie: level 61
+- fire basilisk: level 62
+- fire goblin blacksmith: level 62
+- fire goblin fur trader: level 62
+- gargoyle patroller: level 62 to 63
+- Solusek evoker: level 62
+- Solusek flameflinger: level 62
+- Solusek runecaster: level 62 to 63
+- gargoyle of Aktrana: level 63
+- General Gabul: level 63
+- kobold augur: level 63
+- kobold flayer: level 63
+- kobold slayer: level 63
+- Solusek champion: level 63
+- Solusek defrauder: level 63
+- Solusek dragoon: level 63
+- Solusek fanatic: level 63
+- Solusek guardian: level 63
+- deadly duct crawler: level 64
+- fire giant: level 64
+- fire giant mage: level 64
+- fire imp protector: level 64
+- Primal Spirit: level 64
+- Aktana the Flamekissed: level 65
+- Arch Slayer Grrdan: level 65
+- Cave Hydra: level 65
+- Chief Growlnar: level 65
+- Corx Firesnot: level 65
+- Davoh the Dark: level 65
+- Derranged Clockwork: level 65
+- Drowe the Goblinslayer: level 65
+- Elder Flayer Grrva: level 65
+- Elder Grryow: level 65
+- Enrager Grrlok: level 65
+- fiery guardian: level 65
+- fire giant elite: level 65
+- fire giant magus: level 65
+- fire giant reaver: level 65
+- Gimha the Stunted: level 65
+- Inquisitor Zak: level 65
+- Kindle: level 65
+- Laknar: level 65
+- Lava Enforcer: level 65
+- Megametamilipizon: level 65
+- Orim Flamestone: level 65
+- Reaver Thoran: level 65
+- Singe: level 65
+- Throm Flameweaver: level 65
+- Wrag the Unclean: level 65
+
+## Mariel Village level range on Classic
+Creatures in Mariel Village on Classic are mostly level 30 to 38 (levels 28 to 50 in all), 40 kinds. "Mariel Village: creatures and their levels" lists each.
+
+## Mariel Village: creatures and their levels
+Creatures in Mariel Village on Classic are mostly level 30 to 38 (levels 28 to 50 in all). Each creature and its level:
+
+- deep sea ghoul: level 28
+- drowned ghoul: level 28
+- hammerhead shark: level 28
+- saltwater crocodile: level 28
+- spectre: level 28 to 33
+- stone crab: level 28
+- Blacksmith Lonard: level 30
+- bandit: level 31 to 33
+- green slime: level 32 to 34
+- griffawn: level 32 to 34
+- rabid black bear: level 32 to 34
+- razorback: level 32 to 34
+- shadow wolf: level 32 to 34
+- tainted wolf: level 32
+- apparition: level 33
+- black greatbear: level 33 to 39
+- darkbone: level 33
+- doomed: level 33
+- greenthumb: level 33
+- rock spider: level 33 to 34
+- shredder scarab: level 33
+- Dellia Lillies: level 35
+- Jenny Unglar: level 35
+- Johnson Heins: level 35
+- Leslie Trails: level 35
+- Marcy Helmson: level 35
+- Nate Wells: level 35
+- Nel the Black Bear: level 35
+- Nimbel Jack: level 35
+- Oprey Brinks: level 35
+- Piercey Wells: level 35
+- fire drake: level 37 to 40
+- green goo: level 37 to 38
+- night wolf: level 37
+- whiptail scorpion: level 37 to 38
+- pixie: level 38
+- withered: level 38
+- Carrick Reese: level 40
+- Dawn Raylight: level 40
+- Kierra: level 50
+
+## Mayfly Glade level range on Classic
+Creatures in Mayfly Glade on Classic are mostly level 18 to 35 (levels 10 to 45 in all), 35 kinds. "Mayfly Glade: creatures and their levels" lists each.
+
+## Mayfly Glade: creatures and their levels
+Creatures in Mayfly Glade on Classic are mostly level 18 to 35 (levels 10 to 45 in all). Each creature and its level:
+
+- wolf cub: level 10
+- lavacrawler: level 16 to 20
+- boar: level 17 to 19
+- huge wasp: level 17 to 19
+- wolf: level 17 to 20
+- young bear: level 18 to 19
+- brown bear: level 21 to 22
+- dire wolf: level 21 to 24
+- widowmaker: level 22 to 23
+- young black bear: level 23 to 25
+- scythe beetle: level 24
+- ancient stone golem: level 25
+- flame hornet: level 26 to 28
+- silvermist wolf: level 26 to 30
+- savanna lion: level 27 to 29
+- warthog: level 27 to 30
+- darkbone: level 28
+- sapling: level 28
+- willowisp: level 28
+- black bear: level 29 to 30
+- sacred monarch: level 30
+- griffawn: level 31 to 32
+- razorback: level 31 to 32
+- green slime: level 32
+- Keller: level 33
+- Glinaldal druid: level 35
+- Glinaldal ranger: level 35
+- Kavraith: level 35
+- redtusk boar: level 35
+- undead druid: level 35
+- undead ranger: level 35
+- Desmodus bat: level 37
+- griffenne: level 40
+- ebon great bear: level 44
+- Martin Flicker: level 45
+
+## Merry-by-Water level range on Classic
+Creatures in Merry-by-Water on Classic are mostly level 17 to 35 (levels 2 to 60 in all), 63 kinds. "Merry-by-Water: creatures and their levels" lists each.
+
+## Merry-by-Water: creatures and their levels
+Creatures in Merry-by-Water on Classic are mostly level 17 to 35 (levels 2 to 60 in all). Each creature and its level:
+
+- Merry-by-Water Militia: level 2 to 35
+- black widow: level 11 to 12
+- bixie drone: level 12
+- rabid black bat: level 12 to 13
+- copperhead: level 13
+- wooly spider: level 13
+- wyrmflies: level 13
+- tree viper: level 15
+- black bear cub: level 17 to 20
+- boar: level 17 to 20
+- Feral Spirit: level 17 to 19
+- huge wasp: level 17 to 19
+- lavacrawler: level 17 to 19
+- wolf: level 17 to 19
+- gnoll mystic: level 18
+- gnoll stalker: level 18
+- timber wolf: level 18
+- Barnibus Giggletoe: level 20
+- lioness stalker: level 21 to 23
+- young grizzly bear: level 21 to 22
+- fierce hornet: level 22 to 24
+- giant badger: level 22 to 24
+- gnoll spiritpaw: level 22 to 23
+- mist wolf: level 22 to 25
+- wild boar: level 22 to 24
+- young bear: level 22 to 24
+- gnoll ruffian: level 23 to 25
+- gnoll scout: level 23
+- wisp: level 23
+- heart spider: level 27 to 29
+- rabid timber wolf: level 27 to 29
+- black bear: level 28 to 29
+- Butler Frodo: level 30
+- Clerk Luzzbil: level 30
+- Denna Jingleberry: level 30
+- Huebert Tonlo: level 30
+- Ilscent Jinglebelly: level 30
+- Maid Raynin: level 30
+- Margret Tonlo: level 30
+- Slina Raynin: level 30
+- Stablemaster Sourfoot: level 30
+- Tana Mubbin: level 30
+- Waitress Aleah: level 30
+- Waitress Bartina: level 30
+- Waitress Sarine: level 30
+- Wibble Tonlo: level 30
+- Deputy Brighteye: level 35
+- Deputy Crazyeyes: level 35
+- Deputy Doda: level 35
+- Deputy Hutberry: level 35
+- Deputy Mubbin: level 35
+- Deputy Shinebrow: level 35
+- Deputy Wetfoot: level 35
+- Evan Findlebop: level 35
+- Hayle: level 35
+- Marto Mazztop: level 35
+- Merry-by-Water militia: level 35
+- Peter Findlebop: level 35
+- Sabeena Mazztop: level 35
+- Branty: level 40
+- Grizwald: level 50
+- Beam Brightray: level 60
+- Sunshine Brightray: level 60
+
+## Mila's Reef level range on Classic
+Creatures in Mila's Reef on Classic are mostly level 38 to 57 (levels 36 to 63 in all), 13 kinds. "Mila's Reef: creatures and their levels" lists each.
+
+## Mila's Reef: creatures and their levels
+Creatures in Mila's Reef on Classic are mostly level 38 to 57 (levels 36 to 63 in all). Each creature and its level:
+
+- spineback: level 36 to 38
+- griffenne: level 38
+- Siz Coalburner: level 40
+- black drake: level 41 to 44
+- griffon: level 41 to 45
+- night griffon: level 41 to 44
+- shadow panther: level 44 to 45
+- Marrow Maw: level 45
+- Old Man Antiok: level 50
+- Professor Ceryk: level 50
+- Kratas: level 57
+- Julaech: level 60
+- Dark Ritualist Enforcer: level 63
+
+## Misty Thicket level range on Classic
+Creatures in Misty Thicket on Classic are mostly level 6 to 18 (levels 2 to 30 in all), 101 kinds. "Misty Thicket: creatures and their levels" lists each.
+
+## Misty Thicket: creatures and their levels
+Creatures in Misty Thicket on Classic are mostly level 6 to 18 (levels 2 to 30 in all). Each creature and its level:
+
+- rat: level 2
+- fireflies: level 3
+- rabid bat: level 3
+- diseased rat: level 4 to 6
+- pickclaw shaman: level 4 to 6
+- dragonflies: level 5
+- emberflies: level 5
+- fire beetle: level 5
+- goblin brawler: level 5
+- goblin raider: level 5
+- large bat: level 5
+- large rat: level 5
+- rook: level 5
+- spider: level 5
+- tree snake: level 5
+- widow hatchling: level 5 to 6
+- young spider: level 5
+- bixie: level 6 to 10
+- giant rat: level 6 to 9
+- rabid badger: level 6
+- saurianflies: level 6 to 10
+- wolf cub: level 6 to 9
+- ant soldier: level 7 to 8
+- giant bat: level 7 to 10
+- goblin burglar: level 7
+- kingsnake: level 7 to 9
+- large beetle: level 7 to 8
+- moss snake: level 7 to 9
+- raven: level 7 to 13
+- scorchflies: level 7 to 10
+- goblin mystic: level 8
+- large badger: level 8 to 10
+- large spider: level 8 to 9
+- thicket viper: level 8 to 9
+- widow spiderling: level 8 to 10
+- wolf spider: level 8
+- lightning bug: level 9 to 10
+- owl: level 9
+- goblin courier: level 10
+- goblin hurler: level 10 to 11
+- goblin warrior: level 10 to 12
+- Jilo: level 10
+- Kindred Spirit: level 10 to 12
+- arc bugs: level 11
+- bixie drone: level 11 to 13
+- black wolf cub: level 11 to 13
+- Commander Krilshek: level 11
+- copperhead: level 11 to 13
+- giant wasp: level 11 to 13
+- goblin digger: level 11
+- goblin scout: level 11
+- goblin shaman: level 11
+- goblin thief: level 11
+- goblin warcaster: level 11 to 16
+- goblin worg rider: level 11 to 18
+- large wolf spider: level 11 to 13
+- wolf rat: level 11
+- wyrmflies: level 11 to 13
+- young wolf: level 11 to 13
+- black widow: level 12 to 13
+- goblin commander: level 12
+- goblin priest: level 12
+- brown bear cub: level 13
+- Commander Griktar: level 13
+- giant spider: level 13
+- goblin champion: level 13
+- goblin foreman: level 13
+- goblin wizard: level 13
+- rabid black bat: level 13
+- tree viper: level 13 to 15
+- Commander Artheg: level 14
+- Commander Drog: level 14
+- forger wolf: level 14 to 15
+- goblin defender: level 14 to 20
+- goblin novice: level 14 to 16
+- goblin witchdoctor: level 14
+- suspicious goblin: level 14
+- Commander Freek: level 15 to 18
+- Commander Krolug: level 15
+- goblin lookout: level 15 to 17
+- Goblin Slaver: level 15
+- goblin sneak: level 15 to 18
+- goblin surveyor: level 16
+- black wolf: level 18
+- brown bear: level 18
+- giant widow: level 18
+- huge wasp: level 18
+- moss viper: level 18 to 19
+- wolf: level 18
+
+- Bebbin Mossfoot: level 20
+- Blacksmith Hairfoot: level 25
+- Ianda Oschba: level 25
+- John Dewey: level 25
+- Milton Bumbletoe: level 25
+- Nena Bimberry: level 25
+- traveling salesman: level 25
+- Deputy Dajack: level 30
+- Deputy Hanover: level 30
+- Deputy Jonkers: level 30
+- Deputy Teekin: level 30
+- Ronlo Thistlefoot: level 30
+
+## Moradhim level range on Classic
+Creatures in Moradhim on Classic are mostly level 2 to 50 (levels 1 to 62 in all), 157 kinds. "Moradhim: creatures and their levels" lists each.
+
+## Moradhim: creatures and their levels
+Creatures in Moradhim on Classic are mostly level 2 to 50 (levels 1 to 62 in all). Each creature and its level:
+
+- bat: level 1
+- chest: level 1
+- city cat: level 1
+- damselflies: level 1
+- fire beetle: level 1 to 5
+- frosteye runt: level 1
+- grass snake: level 1
+- large rat: level 1 to 3
+- magpie: level 1
+- rat: level 1 to 4
+- RE PC Fire 1: level 1
+- RE PC Fire 2: level 1
+- RE PC Fire 3: level 1
+- weak spiderling: level 1
+- young badger: level 1
+- badger: level 2
+- crow: level 2 to 3
+- frosteye pawn: level 2 to 3
+- grass viper: level 2 to 3
+- rabid bat: level 2 to 3
+- spiderling: level 2 to 3
+- tiger beetle: level 2 to 3
+- ant worker: level 3
+- drakeflies: level 3
+- rook: level 3 to 6
+- diseased rat: level 4 to 8
+- dragonflies: level 4 to 6
+- Guitarhero: level 4
+- harvester ant: level 4 to 6
+- large bat: level 4 to 6
+- rabid badger: level 4 to 6
+- sparkflies: level 4
+- spider: level 4 to 6
+- tree snake: level 4 to 6
+- young spider: level 4 to 6
+- borer beetle: level 5
+- frosteye scout: level 5
+- Rimli Stoneguard: level 5
+- bixie: level 6 to 10
+- emberflies: level 6
+- frosteye shaman: level 6 to 7
+- Lerda Stoneguard: level 6
+- lightning bug: level 6 to 10
+- wolf cub: level 6 to 8
+- young owl: level 6
+- ant soldier: level 7 to 9
+- frosteye hunter: level 7
+- giant bat: level 7 to 9
+- giant rat: level 7 to 10
+- grim rat: level 7 to 10
+- large badger: level 7 to 10
+- large spider: level 7
+- owl: level 7 to 10
+- raven: level 7 to 8
+- moss snake: level 8 to 9
+- needle fang: level 8
+- Red-Eyed Monster: level 8
+- saurianflies: level 9
+- snow crow: level 9
+- Axel The Fish Farmer: level 10
+- kingsnake: level 10
+- large beetle: level 10
+- Raldir: level 10
+- arc bugs: level 11
+- bull ant: level 11
+- giant wasp: level 11
+- wooly spider: level 11
+- copperhead: level 15
+- Fisherman Chum: level 15
+- Gremdar Alestone: level 15
+- Mildred Blightforge: level 15
+- Trinter Yon: level 15
+- freezefang spider: level 17 to 18
+- huge beetle: level 17
+- arctic spider: level 18
+- tarantula: level 18
+- Minewife Dali: level 20
+- Minewife Hali: level 20
+- Minewife Ola: level 20
+- arctic wolf: level 22
+- Logger Kripps: level 30
+- Miner Greln: level 30
+- Miner Hulgia: level 30
+- Miner Poalder: level 30
+- Miner Soble: level 30
+- Miner Stanya: level 30
+- Miner Tarnin: level 30
+- Miner Trishin: level 30
+- Murin Roastcleaver: level 30
+- Pona Darkroot: level 30
+- Quarry Worker: level 30
+- Snoli Tankardmaker: level 30
+- Ullie Darktoe: level 30
+- Wealth Manager Thorm: level 30
+- Belgar Karakson: level 35
+
+- Blacksmith Dolgoni: level 35
+- Corin Darkroot: level 35
+- Crossbowman Awrend: level 35
+- Crossbowman Boltinson: level 35
+- Crossbowman Jargen: level 35
+- Crossbowman Juord: level 35
+- Crossbowman Polli: level 35
+- Crossbowman Rulfson: level 35
+- Crossbowman Swensen: level 35
+- Dreggen Hardtoe: level 35
+- Model LXI: level 35
+- Murien Ironbeard: level 35
+- Tugren Fyrebrand: level 35
+- Waysender Korbinson: level 35
+- Waysender Skrikk: level 35
+- Deepwarden Korga Ashvein: level 40
+- Doomseeker Faber: level 40
+- Foreman Diggson: level 40
+- Foreman Druza: level 40
+- Foreman Stolgo: level 40
+- Grithmil Darkstone: level 40
+- Pet Groomer: level 40 to 50
+- Sergeant Fortug: level 40
+- Shaftwarden Orrik Slagfoot: level 40
+- Bishop Gundar: level 50
+- Doomseeker Bron: level 50
+- Doomseeker Damdal: level 50
+- Doomseeker Ghlom: level 50
+- Doomseeker Goladah: level 50
+- Doomseeker Imolsen: level 50
+- Doomseeker Kodon: level 50
+- Doomseeker Oldestern: level 50
+- Doomwalker Foria: level 50
+- Doomwalker Gazad: level 50
+- Equipment Dyer: level 50
+- Field General Oxfist: level 50
+- Gerbles: level 50
+- Gromdin Axewind: level 50
+- Lieutenant Adessa: level 50
+- Mining Chief Zollit: level 50
+- Nadrin Stoneblood: level 50
+- Protector Boderson: level 50
+- Protector Dolsea: level 50
+- Protector Freya: level 50
+- Protector Koal: level 50
+- Quarrymaster Kilgur: level 50
+- Sergeant Gordison: level 50
+- Sergeant Jurdi: level 50
+- Spellsmith Doldanaf: level 50
+- Spellsmith Huldor: level 50
+- Ungrist the Prophet: level 50
+- Weapon Enchanter: level 50
+- Shepherd Brook: level 53
+- Hogarth Bartholomew: level 55
+- Brunsgill: level 60
+- Gemmaster Thoren: level 60
+- Mercenary Recruitment: level 60
+- Miner Kerlox: level 60
+- Omiziki Porter: level 60
+- Darnik Bronzebraid: level 62
+- Helga Steelforge: level 62
+- Hunter Durgan: level 62
+
+## Moss Mouth Cavern level range on Classic
+Creatures in Moss Mouth Cavern on Classic are mostly level 6 to 36 (levels 4 to 60 in all), 62 kinds. "Moss Mouth Cavern: creatures and their levels" lists each.
+
+## Moss Mouth Cavern: creatures and their levels
+Creatures in Moss Mouth Cavern on Classic are mostly level 6 to 36 (levels 4 to 60 in all). Each creature and its level:
+
+- emberflies: level 4 to 6
+- large bat: level 5 to 6
+- bixie: level 6 to 10
+- diseased rat: level 6
+- dragonflies: level 6
+- lightning bug: level 6 to 10
+- rabid badger: level 6
+- spider: level 6
+- tree snake: level 6
+- widow hatchling: level 6
+- ant soldier: level 7 to 9
+- giant bat: level 7 to 9
+- grim rat: level 7
+- large badger: level 7 to 10
+- large beetle: level 7 to 9
+- large spider: level 7 to 10
+- raven: level 7 to 10
+- saurianflies: level 7
+- scorchflies: level 7 to 9
+- widow spiderling: level 7 to 10
+- giant rat: level 8
+- kingsnake: level 8
+- moss snake: level 9
+- wolf cub: level 9 to 10
+- black widow: level 11 to 13
+- black wolf cub: level 11 to 13
+- brown bear cub: level 11
+- bull ant: level 11
+- giant beetle: level 11
+- giant spider: level 11 to 13
+- young wolf: level 11
+- black bear cub: level 18
+- black wolf: level 18
+- boar: level 18
+- giant widow: level 18
+- Companion Spirit: level 21
+- dire wolf: level 22 to 33
+- widowmaker: level 22 to 23
+- wild boar: level 22 to 24
+- young black bear: level 22 to 24
+- wisp: level 23
+- black bear: level 27 to 30
+- heart spider: level 27 to 30
+- warthog: level 27 to 30
+- rabid timber wolf: level 28
+- shade wolf: level 28
+- willowisp: level 28
+- goblin brigand: level 33 to 37
+- goblin gladiator: level 33 to 37
+- goblin scout: level 33 to 35
+- goblin seer: level 33
+- goblin shaman: level 33
+- goblin witch doctor: level 33 to 37
+- Overseer Gunlak: level 35
+- Goblin Hijacker: level 36
+- goblin blacksmith: level 38
+- goblin warrior: level 38
+- Overseer Golwisp: level 38
+- enthralled goblin: level 39
+- Evil Eye Examiner: level 41
+- Ranger Mek: level 50
+- Jon Watersmith: level 60
+
+## Mt. Hatespike level range on Classic
+Creatures in Mt. Hatespike on Classic are mostly level 18 to 35 (levels 11 to 57 in all), 72 kinds. "Mt. Hatespike: creatures and their levels" lists each.
+
+## Mt. Hatespike: creatures and their levels
+Creatures in Mt. Hatespike on Classic are mostly level 18 to 35 (levels 11 to 57 in all). Each creature and its level:
+
+- black widow: level 11
+- rabid black bat: level 12
+- frost owl: level 13
+- orc defender: level 13
+- orc raider: level 13
+- orc seer: level 13
+- snow leopard cub: level 13
+- wooly spider: level 13
+- giant widow: level 17 to 18
+- wolf: level 17 to 18
+- black bear cub: level 18
+- huge wasp: level 18 to 19
+- lava crawler: level 18
+- skeleton: level 18 to 24
+- slith tar grub: level 20 to 21
+- arctic wolf: level 22 to 24
+- brown bear: level 22 to 24
+- fierce hornet: level 22 to 24
+- frost leopard: level 22 to 24
+- giant badger: level 22 to 25
+- mist wolf: level 22 to 24
+- snow bat: level 22 to 24
+- freezefang spider: level 23 to 24
+- lesser ghoul: level 23 to 25
+- putrid skeleton: level 23
+- wild boar: level 23 to 24
+- wisp: level 23
+- grim badger: level 25 to 29
+- muskellunge: level 25
+- razor fish: level 25
+- Air Elementalkin: level 27
+- black bear: level 27 to 29
+- golden bear: level 27 to 29
+- polar bear cub: level 27 to 29
+- Bloodfoot bandit: level 28 to 30
+- great boar: level 28
+- heart spider: level 28
+- Jalen Malone: level 28
+- Kindred Spirit: level 28
+- Roerx: level 28
+- sapling: level 28
+- shade wolf: level 28
+- Bloodfoot jailor: level 29
+- Bloodfoot healer: level 30
+- Bloodfoot heavy: level 30 to 31
+- Bloodfoot mystic: level 30 to 31
+- Bloodfoot warlock: level 30
+- Fangs: level 30
+- Herbert Greentoes: level 30
+- Ilex Glabra: level 30
+- shrubling: level 30
+- Urtica Dioica: level 30
+- Bloodfoot blacksmith: level 31
+- Foreman Sogar: level 32
+- Boss Hurg: level 33
+- Baf Silvergap: level 35
+- Bartender: level 35
+- Battlepriest Gunrif: level 35
+- Burn Greybeard: level 35
+- Chandra Wetstone: level 35
+- Dara Gemcutter: level 35
+- Frenri Slowhammer: level 35
+- Mcayla Evenson: level 35
+- Stablemaster Willie: level 35
+- Sweggy: level 35
+- Tara Sparkbit: level 35
+- Thoria Blowbelly: level 35
+- Vep Drillcap: level 35
+- Waitress Jillian: level 35
+- Waitress Jitzie: level 35
+- lava tube: level 50
+- frozen soul: level 57
+
+## Mu Lin's Reach level range on Classic
+Creatures in Mu Lin's Reach on Classic are mostly level 10 to 30 (levels 3 to 60 in all), 57 kinds. "Mu Lin's Reach: creatures and their levels" lists each.
+
+## Mu Lin's Reach: creatures and their levels
+Creatures in Mu Lin's Reach on Classic are mostly level 10 to 30 (levels 3 to 60 in all). Each creature and its level:
+
+- dragonflies: level 3
+- spider: level 5
+- tree snake: level 5
+- harvester ant: level 6
+- large beetle: level 7
+- kingsnake: level 8 to 9
+- large spider: level 8 to 9
+- moss snake: level 9
+- giant rat: level 10
+- red ant: level 10
+- saurianflies: level 10
+- sidewinder: level 10
+- brown bear cub: level 12 to 14
+- copperhead: level 12 to 14
+- giant beetle: level 12 to 13
+- giant spider: level 12 to 14
+- wolf rat: level 12 to 14
+- young wolf: level 12 to 13
+- arc bug: level 13
+- tree viper: level 13 to 14
+- huge beetle: level 16 to 19
+- boar: level 17 to 20
+- ember hornet: level 17 to 18
+- giant widow: level 17 to 19
+- large kingsnake: level 17 to 19
+- lost soul: level 17 to 19
+- moss viper: level 17 to 19
+- sturdy iron golem: level 17 to 19
+- tarantula: level 17 to 19
+- wolf: level 17 to 19
+- young bear: level 17 to 18
+- bandit: level 18 to 21
+- black bear cub: level 18 to 19
+- black wolf: level 18
+- orc plainsraider: level 18 to 21
+- cutthroat: level 19 to 24
+- orc plainsman: level 20
+- orc plainstrider: level 20 to 21
+- Chief Klumox: level 22
+- dire wolf: level 22 to 24
+- young black bear: level 22 to 23
+- wandering herbalist: level 23
+- widowmaker: level 23
+- wild boar: level 23
+- heart spider: level 26
+- decaying minion: level 27 to 28
+- warthog: level 28
+- despair: level 29 to 30
+- dark chanter: level 30 to 31
+- frightener: level 32
+- frightmare: level 32
+- dread: level 33 to 34
+- evil watcher: level 34
+- Tseralith: level 34
+- Yael: level 34
+- Mercenary Quimbly: level 35
+- Priestess Agilyna: level 60
+
+## Muniel's Tea Garden level range on Classic
+Creatures in Muniel's Tea Garden on Classic are mostly level 21 to 50 (levels 1 to 70 in all), 85 kinds. "Muniel's Tea Garden: creatures and their levels" lists each.
+
+## Muniel's Tea Garden: creatures and their levels
+Creatures in Muniel's Tea Garden on Classic are mostly level 21 to 50 (levels 1 to 70 in all). Each creature and its level:
+
+- city cat: level 1
+- sand covered chest: level 1
+- Sparring Dummy: level 10
+- Sparring Dummy x2: level 10
+- skeleton pirate: level 16 to 17
+- tarantula: level 17 to 19
+- huge beetle: level 18
+- rattle snake: level 19
+- rattlesnake: level 19
+- deadly fire ant: level 20
+- Training Dummy Lv20: level 20
+- Training Dummy Zombie Lv20: level 20
+- Deathfist legionnaire: level 21 to 25
+- Feral Spirit: level 21 to 27
+- great spider: level 21 to 23
+- death rattler: level 22 to 24
+- Deathfist healer: level 22 to 25
+- deathfist oracle: level 22 to 25
+- sand worm: level 22 to 24
+- scarab: level 22 to 24
+- cinder hornet: level 23
+- crocodile: level 23
+- crypt mummy: level 23
+- rock crab: level 23
+- Nasehir ranger: level 24 to 26
+- Nasehir rogue: level 24 to 29
+- Nasehir scout: level 24 to 25
+- Training Dummy Lv25: level 25
+- young scorpion: level 25 to 29
+- Air Elementalkin: level 26
+- Chief Kimlosh: level 26
+- dune mummy: level 26 to 30
+- Nasehir cleric: level 26
+- Nasehir wizard: level 26
+- pincer scarab: level 26 to 29
+- Deathfist myrmidon: level 27 to 28
+- Deathfist priest: level 27 to 30
+- flame hornet: level 27 to 29
+- sand burrower: level 27 to 30
+- sand ghoul: level 27 to 30
+- crag wisp: level 28 to 34
+- drowned ghoul: level 28
+- saltwater crocodile: level 28
+- stone crab: level 28
+- war boar: level 28
+- Apprentice Tula: level 30
+- Blacksmith Horris: level 30
+- Chief Krukmar: level 30
+- Nasehir warrior: level 30
+- scorpion: level 30 to 34
+- Training Dummy Lv30: level 30
+- Earth Elemental: level 31
+- gharial: level 31 to 33
+- Jolin Tofeph: level 31
+- shredder scarab: level 31 to 34
+- desert crab: level 32 to 34
+- rock spider: level 32 to 34
+- tainted mummy: level 32 to 34
+- deep sea ghoul: level 33
+- Horror: level 33
+- sand rider: level 35
+- Training Dummy Lv35: level 35
+- stone spider: level 37
+- fire drake: level 38
+- whiptail scorpion: level 38
+- Training Dummy Lv45: level 45
+- Cambrick Scott: level 50
+- Historian Ilena: level 50
+- Muniel: level 50
+- Rolby Rumblebelly: level 50
+- Serrani Herayi: level 50
+- Talvin Cinderbrush: level 50
+- Teamaster Ree: level 50
+- Teamaster Yismay: level 50
+- Training Dummy Lv50: level 50
+- Businessman Lure: level 55
+- Regular Dummy Lv55: level 55
+- Training Dummy Lv55: level 55
+- Regular Dummy Lv60: level 60
+- Training Dummy Lv60: level 60
+- Training Dummy Zombie Lv60: level 60
+- Anibael: level 63
+- Gnadriin: level 63
+
+- weary adventurer: level 63
+- Shermin Oltrat: level 70
+
+## Murnf level range on Classic
+Creatures in Murnf on Classic are mostly level 5 to 48 (levels 1 to 63 in all), 89 kinds. "Murnf: creatures and their levels" lists each.
+
+## Murnf: creatures and their levels
+Creatures in Murnf on Classic are mostly level 5 to 48 (levels 1 to 63 in all). Each creature and its level:
+
+- signpost: level 1
+- bog serpent: level 3
+- drakeflies: level 3
+- firebeetle: level 3 to 5
+- fireflies: level 3 to 4
+- grass viper: level 3
+- large rat: level 3
+- borer beetle: level 4 to 6
+- emberflies: level 4 to 6
+- rabid badger: level 4 to 6
+- rook: level 4 to 6
+- spider: level 4 to 6
+- bloodflies: level 5 to 6
+- dragonflies: level 5 to 6
+- fire beetle: level 5
+- large bat: level 5 to 6
+- python: level 5 to 6
+- swamp bat: level 5 to 6
+- widow hatchling: level 5 to 6
+- bixie: level 6 to 10
+- diseased rat: level 6
+- harvester ant: level 6
+- lightning bug: level 6 to 9
+- widow spiderling: level 6 to 9
+- wolf cub: level 6 to 10
+- ant soldier: level 7
+- giant mosquito: level 7 to 10
+- giant rat: level 7 to 10
+- grim rat: level 7
+- kingsnake: level 7 to 10
+- large badger: level 7 to 10
+- marrow bat: level 7 to 10
+- raven: level 7
+- scorchflies: level 7 to 10
+- moss snake: level 9
+- saurianflies: level 9
+- Coachwoman Dainei: level 10
+- anaconda: level 11
+- black widow: level 11
+- black wolf cub: level 11
+- brown bear cub: level 11
+- bull ant: level 11
+- giant beetle: level 11
+- Blacksmith Duresk: level 15
+- Innkeep Sueral: level 20
+- Farmer Paul: level 30
+- Farmer Sarah: level 30
+- Farmer Steveson: level 30
+- black greatbear: level 37 to 39
+- green goo: level 37 to 39
+- griffenne: level 37 to 40
+- night wolf: level 37 to 39
+- greatbear: level 38 to 39
+- spirit: level 38
+- wolfwere: level 38 to 40
+- Clay Golem: level 39
+- Stone Golem: level 39
+- Huntress Lilly: level 40
+- forest night wolf: level 41
+- green jelly: level 41 to 44
+- ebon greatbear: level 42 to 43
+- griffon: level 42 to 44
+- treant: level 42 to 44
+- werewolf: level 42
+- worg: level 42 to 44
+- Air Elemental: level 43
+- brownie elder: level 43
+- ghoul: level 43
+- jade drake: level 43 to 44
+- nixie: level 43
+- shriek: level 43
+- dire worg: level 48
+- emerald drake: level 48
+- gargantuan shadowwisp: level 48
+- revenant: level 48
+- Archdruid Kalae: level 50
+- Daresh: level 50
+- Druid Thesh: level 50
+- Fali Rugger: level 50
+- geist: level 50
+- green ooze: level 50
+- Greigor: level 50
+- Jean Christophe: level 50
+- Kazadar Hamhock: level 50
+- Keneto Barillo: level 50
+- Larn Yolger: level 50
+- Torgias Bullow: level 50
+- Mixoxullous: level 60
+- Khal Reaver: level 63
+
+## Neriak, Nektulos level range on Classic
+Creatures in Neriak, Nektulos on Classic are mostly level 2 to 60 (levels 1 to 65 in all), 221 kinds. "Neriak, Nektulos: creatures and their levels" lists each.
+
+## Neriak, Nektulos: creatures and their levels
+Creatures in Neriak, Nektulos on Classic are mostly level 2 to 60 (levels 1 to 65 in all). Each creature and its level:
+
+- ant: level 1
+- bat: level 1 to 5
+- beetle: level 1
+- cave minnow: level 1 to 5
+- chest: level 1
+- city cat: level 1
+- damselflies: level 1
+- electric eel: level 1
+- grass snake: level 1 to 3
+- hatchling: level 1 to 4
+- magpie: level 1 to 2
+- pike: level 1
+- rabid bat: level 1 to 5
+- sign post: level 1
+- sparkflies: level 1 to 4
+- ant worker: level 2 to 3
+- crow: level 2 to 4
+- drakeflies: level 2 to 3
+- fireflies: level 2 to 3
+- grass viper: level 2 to 5
+- large rat: level 2 to 3
+- raven: level 2 to 7
+- spider: level 2 to 6
+- spiderling: level 2 to 5
+- tavern rat: level 2
+- tiger beetle: level 2 to 3
+- borer beetle: level 4 to 6
+- diseased rat: level 4
+- dragonflies: level 4 to 6
+- emberflies: level 4 to 6
+- harvester ant: level 4 to 6
+- large bat: level 4 to 6
+- rat: level 4
+- rook: level 4 to 6
+- tree snake: level 4 to 6
+- pestilence rat: level 5 to 6
+- fire bat: level 6 to 7
+- widow hatchling: level 6
+- wolf cub: level 6
+- Bloodfeather raven: level 7
+- fungus cockroach: level 7 to 8
+- Grim: level 7
+- moss snake: level 7 to 10
+- scorchflies: level 7 to 10
+- widow spiderling: level 7
+- Earth Elementalkin: level 8
+- Hekzin K`Jral: level 8
+- Lesser Animation: level 8
+- moray eel: level 8 to 9
+- Yazol Th`Lek: level 8
+- darkclaw crab: level 9 to 11
+- giant bat: level 9 to 10
+- Dazarin U`Enzil: level 10
+- enchanted armor: level 10
+- Jeweler Dreshia: level 10
+- Spikeshell crab: level 10 to 11
+- tavern rat breeder: level 10
+- Agent Cythani: level 11
+- black widow: level 11
+- Guryon X`Lottl: level 11
+- Jarek's Creation: level 11
+- Madam Widow: level 11 to 12
+- Xeruin Du`Klot: level 11
+- Animation: level 12 to 60
+- Frizen C'Luzz: level 12
+- Mummified Servant: level 12
+- Slezar Y'Ton: level 12
+- Stone Golem: level 12
+- Elf Paladin: level 13
+- giant beetle: level 13
+- Imprisoned Wizard: level 13
+- Ogre gladiator: level 13
+- Valraen V`Ghen: level 13
+- Yolinthi B`Rolis: level 13
+- summoned decaying zombie: level 14
+- crimson bat: level 15
+- Dark Elf Raider: level 15
+- Fisherman T'Leana: level 15
+- Jhelan J`Narus: level 15
+- N'Lak The Fish Farmer: level 15
+- Raider Z`Motl: level 15
+- Bouncer Frada: level 16
+- Kelthox U'Dedne: level 16
+- mako shark: level 16
+- mummified servant: level 16
+- Spectral Servant: level 16
+- huge beetle: level 17 to 18
+- black wolf: level 18
+- Lanys T'Vyl: level 18
+- Velithax V`Retta: level 19
+- grave rat: level 20
+- Ithvol N'Lsh: level 20
+
+- leech eel: level 20
+- Mizzina J`Narus: level 20
+- Nuriaele: level 20
+- Olothal G`Zul: level 20
+- Theologist Zevis: level 20
+- Durinex U`Dedne: level 21
+- human gladiator: level 21
+- Mazanda P'Fhel: level 21
+- Sydeel B`Doph: level 21
+- Bokthez V`Lox: level 22
+- Dianax Do`Vexis: level 23
+- dwarven gladiator: level 23
+- Phispha T`Marse: level 23
+- troll gladiator: level 23
+- Assistant Juran: level 24
+- Cecilal X`Lottl: level 24
+- decaying zombie: level 25
+- Klotia J`Narus: level 25
+- Krinzek B`Yth: level 25
+- Necromancer Ka`Zuth: level 25
+- Vissa Ixtax: level 25
+- Yez V`Lax: level 25
+- Letala R`Virr: level 26
+- Agent Verithax: level 27
+- Sollazk T`Pthal: level 27
+- Historian Tsali: level 30
+- Verina Q`Rasl: level 30
+- Yozgal J`Narus: level 30
+- Halyni J`Narus: level 32
+- Gkrazel L'Krix: level 33
+- Malan V`Ghern: level 33
+- Oxillina D`Deleth: level 34
+- Adjutant T'Delos: level 35
+- Alaeith N`Voriss: level 35
+- Dragoon L`Pazn: level 35
+- Dragoon V`Ghen: level 35
+- Dragoon V`Sol: level 35
+- Dragoon Vyth: level 35
+- Dragoon X`Mazra: level 35
+- Dragoon Zinon: level 35
+- Drisi V'Lok: level 35
+- Waysender Grizzik: level 35
+- Waysender Rakkar: level 35
+- Zenilor E'Torik: level 35
+- Dethora H`Rugia: level 36
+- Ulraz D`Deleth: level 36
+- Vefariss D`Mariji: level 36
+- Denouncer V`Thoth: level 37
+- Ugmar Malgus: level 37
+- Seamster Linnen: level 38
+- Pazin J`Esal: level 39
+- Ehalk T'Mak: level 40
+- Initiate Du'Mas: level 40
+- Initiate Ershra: level 40
+- Initiate Ilfaun: level 40
+- Initiate Irigen: level 40
+- Initiate Orina: level 40
+- Initiate Sardun: level 40
+- Initiate Torain: level 40
+- Initiate Tu`Vok: level 40
+- Initiate V`Nas: level 40
+- Mavarn Rj'Ven: level 40
+- Nizen Flangletoggle: level 40
+- Smithy N`Darg: level 40
+- Tlarin J`Narus: level 40
+- Josthani U`Dedne: level 43
+- Balithus R'Virr: level 45
+- Dominary K`Jartan: level 45
+- Felath K`Dorr: level 45
+- Metilosh U'Dedne: level 45
+- Pet Groomer: level 45 to 65
+- Yazlin F`Tir: level 45
+- Porlani R'Kes: level 46
+- Verina Kixl: level 47
+- Forgun E`Phet: level 48
+- Itryli Do`Vexis: level 48
+- Valcaron O'Rothl: level 48
+- Balia V`Retta: level 50
+- Jarek N`Toxis: level 50
+- Raemiss D`Mariji: level 50
+- Scornblade Vo`Dleth: level 50
+- Vendela G`Kal: level 50
+- Wealth Manager N'Tyr: level 50
+- Weapon Enchanter: level 50
+- Assistant Kalan: level 51
+- Elementalist R`Virr: level 54
+- Denouncer G`Efia: level 55
+
+- Forgemaster M'Gzar: level 55
+- ghoul servant: level 55
+- Krizon Ry`Keth: level 55
+- Myrkl Do`Vexis: level 55
+- Scornmaster U`Dedne: level 55
+- Stranger: level 55
+- The Dead Guardian: level 55
+- Waysender Ti`Thox: level 55
+- Zelthil J`Narus: level 55
+- Marox U'Dedne: level 56
+- Initiate Dirax: level 58
+- Lanthu Do`Vexis: level 58
+- Sythonis U`Dedne: level 59
+- Unsayra N`Voriss: level 59
+- Adrassya V`Kar: level 60
+- Derezin T'Ali: level 60
+- Equipment Dyer: level 60 to 65
+- Kizdean Gix: level 60
+- Madam Du`Klot: level 60
+- Mephiloth G'Norr: level 60
+- Mercenary Recruitment: level 60
+- Necromancer D`Unarr: level 60
+- Potter Torug: level 60
+- Sir Thelox U`Dedne: level 60
+- Theologist S`Tai: level 60
+- Tilvyis S`Lynx: level 60
+- Vannos B`Dyor: level 60
+- Wizard S`Kor: level 60
+- Tanadril N`Thael: level 61
+- Bouncer H'Trok: level 62
+- Enchanter T`Crit: level 62
+- Grand Defiler J`Narus: level 62
+- Laarthik K'Shin: level 62
+- Magician Ka`Zuth: level 62
+- Sorceress X`Lottl: level 62
+- Training Master: level 62
+- Tobral Arnez: level 63
+- Master Torlin: level 65
+- Scornblade D`Eleth: level 65
+- Seloxia V`Thoth: level 65
+- Shimmering Portal: level 65
+- Zethril Do`Vexis: level 65
+
+## North Kithicor level range on Classic
+Creatures in North Kithicor on Classic are mostly level 6 to 30 (levels 1 to 60 in all), 97 kinds. "North Kithicor: creatures and their levels" lists each.
+
+## North Kithicor: creatures and their levels
+Creatures in North Kithicor on Classic are mostly level 6 to 30 (levels 1 to 60 in all). Each creature and its level:
+
+- bat: level 1
+- rabid bat: level 2
+- spiderling: level 2
+- crow: level 3
+- fireflies: level 3
+- large rat: level 3
+- dragonflies: level 4
+- emberflies: level 4 to 5
+- tree snake: level 4 to 5
+- large spider: level 5 to 7
+- rat: level 5
+- large bat: level 6
+- widow hatchling: level 6
+- wolf cub: level 6 to 10
+- giant bat: level 7 to 8
+- giant rat: level 7 to 8
+- grim rat: level 7
+- large badger: level 7 to 10
+- raven: level 7
+- widow spiderling: level 7 to 10
+- ant soldier: level 8
+- goblin mystic: level 8
+- lightning bug: level 8 to 10
+- saurianflies: level 8
+- scorchflies: level 8 to 10
+- moss snake: level 9
+- Apprentice Yohan: level 10
+- bixie: level 10
+- arc bugs: level 11
+- black wolf cub: level 11 to 15
+- brown bear cub: level 11 to 18
+- giant beetle: level 11 to 14
+- giant spider: level 11 to 13
+- giant wasp: level 11
+- pestilence rat: level 11
+- wolf rat: level 11
+- black widow: level 12 to 14
+- giant leafcutter ant: level 12 to 14
+- young wolf: level 12 to 14
+- blacktoed wolf: level 13
+- goblin shaman: level 13 to 18
+- wolf: level 16
+- black bear cub: level 17 to 19
+- black wolf: level 17 to 19
+- boar: level 17 to 19
+- giant widow: level 17 to 19
+- huge beetle: level 17 to 19
+- moss viper: level 17 to 19
+- tarantula: level 17 to 19
+- goblin seer: level 18
+- Kithicor myconid: level 18
+- large kingsnake: level 18
+- Apprentice Becca: level 20
+- Evelyn Green: level 20
+- grave rat: level 20
+- Jess Elias: level 20
+- Manium Slithertongue: level 20
+- Pasnil Elias: level 20
+- Quarra Hawthorne: level 20
+- dire wolf: level 22
+- young black bear: level 24
+- wild griffawn: level 25
+- tame griffon: level 28
+- Abel Sornson: level 30
+- Darius Green: level 30
+- Dena Sethrin: level 30
+- Faren Mosstone: level 30
+- Fredric Celoon: level 30
+- Gerald Avilin: level 30
+- Harrold Celoon: level 30
+- Kith villager: level 30
+- Kory Sethrin: level 30
+- Meri Avilin: level 30
+- Nathaniel Green: level 30
+- Nyne Barros: level 30
+- Owen Sornson: level 30
+- Paul Elias: level 30
+- Saren Elias: level 30
+- Silla Celoon: level 30
+- Tobias Raan: level 30
+- Willem Barros: level 30
+- Windy Sandstorm: level 30
+- Xavier Jerros: level 30
+- Zera Boster: level 30
+- Bors Avilin: level 35
+- Jasmine Green: level 35
+- Kandyl Devros: level 35
+- Kith archer: level 35
+- Kith ranger: level 35
+- Laura Green: level 35
+- Mernon Celoon: level 35
+- Quinton Carson: level 35
+- Sylanthia De'Crevast: level 45
+
+- Garret Farseer: level 50
+- Hamaer Devros: level 50
+- Hyacinth: level 50
+- Rashiroz the Rogue: level 60
+
+## Northern Ro level range on Classic
+Creatures in Northern Ro on Classic are mostly level 8 to 20 (levels 1 to 63 in all), 81 kinds. "Northern Ro: creatures and their levels" lists each.
+
+## Northern Ro: creatures and their levels
+Creatures in Northern Ro on Classic are mostly level 8 to 20 (levels 1 to 63 in all). Each creature and its level:
+
+- vulture chick: level 1
+- hatchling: level 2
+- ant worker: level 3
+- dragonflies: level 4 to 5
+- harvester ant: level 5 to 6
+- rook: level 5
+- tree snake: level 5 to 6
+- borer beetle: level 6
+- buzzard: level 6 to 10
+- wolf cub: level 6
+- large beetle: level 7 to 9
+- large spider: level 7 to 8
+- raven: level 7
+- ant soldier: level 8
+- Deathfist pawn: level 8
+- Deathfist seer: level 8 to 15
+- red ant: level 8 to 9
+- sand crab: level 8 to 19
+- sidewinder: level 8 to 13
+- young crab: level 8
+- young rattler: level 8 to 10
+- giant bat: level 9
+- grim rat: level 9 to 10
+- copperhead: level 11 to 15
+- crab: level 11 to 15
+- fire ant: level 11 to 14
+- giant beetle: level 11 to 13
+- giant spider: level 11 to 14
+- Nasehir lookout: level 11 to 15
+- young caiman: level 11 to 15
+- bone gnawer: level 12 to 14
+- Nasehir warrior: level 12
+- bull ant: level 13
+- crypt rat: level 13
+- Deathfist footman: level 13
+- ferocious anglers: level 13 to 20
+- Fire Elementaling: level 13
+- Nasehir cleric: level 13 to 20
+- Nasehir ranger: level 13 to 18
+- sand skipper: level 13
+- white-tipped shark: level 13
+- Nasehir rogue: level 14 to 18
+- Nasehir sandcaster: level 14
+- Nasehir wizard: level 14 to 20
+- blue raven: level 15
+- decaying skeleton: level 15 to 17
+- Nasehir hunter: level 15 to 19
+- skeletal dog: level 15
+- deadly fire ant: level 16 to 20
+- ember hornet: level 16 to 20
+- giant moray eel: level 16 to 20
+- huge beetle: level 16 to 20
+- mako shark: level 16 to 20
+- tarantula: level 16 to 20
+- young crocodile: level 16 to 20
+- ancient mummy: level 17 to 18
+- Driftbone: level 17
+- Nasehir Kresni: level 17
+- rattle snake: level 17 to 20
+- tame crocodile: level 17 to 19
+- Croc: level 18
+- deathfist centurion: level 18 to 19
+- decaying zombie: level 18 to 20
+- desert madman: level 18
+- grave rat: level 18 to 20
+- Nasehir Bard: level 18
+- Nasehir Yven: level 18
+- rattlesnake: level 18
+- skeletal wolf: level 18
+- skeleton: level 18 to 20
+- Roj Eir Sew' Eil: level 19
+- rotting wolf: level 19 to 20
+- scarab: level 23
+- crocodile: level 24
+- Grebarg: level 25
+- Troll Mercenary: level 25
+- Lil'snapa: level 27
+- Terrance: level 30
+- Ole' Fangtooth: level 32
+- Aryee: level 59
+- Island Madman: level 63
+
+## Northwestern Ro level range on Classic
+Creatures in Northwestern Ro on Classic are mostly level 8 to 24 (levels 1 to 29 in all), 48 kinds. "Northwestern Ro: creatures and their levels" lists each.
+
+## Northwestern Ro: creatures and their levels
+Creatures in Northwestern Ro on Classic are mostly level 8 to 24 (levels 1 to 29 in all). Each creature and its level:
+
+- waterlogged chest: level 1
+- spider: level 4 to 6
+- dragonflies: level 5
+- harvester ant: level 5
+- tree snake: level 5 to 6
+- sidewinder: level 7
+- buzzard: level 8
+- large beetle: level 8
+- young rattler: level 8 to 10
+- moss snake: level 9
+- fire ant: level 11 to 14
+- copperhead: level 12 to 14
+- Feral Spirit: level 12
+- bone gnawer: level 13
+- bull ant: level 13
+- Deathfist footman: level 13
+- giant beetle: level 13
+- giant spider: level 13 to 14
+- Gargantula: level 16
+- huge beetle: level 16 to 19
+- ancient mummy: level 17 to 19
+- deadly fire ant: level 17 to 19
+- deathfist centurion: level 17 to 18
+- ember hornet: level 17 to 20
+- grave rat: level 17 to 19
+- rattlesnake: level 17 to 19
+- sand crab: level 17
+- tarantula: level 17 to 20
+- Deathfist mystic: level 18
+- decaying zombie: level 18 to 20
+- rattle snake: level 18 to 20
+- rotting wolf: level 18 to 20
+- young crocodile: level 18
+- skeleton: level 19 to 20
+- cinder hornet: level 21 to 24
+- crypt mummy: level 21 to 23
+- death rattler: level 21 to 25
+- deathfist oracle: level 21 to 23
+- great spider: level 21 to 23
+- scarab: level 21 to 25
+- decaying guardian: level 22
+- sand worm: level 22 to 24
+- Deathfist legionnaire: level 23
+- orc gatherer: level 23
+- Deathfist healer: level 25
+- pincer scarab: level 26
+- flame hornet: level 28 to 29
+- sand burrower: level 28
+
+## Oasis level range on Classic
+Creatures in Oasis on Classic are mostly level 34 to 48 (levels 4 to 62 in all), 67 kinds. "Oasis: creatures and their levels" lists each.
+
+## Oasis: creatures and their levels
+Creatures in Oasis on Classic are mostly level 34 to 48 (levels 4 to 62 in all). Each creature and its level:
+
+- X marks the spot: level 4
+- Coachwoman Dernia: level 10
+- gypsy: level 30
+- scorpion: level 32 to 34
+- shredder scarab: level 32 to 36
+- desert wraith: level 33
+- rock spider: level 33 to 34
+- Bethi Al`Kar: level 35
+- Blacksmith Benzim: level 35
+- Dorim Velik: level 35
+- Jarak Radi: level 35
+- Jovanosh Yarolek: level 35
+- Karn Salar: level 35
+- Min Gyrind: level 35
+- Rivard Gyrind: level 35
+- Thera Al'Gar: level 35
+- Weer Jehsar: level 35
+- Yolanda Ribisi: level 35
+- stone spider: level 36 to 39
+- whiptail scorpion: level 36 to 39
+- fire drake: level 37 to 39
+- Mummified Guardian: level 37
+- Servant De'Varik: level 37
+- fallen mummy: level 38
+- scorched spirit: level 38
+- tainted mummy: level 38
+- Apothecary Nadira: level 40
+- Assistant Jhevin: level 40
+- Assistant Lorence: level 40
+- Beri Hovan: level 40
+- Cleo Tofan: level 40
+- Dram Corma: level 40
+- Genna Gal'Saris: level 40
+- Gypsy Kiten: level 40
+- Gypsy Leigh: level 40
+- Gypsy Taylor: level 40
+- Jingle: level 40
+- Leo Besi: level 40
+- Meira Tinwhistle: level 40
+- Quatzi: level 40
+- Tara Besi: level 40
+- undead servant: level 40
+- Yovarich Serani: level 40
+- pox griffon: level 42 to 44
+- singetail scorpion: level 42 to 44
+- torrid drake: level 42 to 45
+- crag spider: level 43 to 44
+- defiled mummy: level 43
+- Advisor Brunjo: level 45
+- Advisor Gerahl: level 45
+- Advisor Nilarha: level 45
+- Advisor Sanne: level 45
+- Advisor Tihmpra: level 45
+- Advisor Wanda: level 45
+- Djivan Mertshak: level 45
+- Svenle Dormio: level 45
+- undead slave: level 45
+- Verin Dormio: level 45
+- arachnalith: level 48
+- inferno drake: level 48
+- plague griffon: level 48
+- Count Luvincius: level 50
+- Delegate Rhinni: level 60
+- Delegate Tenrathe: level 62
+- Elder Tchekof: level 62
+- Marialla Vertuchi: level 62
+- Rigo Dartar: level 62
+
+## Odus level range on Classic
+Creatures in Odus on Classic are mostly level 37 to 60 (levels 1 to 85 in all), 477 kinds. "Odus: creatures and their levels" lists each.
+
+## Odus: creatures and their levels
+Creatures in Odus on Classic are mostly level 37 to 60 (levels 1 to 85 in all). Each creature and its level:
+
+- coffin: level 1
+- rat: level 1
+- Runed Box: level 1
+- Partisan Karlos: level 2
+- waterlogged chest: level 2
+- target: level 5
+- Crazy Contraption: level 20
+- kerran slave: level 20 to 22
+- Companion Spirit: level 24
+- Alchemist of Arcadia: level 30
+- Blacksmith Ferahn: level 30
+- Drunk: level 30
+- dusty millipede: level 30 to 35
+- Fisherman Keasoul: level 30
+- Fisherman Manduell: level 30
+- Fisherman Teliun: level 30
+- Fisherman Yambull: level 30
+- Jextalan craftsman: level 30
+- Jextalan shopkeeper: level 30
+- Kerran Escapee: level 30
+- dark millipede: level 31 to 35
+- elephant: level 31 to 35
+- insect swarm: level 31 to 35
+- merkan villager: level 31 to 32
+- murk bone: level 31 to 35
+- murk spirit: level 31 to 35
+- murkwood boar: level 31 to 36
+- murkwood hog: level 31 to 35
+- murkwood spider: level 31 to 35
+- murky spirit: level 31 to 35
+- ooze: level 31 to 35
+- rabid brute: level 31 to 35
+- savannah lioness: level 31 to 35
+- young cobra: level 31 to 35
+- merkan shaman: level 32 to 33
+- devil ray: level 33
+- merkan warrior: level 34 to 35
+- Vigilant Spirit: level 34
+- escaped kappa: level 36 to 40
+- giant scarab beetle: level 36 to 40
+- giant scythe beetle: level 36 to 40
+- hooded cobra: level 36 to 40
+- murkwood: level 36
+- Priestess Thiel: level 36
+- savannah lion: level 36
+- savannah matriarch: level 36 to 40
+- savannah patriarch: level 36 to 40
+- stoneback tortoise: level 36 to 40
+- a nightmare wolf: level 37
+- Chief Merka: level 37
+- Hollowhorn: level 37
+- Jextalan recruit: level 37 to 38
+- nightmare wolf: level 37 to 41
+- nightmare phantom: level 38
+- Adiliv: level 40
+- Blacksmith Keldroy: level 40
+- Dockhand Joilkan: level 40
+- Dockmaster Killeron: level 40
+- Faerilen Ivyfall: level 40
+- hill giant: level 40 to 50
+- Jeweler Yilt: level 40
+- Jextalan blacksmith: level 40
+- kappa drudge: level 40 to 44
+- Li-Shen: level 40
+- Mayabeth Sparrowhart: level 40
+- nightmare spirit: level 40
+- Paineel scholar: level 40 to 42
+- partisan of Paineel: level 40 to 42
+- plains basilisk: level 40 to 45
+- Servant: level 40
+- stone shell tortoise: level 40
+- Thelior Mondrise: level 40
+- acolyte faun: level 41 to 45
+- acolyte satyr: level 41 to 45
+- ancient sawtusk: level 41 to 45
+- crypt cobra: level 41 to 45
+- deadly cloud: level 41 to 45
+- faun maiden: level 41 to 45
+- greenback basilisk: level 41 to 45
+- grotesque gargoyle: level 41 to 45
+
+- Jextalan soldier: level 41
+- kappa: level 41 to 45
+- leatherback turtle: level 41 to 45
+- leering gargoyle: level 41 to 50
+- ratman scout: level 41 to 45
+- ratman wizard: level 41 to 52
+- rhinoceros: level 41 to 45
+- rumbling sand: level 41 to 45
+- shadow lurker: level 41 to 45
+- shadowwisp: level 41 to 45
+- swampfire cobra: level 41 to 55
+- sylvan protector: level 41 to 45
+- vineweb spiderling: level 41 to 45
+- warthog: level 41 to 55
+- wyrm: level 41 to 45
+- Allinash: level 42
+- Aristina: level 42
+- Cavalier Ovlina: level 42
+- Jextalan recruiter: level 42
+- Jextalan sergeant: level 42
+- lizardman crusader: level 42 to 44
+- lizardman guardian: level 42 to 44
+- lizardman scavenger: level 42 to 44
+- lizardman shaman: level 42 to 44
+- Partisan Jenelle: level 42
+- Partisan Luhkas: level 42
+- Partisan Vennel: level 42
+- singing siren: level 42 to 55
+- Squire Dougue: level 42
+- Dawn Maiden: level 43
+- Frenzied Spirit: level 43 to 45
+- arisen templar: level 44 to 46
+- quartermaster: level 44
+- taskmaster: level 44
+- Balidos: level 45
+- Jextalan lieutenant: level 45
+- Jextalan strategist: level 45
+- maiden's servant: level 45
+- Maous: level 45
+- Mikti: level 45
+- Naris: level 45
+- statue guardian: level 45
+- armored rhinoceros: level 46 to 50
+- blackhide rhinoceros: level 46 to 50
+- clan kolbok scout: level 46 to 55
+- clan kolbok shaman: level 46 to 55
+- crumbling sand: level 46 to 50
+- dryad: level 46 to 50
+- firestorm basilisk: level 46 to 51
+- forest dryad: level 46 to 50
+- forest shambling: level 46 to 50
+- great werelion: level 46 to 48
+- hingedback tortoise: level 46 to 50
+- jungle stalker: level 46 to 50
+- kobold shaman: level 46 to 50
+- large millipede: level 46 to 50
+- malign wisp: level 46 to 50
+- manticore: level 46 to 50
+- merman: level 46 to 60
+- noxious basilisk: level 46 to 50
+- Primal Spirit: level 46 to 51
+- raging rhinoceros: level 46 to 56
+- reed cobra: level 46 to 53
+- sand dryad: level 46 to 50
+- snapping tortoise: level 46 to 50
+- sylvan faun: level 46 to 50
+- sylvan satyr: level 46 to 50
+- Tendora-Buki amir: level 46 to 50
+- Tendora-Buki fisherman: level 46 to 50
+- Tendora-Buki ghulam: level 46 to 50
+- Tendora-Buki ispusar: level 46 to 50
+- Tendora-Buki mamluk: level 46 to 50
+- Tendora-Buki pasdar: level 46 to 50
+- Tendora-Buki puzhal: level 46 to 50
+- Tendora-Buki spahi: level 46 to 50
+- Tendora-Buki villager: level 46 to 48
+
+- toxic cobra: level 46 to 50
+- vineweb recluse: level 46 to 50
+- young anaconda: level 46 to 50
+- kobold scout: level 47 to 50
+- superior brute: level 47 to 49
+- Ancient Death: level 48
+- ancient scaleback: level 48
+- clan kolbok warrior: level 48 to 53
+- gargoyle: level 48 to 50
+- gargoyle soldier: level 48 to 50
+- gargoyle watcher: level 48 to 50
+- kappa defiler: level 48
+- man hunter: level 48 to 55
+- plagued insect cloud: level 48 to 51
+- rampaging rhinoceros: level 48 to 49
+- ratman fighter: level 48 to 50
+- ratman scavenger: level 48 to 50
+- Blade Swarm: level 49
+- Advisor Kellum: level 50
+- Arch Familiar: level 50
+- Archon Delibar: level 50
+- Athaegia Stormblade: level 50
+- Barry The Fish Farmer: level 50
+- Beedala Cloudbrook: level 50
+- Cedric: level 50
+- Costume Maker Leboi: level 50
+- Daughwen Kewail: level 50
+- Dockmaster Bibbin: level 50
+- Dockmaster Resset: level 50
+- Douglas Aren: level 50
+- elder lionwere: level 50 to 54
+- elder spirit: level 50
+- elder werebear: level 50 to 58
+- elder weregator: level 50 to 58
+- elder werelion: level 50 to 58
+- elemental worker: level 50
+- elite ratman: level 50 to 52
+- Erud: level 50
+- fierce hammerhead: level 50
+- Foreman Laricint: level 50
+- Garhuuga: level 50
+- General Talya: level 50
+- Gil Swimmerbee: level 50 to 60
+- Gildkreb Neddleworth: level 50
+- Golem Worker: level 50
+- Hajyd Golemon: level 50
+- Handmaiden's Animation: level 50
+- Handyman Hilty: level 50
+- Healer Ometoj: level 50 to 60
+- henchman: level 50
+- Historian Musafik: level 50
+- Illik Varkive: level 50
+- Informant Liarah: level 50
+- Kaytin Mowler: level 50
+- Lieutenant Amin: level 50
+- Master Craftsman Lervak: level 50
+- Master Rhianna: level 50
+- Master Umanka: level 50
+- Militia Recruiter: level 50
+- Oakbrow: level 50
+- Partisan Bicnay: level 50
+- Partisan Lamaz: level 50
+- Partisan Milik: level 50
+- Partisan Milos: level 50
+- Partisan Qaren: level 50
+- Partisan Rae: level 50
+- Partisan Tonos: level 50
+- phantom: level 50 to 52
+- Plagued Hydra: level 50
+- ratman spiritist: level 50 to 52
+- ratman warrior: level 50 to 52
+- sabretooth huntress: level 50 to 53
+- Shadza Letwin: level 50
+- Sir Garidrel: level 50
+- spirit: level 50 to 56
+- Splynter: level 50
+- Stonemason Krued: level 50
+- tempest panther: level 50 to 55
+- Toomba: level 50
+- Toxxulia outpost blacksmith: level 50
+- Velarum Kehar: level 50
+- Waysender Mazaran: level 50
+
+- Waysender Yuresh: level 50
+- Wergan Varkive: level 50
+- Werp Juglre: level 50
+- ancient elephant: level 51 to 55
+- ancient warthog: level 51 to 55
+- arclight hydra: level 51 to 55
+- blackwater shark: level 51 to 55
+- charging rhinoceros: level 51 to 55
+- clan kolbok cleric: level 51 to 55
+- clan kolbok hunter: level 51 to 60
+- clan kolbok outcast: level 51 to 54
+- corroded clockwork: level 51 to 53
+- darkswamp piranha: level 51 to 55
+- deep mare: level 51 to 55
+- deep plains basilisk: level 51 to 55
+- fetid hydra: level 51 to 52
+- giant anaconda: level 51 to 55
+- great eagle: level 51 to 55
+- hama dryad: level 51 to 53
+- kappa skinner: level 51
+- kappa slave: level 51 to 59
+- karba'nai brute: level 51 to 55
+- noxious millipede: level 51 to 56
+- pestiferous spider: level 51 to 55
+- primal panther: level 51
+- primordial bear: level 51 to 56
+- primordial tortoise: level 51 to 55
+- rancid murkwood: level 51 to 55
+- sabretooth jaguar: level 51 to 55
+- sabretooth panther: level 51 to 55
+- shambling hulk: level 51 to 55
+- twisted hippocampus: level 51 to 53
+- welahi-Nai jaguar: level 51 to 54
+- welahi-Nai serpent: level 51 to 55
+- elder werewolf: level 52 to 58
+- mermaid: level 52
+- Pirate Graverobber: level 52
+- rare giant skuttlespike: level 52
+- Ti'Rizeth artisan: level 52 to 54
+- Ti'Rizeth guardian: level 52 to 54
+- clan kolbok mystic: level 53 to 60
+- indigo pirate: level 53 to 56
+- sand wasp: level 53 to 57
+- ty'rizeth artisan: level 53
+- ty'rizeth scout: level 53
+- Abrosian snapper: level 54 to 55
+- beast: level 54
+- elder bearwere: level 54 to 58
+- elder gatorwere: level 54 to 58
+- elder wolfwere: level 54
+- great bearwere: level 54
+- great gatorwere: level 54
+- great lionwere: level 54
+- great wolfwere: level 54
+- guardian of bardag: level 54
+- kerran shaman: level 54
+- ty'rizeth bodyguard: level 54
+- ty'rizeth guardian: level 54
+- ty'rizeth scavenger: level 54
+- ty'rizeth soulcaller: level 54
+- vercozian wyrm: level 54 to 55
+- Yevran Ty'Rizeth: level 54
+- Ancient Deepmare: level 55
+- Ancient Swampfire Cobra: level 55
+- Chief Terican: level 55 to 65
+- elder elephant: level 55
+- Fishmaster Ratman: level 55
+- guardian of thulgrr: level 55
+- Himlar: level 55
+- kerran fisherman: level 55 to 59
+- kerran mage: level 55 to 57
+- kerran priest: level 55 to 60
+- kerran soldier: level 55
+- kerran villager: level 55 to 60
+- kerran warrior: level 55 to 57
+
+- kerran wizard: level 55 to 60
+- kobold augur: level 55 to 63
+- kobold hunter: level 55
+- Ks'or: level 55
+- ratman augur: level 55 to 57
+- ratman channeler: level 55 to 57
+- Swarming Death: level 55
+- alluring sea wisp: level 56 to 60
+- ancient manticore: level 56
+- Clan Kolbok Battlemaster: level 56
+- clan kolbok elite: level 56 to 60
+- clan kolbok royal: level 56
+- diseased manticore: level 56
+- Diseased Welahi'nai Brute: level 56
+- forest wyrm: level 56 to 60
+- giant rockcrusher crab: level 56 to 60
+- kappa worker: level 56 to 58
+- Rip Claw: level 56
+- stoneshell seaturtle: level 56 to 60
+- The Ancient One: level 56
+- vagrant faun: level 56
+- vagrant satyr: level 56
+- volcanic dervish: level 56 to 60
+- clump of slime: level 57
+- diseased tempest panthe: level 57
+- diseased tempest panther: level 57
+- Elder Garfeg: level 57
+- kappa warrior: level 57 to 59
+- kappa wizard: level 57 to 59
+- kerran myrmidon: level 57
+- Krend Catsbane: level 57
+- merman noble: level 57
+- Othmet: level 57
+- pestiferous spider quee: level 57
+- Plagued Siren: level 57
+- Quintashi's Handmaiden: level 57
+- Ratman Plaguespreader: level 57
+- renegade merman: level 57
+- toxic breath: level 57 to 60
+- altar guardian: level 58
+- bloodthirsty harpy: level 58 to 60
+- clan kolbok sorcerer: level 58 to 60
+- Dark Ritualist Scout: level 58
+- elder wererat: level 58
+- Gal The Fish Farmer: level 58
+- great war bear: level 58
+- grizz mage: level 58 to 60
+- grizz slayer: level 58 to 60
+- kappa shaman: level 58 to 59
+- kejekan warrior: level 58 to 60
+- marionette: level 58 to 61
+- monstrous rhino: level 58
+- paradise basilisk: level 58
+- Quintashi's guardian: level 58 to 60
+- sea nymph: level 58
+- shiran harpy: level 58 to 60
+- soldier: level 58
+- Thornmage Lirial: level 58
+- Undead Kerrath Master: level 58
+- whitebolt hydra: level 58 to 60
+- Blacksmith Kratak: level 59
+- grizz shaman: level 59 to 61
+- grizz warrior: level 59 to 61
+- kappa brute: level 59
+- Krrgar the Defiler: level 59
+- Minion of Krrgar: level 59
+- monstrous rhinoceros: level 59
+- plagued fungusman scout: level 59
+- returned indigo pirate: level 59
+- welahi-nai amir: level 59 to 61
+- welahi-nai fisherman: level 59 to 61
+- welahi-nai mage: level 59 to 61
+- welahi-nai myrmidon: level 59 to 61
+- welahi-nai priestess: level 59 to 61
+- Welahi-nai puzhal: level 59 to 61
+- ancient bearwere: level 60
+- ancient gatorwere: level 60
+
+- ancient weregator: level 60
+- ancient werelion: level 60
+- ancient wererat: level 60
+- ancient werewolf: level 60
+- Arcadin Priest: level 60
+- Chamberlain: level 60
+- Chamberlain Xentak: level 60
+- Commander Jack: level 60
+- enchanting siren: level 60
+- General: level 60
+- ghost of Synder: level 60
+- guardian of saftemoot: level 60 to 62
+- haliai sorceress: level 60 to 62
+- Harbormaster Jerah: level 60
+- Headmaster Sedrae: level 60
+- Healer Yemev: level 60
+- indigo artifact smuggler: level 60
+- Ithwutet: level 60
+- kejekan amir: level 60 to 62
+- Kejekan ispusar: level 60 to 62
+- Kejekan pasdar: level 60 to 62
+- Klack: level 60
+- Klick: level 60
+- Messik: level 60
+- plagued millipede: level 60
+- plagued soldier: level 60
+- prophet of rolfron: level 60
+- ratman diviner: level 60 to 62
+- ratman slayer: level 60 to 62
+- ratman sorcerer: level 60 to 62
+- ratman trickster: level 60 to 62
+- Ryzzich: level 60
+- Shrixiv: level 60
+- spirit of Syndar: level 60 to 62
+- Waysender Iskan: level 60
+- Waysender Kurah: level 60
+- Xinnalanagus: level 60
+- clan kolbok jailer: level 61
+- Deranged Simian: level 61
+- General Dorganun: level 61
+- guardian of karfgro: level 61 to 62
+- haliai guardian: level 61 to 62
+- haliai warrior: level 61
+- kappa tunneler: level 61 to 63
+- Karnarf the Hunter: level 61
+- kobold slayer: level 61 to 63
+- plagued fungusman: level 61
+- Syndar manifestation: level 61 to 63
+- Welahi-nai ademzada: level 61 to 62
+- a forsaken remnant: level 62
+- Fuzzlemop: level 62
+- grizz chieftain: level 62
+- High Shaman Thulgrr: level 62
+- Kejekan ghazi: level 62
+- Kejekan ghulam: level 62
+- Leonardo: level 62
+- Lover's Fear: level 62
+- Maxmillions: level 62
+- plagued kobold hunter: level 62
+- Sabrina: level 62
+- The Hydrunax: level 62
+- The Pleglund: level 62
+- Welahi-nai mujahed: level 62 to 63
+- Welahi-nai spahi: level 62 to 63
+- Augur Rurrg: level 63
+- Esmeralda: level 63
+- Haliai High Priestess: level 63
+- haliai priestess: level 63
+- Macaellius: level 63
+- paineel recovery agent: level 63
+- Syndar incantation: level 63
+- Acelia: level 64
+- Slayer Demaeog: level 64
+- Boldunder: level 65
+- Cyrcalis: level 65
+- Gamboo: level 65
+- Khonza Meysla: level 65
+- mound of slime: level 65
+- Prophet of Kumaj: level 65
+- Quintashi: level 65
+- Saftemoot: level 65
+- Syilhilthis: level 65
+- plagued forest drake: level 67
+- Synder of the Indigo: level 67
+
+- Justicar Vaelen: level 70
+- Toxxulia: level 70
+- The Storyteller: level 85
+
+## Oggok Gate level range on Classic
+Creatures in Oggok Gate on Classic are mostly level 35 to 50 (levels 32 to 60 in all), 23 kinds. "Oggok Gate: creatures and their levels" lists each.
+
+## Oggok Gate: creatures and their levels
+Creatures in Oggok Gate on Classic are mostly level 35 to 50 (levels 32 to 60 in all). Each creature and its level:
+
+- dark drake: level 32
+- dread spirit: level 35
+- dred spirit: level 35
+- griffon: level 35 to 42
+- huge araneae: level 35
+- panther: level 35
+- ebon drake: level 36
+- spineback: level 36 to 38
+- giant aranach: level 37
+- griffenne: level 38
+- shade panther: level 38
+- Frapz: level 40
+- Fripz: level 40
+- Ozmo da Basher: level 40
+- thulian wisp: level 40
+- black drake: level 41 to 43
+- night griffon: level 42 to 45
+- shadow panther: level 42
+- bonecrusher: level 45
+- Door to Moggok's Gate: level 50
+- Gatekeeper Threm: level 50
+- bandit thug: level 56
+- Ragh Skulcrak: level 60
+
+## Permafrost level range on Classic
+Creatures in Permafrost on Classic are mostly level 43 to 58 (levels 1 to 65 in all), 79 kinds. "Permafrost: creatures and their levels" lists each.
+
+## Permafrost: creatures and their levels
+Creatures in Permafrost on Classic are mostly level 43 to 58 (levels 1 to 65 in all). Each creature and its level:
+
+- pike: level 1
+- polar bear: level 37 to 39
+- Vigilant Spirit: level 39
+- white drake: level 39
+- great worm: level 42 to 44
+- mammoth: level 42 to 44
+- savage bear: level 42 to 44
+- snow drake: level 42 to 44
+- Efreet: level 43
+- ancient mammoth: level 45 to 49
+- frost hound: level 45 to 50
+- Frostborn III: level 45
+- Glacier: level 45
+- hungry serpant: level 45
+- ice goblin shaman: level 45 to 50
+- Ice goblin warrior: level 45 to 49
+- Ice goblin wizard: level 45 to 47
+- Karis McDonogh: level 45
+- Ice giant healer: level 46 to 49
+- ancient worm: level 47 to 49
+- snow griffon: level 47 to 49
+- Houndsman Prek: level 48
+- ice drake: level 48 to 50
+- ice giant: level 48
+- iceclaw bear: level 48
+- Voxite mage: level 48 to 53
+- avalanche worm: level 49
+- frost worm: level 49 to 50
+- glacier worm: level 49 to 51
+- guardian serpant: level 49
+- Ice Goblin Melder: level 49
+- Ice goblin thief: level 49 to 51
+- Blacksmith Khorge: level 50
+- frost howler: level 50 to 55
+- glacial bear: level 50 to 53
+- houndmaster prek: level 50
+- Ice giant elite: level 50 to 55
+- Ice giant priest: level 50 to 51
+- Ice giant warder: level 50 to 53
+- Ice goblin priest: level 50 to 52
+- Iceclaw: level 50
+- Old Man: level 50
+- pearlescent drake: level 50
+- Snowfeather: level 50
+- frost drake: level 51 to 53
+- Grilmesh Frostcackle: level 51
+- Growltooth: level 51
+- Icewing: level 51
+- Smithy Gemma: level 51
+- Priestess Lagertha: level 52
+- Frostborn II: level 53
+- General Frostbeard: level 53
+- hailstorm dervish: level 53
+- ice giant wizard: level 53
+- icefall mammoth: level 53
+- icefloe worm: level 53
+- Snowshard: level 53
+- storm griffon: level 53
+- Relk Icemapper: level 54
+- Snowgrin: level 54
+- Ice Giant Tomekeeper: level 55
+- Mage Crakill: level 55
+- tempest drake: level 55
+- Warlord Kraven: level 55
+- elite ice guardian: level 56 to 57
+- ice giant reaver: level 57
+- tenacious frost giant: level 57 to 60
+- Magnar the Skald: level 58
+- Heroic Raids: level 60
+- Test Heroic Raids: level 60
+- Ualdius's ghost: level 60
+- Freeport Khal Portal: level 62
+- Highpass Khal Portal: level 62
+- Khal Conscript: level 62
+- Khal Garrison: level 62
+- Khal Zealot: level 62
+- Qeynos Khal Portal: level 62
+- Teledic: level 62
+- Khal Warlord: level 65
+
+## Qeynos level range on Classic
+Creatures in Qeynos on Classic are mostly level 2 to 50 (levels 1 to 70 in all), 171 kinds. "Qeynos: creatures and their levels" lists each.
+
+## Qeynos: creatures and their levels
+Creatures in Qeynos on Classic are mostly level 2 to 50 (levels 1 to 70 in all). Each creature and its level:
+
+- A dusty tome: level 1
+- A qeynos book: level 1
+- an ancient text: level 1
+- an old scroll: level 1
+- badger: level 1 to 4
+- bat: level 1 to 4
+- Big Clock: level 1
+- Bookshelf: level 1
+- chest: level 1
+- firebeetle: level 1 to 5
+- grass snake: level 1 to 4
+- grass viper: level 1 to 4
+- guild chest: level 1
+- hatchling: level 1
+- leatherbound book: level 1
+- Oceangreen: level 1
+- rabid bat: level 1 to 3
+- rat: level 1 to 4
+- sign post: level 1
+- signpost: level 1
+- treasure chest: level 1
+- young badger: level 1 to 4
+- dan: level 2
+- large rat: level 2
+- spiderling: level 2 to 3
+- gnoll runt: level 4 to 6
+- large bat: level 4 to 6
+- pickpocket: level 4
+- poacher scout: level 4 to 5
+- rabid badger: level 4 to 6
+- spider: level 4 to 6
+- tree snake: level 4 to 6
+- bandit: level 5
+- diseased rat: level 5
+- pestilence rat: level 5
+- poacher thug: level 5
+- sunbeetle: level 6 to 10
+- Fippy Darkpaw: level 7
+- giant rat: level 7 to 9
+- large spider: level 7 to 10
+- Lippy Darkpaw: level 7
+- moss snake: level 7 to 10
+- Tippy Darkpaw: level 7
+- Welsish Darkpaw: level 7
+- giant bat: level 8 to 10
+- greyflesh pike: level 8
+- large badger: level 8 to 9
+- Carl The Fish Farmer: level 10
+- Nearlik: level 11
+- tree viper: level 11
+- arc bugs: level 13
+- Greyson: level 15
+- Longshanks Fayne: level 15
+- Mechanic Dweezle: level 15
+- stable boy: level 15
+- Whitbread Durvan: level 15
+- Minor Animation: level 17
+- Bardif: level 20
+- Brutus Kaliathon: level 20
+- chamber maid: level 20
+- Chena Junlan: level 20
+- Furdle Nimdar: level 20
+- Horse Pitcher: level 20
+- Horse Pritcher: level 20
+- Ives Radian: level 20
+- Jojo Maclickin: level 20
+- Maid Gretchen: level 20
+- Mergmar: level 20
+- Noble Grenard: level 20
+- Polly Truvel: level 20
+- Roy Slicks: level 20
+- Sanders Mullin: level 20
+- scruffy: level 20
+- Taliana Quickthimble: level 20
+- Toby Rhett: level 20
+- Old Man: level 26
+- Animation: level 27
+- Lora Greyson: level 29
+- Blacksmith Helena: level 30
+- Corion Helsear: level 30
+- Crow Darkstride: level 30
+- Equipment Dyer: level 30 to 50
+- Falwix: level 30
+- Fingers O Silver: level 30
+- Holana Golwave: level 30
+- Jenny Sweethy: level 30
+- Jon Cripps: level 30
+- Julia Tanner: level 30
+- Krik Menkin: level 30
+- Laressa Nevar: level 30
+- Lars Crumb: level 30
+- Machinist Sethlans: level 30
+- Olauf: level 30
+- Pet Groomer: level 30 to 50
+- Ribs: level 30
+- Ruth Klenns: level 30
+
+- Samnar: level 30
+- Samuel Lianal: level 30
+- Selathan Weirdling: level 30
+- Shiah Bayle: level 30
+- Sir Archamir: level 30
+- Sister Lania: level 30
+- Sister Raxine: level 30
+- Sly Jack: level 30
+- Snyde Cragsmear: level 30
+- Tarly Thinhairs: level 30
+- Thrush Baird: level 30
+- Trench the blade: level 30
+- disciple of Marr: level 35
+- Julian Tallfellow: level 35
+- Sergeant Thorfore: level 35
+- Waysender Bellflower: level 35
+- Waysender Glimmerlight: level 35
+- Waysender Mrrazha: level 35
+- Waysender Naelarie: level 35
+- Waysender Willowmere: level 35
+- Assassin: level 40
+- Jezia: level 40
+- Josephine Huely: level 40
+- Lieutenant Dan: level 40
+- Lieutenant Geebis: level 40
+- Recruiter Deryn: level 40
+- Wealth Manager Palthos: level 40
+- Esmirique: level 45
+- Snylvia: level 45
+- Iron Golem: level 47
+- Advisor Amichevole: level 50
+- Ambassador Feldan: level 50
+- Ammathor Lithkin: level 50
+- Antonious Bayle ll: level 50
+- Arinox: level 50
+- Brother Harlin: level 50
+- Celedonicus: level 50
+- Dalius Toziuf: level 50
+- Dame Erica Woosley: level 50
+- Felicia Potterson: level 50 to 62
+- Gadenon Flamefist: level 50
+- Jargan Nicks: level 50
+- Jergish Anaebarum: level 50
+- Kaelron Uldaras: level 50
+- Kelin: level 50
+- Lancet Carroll: level 50
+- Master T`an Chen: level 50
+- Mu Nan: level 50
+- Roger Stoutheart: level 50
+- Salzor: level 50
+- Shiassa Radian: level 50
+- Sir Eldrin Pencrest: level 50
+- Sir Hanst Breach: level 50
+- Sir Sturl Thornchild: level 50
+- Togue Danvers: level 50
+- Vedilion Brithstar: level 50
+- Weapon Enchanter: level 50
+- William Codder: level 50
+- Zaraznia: level 50
+- High Druid Postmanjim: level 60
+- High Priestess Jahnda: level 60
+- High Shaman Bradue: level 60
+- Mercenary Recruitment: level 60
+- Priest of Marr: level 60
+- Rudro Balenthorpe: level 60
+- The Warrior (Qeynos): level 60
+- Gnadriin (Qeynos): level 62
+- Harris Delmere: level 62
+- Khal Cavalry (Qeynos): level 62
+- Khal Spy: level 62
+- Training Master: level 62
+- Graal the Leviathan: level 63
+- coin chest: level 65
+- Hunter Garrick: level 65
+- Priest of Quellious: level 70
+
+## Qeynos Prison level range on Classic
+Creatures in Qeynos Prison on Classic are mostly level 3 to 35 (levels 1 to 60 in all), 78 kinds. "Qeynos Prison: creatures and their levels" lists each.
+
+## Qeynos Prison: creatures and their levels
+Creatures in Qeynos Prison on Classic are mostly level 3 to 35 (levels 1 to 60 in all). Each creature and its level:
+
+- ant: level 1
+- bat: level 1 to 4
+- firebeetle: level 1 to 4
+- grass snake: level 1 to 4
+- rat: level 1 to 4
+- sand covered chest: level 1
+- young badger: level 1 to 4
+- fire beetle: level 2 to 3
+- rabid bat: level 2 to 3
+- spiderling: level 2
+- large rat: level 3
+- dragonflies: level 4 to 6
+- spider: level 4
+- tarantula hatchling: level 4
+- tree snake: level 4 to 5
+- emberflies: level 5
+- large bat: level 5
+- widow hatchling: level 6
+- banded kingsnake: level 7
+- kingsnake: level 7
+- large beetle: level 7 to 10
+- scorchflies: level 7 to 9
+- widow spiderling: level 7 to 10
+- bandit: level 8
+- giant rat: level 8 to 10
+- oceanic rat: level 8
+- giant bat: level 9 to 10
+- grim rat: level 9
+- plague wolf: level 9
+- Eeekee: level 10
+- prisoner: level 10 to 16
+- black wolf cub: level 11 to 15
+- copperhead: level 11 to 15
+- giant spider: level 11
+- gnoll thief: level 11
+- tree viper: level 13 to 15
+- black widow: level 14 to 15
+- giant beetle: level 14 to 15
+- Hagar Loftlin: level 14
+- wolf rat: level 14 to 15
+- Decaying Servant: level 15
+- enraged prisoner: level 15 to 16
+- sandshark: level 15 to 19
+- young wolf: level 15
+- black wolf: level 16 to 17
+- convict: level 16 to 18
+- giant widow: level 16
+- moss viper: level 16
+- tarantula: level 16 to 17
+- wolf: level 16 to 17
+- blasphemer: level 17 to 18
+- dire rat: level 17 to 19
+- prison rat: level 17 to 18
+- felon: level 18 to 20
+- Vernon Blackhand: level 18
+- corrupter: level 19 to 20
+- dark portal: level 20
+- grave rat: level 20
+- Jimmy the Snitch: level 20
+- Ulthud the Wall: level 25
+- Abrion Oleken: level 30
+- Lieutenant Windstalker: level 30
+- Mildred Morath: level 30
+- Sir Paerin: level 30
+- Smithy Vorgel: level 30
+- Foreman Gerald: level 35
+- Master Nuzaon Sivrendal: level 35
+- Wilwalt: level 35
+- Servant of Grinch: level 40
+- Brother Felian: level 50
+- Brother Restlan: level 50
+- Defender Morlon: level 50
+- Erudite Courier: level 50
+- Father Tenin: level 50
+- Sister Halij: level 50
+- Headhunter Praar: level 55
+- Calidux: level 60
+- Sensei Melinus: level 60
+
+## Rivervale level range on Classic
+Creatures in Rivervale on Classic are mostly level 3 to 35 (levels 1 to 63 in all), 134 kinds. "Rivervale: creatures and their levels" lists each.
+
+## Rivervale: creatures and their levels
+Creatures in Rivervale on Classic are mostly level 3 to 35 (levels 1 to 63 in all). Each creature and its level:
+
+- bat: level 1 to 3
+- grass snake: level 1
+- hatchling: level 1
+- magpie: level 1 to 3
+- rat: level 1 to 4
+- signpost: level 1
+- young badger: level 1
+- Anduon Twotoe: level 2
+- badger: level 2
+- crow: level 2 to 3
+- drakeflies: level 2 to 3
+- fireflies: level 2 to 5
+- grass viper: level 2 to 3
+- Innkeep Londilo: level 2
+- rabid bat: level 2 to 3
+- small lake trout: level 2
+- sparkflies: level 2 to 3
+- spiderling: level 2 to 3
+- ant worker: level 3
+- diseased rat: level 3 to 6
+- fire beetle: level 3 to 5
+- firebeetle: level 3
+- tiger beetle: level 3
+- borer beetle: level 4 to 6
+- dragonflies: level 4 to 6
+- emberflies: level 4 to 5
+- harvester ant: level 4 to 6
+- lake trout: level 4
+- large bat: level 4 to 6
+- rabid badger: level 4 to 6
+- rook: level 4 to 5
+- spider: level 4 to 6
+- tree snake: level 4 to 6
+- widow hatchling: level 4 to 6
+- Big Carl: level 5
+- large rat: level 5
+- pestilence rat: level 5
+- bixie: level 6 to 10
+- giant rat: level 6 to 8
+- lightning bug: level 6 to 10
+- raven: level 6 to 9
+- saurianflies: level 6 to 8
+- wolf cub: level 6 to 8
+- ant soldier: level 7 to 10
+- giant bat: level 7
+- grim rat: level 7 to 8
+- kingsnake: level 7 to 8
+- large badger: level 7 to 10
+- large beetle: level 7 to 9
+- moss snake: level 7 to 9
+- scorchflies: level 7 to 9
+- widow spiderling: level 7 to 10
+- thicket viper: level 8
+- arc bugs: level 11
+- black widow: level 11
+- copperhead: level 11
+- giant beetle: level 11 to 13
+- tree viper: level 11
+- wolf rat: level 11
+- young wolf: level 11
+- Animation: level 17
+- Fisherman Nollen: level 20
+- Grimble Blimnop: level 20
+- Zale Earblower: level 20
+- heart spider: level 29
+- Burbor Tanglefoot: level 30
+- Deputy Jackson: level 30
+- Deputy Marco: level 30
+- Donpo Risslemit: level 30
+- Jono Mugbottom: level 30
+- Kuibob Tanglefoot: level 30
+- Lyliann Brindlespur: level 30
+- Marlo Steeltoe: level 30
+- Papa Ghobber: level 30
+- Ronlo Thistlefoot: level 30
+- Ruba Tanglefoot: level 30
+- Sirnal Baubbletink: level 30
+- Sophie Ghobber: level 30
+- Blacksmith Broggle: level 35
+- Darm Leafsway: level 35
+- Deputy Aswold: level 35
+- Deputy Bagor: level 35
+- Deputy Carr: level 35
+- Deputy Debby: level 35
+- Deputy Derle: level 35
+- Deputy Drembo: level 35
+- Deputy Ghobber: level 35
+- Deputy Grilsop: level 35
+- Deputy Hansel: level 35
+- Deputy Hiltop: level 35
+- Deputy Hiltot: level 35
+- Deputy Hooten: level 35
+
+- Deputy Karas: level 35
+- Deputy Lomar: level 35
+- Deputy Prelk: level 35
+- Deputy Quincy: level 35
+- Deputy Riva: level 35
+- Deputy Roglio: level 35
+- Deputy Rosco: level 35
+- Deputy Sara: level 35
+- Deputy Viggo: level 35
+- Deputy Vosnik: level 35
+- Fanny Diggs: level 35
+- Grandma Gubbin: level 35
+- Jonro Gubbin: level 35
+- Lilla: level 35
+- Marshall Soggs: level 35
+- Pet Groomer: level 35 to 50
+- Pora Meepup: level 35
+- Waysender Fernkettle: level 35
+- Waysender Tobbu: level 35
+- Waysender Windfoot: level 35
+- Zarene Earblower: level 35
+- Zebek Earblower: level 35
+- Zebel Earblower: level 35
+- Gilly Locketoe: level 40
+- Marshall Drake: level 40
+- Deke Gabbins: level 50
+- Equipment Dyer: level 50
+- Gigwigle Porter: level 50
+- Potter Giles: level 50
+- Ren Deeppockets: level 50
+- Sheriff Hopper: level 50
+- Syrus Galestride: level 50
+- Thom Gubbin: level 50
+- Tonrin Fopfoot: level 50
+- Walt Deeppockets: level 50
+- Weapon Enchanter: level 50
+- Wendle Greenthumb: level 50
+- unsettled bones: level 55
+- Mercenary Recruitment: level 60
+- Hunter Pipwick: level 62
+- Mira Dappledown: level 62
+- Biddleby: level 63
+
+## Rogue Clockworks level range on Classic
+Creatures in Rogue Clockworks on Classic are mostly level 3 to 35 (levels 1 to 60 in all), 85 kinds. "Rogue Clockworks: creatures and their levels" lists each.
+
+## Rogue Clockworks: creatures and their levels
+Creatures in Rogue Clockworks on Classic are mostly level 3 to 35 (levels 1 to 60 in all). Each creature and its level:
+
+- ant: level 1
+- grass snake: level 1
+- hatchling: level 1
+- sparkflies: level 1
+- crow: level 2 to 3
+- rabid bat: level 2 to 3
+- rat: level 2 to 5
+- tiger beetle: level 2 to 3
+- ant worker: level 3
+- drakeflies: level 3
+- fireflies: level 3
+- grass viper: level 3
+- large rat: level 3
+- spiderling: level 3
+- borer beetle: level 4 to 5
+- dragonflies: level 4 to 6
+- emberflies: level 4 to 6
+- harvester ant: level 4
+- large bat: level 4 to 6
+- rook: level 4 to 6
+- spider: level 4 to 6
+- tree snake: level 4 to 6
+- diseased rat: level 5
+- mindwhipper: level 6 to 7
+- widow hatchling: level 6
+- wolf cub: level 6 to 9
+- ant soldier: level 7 to 8
+- Bloodfeather raven: level 7
+- fungus cockroach: level 7
+- giant bat: level 7
+- large beetle: level 7
+- large spider: level 7
+- raven: level 7 to 9
+- scorchflies: level 7 to 10
+- widow spiderling: level 7 to 10
+- fire ant: level 8 to 14
+- kingsnake: level 8
+- saurianflies: level 8
+- giant rat: level 9
+- gorged rat: level 9
+- moss snake: level 9
+- black widow: level 11
+- giant spider: level 11 to 15
+- young wolf: level 11
+- model series XXIII: level 12 to 15
+- fire goblin: level 13
+- flame crawler: level 13 to 14
+- deadly corrosion: level 14 to 15
+- Model II PE: level 14 to 15
+- pirate stonemason: level 14
+- Camwe Gearcrafter: level 15
+- Fire Goblin Alchemist: level 15
+- Patrol Droid XJ5: level 16
+- lavacrawler: level 17 to 19
+- Lesser Animation: level 17
+- Corroded Rat Clone: level 18
+- Deidre IV: level 18
+- model XIV: level 18 to 20
+- Model XJ3 Overdrone: level 20
+- Psova Brinkbar: level 20
+- Tiny Spiderbot: level 20
+- Unit 1: level 21
+- Corroded Rat Original: level 22
+- Mummified Guardian: level 30
+- Scout Brinebeak: level 30
+- deckhand: level 31 to 34
+- Klockizar Riddik: level 32
+- pirate scout: level 33
+- Frithar Brittlebeard: level 35
+- Garlor Broadsides: level 35
+- Waysender Brindel: level 35
+- Waysender Gumwicket: level 35
+- Scoot Plunderhands: level 36
+- Jikor Highseas: level 37
+- Salzar Tidemaster: level 37
+- Glim Plankwalker: level 38
+- Corroded Drachnid: level 42
+- shiny clockwork: level 48
+- Recon Eacon: level 50
+- Recon Lecon: level 50
+- Recon Recon: level 50
+- Corroded Warlord: level 52
+- corroded wisp: level 53
+- ancient eel: level 54
+- Corroded Giant: level 60
+
+## Runnyeye level range on Classic
+Creatures in Runnyeye on Classic are mostly level 8 to 27 (levels 1 to 58 in all), 86 kinds. "Runnyeye: creatures and their levels" lists each.
+
+## Runnyeye: creatures and their levels
+Creatures in Runnyeye on Classic are mostly level 8 to 27 (levels 1 to 58 in all). Each creature and its level:
+
+- bat: level 1
+- magpie: level 1
+- treasure chest: level 1
+- rabid bat: level 3
+- fireflies: level 4 to 5
+- rook: level 5
+- tree snake: level 6
+- widow hatchling: level 6
+- giant rat: level 7 to 8
+- kingsnake: level 7 to 8
+- large beetle: level 7 to 8
+- raven: level 7 to 10
+- wolf cub: level 7 to 10
+- ant soldier: level 8 to 9
+- bixie: level 8
+- large badger: level 8
+- large spider: level 8
+- thicket viper: level 8
+- giant bat: level 9 to 10
+- moss snake: level 9
+- saurianflies: level 9 to 10
+- scorchflies: level 9 to 10
+- widow spiderling: level 10
+- arc bugs: level 11
+- bixie drone: level 11 to 14
+- brown bear cub: level 11
+- copperhead: level 11 to 13
+- giant beetle: level 11 to 12
+- rabid black bat: level 11
+- wolf rat: level 11
+- Feral Spirit: level 12
+- Kindred Spirit: level 12
+- wyrmflies: level 12 to 14
+- black wolf cub: level 13
+- tree viper: level 13 to 15
+- giant spider: level 14
+- goblin defender: level 15 to 25
+- goblin lookout: level 15 to 16
+- goblin novice: level 15 to 18
+- goblin sneak: level 15 to 17
+- filthbat: level 17 to 19
+- warthog: level 17 to 25
+- boar: level 18 to 19
+- giant badger: level 18 to 23
+- heart spider: level 18 to 25
+- rabid timber wolf: level 18 to 25
+- Tesht'uzu: level 18
+- young bear: level 18 to 20
+- Companion Spirit: level 19
+- fierce hornet: level 20
+- filth bat: level 20 to 22
+- goblin dirtnapper: level 20
+- goblin hoarder: level 20
+- goblin miner: level 20 to 21
+- lioness stalker: level 20 to 22
+- mist wolf: level 20 to 25
+- Animation: level 21
+- goblin cutthroat: level 21 to 22
+- goblin skirmisher: level 21
+- wild boar: level 21 to 23
+- goblin excavator: level 22 to 23
+- young grizzly bear: level 22
+- goblin adept: level 23
+- grizzly bear: level 23 to 25
+- black bear: level 24 to 25
+- decaying protector: level 24
+- goblin veteran: level 24 to 26
+- enthralled halfling: level 25
+- surly goblin: level 25
+- enthralled minotaur: level 26
+- Bruzor: level 27
+- Frak: level 27
+- Frik: level 27
+- goblin champion: level 27 to 28
+- goblin witchdoctor: level 27
+- Gurlglug: level 27
+- goblin gem thief: level 28
+- High Priest Goblin: level 29
+- Skulpik: level 29
+- Oveed the Unwashed: level 30
+- Jongo Quicktoe: level 31
+- prisoner: level 35 to 40
+- goblin prisoner: level 40
+- superior jailor: level 54
+- superior head jailor: level 55
+- adept pickclaw elder: level 58
+
+## Saerk Towers level range on Classic
+Creatures in Saerk Towers on Classic are mostly level 13 to 35 (levels 1 to 50 in all), 43 kinds. "Saerk Towers: creatures and their levels" lists each.
+
+## Saerk Towers: creatures and their levels
+Creatures in Saerk Towers on Classic are mostly level 13 to 35 (levels 1 to 50 in all). Each creature and its level:
+
+- orb of light: level 1
+- signpost: level 1
+- giant beetle: level 11 to 12
+- black widow: level 13
+- black wolf cub: level 13
+- giant leafcutter ant: level 13
+- young wolf: level 13
+- huge beetle: level 16 to 19
+- black bear cub: level 17 to 19
+- black wolf: level 17 to 19
+- boar: level 17 to 19
+- giant widow: level 17 to 19
+- Kithicor Thug: level 17
+- large kingsnake: level 17 to 19
+- tarantula: level 17 to 19
+- goblin seer: level 18
+- wild boar: level 21 to 24
+- dire wolf: level 22 to 24
+- widowmaker: level 22 to 23
+- young black bear: level 22 to 24
+- heart spider: level 23 to 29
+- wisp: level 23
+- Goblin Alchemist: level 24
+- goblin bandit: level 25
+- flame hornet: level 26 to 28
+- warthog: level 26 to 29
+- black bear: level 27 to 28
+- goblin fanatic: level 27
+- pincer scarab: level 28
+- sand burrower: level 28
+- shade wolf: level 28
+- willowisp: level 28
+- Ann Devros: level 35
+- Kith archer: level 35
+- Laura Redtree: level 35
+- Marcus Devros: level 35
+- Micha Redtree: level 35
+- Parker Celoon: level 35
+- Will Frewen: level 35
+- Commander Dursley: level 40
+- Duminven: level 50
+- Saerk: level 50
+- Vaeloficint: level 50
+
+## Safitzer's House level range on Classic
+Creatures in Safitzer's House on Classic are mostly level 2 to 35 (levels 1 to 62 in all), 83 kinds. "Safitzer's House: creatures and their levels" lists each.
+
+## Safitzer's House: creatures and their levels
+Creatures in Safitzer's House on Classic are mostly level 2 to 35 (levels 1 to 62 in all). Each creature and its level:
+
+- bat: level 1 to 4
+- grass snake: level 1 to 4
+- hatchling: level 1 to 4
+- lightning bugs: level 1 to 8
+- rabid badger: level 1 to 5
+- badger: level 2
+- emberflies: level 2 to 3
+- grass viper: level 2 to 4
+- rat: level 2 to 5
+- sparkflies: level 2 to 4
+- spiderling: level 2 to 3
+- rabid bat: level 3
+- tiger beetle: level 3
+- orc scout: level 4 to 5
+- spider: level 4 to 5
+- young owl: level 5
+- diseased rat: level 6
+- harvester ant: level 6
+- large bat: level 6
+- rook: level 6
+- tree eater: level 6
+- tree snake: level 6
+- young spider: level 6
+- ant soldier: level 7
+- bixie: level 7 to 8
+- large beetle: level 7 to 8
+- large spider: level 7
+- lightning bug: level 7 to 10
+- owl: level 7 to 8
+- wasp worker: level 7 to 9
+- wolf cub: level 7 to 10
+- large badger: level 8 to 10
+- orc shaman: level 8
+- Thal Twisp: level 8
+- wasp harvester: level 8
+- moss snake: level 9
+- raven: level 9 to 10
+- giant bat: level 10
+- Glorabelle Twisp: level 10
+- grim rat: level 10
+- snow leopard cub: level 10 to 11
+- arc bugs: level 11
+- brown bear cub: level 11 to 25
+- copperhead: level 11
+- giant wasp: level 12
+- giant beetle: level 13
+- orc defender: level 13
+- orc seer: level 13
+- arctic wolf cub: level 15
+- Kindred Spirit: level 15
+- wyrmflies: level 15
+- young wolf: level 15
+- boar: level 16
+- huge beetle: level 16 to 19
+- large kingsnake: level 16 to 17
+- tarantula: level 16 to 18
+- moss viper: level 17
+- huge wasp: level 18
+- orc plainsraider: level 18
+- Lesser Animation: level 29
+- Arachni Twisp: level 35
+- Cornelius Dithery: level 35
+- gnomish astronomer: level 35
+- Kelkor: level 35
+- Pothwin Proudpine: level 35
+- Ranger Pecos: level 35
+- Redroot Treespeaker: level 35
+- Robyn Angelpoise: level 35
+- Siltha: level 35
+- Snafitzer: level 35
+- Sullanna Bloodoak: level 35
+- Tycho Crankenscope: level 35
+- Archer Oakbough: level 40
+- Chief Quatzok: level 40
+- Scout Keldark: level 40
+- Scout Mistmoon: level 40
+- Scout Sprucewalker: level 40
+- Veteran Leafwhisper: level 40
+- Veteran Maplebark: level 40
+- Warder Highspruce: level 40
+- Warder Leafwind: level 40
+- Demolitionist Osbit: level 50
+- Selinthia Windpine: level 62
+
+## Salisearaneen level range on Classic
+Creatures in Salisearaneen on Classic are mostly level 38 to 50 (levels 1 to 63 in all), 40 kinds. "Salisearaneen: creatures and their levels" lists each.
+
+## Salisearaneen: creatures and their levels
+Creatures in Salisearaneen on Classic are mostly level 38 to 50 (levels 1 to 63 in all). Each creature and its level:
+
+- signpost: level 1
+- Cliffton: level 30
+- night wolf: level 36 to 43
+- black greatbear: level 37 to 38
+- green goo: level 37 to 39
+- griffenne: level 37 to 40
+- brownie servant: level 40
+- Clay Golem: level 40 to 42
+- jade drake: level 40 to 45
+- nixie: level 40 to 45
+- sprite: level 40
+- sprite butler: level 40
+- ebon greatbear: level 41 to 44
+- faerie druid: level 41 to 45
+- faerie wizard: level 41 to 45
+- ebon great bear: level 42 to 43
+- green jelly: level 42 to 44
+- griffon: level 42 to 44
+- worg: level 42 to 44
+- bearwere: level 43
+- brownie: level 43
+- pixie druid: level 43
+- pixie wizard: level 43
+- Emeraldine drake: level 44
+- brownie elder: level 45
+- sylvan: level 45 to 49
+- dire worg: level 46 to 49
+- emerald drake: level 46
+- faerie protector: level 46
+- Jilop Brown Brown: level 46
+- Scaloz the Verdant: level 49
+- Deathknight Bileheart: level 50
+- Mirea: level 50
+- sylvan druid: level 50
+- sylvan ranger: level 50
+- The Slar: level 50
+- Baylor: level 51
+- Creepyman: level 52
+- Oppydna: level 55
+- Arliss: level 63
+
+## Salt Mine level range on Classic
+Creatures in Salt Mine on Classic are mostly level 33 to 50 (levels 1 to 60 in all), 53 kinds. "Salt Mine: creatures and their levels" lists each.
+
+## Salt Mine: creatures and their levels
+Creatures in Salt Mine on Classic are mostly level 33 to 50 (levels 1 to 60 in all). Each creature and its level:
+
+- magical chest: level 1
+- mistmoore coffin: level 1
+- stone coffin: level 1
+- enslaved miner: level 20
+- Escaping Slave: level 20
+- slave: level 20
+- rabid timber wolf: level 30
+- griffawn: level 31 to 33
+- Lionell Redrick: level 35
+- spineback: level 38 to 40
+- drachnid parasite: level 39
+- glyphed familiar: level 39
+- green goo: level 39 to 41
+- griffenne: level 39 to 40
+- night wolf: level 39 to 40
+- Siloth hound: level 39 to 47
+- blackscourge brigand: level 40
+- blackscourge buccaneer: level 40
+- blackscourge fryar: level 40
+- blackscourge smuggler: level 40
+- Siloth battlebones: level 40 to 50
+- Siloth knight: level 40 to 50
+- Siloth necromancer: level 40 to 50
+- Siloth ritualist: level 40 to 50
+- Siloth slaver: level 40 to 45
+- Slavemaster Hern: level 40
+- rabid great bear: level 41 to 45
+- drachnid gorger: level 42 to 43
+- drachnid lurker: level 42 to 45
+- drachnid stalker: level 42 to 46
+- griffon: level 42 to 45
+- jade drake: level 42 to 46
+- Rackton the Red: level 43
+- ebon great bear: level 44 to 45
+- green jelly: level 44 to 46
+- Briggs: level 45
+- dire worg: level 45 to 47
+- Vampire Tserrina: level 45
+- drachnid spinner: level 46
+- Drachnid Body Snatcher: level 47
+- Faz: level 47
+- Fengzel: level 47
+- Grosp: level 47
+- Hezphire: level 47
+- Kezmire: level 47
+- Melanzalan: level 47
+- Thelanzelan: level 47
+- emerald drake: level 49 to 51
+- Collin Ilbeth: level 51
+- Maestro of Rancor: level 51
+- Mayong Mistmoore: level 54
+- Portal of Zek: level 60
+- Zek scout: level 60
+
+## Sea of Lions level range on Classic
+Creatures in Sea of Lions on Classic are mostly level 33 to 45 (levels 31 to 46 in all), 20 kinds. "Sea of Lions: creatures and their levels" lists each.
+
+## Sea of Lions: creatures and their levels
+Creatures in Sea of Lions on Classic are mostly level 33 to 45 (levels 31 to 46 in all). Each creature and its level:
+
+- rock spider: level 31 to 33
+- scorpion: level 32
+- shredder scarab: level 34 to 35
+- red ant carpenter: level 35 to 36
+- stone spider: level 36 to 38
+- whiptail scorpion: level 36 to 37
+- fire drake: level 37 to 39
+- scorched spirit: level 38
+- Lionguard brigand: level 39 to 42
+- Lionguard cultist: level 40 to 42
+- antlion larva: level 41
+- antlion: level 42
+- pox griffon: level 42
+- torrid drake: level 42
+- singetail scorpion: level 43
+- chaos hound: level 44 to 46
+- Nasehir poisonkeeper: level 44
+- Alchemist Talanzar: level 45
+- Kithrin: level 45
+- Overseer Gennan: level 45
+
+## Secrets level range on Classic
+Creatures in Secrets on Classic are mostly level 50 to 65 (levels 1 to 75 in all), 175 kinds. "Secrets: creatures and their levels" lists each.
+
+## Secrets: creatures and their levels
+Creatures in Secrets on Classic are mostly level 50 to 65 (levels 1 to 75 in all). Each creature and its level:
+
+- Akessan Bridge: level 1
+- fortress post: level 1
+- Grave of the Caster: level 1
+- Grave of the Healer: level 1
+- Grave of the Melee: level 1
+- Grave of the Tank: level 1
+- invisible wall: level 1
+- Sanctuary coffin: level 1
+- Signpost of Zek: level 1
+- Summoning Post: level 1
+- Tallon's ward: level 1
+- ZP1: level 2
+- catapult: level 5
+- Hinder: level 30
+- Creed: level 40
+- Unmarked Headstone: level 45
+- Fatima Ubel: level 50
+- Medelonia Virel: level 50
+- Morduk: level 50
+- Rebo Chilins: level 50
+- Weaver: level 50
+- Bonefisher Chklurgl: level 52
+- Last House Orderly: level 52
+- Pluxklez: level 52
+- Tuskmaster Helgley: level 52
+- Watchful Orderly: level 52
+- locust larva: level 53
+- mantis larva: level 53
+- millipede larva: level 53
+- moth larva: level 53
+- Last House Healer: level 54
+- Honcho Oozlgurgle: level 55
+- Last House Pharmacist: level 55
+- Oozing Portal: level 55
+- Overseer Yurgulch: level 55
+- plague jelly: level 55
+- plague piranha: level 55
+- Portal to the Dead Hills: level 55
+- scourge rat: level 55
+- scuzz toad: level 55
+- surgeon's zombie: level 55
+- Witchdoctor Muglchlur: level 55
+- cyanea virullata: level 56
+- Last House Physician: level 56
+- last house zombie: level 56
+- plague swine: level 56
+- Last House Surgeon: level 57
+- last house toxicologist: level 57
+- plague eel: level 57 to 60
+- bolash bat: level 58
+- Fallen Zaoran: level 58
+- filth squid: level 58
+- huge black widow: level 58
+- Master Surgeon: level 58
+- plague wasp: level 58
+- Rallius Rattican: level 58
+- toxic pollutive slime: level 58
+- viscera scavenger: level 58
+- Zaoran war boar: level 58
+- patron of Bertoxxulous: level 59
+- Akessan Agent: level 60
+- Akessan Collector: level 60
+- Akessan Defector: level 60
+- Akessan Emissary: level 60
+- Akessan Envoy: level 60
+- Akessan Liason: level 60
+- Akessan traveller: level 60
+- Arios the Battered: level 60
+- Blood Thirsty Minion: level 60 to 62
+- Bloody Portal: level 60
+- deadwood arborian: level 60
+- Field Reporter Cygled: level 60
+- Fleshripper: level 60
+- Fuming Portal: level 60
+- Grum: level 60
+- Krognar: level 60
+- Lich Overlord: level 60
+- Lieutenant Jenkavs: level 60
+- Lieutenant Noblig: level 60
+- Lieutenant Ugmar: level 60
+- Master Spellsmith: level 60
+- Merkym: level 60
+- Open Bloody Portal: level 60
+- Operative of Marr: level 60
+- Plateau Envoy: level 60
+- Poisoned Akessan: level 60
+- Portal of Rallos: level 60
+
+- Portal of the Twins: level 60
+- Portal to the Cauldron: level 60
+- Portal to the Lake: level 60
+- pusling lacer: level 60
+- Rallosian Arbiter: level 60
+- Rallosian Arcanist: level 60
+- Simmons: level 60
+- Special Ops Leader: level 60
+- Sthlumchoxius: level 60
+- Throne of Bertoxxulous: level 60
+- undead stallion: level 60
+- wailing ghost: level 60
+- Whirling Portal: level 60
+- Zek initiate: level 60
+- Akessan Adept: level 61
+- Akessan Arcanist: level 61
+- Akessan Battle Mage: level 61
+- Akessan Destroyer: level 61
+- Akessan Nihilist: level 61
+- diseased locust: level 61
+- diseased mantis: level 61
+- diseased millipede: level 61
+- diseased moth: level 61
+- Eye of Zek: level 61
+- Gluboxious the Fetid: level 61
+- Messenger of Jubrak: level 61
+- Rawlg the Carnage Hound: level 61
+- Rotwood the Hollow: level 61
+- Zaoran Spellsmith: level 61
+- Zek assassin: level 61
+- Akessan Fire Giant: level 62
+- Bombadier of Zek: level 62
+- Desmosdus Breeder: level 62
+- Desmosdus Roost: level 62
+- fortress golem: level 62
+- Khal Assault Infantry: level 62
+- Lieutenant Hesnik: level 62
+- locust monarch: level 62
+- mantis matriarch: level 62
+- millipede matriarch: level 62
+- moth monarch: level 62
+- Piug: level 62
+- Rallosian Machinist: level 62
+- Sergeant Major Ulka: level 62
+- Tactician of Zek: level 62
+- Warmonger Ugnar: level 62
+- Zaoran Saboteur: level 62
+- Advocate of Marr: level 63
+- Akessan Battlelord: level 63
+- Blood Thirsty Officer: level 63
+- Colonel Ognel: level 63
+- Colonel Vikna: level 63
+- defeated Cryptographer: level 63
+- Desmosdus Guardian: level 63
+- Khal Assassin: level 63
+- Khal Cavalry: level 63
+- Khal Viceroy: level 63
+- Khal War Templar: level 63
+- Marr's Cryptographer: level 63
+- Rallosian Colonel: level 63
+- Rallosian Spiritseeker: level 63
+- Warmonger Tuwgma: level 63
+- Zek archer: level 63
+- Akessan Battle Priest: level 64
+- Khal Elite Infantry: level 64
+- Rage of Zek: level 64
+- Zek commander: level 64
+- Honcho Ulgurglch: level 65
+- Khal Berserker: level 65
+- Khal Dark Templar: level 65
+- Mograthar: level 65
+- Noroxus: level 65
+- Poxathixius: level 65
+- Tallon Zek: level 65
+- Uzrathixius: level 65
+- Witchdoctor Yurplag: level 65
+- Yarfsnoogle: level 65
+- Yarfsnoogle's Pet: level 65
+- Bertoxxulous: level 66
+- Tallon's Rage: level 66
+- Mist of Razeal: level 68
+- Razeal Moloch: level 68
+- Spawning Mist: level 68
+- Vallon Zek: level 68
+
+- Rallos Zek: level 70
+- Rallos Zek the Warlord: level 70
+- Rallos Zek Unbound: level 70
+- Death Mist: level 75
+
+## Serpent Hills level range on Classic
+Creatures in Serpent Hills on Classic are mostly level 38 to 48 (levels 37 to 50 in all), 26 kinds. "Serpent Hills: creatures and their levels" lists each.
+
+## Serpent Hills: creatures and their levels
+Creatures in Serpent Hills on Classic are mostly level 38 to 48 (levels 37 to 50 in all). Each creature and its level:
+
+- griffenne: level 37 to 40
+- onu: level 37
+- sert: level 37
+- sod: level 37
+- night wolf: level 38 to 39
+- Wktaan prophet: level 38 to 40
+- Wktaan reaver: level 38 to 40
+- green goo: level 39 to 40
+- spineback: level 40
+- Waterspout villager: level 40 to 42
+- ebon great bear: level 41 to 45
+- green jelly: level 41 to 45
+- griffon: level 41 to 45
+- worg: level 41 to 45
+- ancient sawtusk: level 42 to 45
+- jade drake: level 42 to 45
+- singetail scorpion: level 44
+- ancient gharial: level 45
+- reaver gnoll: level 45
+- Reaver Leader: level 45
+- emerald drake: level 46 to 49
+- dire worg: level 48 to 49
+- griffon nest protector: level 48
+- griffon warrior: level 48
+- griffon elder: level 49
+- Windtuft: level 50
+
+## Shon-To Monastery level range on Classic
+Creatures in Shon-To Monastery on Classic are mostly level 3 to 35 (levels 1 to 63 in all), 95 kinds. "Shon-To Monastery: creatures and their levels" lists each.
+
+## Shon-To Monastery: creatures and their levels
+Creatures in Shon-To Monastery on Classic are mostly level 3 to 35 (levels 1 to 63 in all). Each creature and its level:
+
+- arcane chest: level 1
+- bat: level 1
+- magpie: level 1
+- sparkflies: level 1 to 4
+- badger: level 2 to 3
+- crow: level 2 to 3
+- emberflies: level 2
+- grass viper: level 2 to 3
+- large rat: level 2 to 3
+- young badger: level 2
+- drakeflies: level 3
+- fireflies: level 3 to 6
+- rabid badger: level 3 to 6
+- rabid bat: level 3
+- rat: level 3 to 4
+- spiderling: level 3
+- tiger beetle: level 3
+- diseased rat: level 4 to 6
+- grass snake: level 4
+- large bat: level 4
+- spider: level 4
+- young spider: level 4 to 6
+- fire beetle: level 5
+- rook: level 5 to 6
+- tree snake: level 5
+- bixie: level 6 to 9
+- dragonflies: level 6
+- grim rat: level 6 to 10
+- harvester ant: level 6
+- lightning bug: level 6 to 10
+- wolf cub: level 6 to 25
+- young owl: level 6
+- giant bat: level 7 to 10
+- giant rat: level 7 to 9
+- large badger: level 7 to 25
+- large beetle: level 7 to 10
+- lightning bugs: level 7 to 25
+- owl: level 7 to 10
+- raven: level 7 to 10
+- tomb rat: level 7 to 8
+- ant soldier: level 8 to 10
+- kingsnake: level 8
+- moss snake: level 8 to 9
+- orc hunter: level 8
+- orc shaman: level 8
+- saurianflies: level 8 to 10
+- thicket viper: level 8
+- widow spiderling: level 8
+- seisen initiate: level 9 to 12
+- pixie nettle: level 10
+- wooly spider: level 10 to 11
+- arc bugs: level 11
+- brown bear cub: level 11 to 25
+- copperhead: level 11
+- giant beetle: level 11
+- seisen disciple: level 11 to 14
+- wolf rat: level 11
+- wyrmflies: level 11
+- bixie drone: level 12
+- black wolf cub: level 12
+- giant pike: level 12
+- giant wasp: level 12
+- young wolf: level 12 to 13
+- large piranha: level 13
+- orc defender: level 13
+- orc seer: level 13
+- seisen voidfist: level 13 to 14
+- water wolf: level 13
+- seisen ironskin: level 14
+- tarantula: level 17 to 18
+- Grandmaster Tendai: level 18
+- Ironskin Yusho: level 18
+- voidfist Xu Li: level 18
+- small piranha: level 25
+- Donald Corspith: level 30
+- Catalla: level 35
+- Harry Hobblepot: level 35
+- Holger the Bear: level 35
+- Kahzum Splitstone: level 35
+- Kaiaren: level 35
+- Lena: level 35
+- Ninnio: level 35
+- Pho Bei: level 35
+- Shanti Candlewick: level 35
+- voidfist invader: level 35
+- Yullum: level 35
+- Alam Manypockets: level 40
+- Watcher Glintbrow: level 45
+- Watcher Lightbeard: level 45
+- Nindle Longsho: level 50
+- Agent of Tranquility: level 60
+- Gaulin: level 60
+- Joeci: level 62
+- Opidopilus: level 62
+- Ediopolus: level 63
+
+## Slithtar Hive level range on Classic
+Creatures in Slithtar Hive on Classic are mostly level 23 to 37 (levels 22 to 39 in all), 24 kinds. "Slithtar Hive: creatures and their levels" lists each.
+
+## Slithtar Hive: creatures and their levels
+Creatures in Slithtar Hive on Classic are mostly level 23 to 37 (levels 22 to 39 in all). Each creature and its level:
+
+- cinder hornet: level 22 to 23
+- sand worm: level 22 to 24
+- scarab: level 22
+- death rattler: level 23
+- slith tar grub: level 25
+- pincer scarab: level 26 to 30
+- flame hornet: level 27 to 29
+- sand burrower: level 27 to 29
+- crag wisp: level 28
+- dune mummy: level 28
+- slith tar scout: level 28 to 29
+- slith tar servant: level 30
+- slith tar warrior: level 30
+- slith tar worker: level 30
+- scorpion: level 31 to 33
+- shredder scarab: level 32 to 35
+- slith tar defiler prince: level 32
+- razorback: level 33 to 34
+- rock spider: level 33
+- red ant carpenter: level 34
+- stone spider: level 36 to 39
+- whiptail scorpion: level 36 to 37
+- fire drake: level 37 to 39
+- Slith Tar Reviver: level 37
+
+## Snowblind Plains level range on Classic
+Creatures in Snowblind Plains on Classic are mostly level 42 to 57 (levels 1 to 65 in all), 31 kinds. "Snowblind Plains: creatures and their levels" lists each.
+
+## Snowblind Plains: creatures and their levels
+Creatures in Snowblind Plains on Classic are mostly level 42 to 57 (levels 1 to 65 in all). Each creature and its level:
+
+- Giant Excavation Site: level 1
+- Orc Excavation Site: level 1
+- polar bear: level 38
+- ancient snow bat: level 39
+- great worm: level 41 to 44
+- mammoth: level 42 to 44
+- savage bear: level 42 to 44
+- snow drake: level 42 to 44
+- ancient mammoth: level 45 to 47
+- Frost Fur: level 45
+- snow griffon: level 45 to 47
+- iceclaw bear: level 46 to 50
+- ancient worm: level 47 to 49
+- avalanche worm: level 47 to 49
+- frosteye mine shaman: level 47
+- ice drake: level 47 to 49
+- blizzard dervish: level 48
+- ice giant: level 48
+- glacier worm: level 50
+- Orinas: level 50
+- Kindred Spirit: level 51
+- Halsfur Whitepaw: level 52
+- Oransan: level 52
+- Parathior: level 52
+- frosteye miner: level 53
+- Warlord Treg: level 53
+- frosteye patroller: level 54 to 56
+- frosteye centurion: level 55 to 57
+- tenacious frost giant: level 57 to 60
+- Prophet Olvadr Korskr: level 59
+- Arctic Spiritcaller: level 65
+
+## Snowfist level range on Classic
+Creatures in Snowfist on Classic are mostly level 10 to 21 (levels 2 to 24 in all), 51 kinds. "Snowfist: creatures and their levels" lists each.
+
+## Snowfist: creatures and their levels
+Creatures in Snowfist on Classic are mostly level 10 to 21 (levels 2 to 24 in all). Each creature and its level:
+
+- crow: level 2
+- rabid bat: level 2 to 3
+- spiderling: level 2 to 3
+- large rat: level 3
+- diseased rat: level 5
+- large bat: level 6
+- young owl: level 6
+- raven: level 7 to 9
+- wolf cub: level 9 to 10
+- snow leopard cub: level 11 to 13
+- frost owl: level 12 to 15
+- Kindred Spirit: level 13
+- wooly spider: level 13 to 14
+- young wolf: level 13 to 15
+- wolf rat: level 14 to 15
+- arctic wolf cub: level 16 to 23
+- huge beetle: level 16 to 20
+- large kingsnake: level 16 to 20
+- Snowfist Totemcarrier: level 16
+- wolf: level 16 to 18
+- aviak defender: level 17 to 19
+- aviak hatcher: level 17 to 19
+- aviak ranger: level 17 to 19
+- aviak villager: level 17 to 19
+- moss viper: level 17
+- snow leopard: level 17 to 20
+- snowfist blacksmith: level 17
+- snowfist hordekeeper: level 17 to 20
+- snowfist scavenger: level 17 to 20
+- snowfist scout: level 17 to 19
+- snowfist villager: level 17 to 20
+- snowfist worker: level 17 to 19
+- tarantula: level 17 to 18
+- ancient owl: level 18 to 20
+- snowfist cook: level 18 to 20
+- snowfist defender: level 18 to 21
+- snowfist hunter: level 18 to 20
+- snowfist skinner: level 18
+- snowfist supplier: level 18 to 20
+- snowfist warrior: level 18 to 20
+- arctic spider: level 19 to 20
+- grave rat: level 19 to 20
+- snowfist shaman: level 19 to 21
+- snowfist alemaker: level 20
+- snowfist archer: level 20
+- great spider: level 21 to 22
+- scythe beetle: level 21 to 22
+- snowfist frostchanter: level 21
+- High Shaman Glup: level 22
+- Wagherd Frostspirit: level 22
+- frost leopard: level 23 to 24
+
+## Spider Mine level range on Classic
+Creatures in Spider Mine on Classic are mostly level 19 to 32 (levels 10 to 65 in all), 52 kinds. "Spider Mine: creatures and their levels" lists each.
+
+## Spider Mine: creatures and their levels
+Creatures in Spider Mine on Classic are mostly level 19 to 32 (levels 10 to 65 in all). Each creature and its level:
+
+- wolf cub: level 10
+- black widow: level 12 to 13
+- tamed boar: level 17
+- giant widow: level 18 to 19
+- grave rat: level 18 to 20
+- wolf: level 18 to 20
+- young bear: level 18 to 19
+- boar: level 19
+- tarantula: level 19 to 20
+- dire rat: level 20
+- huge wasp: level 20
+- brown bear: level 21 to 22
+- dire wolf: level 21 to 24
+- wild boar: level 21
+- young black bear: level 22 to 25
+- great spider: level 23 to 25
+- mist wolf: level 23 to 25
+- scythe beetle: level 24 to 25
+- Companion Spirit: level 25
+- widowmaker: level 25
+- heart spider: level 26 to 28
+- silvermist wolf: level 26 to 29
+- warthog: level 26 to 30
+- cave crawler: level 28
+- darkbone: level 28
+- Dwarven miner: level 28
+- golden emberfly: level 28
+- Grimrik scout: level 28
+- Grimrik shadowknight: level 28
+- Grimrik shaman: level 28
+- Grimrik warrior: level 28
+- rotbone skeleton: level 28
+- shade wolf: level 28
+- skeletal worg: level 28
+- willowisp: level 28
+- lesser ghoul: level 29
+- black bear: level 30
+- Morgugk the Wise: level 30
+- undead wizard: level 30
+- Chief Grimrik: level 31
+- green slime: level 31 to 32
+- griffawn: level 31 to 32
+- razorback: level 31 to 32
+- shadow wolf: level 31 to 32
+- hearty boar: level 40
+- Flimm the Researcher: level 50
+- Ruddish the Devout: level 60
+- Avatar of Love: level 63
+- Avatar of Love2: level 63
+- Avatar of Hate: level 65
+- Avatar of Hate2: level 65
+- Erollisi Marr: level 65
+
+## Spirit Talker's Wood level range on Classic
+Creatures in Spirit Talker's Wood on Classic are mostly level 8 to 44 (levels 2 to 52 in all), 45 kinds. "Spirit Talker's Wood: creatures and their levels" lists each.
+
+## Spirit Talker's Wood: creatures and their levels
+Creatures in Spirit Talker's Wood on Classic are mostly level 8 to 44 (levels 2 to 52 in all). Each creature and its level:
+
+- fireflies: level 2 to 3
+- mosquitos: level 4
+- emberflies: level 5
+- fire beetle: level 5
+- swamp bat: level 6 to 7
+- marrow bat: level 7 to 10
+- giant mosquito: level 8 to 9
+- lightning bug: level 8
+- scorchflies: level 8
+- giant bat: level 9
+- grim rat: level 9
+- widow spiderling: level 9
+- large badger: level 10
+- giant beetle: level 11
+- slith tar grub: level 20 to 22
+- great spider: level 21
+- arctic wolf: level 22
+- brown bear: level 22 to 23
+- fierce hornet: level 22 to 24
+- freezefang spider: level 22
+- frost leopard: level 22 to 24
+- giant badger: level 23
+- mist wolf: level 23 to 25
+- wild boar: level 23
+- grim badger: level 25 to 28
+- polar bear cub: level 27
+- black greatbear: level 37 to 39
+- green goo: level 37 to 39
+- griffenne: level 37 to 39
+- night wolf: level 37 to 39
+- spirit: level 38
+- treant: level 38
+- wraith: level 38
+- ebon greatbear: level 42 to 44
+- green jelly: level 42 to 44
+- griffon: level 42 to 44
+- worg: level 42 to 44
+- jade drake: level 43 to 44
+- werebear: level 43
+- great eagle: level 46
+- vengeance spirit: level 46
+- Eidolon of Malice: level 47
+- Cloud Racer: level 48
+- Spirit Talker's Portal: level 50
+- The Caretaker: level 52
+
+## Sslathis level range on Classic
+Creatures in Sslathis on Classic are mostly level 10 to 36 (levels 4 to 39 in all), 36 kinds. "Sslathis: creatures and their levels" lists each.
+
+## Sslathis: creatures and their levels
+Creatures in Sslathis on Classic are mostly level 10 to 36 (levels 4 to 39 in all). Each creature and its level:
+
+- borer beetle: level 4 to 5
+- spider: level 4 to 5
+- python: level 5
+- marrow bat: level 8
+- giant rat: level 9 to 10
+- ant soldier: level 10
+- wyrmflies: level 12 to 14
+- infectious wasp: level 16 to 19
+- decaying servant: level 17
+- giant widow: level 17 to 19
+- Tesarin Moonstrider: level 17
+- deadly fire ant: level 18 to 19
+- ember hornet: level 18
+- rattle snake: level 20 to 22
+- death rattler: level 22 to 24
+- sand worm: level 22 to 24
+- froglok scout: level 23 to 24
+- froglok warrior: level 23 to 25
+- plague wasp: level 23
+- slitnose alligator: level 23
+- froglok villager: level 24
+- scarab: level 24
+- widowmaker: level 24
+- crypt mummy: level 26 to 28
+- warthog: level 26 to 27
+- Festerbeak: level 27
+- flame hornet: level 27 to 29
+- pincer scarab: level 27 to 29
+- sand burrower: level 27 to 29
+- razorback: level 34 to 35
+- red ant carpenter: level 34 to 36
+- shredder scarab: level 34 to 35
+- spineback: level 36 to 37
+- stone spider: level 36 to 38
+- whiptail scorpion: level 36
+- fire drake: level 37 to 39
+
+## Stone Watchers level range on Classic
+Creatures in Stone Watchers on Classic are mostly level 30 to 60 (levels 4 to 62 in all), 33 kinds. "Stone Watchers: creatures and their levels" lists each.
+
+## Stone Watchers: creatures and their levels
+Creatures in Stone Watchers on Classic are mostly level 30 to 60 (levels 4 to 62 in all). Each creature and its level:
+
+- diseased rat: level 4
+- scythe beetle: level 24 to 25
+- great spider: level 25
+- warthog: level 28 to 30
+- green slime: level 31
+- griffawn: level 31 to 33
+- razorback: level 31
+- shadow wolf: level 31
+- red ant carpenter: level 33 to 36
+- Tae Ew aggressor: level 33 to 37
+- gatorwere: level 34 to 36
+- Tae Ew sacrificer: level 34 to 36
+- Companion Spirit: level 35
+- Tae Ew knight: level 37 to 39
+- Tae Ew witchdoctor: level 37 to 39
+- Tae Ew destroyer: level 38
+- Mayssa Deathkiss: level 40
+- charbone: level 41
+- golem of station: level 42
+- black drake: level 43
+- night griffon: level 44
+- shadow panther: level 44 to 47
+- chaos hound: level 45 to 46
+- Magifent the Unliving: level 45
+- Watcher Mironar: level 50
+- dnoces: level 52
+- driht: level 52
+- tsrif: level 52
+- Bloodstone drake: level 55
+- reaver gnoll: level 55
+- wandering ghast: level 59 to 62
+- gelatinous cube: level 60 to 62
+- Magifent: level 60
+
+## Stoneclaw level range on Classic
+Creatures in Stoneclaw on Classic are mostly level 7 to 24 (levels 1 to 30 in all), 50 kinds. "Stoneclaw: creatures and their levels" lists each.
+
+## Stoneclaw: creatures and their levels
+Creatures in Stoneclaw on Classic are mostly level 7 to 24 (levels 1 to 30 in all). Each creature and its level:
+
+- ant: level 1
+- tarantula hatchling: level 3
+- dragonflies: level 4 to 6
+- rat: level 4
+- giant rat: level 7 to 10
+- lance beetle: level 7
+- large spider: level 7 to 10
+- rogue lion: level 7 to 8
+- scorchflies: level 7 to 10
+- grim rat: level 8 to 10
+- widow spiderling: level 8 to 10
+- wolf cub: level 8 to 10
+- giant bat: level 9 to 10
+- kingsnake: level 9
+- large beetle: level 9 to 10
+- raven: level 9
+- elusive stone ant: level 10
+- Ganron Blackart: level 10
+- black widow: level 11
+- black wolf cub: level 11
+- bull ant: level 11
+- copperhead: level 11
+- giant beetle: level 11 to 15
+- giant spider: level 11
+- skeletal dog: level 11
+- ribbed snake: level 12
+- spotted lion: level 13
+- crypt rat: level 15
+- gangrenous zombie: level 15
+- young lion: level 15
+- huge beetle: level 16
+- lavacrawler: level 16 to 20
+- tarantula: level 16 to 17
+- wolf: level 16 to 20
+- dire rat: level 18 to 19
+- grave rat: level 18 to 20
+- boar: level 19
+- huge wasp: level 19 to 20
+- large kingsnake: level 19 to 20
+- giant badger: level 21 to 23
+- mist wolf: level 21 to 23
+- giant stink beetle: level 22
+- great spider: level 22 to 23
+- shadow puma: level 22 to 24
+- young grizzly bear: level 23
+- wild boar: level 24 to 25
+- great boar: level 25 to 26
+- scythe beetle: level 25
+- golden bear: level 26 to 28
+- Maryan: level 30
+
+## Strag's Rest level range on Classic
+Creatures in Strag's Rest on Classic are mostly level 18 to 32 (levels 1 to 60 in all), 35 kinds. "Strag's Rest: creatures and their levels" lists each.
+
+## Strag's Rest: creatures and their levels
+Creatures in Strag's Rest on Classic are mostly level 18 to 32 (levels 1 to 60 in all). Each creature and its level:
+
+- signpost: level 1
+- young lioness: level 16
+- huge wasp: level 17 to 19
+- large kingsnake: level 17 to 19
+- wolf: level 17 to 19
+- young bear: level 17 to 18
+- boar: level 18
+- lavacrawler: level 19
+- lioness stalker: level 20 to 24
+- Patron: level 20
+- timber wolf: level 20
+- giant badger: level 21 to 22
+- dire wolf: level 22 to 24
+- mist wolf: level 22 to 24
+- widowmaker: level 22 to 24
+- wild boar: level 22
+- dragon eel: level 23 to 25
+- dread wolf: level 23 to 24
+- lesser ghoul: level 23 to 25
+- skeleton: level 23 to 25
+- young black bear: level 23 to 24
+- young grizzly bear: level 23
+- zombie: level 23 to 25
+- heart spider: level 27 to 29
+- rabid timber wolf: level 27 to 29
+- warthog: level 27 to 30
+- grizzly bear: level 29
+- Blacksmith Bobillin: level 30
+- griffawn: level 31 to 33
+- eerht: level 35
+- eno: level 35
+- owt: level 35
+- reaver gnoll: level 40
+- Reaver Leader: level 40
+- Leumas Si Taerg: level 60
+
+## Surefall Glade level range on Classic
+Creatures in Surefall Glade on Classic are mostly level 2 to 40 (levels 1 to 62 in all), 138 kinds. "Surefall Glade: creatures and their levels" lists each.
+
+## Surefall Glade: creatures and their levels
+Creatures in Surefall Glade on Classic are mostly level 2 to 40 (levels 1 to 62 in all). Each creature and its level:
+
+- ant: level 1 to 2
+- bat: level 1
+- beetle: level 1
+- damselflies: level 1
+- fire beetle: level 1 to 5
+- grass snake: level 1
+- hatchling: level 1
+- large rat: level 1 to 3
+- magpie: level 1
+- sparkflies: level 1
+- young badger: level 1
+- badger: level 2
+- bog serpent: level 2 to 3
+- drakeflies: level 2
+- firebeetle: level 2 to 4
+- fireflies: level 2 to 3
+- grass viper: level 2 to 3
+- mosquitos: level 2 to 3
+- muck bat: level 2 to 3
+- tiger beetle: level 2 to 3
+- worker ant: level 2 to 3
+- crow: level 3
+- rabid bat: level 3
+- small pike: level 3
+- spiderling: level 3
+- bloodflies: level 4 to 6
+- borer beetle: level 4 to 6
+- diseased rat: level 4
+- dragonflies: level 4 to 6
+- emberflies: level 4 to 6
+- harvester ant: level 4 to 5
+- large bat: level 4 to 6
+- pike: level 4
+- python: level 4 to 6
+- rabid badger: level 4 to 6
+- rook: level 4 to 6
+- spider: level 4 to 6
+- swamp bat: level 4 to 6
+- tree snake: level 4 to 6
+- firefly swarm: level 5
+- bixie: level 6 to 10
+- lightning bug: level 6 to 8
+- Surefall Shambler: level 6 to 7
+- widow hatchling: level 6
+- widow spiderling: level 6 to 9
+- wolf cub: level 6 to 10
+- ant soldier: level 7 to 10
+- giant mosquito: level 7 to 10
+- giant rat: level 7
+- grim rat: level 7 to 9
+- kingsnake: level 7 to 9
+- large badger: level 7 to 10
+- large beetle: level 7 to 8
+- large spider: level 7 to 10
+- marrow bat: level 7 to 10
+- saurianflies: level 7 to 9
+- scorchflies: level 7 to 8
+- Gilthar: level 9
+- gnoll shaman forager: level 9
+- Gorbrash Strongarm: level 9
+- Mirgmor Stalker: level 9
+- moss snake: level 9
+- raven: level 9
+- Vithara Swiftpaw: level 9
+- gnoll champion: level 10
+- gnoll runner: level 10
+- bull ant: level 11 to 15
+- vampire bat: level 11
+- black wolf cub: level 12
+- brown bear cub: level 12 to 14
+- anaconda: level 13
+- giant wasp: level 13
+- harvaster ant: level 13 to 14
+- black widow: level 14
+- giant beetle: level 14
+- Blacksmith Hopkins: level 15
+- Drugnun: level 15
+- Fisherman Yilmen: level 15
+- gnoll coward: level 15
+- gnoll runt: level 15
+- Innkeep Martha: level 15
+- reanimated gnoll: level 15
+- Skeletal Guardian: level 15
+- slesher bloodseeker: level 17
+- Grenal: level 18
+- Velech: level 18
+- Grishinthak: level 19
+- Huntsman Borim: level 30
+- Yoip Quickarrow: level 30
+- Aieari Scoutmaster: level 35
+- Huntsman Kario: level 35
+- Huntsman Redlin: level 35
+- Ranger Caradin: level 35
+
+- Ranger Crispon: level 35
+- Ranger Filsper: level 35
+- Ranger Forwynd: level 35
+- Ranger Gaffy: level 35
+- Ranger Kjartan: level 35
+- Ranger Morlind: level 35
+- Ranger Perowyn: level 35
+- Ranger Sexton: level 35
+- Ranger Stamdin: level 35
+- Ranger Yerman: level 35
+- Scout Fogtin: level 35
+- Scout Foisden: level 35
+- Scout Johanes: level 35
+- Scout Svinterland: level 35
+- Stannis Domor: level 35
+- Warder Breckidge: level 35
+- Warder Kitchrod: level 35
+- Waysender Galriel: level 35
+- greatbear: level 37
+- green goo: level 38
+- griffenne: level 38 to 39
+- night wolf: level 38
+- glade wolf: level 40
+- Professor Earnum: level 40
+- sacred bear: level 40
+- surefall boar: level 40
+- treant: level 40
+- Trapper McGee: level 41
+- jade drake: level 43
+- Jasmine: level 45
+- Druid Gregor: level 50
+- Druid Kristene: level 50
+- Falwyn Breen: level 50
+- Harg Wildwood: level 50
+- Jwiggop Porter: level 50
+- Lurk Pathmaker: level 50
+- Pet Groomer: level 50
+- Shiol` Amara: level 50
+- Sigmor Fallbourne: level 50
+- Weapon Enchanter: level 50
+- unsettled bones: level 57
+- Mercenary Recruitment: level 60
+- Urisai: level 60
+- Caelin Wolfsbane: level 62
+- Irianna Leafwatcher: level 62
+
+## Sycamore Joy's Rest level range on Classic
+Creatures in Sycamore Joy's Rest on Classic are mostly level 39 to 49 (levels 37 to 53 in all), 41 kinds. "Sycamore Joy's Rest: creatures and their levels" lists each.
+
+## Sycamore Joy's Rest: creatures and their levels
+Creatures in Sycamore Joy's Rest on Classic are mostly level 39 to 49 (levels 37 to 53 in all). Each creature and its level:
+
+- fire drake: level 37 to 39
+- stone spider: level 37 to 39
+- weary treant: level 37
+- whiptail scorpion: level 37 to 39
+- spectral minion: level 39
+- Nasehir bandit: level 41 to 42
+- Nasehir cleric: level 41 to 43
+- Nasehir rogue: level 41 to 43
+- Nasehir wizard: level 41 to 42
+- crag spider: level 42 to 43
+- defiled mummy: level 42 to 44
+- mummified minion: level 42
+- Nasehir warrior: level 42 to 43
+- pox griffon: level 42 to 44
+- singetail scorpion: level 42 to 44
+- singletail scorpion: level 42 to 44
+- torrid drake: level 42 to 44
+- sandcrawler crab: level 43
+- Sunbaked Ghoul: level 43
+- Teir'Dal knight: level 43 to 44
+- Teir`dal denouncer: level 43 to 44
+- emerald drake: level 44 to 47
+- Selam Blackarrow: level 44
+- shoreline gharial: level 44
+- spectral guardian: level 44
+- spectral slayer: level 44
+- Stone Golem: level 44
+- stone worm: level 44
+- Nullo: level 45
+- strong iron golem: level 45
+- Umblag Riany: level 45
+- dryad: level 47
+- nymph: level 47
+- malign wisp: level 48
+- revenant: level 48
+- Nightseer Kevros: level 49
+- house n'ryt knight: level 50 to 51
+- inferno drake: level 50
+- Lyria Whitepaw: level 50
+- n'ryt necromancer: level 50 to 53
+- Xannasu: level 51
+
+## Tak 'Xiv level range on Classic
+Creatures in Tak 'Xiv on Classic are mostly level 38 to 60 (levels 34 to 63 in all), 32 kinds. "Tak 'Xiv: creatures and their levels" lists each.
+
+## Tak 'Xiv: creatures and their levels
+Creatures in Tak 'Xiv on Classic are mostly level 38 to 60 (levels 34 to 63 in all). Each creature and its level:
+
+- shredder scarab: level 34 to 35
+- fire drake: level 36 to 39
+- whiptail scorpion: level 36 to 39
+- stone spider: level 37 to 40
+- spineback: level 38 to 40
+- pox griffon: level 42 to 44
+- singetail scorpion: level 42 to 45
+- jade drake: level 43 to 45
+- torrid drake: level 43 to 45
+- ancient sawtusk: level 44 to 45
+- chaos hound: level 44 to 47
+- ebon great bear: level 44 to 46
+- Teir'Dal knight: level 44
+- worg: level 44 to 45
+- crag spider: level 45
+- griffon: level 45
+- Teir'Dal dragoon: level 45
+- dire worg: level 46 to 48
+- plague griffon: level 46 to 49
+- Teir'Dal sorcerer: level 46
+- Truearrow scout: level 46
+- Truearrow warrior: level 46
+- inferno drake: level 47 to 48
+- arachnalith: level 48 to 50
+- emerald drake: level 48 to 50
+- golem protector: level 48
+- Death Weaver: level 50
+- Thulite Golem: level 50
+- desert henchman: level 60 to 62
+- desert pillager: level 60 to 62
+- desert marauder: level 63
+- Sothimus the Brigand: level 63
+
+## Tak 'Xiz level range on Classic
+Creatures in Tak 'Xiz on Classic are mostly level 40 to 49 (levels 36 to 50 in all), 25 kinds. "Tak 'Xiz: creatures and their levels" lists each.
+
+## Tak 'Xiz: creatures and their levels
+Creatures in Tak 'Xiz on Classic are mostly level 40 to 49 (levels 36 to 50 in all). Each creature and its level:
+
+- griffenne: level 36
+- fire drake: level 37
+- spineback: level 38 to 40
+- griffon: level 41 to 45
+- ancient sawtusk: level 42 to 45
+- pox griffon: level 42 to 44
+- chaos hound: level 43 to 46
+- jade drake: level 43 to 45
+- shadow panther: level 43
+- shriek: level 43
+- worg: level 43 to 45
+- singetail scorpion: level 44 to 45
+- crag spider: level 45
+- ebon great bear: level 45
+- green jelly: level 45
+- Jebdo Stikala: level 45
+- torrid drake: level 45 to 46
+- dire worg: level 46 to 47
+- Truearrow scout: level 46
+- Truearrow warrior: level 46
+- arachnalith: level 48 to 50
+- plague griffon: level 48
+- emerald drake: level 49
+- inferno drake: level 49
+- Death Spitter: level 50
+
+## Tak 'Xiz South level range on Classic
+Creatures in Tak 'Xiz South on Classic are mostly level 40 to 46 (levels 25 to 57 in all), 29 kinds. "Tak 'Xiz South: creatures and their levels" lists each.
+
+## Tak 'Xiz South: creatures and their levels
+Creatures in Tak 'Xiz South on Classic are mostly level 40 to 46 (levels 25 to 57 in all). Each creature and its level:
+
+- Rickety Rick: level 25
+- Recruit Alana: level 30
+- Recruit Tomen: level 30
+- shredder scarab: level 34
+- spineback: level 39 to 40
+- whiptail scorpion: level 39 to 40
+- Blacksmith Steeltoe: level 40
+- black drake: level 41 to 44
+- crag spider: level 41 to 45
+- griffon: level 41 to 44
+- night griffon: level 41 to 44
+- pox griffon: level 41 to 43
+- shadow panther: level 41 to 43
+- singetail scorpion: level 41 to 45
+- Tae Ew crusader: level 41 to 44
+- torrid drake: level 41 to 44
+- ancient sawtusk: level 42 to 45
+- Tae Ew devastator: level 42 to 43
+- Tae Ew hierophant: level 42 to 44
+- Growthor: level 43
+- shriek: level 43
+- Tae Ew scavenger: level 43
+- chaos hound: level 44 to 47
+- inferno drake: level 45 to 46
+- Tae Ew hoarder: level 45
+- sandstone drake: level 46
+- arachnalith: level 48
+- plague griffon: level 48
+- Varae the Chronicler: level 57
+
+## Takish'Hiz level range on Classic
+Creatures in Takish'Hiz on Classic are mostly level 38 to 50 (levels 1 to 65 in all), 47 kinds. "Takish'Hiz: creatures and their levels" lists each.
+
+## Takish'Hiz: creatures and their levels
+Creatures in Takish'Hiz on Classic are mostly level 38 to 50 (levels 1 to 65 in all). Each creature and its level:
+
+- jeweled chest: level 1
+- shredder scarab: level 34 to 35
+- whiptail scorpion: level 36 to 40
+- fire drake: level 37
+- stone spider: level 37
+- spineback: level 38 to 39
+- Viltharus Battleprayer: level 40
+- crag spider: level 41 to 43
+- pox griffon: level 41 to 42
+- singetail scorpion: level 41 to 45
+- chaos hound: level 43 to 46
+- Ghilan: level 43
+- night griffon: level 43
+- cinder cat: level 44 to 46
+- cursed armor: level 44 to 46
+- plague stalker: level 44 to 46
+- reanimated armor: level 44 to 46
+- corrupted elven spirit: level 45
+- Ealin the Mad: level 45
+- ghost of the past: level 45
+- Teir'Dal brigadier: level 45
+- Teir'Dal dragoon: level 45
+- Teir'Dal sorcerer: level 45 to 46
+- Truearrow scout: level 45 to 46
+- Truearrow warrior: level 45 to 46
+- Nolram Barro: level 46
+- Teir'Dal knight: level 46
+- Truearrow ranger: level 46
+- inferno drake: level 47 to 48
+- Teir'Dal elite dragoon: level 47
+- Teir`dal denouncer: level 47
+- arachnalith: level 48
+- granite golem: level 48
+- plague griffon: level 48 to 49
+- The Dead Acolyte: level 48
+- Doombringer Koradin: level 49
+- magus of the moon: level 49
+- magus of the stars: level 49
+- magus of the sun: level 49
+- Archmagus Terathin: level 50
+- Twizzletwig: level 50
+- Deathknight Endraval: level 52
+- moon wraith: level 52
+- star knight: level 52
+- sunstar: level 52
+- Cyrian Truearrow: level 58
+- Explorer Graeven: level 65
+
+## Temple of Light level range on Classic
+Creatures in Temple of Light on Classic are mostly level 5 to 45 (levels 1 to 53 in all), 149 kinds. "Temple of Light: creatures and their levels" lists each.
+
+## Temple of Light: creatures and their levels
+Creatures in Temple of Light on Classic are mostly level 5 to 45 (levels 1 to 53 in all). Each creature and its level:
+
+- ant: level 1
+- beetle: level 1
+- vulture chick: level 1
+- scrub snake: level 2
+- dragonflies: level 3 to 6
+- large rat: level 3
+- spiderling: level 3
+- tiger beetle: level 3
+- borer beetle: level 4 to 6
+- diseased rat: level 4 to 5
+- rook: level 4 to 5
+- spider: level 4 to 6
+- tree snake: level 4 to 6
+- harvester ant: level 5 to 6
+- large bat: level 5
+- orc scout: level 5
+- giant bat: level 7 to 10
+- grim rat: level 7
+- kingsnake: level 7 to 9
+- sidewinder: level 7 to 10
+- ant soldier: level 8 to 9
+- buzzard: level 8 to 10
+- Deathfist pawn: level 8
+- fire ant: level 8 to 14
+- large beetle: level 8 to 10
+- large spider: level 8
+- lightning bug: level 8
+- moss snake: level 8 to 9
+- orc shaman: level 8
+- red ant: level 8 to 10
+- wolf cub: level 8
+- young rattler: level 8 to 10
+- raven: level 9 to 10
+- saurianflies: level 9
+- giant beetle: level 11 to 14
+- wyrmflies: level 11
+- bull ant: level 12
+- arc bug: level 13
+- bone gnawer: level 13
+- brown bear cub: level 13
+- copperhead: level 13
+- Deathfist footman: level 13
+- Efram: level 13
+- giant spider: level 13 to 14
+- Helthea: level 13
+- Juresh: level 13
+- Tharn: level 13
+- tree viper: level 13
+- wolf rat: level 13
+- young wolf: level 13 to 14
+- deadly fire ant: level 17 to 19
+- ember hornet: level 17 to 19
+- tarantula: level 17 to 18
+- young bear: level 17 to 19
+- boar: level 18 to 19
+- huge beetle: level 18 to 19
+- large kingsnake: level 18
+- moss viper: level 18 to 19
+- mummy: level 18
+- wolf: level 18
+- rattle snake: level 20 to 23
+- dire wolf: level 22 to 23
+- cinder hornet: level 23
+- death rattler: level 23 to 24
+- sand worm: level 23 to 24
+- scarab: level 23 to 24
+- widowmaker: level 23
+- young black bear: level 23
+- flame hornet: level 28
+- pincer scarab: level 28
+- Blacksmith Yiggins: level 30
+- Justicar Birche: level 30
+- Library Assistant: level 30
+- Maker Grumm: level 30
+- Max Hooper: level 30
+- Misty Windwaler: level 30
+- Praetor Adelin: level 30
+- Praetor Donley: level 30
+- Praetor Gunner: level 30
+- Praetor Hawisia: level 30
+- Praetor Higgins: level 30
+- Praetor Hughes: level 30
+- Praetor Lamb: level 30
+- Praetor Mariota: level 30
+- Praetor Parvale: level 30
+- Praetor Peterson: level 30
+- Scarlet Grumm: level 30
+- Squire Aleman: level 30
+- Squire Belemy: level 30
+- Squire Bernardus: level 30
+- Squire Browne: level 30
+- Squire Corbet: level 30
+- Squire Coston: level 30
+- Squire Durant: level 30
+
+- Squire Fellsworth: level 30
+- Squire Illmont: level 30
+- Squire Tembley: level 30
+- Trixxy Dilber: level 30
+- Mercenary Vintag: level 35
+- Despilios: level 40
+- Fist of Marr Recruiter: level 40
+- Justicar Newman: level 40
+- Justicar Thermont: level 40
+- Kipcah: level 40
+- Paladin Freeland: level 40
+- Paragon Alister: level 40
+- Paragon Benedict: level 40
+- Paragon Clement: level 40
+- Paragon Fitzroy: level 40
+- Paragon Francis: level 40
+- Paragon Galahad: level 40
+- Paragon Gareth: level 40
+- Paragon Lamorak: level 40
+- Paragon Lancelot: level 40
+- Paragon Metcalf: level 40
+- Paragon Nelson: level 40
+- Paragon Pius: level 40
+- Paragon Smyth: level 40
+- Paragon Willot: level 40
+- Dame Fren: level 45
+- Dame Kay: level 45
+- Dame Middelton: level 45
+- Dame Parson: level 45
+- Sir Alexander: level 45
+- Sir Bedivere: level 45
+- Sir Benet: level 45
+- Sir Bixby: level 45
+- Sir Cordon: level 45
+- Sir Dermont: level 45
+- Sir Fairfax: level 45
+- Sir Garwain: level 45
+- Sir Gray: level 45
+- Sir Hatfeld: level 45
+- Sir Jenkins: level 45
+- Sir Lionel: level 45
+- Sir Litewyn: level 45
+- Sir Mixten: level 45
+- Sir Norton: level 45
+- Sir Olander: level 45
+- Sir Oliver: level 45
+- Sir Percy: level 45
+- Sir Trimere: level 45
+- Sir Tristan: level 45
+- Sir Walters: level 45
+- Sir Wymark: level 45
+- Chief Justicar Godfrey: level 50
+- Leandro Novan: level 50
+- Sir Roger Rodgers: level 50
+- Rogue Ethrix: level 53
+
+## The Green Rift level range on Classic
+Creatures in The Green Rift on Classic are mostly level 9 to 27 (levels 1 to 65 in all), 59 kinds. "The Green Rift: creatures and their levels" lists each.
+
+## The Green Rift: creatures and their levels
+Creatures in The Green Rift on Classic are mostly level 9 to 27 (levels 1 to 65 in all). Each creature and its level:
+
+- Blasphemous box: level 1
+- wailing spirit: level 2
+- emberflies: level 5 to 6
+- large bat: level 5
+- harvester ant: level 6
+- giant bat: level 8
+- large beetle: level 8
+- saurianflies: level 8
+- widow spiderling: level 8 to 9
+- arc bugs: level 11
+- black widow: level 12 to 14
+- black wolf cub: level 12 to 14
+- brown bear cub: level 12 to 19
+- copperhead: level 12 to 14
+- giant beetle: level 12 to 13
+- tree viper: level 12 to 14
+- wolf rat: level 12 to 14
+- young wolf: level 12 to 14
+- decaying skeleton: level 13
+- giant spider: level 13 to 14
+- black bear cub: level 17 to 19
+- black wolf: level 17 to 19
+- giant widow: level 17 to 19
+- huge beetle: level 17 to 19
+- large kingsnake: level 17 to 18
+- skeletal wolf: level 17 to 18
+- tarantula: level 17 to 19
+- wolf: level 17 to 19
+- young bear: level 17 to 18
+- boar: level 18
+- goblin seer: level 18
+- grave rat: level 18 to 20
+- moss viper: level 18 to 20
+- skeleton: level 18 to 19
+- zombie: level 18 to 19
+- rotting rat: level 19 to 20
+- walking dead: level 19 to 21
+- haunt: level 20 to 21
+- root spirit: level 21
+- Fire Elementalkin: level 22
+- Gal`Saris dragoon: level 25 to 27
+- Gal`Saris knight: level 25 to 27
+- Gal`Saris priestess: level 25 to 27
+- Gal`Saris scout: level 25
+- Ziliq: level 26
+- Decaying Minion: level 27
+- Gal`Saris enchanter: level 27
+- Gal`Saris ghoul: level 27
+- Gal`Saris magician: level 27
+- Gal`Saris necromancer: level 27
+- Lesser Animation: level 27
+- small piranha: level 27
+- Tsekar Kelriss: level 31
+- Devik Gal`Saris: level 50
+- Pilgrim Apostle: level 55
+- Pilgrim Disciple: level 55
+- Animator Jen`Tylis: level 60
+- Miasma Malignus: level 60
+- Avatar of Hate: level 65
+
+## Thedruk level range on Classic
+Creatures in Thedruk on Classic are mostly level 3 to 19 (levels 1 to 60 in all), 78 kinds. "Thedruk: creatures and their levels" lists each.
+
+## Thedruk: creatures and their levels
+Creatures in Thedruk on Classic are mostly level 3 to 19 (levels 1 to 60 in all). Each creature and its level:
+
+- bat: level 1 to 4
+- grass snake: level 1 to 3
+- hatchling: level 1 to 4
+- sparkflies: level 1 to 4
+- crow: level 2 to 3
+- fireflies: level 2 to 4
+- rat: level 2 to 3
+- spiderling: level 2 to 4
+- grass viper: level 3 to 4
+- rabid bat: level 3
+- emberflies: level 4
+- harvester ant: level 4
+- spider: level 4
+- tree snake: level 4 to 5
+- widow hatchling: level 4 to 7
+- dragonflies: level 5
+- large bat: level 5 to 6
+- rook: level 5
+- hatebone mystic: level 6
+- wolf cub: level 6 to 9
+- bixie: level 7 to 11
+- hatebone warrior: level 7
+- large spider: level 7 to 9
+- lightning bug: level 7 to 10
+- orc spiritist: level 7 to 11
+- orc thug: level 7 to 8
+- raven: level 7 to 10
+- thicket viper: level 7
+- giant bat: level 8 to 10
+- saurianflies: level 8 to 10
+- scorchflies: level 8 to 10
+- ant soldier: level 9 to 10
+- large badger: level 9 to 10
+- large beetle: level 9
+- lightning bugs: level 9
+- moss snake: level 9
+- pestilence rat: level 9 to 10
+- orc augur: level 10 to 14
+- orc henchman: level 10 to 15
+- Pestilence Rat: level 10
+- sunbeetle: level 10
+- arc bugs: level 11
+- black widow: level 11 to 12
+- brown bear cub: level 11 to 12
+- copperhead: level 11 to 12
+- giant beetle: level 11
+- giant spider: level 11 to 12
+- giant wasp: level 11
+- sunflies: level 11
+- tree viper: level 11 to 12
+- wolf rat: level 11
+- giant leafcutter ant: level 12
+- orc war drummer: level 12 to 15
+- black wolf cub: level 13
+- orc gatewatcher: level 13
+- Vitsh'Sah: level 13
+- young wolf: level 13
+- orc brute: level 15 to 20
+- orc prophet: level 15 to 20
+- razorfang piranha: level 15
+- zapper bug: level 15
+- erollisian viper: level 16
+- orc war brute: level 16
+- orc raider: level 17
+- orc mystic: level 18
+- orcish scout: level 18
+- huge beetle: level 19
+- moss viper: level 19 to 20
+- Snalg the Knower: level 19
+- orc acolyte: level 20
+- Companion Spirit: level 21
+- Prophet Grug: level 21
+- Toady Kolop: level 22
+- Boss Boltug: level 25
+- hatebone elder: level 25
+- Hatebone Totemcarrier: level 25
+- Hatebone Totemkeeper: level 30
+- Palidan Talimas: level 60
+
+## Tomb of Kings level range on Classic
+Creatures in Tomb of Kings on Classic are mostly level 19 to 33 (levels 1 to 50 in all), 50 kinds. "Tomb of Kings: creatures and their levels" lists each.
+
+## Tomb of Kings: creatures and their levels
+Creatures in Tomb of Kings on Classic are mostly level 19 to 33 (levels 1 to 50 in all). Each creature and its level:
+
+- signpost: level 1
+- ember hornet: level 16 to 19
+- deadly fire ant: level 18 to 19
+- huge beetle: level 18 to 19
+- moss viper: level 18
+- young bear: level 19 to 20
+- cinder hornet: level 22 to 25
+- death rattler: level 22 to 24
+- dire wolf: level 22 to 24
+- great spider: level 22 to 23
+- sand worm: level 22 to 24
+- widowmaker: level 22 to 23
+- wild boar: level 22 to 24
+- young black bear: level 22 to 24
+- crypt mummy: level 23
+- scarab: level 23 to 24
+- wisp: level 23
+- black bear: level 27 to 29
+- flame hornet: level 27 to 29
+- heart spider: level 27 to 29
+- pincer scarab: level 27 to 29
+- sand burrower: level 27 to 29
+- warthog: level 27 to 29
+- crag wisp: level 28
+- dune mummy: level 28
+- shade wolf: level 28
+- willowisp: level 28
+- Animation: level 29
+- Holciel bureaucrat: level 31 to 32
+- Holciel commoner: level 31
+- Excavation Team: level 32
+- fallen treasure hunter: level 32
+- Hociel bureaucrat: level 32
+- Holciel noble: level 32 to 34
+- roaming spirit: level 32
+- romaing spirit: level 32
+- summoned arcanist: level 32
+- Teir`Dal looter: level 32
+- Tier`Dal looter: level 32
+- Tinael Windstream: level 32
+- Anacryst Starsmith: level 33
+- Fire Elemental: level 33
+- Grave Robber Laen: level 33
+- Leafcloak: level 33
+- lost treasure hunter: level 33
+- Nivoel the Lyrist: level 33
+- Dagladar: level 34
+- Lich Maiden: level 35
+- spectral guardian: level 35
+- Excavation Leader: level 50
+
+## Trail's End level range on Classic
+Creatures in Trail's End on Classic are mostly level 27 to 41 (levels 20 to 60 in all), 29 kinds. "Trail's End: creatures and their levels" lists each.
+
+## Trail's End: creatures and their levels
+Creatures in Trail's End on Classic are mostly level 27 to 41 (levels 20 to 60 in all). Each creature and its level:
+
+- Stoneite Golem: level 20
+- giant badger: level 22
+- grizzly bear: level 27 to 29
+- heart spider: level 27 to 30
+- rabid timber wolf: level 27 to 29
+- warthog: level 27 to 30
+- black bear: level 28
+- silvermist wolf: level 28 to 29
+- George Warleggan: level 30
+- highway bandit: level 30
+- Selma Dinarn: level 30
+- silvermist alpha: level 30
+- Two-Eyed Jack: level 30
+- Wilfred Dinarn: level 30
+- griffawn: level 31 to 33
+- highway thug: level 31
+- razorback: level 31 to 35
+- shadow wolf: level 31 to 35
+- green slime: level 35
+- lioness matriarch: level 35 to 37
+- griffenne: level 37 to 39
+- Model LXIX: level 37
+- green goo: level 38 to 40
+- ebon great bear: level 41
+- green jelly: level 42
+- dire worg: level 50
+- Investigator Flint: level 55
+- Akista Sind: level 60
+- Urglauh the Foul: level 60
+
+## Twisted Tower level range on Classic
+Creatures in Twisted Tower on Classic are mostly level 11 to 45 (levels 2 to 53 in all), 59 kinds. "Twisted Tower: creatures and their levels" lists each.
+
+## Twisted Tower: creatures and their levels
+Creatures in Twisted Tower on Classic are mostly level 11 to 45 (levels 2 to 53 in all). Each creature and its level:
+
+- ant worker: level 2
+- grass viper: level 2
+- badger: level 3
+- firebeetle: level 3 to 4
+- emberflies: level 6
+- giant mosquito: level 9
+- large spider: level 9
+- grim rat: level 10
+- black widow: level 11
+- giant beetle: level 11
+- tree viper: level 11
+- young wolf: level 12
+- green slime: level 31 to 34
+- griffawn: level 32 to 34
+- rock spider: level 32 to 34
+- shadow wolf: level 32 to 34
+- shredder scarab: level 32 to 34
+- darkbone: level 33
+- green thumb: level 33
+- razorback: level 33
+- fire drake: level 36 to 40
+- night wolf: level 36 to 39
+- black greatbear: level 37 to 39
+- greatbear: level 37
+- green goo: level 37 to 40
+- griffenne: level 37 to 39
+- whiptail scorpion: level 37 to 39
+- vampire hunter: level 38 to 40
+- withered: level 38
+- wolfwere: level 39 to 40
+- charbone: level 41 to 44
+- Spectral Servant: level 41
+- spectre: level 41 to 45
+- terror: level 41 to 45
+- forces of nature: level 42
+- green jelly: level 42 to 44
+- griffon: level 42 to 44
+- marionette: level 42
+- worg: level 42 to 45
+- ebon greatbear: level 43 to 44
+- faerie druid: level 43 to 45
+- faerie scout: level 43
+- faerie wizard: level 43 to 44
+- hexbone: level 43 to 45
+- jade drake: level 43
+- garou: level 44 to 45
+- Garou Red Claws: level 44
+- thrall: level 44
+- faerie blacksmith: level 45
+- Kaila Jaeger: level 45
+- Sept Elder Sesh: level 45
+- Sprinkletine: level 46
+- Deputy Sools: level 47
+- Jaeger Statue: level 47
+- Magus Nethal: level 49
+- Greg Avery: level 50
+- Jaeger Mansion Statue: level 50
+- Mugwort: level 50
+- Magnus Jaeger: level 53
+
+## Unkempt Glade level range on Classic
+Creatures in Unkempt Glade on Classic are mostly level 33 to 45 (levels 31 to 47 in all), 27 kinds. "Unkempt Glade: creatures and their levels" lists each.
+
+## Unkempt Glade: creatures and their levels
+Creatures in Unkempt Glade on Classic are mostly level 33 to 45 (levels 31 to 47 in all). Each creature and its level:
+
+- bearwere: level 31 to 33
+- wolfwere: level 31 to 35
+- shadow wolf: level 32 to 35
+- griffawn: level 33 to 34
+- razorback: level 33 to 34
+- great worm: level 34
+- green slime: level 34 to 35
+- green goo: level 36 to 39
+- griffenne: level 37 to 40
+- night wolf: level 37 to 39
+- black greatbear: level 38
+- fire drake: level 38 to 39
+- whiptail scorpion: level 38
+- polar bear: level 39
+- griffon: level 41 to 43
+- ebon great bear: level 42 to 44
+- ebon greatbear: level 42 to 45
+- green jelly: level 42 to 44
+- jade drake: level 42 to 44
+- worg: level 42 to 43
+- faerie druid: level 43 to 44
+- unkempt druid: level 43 to 45
+- wood faerie: level 43 to 45
+- faerie wizard: level 45
+- green racer snake: level 45
+- dire worg: level 46 to 47
+- Leiah Leafprancer: level 46
+
+## Unkempt North level range on Classic
+Creatures in Unkempt North on Classic are mostly level 37 to 60 (levels 1 to 63 in all), 68 kinds. "Unkempt North: creatures and their levels" lists each.
+
+## Unkempt North: creatures and their levels
+Creatures in Unkempt North on Classic are mostly level 37 to 60 (levels 1 to 63 in all). Each creature and its level:
+
+- signpost: level 1
+- unkempt storage chest: level 1
+- bearwere: level 34 to 43
+- wolfwere: level 34 to 38
+- great worm: level 35 to 41
+- Mirin: level 35
+- Zaren: level 35
+- ancient snow bat: level 37 to 39
+- greater ice wasp: level 37 to 39
+- green goo: level 37 to 39
+- griffenne: level 37 to 39
+- night wolf: level 37 to 39
+- wererat: level 37 to 43
+- black greatbear: level 38 to 39
+- blizzard wolf: level 38 to 39
+- brownie: level 38
+- dark wisp: level 38
+- polar bear: level 38
+- treant: level 38
+- werewolf: level 38 to 43
+- witchking cultist: level 38 to 43
+- unkempt tribesman: level 40 to 42
+- Clay Golem: level 42
+- ebon great bear: level 42 to 44
+- jade drake: level 42 to 44
+- savage bear: level 42 to 44
+- snow drake: level 42 to 44
+- faerie druid: level 43
+- faerie wizard: level 43
+- mammoth: level 43
+- Sarus Midlift: level 43
+- shadow wisp: level 43
+- werebear: level 43 to 45
+- Chaplain Mulcahy: level 44
+- Chaplain Price: level 44
+- Oakhollow: level 44
+- werelion: level 44
+- Sergeant Bauer: level 45
+- Sergeant Blakesteel: level 45
+- unkempt druid: level 45
+- unkempt ranger: level 45
+- ice giant refugee: level 46
+- ice giant renegade: level 47 to 48
+- malign wisp: level 47
+- Werebear Witchking: level 47
+- Dresden Windstalker: level 48
+- ice drake: level 48
+- Tuggrin Bigeye: level 49
+- Commander Pearson: level 50
+- Vigilant Spirit: level 52
+- Dawn tribesman: level 56 to 58
+- Moon tribesman: level 56 to 58
+- Boris Dawnrumble: level 60
+- Dorandas: level 60
+- Edward Duskrender: level 60
+- Elaryness: level 60
+- Gregory Dawnripper: level 60
+- Gretta Dawntender: level 60
+- Levandius: level 60
+- Lillie Duskprowler: level 60
+- Night Reaper Omega: level 60
+- Renald Duskhowler: level 60
+- Tawnisa Duskchaser: level 60
+- Ward of Dawn Minor: level 60
+- Alpha Reaper Hanz: level 63
+- Night Reaper Beta: level 63
+- Supreme Ward Boreg: level 63
+- Ward of Dawn Major: level 63
+
+## Urglunt's Wall level range on Classic
+Creatures in Urglunt's Wall on Classic are mostly level 27 to 47 (levels 19 to 50 in all), 29 kinds. "Urglunt's Wall: creatures and their levels" lists each.
+
+## Urglunt's Wall: creatures and their levels
+Creatures in Urglunt's Wall on Classic are mostly level 27 to 47 (levels 19 to 50 in all). Each creature and its level:
+
+- lavacrawler: level 19
+- dire rat: level 20
+- great spider: level 23
+- flame hornet: level 27 to 29
+- great boar: level 27
+- savanna lion: level 27 to 30
+- silvermist wolf: level 27 to 29
+- warthog: level 27 to 29
+- willowwisp: level 28
+- razorback: level 34
+- Desmodus bat: level 35 to 37
+- spineback: level 36 to 40
+- griffenne: level 38 to 40
+- bull elephant: level 39 to 41
+- rabid great bear: level 41 to 46
+- ancient sawtusk: level 42 to 45
+- cyclops: level 43 to 45
+- griffon: level 43 to 45
+- Vigilant Spirit: level 43
+- Chief Doonba: level 45
+- cyclops warder: level 45 to 46
+- cyclops watcher: level 45
+- Guh Stonthro: level 46
+- cyclops elder: level 47
+- elite cyclops warder: level 47
+- Kyha Flintnails: level 47
+- Nunnie: level 47
+- Ungla: level 48
+- Door to Urglunt's Gate: level 50
+
+## Whale Hill level range on Classic
+Creatures in Whale Hill on Classic are mostly level 2 to 35 (levels 1 to 60 in all), 47 kinds. "Whale Hill: creatures and their levels" lists each.
+
+## Whale Hill: creatures and their levels
+Creatures in Whale Hill on Classic are mostly level 2 to 35 (levels 1 to 60 in all). Each creature and its level:
+
+- bat: level 1
+- Etheneric Portal: level 1
+- grass snake: level 1
+- badger: level 2 to 3
+- firebeetle: level 2
+- grass viper: level 2 to 3
+- rabid bat: level 2 to 3
+- rat: level 2 to 3
+- young badger: level 3
+- large bat: level 4 to 5
+- diseased rat: level 5
+- spider: level 5
+- tree snake: level 5 to 6
+- giant rat: level 7 to 9
+- large spider: level 7
+- druidic cadaver: level 9
+- moss snake: level 9
+- darkpaw sargeant: level 10
+- giant bat: level 10
+- giant spider: level 11
+- anaconda: level 12 to 13
+- arc bugs: level 12 to 15
+- darkpaw brute: level 12
+- darkpaw seer: level 12
+- petroleum ooze: level 12
+- tree viper: level 12
+- gnoll mystic: level 13
+- gnoll seer: level 13
+- gnoll warrior: level 13
+- shady poacher: level 13
+- young wolf: level 13
+- gnoll blacksmith: level 14
+- gnoll elder: level 14
+- Poacher Boss Cyrus: level 15
+- grave rat: level 16 to 17
+- huge beetle: level 16 to 18
+- tarantula: level 17 to 18
+- wolf: level 17 to 20
+- lavacrawler: level 18
+- barbarian settler: level 35
+- Bim Merryglade: level 35
+- Grandma Merryglade: level 35
+- Tine Merryglade: level 35
+- Gliden Crakshaw: level 40
+- Anya Spiritdottir: level 50
+- minion of Dynmath: level 57
+- Dynmath the Tyrant: level 60
+
+## Widow's Peak level range on Classic
+Creatures in Widow's Peak on Classic are mostly level 29 to 41 (levels 27 to 44 in all), 33 kinds. "Widow's Peak: creatures and their levels" lists each.
+
+## Widow's Peak: creatures and their levels
+Creatures in Widow's Peak on Classic are mostly level 29 to 41 (levels 27 to 44 in all). Each creature and its level:
+
+- savanna lion: level 27 to 29
+- Dimitri Yaroslav: level 28
+- Isabella Yaroslav: level 28
+- silvermist wolf: level 28
+- warthog: level 28
+- flame hornet: level 29 to 30
+- zintec zombie: level 31 to 33
+- elephant: level 32 to 35
+- Ivander Yaroslav: level 32
+- lion patriarch: level 32 to 35
+- razorback: level 32 to 35
+- Tobul: level 32
+- centaur ranger: level 33
+- doomed: level 33
+- gnoll fighter: level 33
+- gnoll mystic: level 33
+- gnoll zombie: level 33
+- Companion Spirit: level 34
+- zintec spirit: level 34 to 37
+- Desmodus bat: level 35 to 36
+- griffawn: level 35
+- zintec servant: level 35 to 37
+- spineback: level 36 to 38
+- gnoll berserker: level 37 to 39
+- aviak: level 38 to 43
+- gnoll shaman: level 38
+- Troi Respin: level 38
+- griffenne: level 39 to 40
+- gnoll commander: level 40
+- aviak scouter: level 41 to 42
+- ancient sawtusk: level 43
+- aggravated spirit: level 44
+- Lizza Tailfeather: level 44
+
+## Wktaan's 4th Talon level range on Classic
+Creatures in Wktaan's 4th Talon on Classic are mostly level 38 to 50 (levels 37 to 63 in all), 31 kinds. "Wktaan's 4th Talon: creatures and their levels" lists each.
+
+## Wktaan's 4th Talon: creatures and their levels
+Creatures in Wktaan's 4th Talon on Classic are mostly level 38 to 50 (levels 37 to 63 in all). Each creature and its level:
+
+- griffenne: level 37 to 40
+- Deathfist reaver: level 38 to 40
+- fire drake: level 38 to 39
+- night wolf: level 38 to 40
+- spineback: level 38 to 40
+- Wktaan prophet: level 38 to 40
+- Wktaan raider: level 38 to 40
+- Wktaan reaver: level 38 to 40
+- Deathfist prophet: level 39 to 40
+- green goo: level 39 to 40
+- Wktaan crafter: level 40
+- ebon great bear: level 41 to 43
+- green jelly: level 41 to 43
+- griffon: level 41 to 42
+- jade drake: level 41 to 42
+- worg: level 41 to 42
+- Warchief Wktaan: level 42
+- crag spider: level 43 to 45
+- pox griffon: level 43 to 45
+- shriek: level 43
+- singetail scorpion: level 43 to 47
+- torrid drake: level 43 to 45
+- emerald drake: level 46 to 50
+- inferno drake: level 47 to 48
+- Bulbor: level 48
+- calescent ant: level 48
+- plague griffon: level 48 to 51
+- hill giant: level 49 to 51
+- Khal signpost: level 60
+- Khal Hound: level 63
+- Khal Pack Leader: level 63
+
+## Wymondham level range on Classic
+Creatures in Wymondham on Classic are mostly level 5 to 23 (levels 1 to 43 in all), 77 kinds. "Wymondham: creatures and their levels" lists each.
+
+## Wymondham: creatures and their levels
+Creatures in Wymondham on Classic are mostly level 5 to 23 (levels 1 to 43 in all). Each creature and its level:
+
+- badger: level 1
+- grass viper: level 2
+- fireflies: level 3
+- diseased rat: level 4 to 6
+- emberflies: level 4 to 6
+- firebeetle: level 4
+- rabid badger: level 4 to 6
+- bloodflies: level 5 to 6
+- dragonflies: level 5 to 6
+- fire beetle: level 5 to 6
+- harvester ant: level 5
+- large bat: level 5
+- rook: level 5 to 6
+- spider: level 5
+- swamp bat: level 5 to 6
+- tree snake: level 5
+- lightning bug: level 6 to 10
+- widow hatchling: level 6
+- widow spiderling: level 6 to 8
+- wolf cub: level 6
+- ant soldier: level 7
+- bixie: level 7
+- giant mosquito: level 7 to 10
+- giant rat: level 7 to 9
+- large badger: level 7 to 10
+- marrow bat: level 7 to 10
+- raven: level 7 to 9
+- saurianflies: level 7 to 9
+- scorchflies: level 7 to 10
+- grim rat: level 8 to 9
+- large spider: level 8
+- moss snake: level 9
+- vampire bat: level 10 to 13
+- arc bugs: level 11
+- brown bear cub: level 11
+- copperhead: level 11
+- giant wasp: level 11 to 14
+- wyrmflies: level 11
+- harvaster ant: level 12 to 13
+- black widow: level 13
+- flame crawler: level 13
+- huge wasp: level 17
+- Lesser Animation: level 17
+- giant ant: level 18
+- Feral Spirit: level 19 to 20
+- Apprentice Klein: level 20
+- Barmaid Terese: level 20
+- Jack Palbron: level 20
+- Loneld: level 20
+- Murnel Darsh: level 20
+- slesher hierophant: level 20 to 21
+- slesher scout: level 20
+- slesher warrior: level 20 to 21
+- slith tar grub: level 20 to 22
+- great spider: level 21 to 22
+- slith tar worker: level 21
+- brown bear: level 22 to 23
+- slesher oracle: level 22
+- slesher reaver: level 22
+- slesher warlord: level 22
+- slith tar warrior: level 22 to 23
+- fierce hornet: level 23
+- mist wolf: level 23 to 25
+- Oracle Feshmar: level 23
+- Reaver Gurgor: level 23
+- slith tar servant: level 23
+- Warlord Drek: level 23
+- giant badger: level 24
+- lioness stalker: level 24
+- grim badger: level 26
+- Blacksmith Diran: level 30
+- Scout Jilren: level 35
+- griffenne: level 37
+- Commander Glorn: level 40
+- Quartermaster Derosh: level 40
+- Sergeant Gimble: level 40
+- ebon greatbear: level 43
+
+## Wyndhaven level range on Classic
+Creatures in Wyndhaven on Classic are mostly level 14 to 38 (levels 1 to 63 in all), 75 kinds. "Wyndhaven: creatures and their levels" lists each.
+
+## Wyndhaven: creatures and their levels
+Creatures in Wyndhaven on Classic are mostly level 14 to 38 (levels 1 to 63 in all). Each creature and its level:
+
+- Nanibar Volsweath: level 1
+- arc bugs: level 12 to 14
+- Greyvan: level 12
+- tree viper: level 12 to 14
+- young wolf: level 12 to 14
+- black wolf cub: level 13
+- Blacksmith Jarn: level 15
+- Blergel the Hunter: level 15
+- brownie thief: level 15
+- Gabin Mey: level 15
+- Lanyie Miller: level 15
+- Lia Landeux: level 15
+- Madam Thlae: level 15
+- Nalej Belzia: level 15
+- Tricky Micky: level 15
+- Allona Mey: level 16
+- grave rat: level 16 to 17
+- huge beetle: level 16 to 18
+- Soldier Tribbs: level 16
+- tarantula: level 16 to 18
+- dire rat: level 17
+- wolf: level 17 to 19
+- giant ant: level 18
+- Mister Bail: level 18
+- Oxbottom: level 18
+- Fisherman Bobston: level 20
+- Footman Clover: level 20
+- Footman Dibbs: level 20
+- Footman Faxon: level 20
+- Footman Frenks: level 20
+- Footman Hamby: level 20
+- Footman Jennings: level 20
+- Footman Johnson: level 20
+- Footman Kathman: level 20
+- Footman Sweets: level 20
+- Footman West: level 20
+- Grenard: level 20
+- Nuno Metter: level 20
+- Sergeant Hewitt: level 20
+- Sergeant Phills: level 20
+- Sergeant Reily: level 20
+- Timlin Hussquott: level 20
+- Blinkbart Bagglebaff: level 21
+- scythe beetle: level 23 to 24
+- Dertax Redgrin: level 25
+- Grenadier Brawny: level 25
+- Grenadier Lawry: level 25
+- Grenadier Riggly: level 25
+- Grenadier Triggel: level 25
+- Grenadier Waller: level 25
+- Razuam Marus: level 25
+- catamount: level 26
+- Sarah Reivley: level 28
+- enraged wolf: level 29
+- Corporal Flanders: level 30
+- Corporal Whents: level 30
+- green slime: level 32 to 34
+- griffawn: level 32 to 34
+- rabid black bear: level 33 to 34
+- razorback: level 33
+- shadow wolf: level 33 to 34
+- boar: level 35 to 37
+- Footman Noble: level 35
+- Sergeant Troller: level 35
+- black greatbear: level 37 to 38
+- night wolf: level 37
+- Tarlin's bandit: level 37 to 39
+- fire drake: level 39
+- Ricser: level 40
+- gust: level 48
+- Delvar Rivers: level 50
+- zealot: level 57
+- Higgy: level 60
+- Leeanna: level 60
+- Leviathan: level 63
+
+## Zentar's Keep level range on Classic
+Creatures in Zentar's Keep on Classic are mostly level 30 to 45 (levels 29 to 63 in all), 53 kinds. "Zentar's Keep: creatures and their levels" lists each.
+
+## Zentar's Keep: creatures and their levels
+Creatures in Zentar's Keep on Classic are mostly level 30 to 45 (levels 29 to 63 in all). Each creature and its level:
+
+- Vigilant Spirit: level 29
+- Councilor Avesk: level 30
+- Councilor Druek: level 30
+- Councilor Zresh: level 30
+- Jimmy Roo: level 30
+- John Bruer: level 30
+- Julian MacGibbon: level 30
+- Lisa Lena: level 30
+- Maurice Ninno: level 30
+- Melvin Humly: level 30
+- Prell O'Larn: level 30
+- Trixie Longs: level 30
+- great worm: level 34 to 43
+- Corison: level 35
+- Sundro Stikala: level 35
+- great wasp: level 36 to 39
+- black greatbear: level 37 to 38
+- blizzard wolf: level 37 to 39
+- green goo: level 37 to 39
+- griffenne: level 37 to 39
+- ice worm: level 37 to 39
+- night wolf: level 37 to 38
+- white drake: level 37 to 39
+- ancient snowbat: level 38 to 39
+- greater ice wasp: level 38 to 39
+- icebone worg: level 38
+- pixie: level 38
+- polar bear: level 38
+- withered: level 38
+- ancient snow bat: level 39
+- Counciler Dreda: level 40
+- Sorceress Nime: level 40
+- hexbone: level 41 to 44
+- savage bear: level 41 to 43
+- snow griffon: level 41 to 43
+- jade drake: level 42
+- fierce hammerhead shark: level 43
+- fierce shark: level 43
+- kraken: level 43
+- large dragon eel: level 43
+- mammoth: level 43 to 44
+- snow drake: level 43 to 44
+- Mystic Horga: level 45
+- Warlord Honan: level 45
+- Zipnick: level 45
+- Elder Squeeks: level 47
+- Director Holman: level 50
+- Old Red: level 50
+- Zentar Reese: level 53
+- Sorceress G'Nera: level 55
+- Student Timmock: level 55
+- Assistant Lilia: level 60
+- primal eel: level 63
+
+## the Homelands level range on Classic
+Creatures in the Homelands on Classic are mostly level 2 to 35 (levels 1 to 50 in all), 153 kinds. "the Homelands: creatures and their levels" lists each.
+
+## the Homelands: creatures and their levels
+Creatures in the Homelands on Classic are mostly level 2 to 35 (levels 1 to 50 in all). Each creature and its level:
+
+- deep road grub: level 1 to 3
+- ash grub: level 2 to 3
+- bark beetle: level 2 to 3
+- bog beetle: level 2 to 3
+- bog rat: level 2 to 3
+- bramble rat: level 2 to 3
+- camp rat: level 2 to 3
+- cave beetle: level 2 to 3
+- crag bat: level 2 to 3
+- dune snake: level 2 to 3
+- dusk beetle: level 2 to 3
+- glade spiderling: level 2 to 3
+- hill badger: level 2 to 3
+- isle crab: level 2 to 3
+- marsh rat: level 2 to 3
+- mayfly swarm: level 2 to 3
+- mine rat: level 2 to 3
+- plateau skink: level 2 to 3
+- scrub rat: level 2 to 3
+- shore crab: level 2 to 3
+- tomb beetle: level 2 to 3
+- tunnel beetle: level 2 to 3
+- tunnel rat: level 2 to 3
+- bog gnats: level 3 to 4
+- brush wasp: level 3 to 4
+- cave bat: level 3 to 4
+- cinder adder: level 3 to 4
+- cragside skink: level 3 to 4
+- crypt bat: level 3 to 4
+- deepway millipede: level 3 to 4
+- deepweb spider: level 3 to 5
+- fern viper: level 3 to 4
+- glade snake: level 3 to 4
+- marsh serpent: level 3 to 4
+- mead wasp: level 3 to 4
+- muck roach: level 3 to 4
+- mudfang basilisk: level 3 to 4
+- ore beetle: level 3 to 4
+- ridge viper: level 3 to 4
+- rock badger: level 3 to 4
+- rootcoil snake: level 3 to 4
+- scree spider: level 3 to 4
+- strand turtle: level 3 to 4
+- thicket beetle: level 3 to 4
+- tidewrack crab: level 3 to 4
+- valley raven: level 3 to 4
+- Moradhim tracker: level 4 to 6
+- Cindersnap: level 5
+- Duskpaw: level 5
+- Gorespine: level 5
+- Gravelmaw: level 5
+- Greyjaw: level 5
+- Greymuzzle: level 5
+- Grindstone: level 5
+- Gulpjaw: level 5
+- Hollow Pilgrim: level 5
+- Hoodscale: level 5
+- Mother Mossweb: level 5
+- Nightpelt: level 5
+- Old Greyback: level 5
+- Old Manylegs: level 5
+- Old Scarback: level 5
+- Old Snapclaw: level 5
+- Old Snapjaw: level 5
+- Razortusk: level 5
+- Redsting: level 5
+- Rotbark: level 5
+- Tomb Robber Sela: level 5
+- drift rat: level 6 to 7
+- Brellsworn zealot: level 7 to 9
+- snowfield badger: level 7 to 9
+- rime spider: level 9 to 11
+- pale owl: level 10 to 12
+- Brellsworn paladin: level 12
+- frostpaw cub: level 12 to 14
+- Old Frostjaw: level 14
+- Truthbearer Haldric Ironbrow: level 14
+- rime elemental: level 15 to 17
+- Rimeheart: level 17
+- Goldfeather raider: level 18 to 20
+- Coachwoman Brenna: level 25
+- Glade watcher: level 25
+- Guk sporeguard: level 25
+- Moss Mouth lookout: level 25
+- Scout Feyla: level 25
+- Tower watcher: level 25
+- Elder Brightwing: level 30
+- Elder Coralyn: level 30
+
+- Elder Faintglow: level 30
+- Elder Gorrak: level 30
+- Elder Gorruk: level 30
+- Elder Grawl: level 30
+- Elder Grikkis: level 30
+- Elder Hornbrand: level 30
+- Elder Hoshuk: level 30
+- Elder Hrolmog: level 30
+- Elder Hsslarn: level 30
+- Elder Ithrael: level 30
+- Elder Kraawk: level 30
+- Elder Moldcap: level 30
+- Elder Moonpetal: level 30
+- Elder Ossric: level 30
+- Elder Pannoch: level 30
+- Elder Silverbough: level 30
+- Elder Skritch: level 30
+- Elder Snikkit: level 30
+- Elder Ssharu: level 30
+- Elder Thimbleroot: level 30
+- Hedgewarden Tansy: level 30
+- Hornwarden Tavos: level 30
+- Huntmaster Arrok: level 30
+- Huntmaster Kessrak: level 30
+- Huntress Kazhra: level 30
+- Huntress Thistledown: level 30
+- Packleader Varg: level 30
+- Packleader Yarrk: level 30
+- Pitmaster Grukk: level 30
+- Reedwarden Tsumo: level 30
+- Spiritcaller: level 30
+- Stonehand Borrik: level 30
+- Talonmaster Krall: level 30
+- Thornwarden Briony: level 30
+- Tidewarden Merrow: level 30
+- Tunnelrunner Chisk: level 30
+- Warleader Krugg: level 30
+- Watcher Vaeris: level 30
+- Watchlight Gleam: level 30
+- Gatekeeper Brindle: level 35
+- Gatekeeper Burrowby: level 35
+- Gatekeeper Dimlight: level 35
+- Gatekeeper Dorvan: level 35
+- Gatekeeper Dustcloak: level 35
+- Gatekeeper Gillford: level 35
+- Gatekeeper Kabbo: level 35
+- Gatekeeper Kragg: level 35
+- Gatekeeper Ksarr: level 35
+- Gatekeeper Raszhar: level 35
+- Gatekeeper Ruknar: level 35
+- Gatekeeper Skabber: level 35
+- Gatekeeper Starling: level 35
+- Gatekeeper Stonehoof: level 35
+- Gatekeeper Tavrin: level 35
+- Gatekeeper Thalassa: level 35
+- Gatekeeper Thistlewhirl: level 35
+- Gatekeeper Thornwyn: level 35
+- Gatekeeper Thrakka: level 35
+- Gatekeeper Thundrik: level 35
+- Gatekeeper Vosskar: level 35
+- Gatekeeper Windwhistle: level 35
+- Tunnelwarden Brokk Deepdelve: level 40
+- forces of nature: level 42
+- Bonecaller Sigrun Coalmourn: level 50
+- Oathbreaker Thrain Blackvein: level 50
+
+## the Plane of Sky level range on Classic
+Creatures in the Plane of Sky on Classic are mostly level 60 to 66 (levels 1 to 70 in all), 113 kinds. "the Plane of Sky: creatures and their levels" lists each.
+
+## the Plane of Sky: creatures and their levels
+Creatures in the Plane of Sky on Classic are mostly level 60 to 66 (levels 1 to 70 in all). Each creature and its level:
+
+- an unseen wall: level 1
+- wind wall: level 1
+- flesh fiend: level 57
+- Artiokanis: level 58
+- flesh maggot: level 58
+- forest qex: level 58
+- guardian gargoyle: level 58
+- demion: level 59
+- Arigalia Narveou: level 60
+- astral essence: level 60
+- aviak elder: level 60
+- aviak villager: level 60
+- Creature Tamer Ani: level 60
+- elemental worker: level 60
+- essence of day: level 60
+- essence of desolation: level 60
+- essence of night: level 60
+- essence of rain: level 60
+- essence of snow: level 60
+- essence of sun: level 60
+- Ghizilanve: level 60
+- ghost of Magi'Kot: level 60
+- Guenzi: level 60
+- Island of Wonder: level 60
+- Kaglanor: level 60
+- Madam Watrya: level 60
+- Magi'Kot: level 60
+- Manifestation of Dreams: level 60
+- manifestation of rain: level 60
+- Mark of Desolation: level 60
+- Mark of the Frigid: level 60
+- Mark of the Majestic: level 60
+- Master Fiharaz: level 60
+- Master Lizzlen: level 60
+- Mistress Sanchez: level 60
+- Night Maiden: level 60
+- pristine drake: level 60
+- Ryini: level 60
+- Sartheret: level 60
+- Singe Burnfeathers: level 60
+- Stark Goldencrest: level 60
+- Sterie Glitterlight: level 60
+- Tamis: level 60
+- Toi Razorbeak: level 60
+- Trixie Longwings: level 60
+- Verna Goldencrest: level 60
+- Voice of the Ancients: level 60
+- whispering wind: level 60
+- Necrologist: level 61
+- scout of Narcillian: level 61
+- Granavik: level 62
+- imerzan sycophant: level 62
+- rapacious drake: level 62
+- warlord of Narcillian: level 62
+- warrior of Narcillian: level 62
+- whistling wind: level 62
+- brightstar fairy: level 63
+- dark harpy: level 63
+- erych scavenger: level 63
+- erych scout: level 63
+- light harpy: level 63
+- rancorous drake: level 63
+- wailing wind: level 63
+- ancient denizen: level 64
+- Ancient Jester: level 64
+- ancient peasant: level 64
+- ancient squire: level 64
+- ancient vassal: level 64
+- Arch Bishop Bofa: level 64
+- Arch Bishop Lancel: level 64
+- Arch Bishop Max: level 64
+- Arch Bishop Millian: level 64
+- Arch Bishop Ronson: level 64
+- Arch Bishop Vel: level 64
+- Arch Bishop Wolfmoon: level 64
+- brightstar princess: level 64
+- celestial drake: level 64
+- Chimareon the Tyrant: level 64
+- dark baron: level 64
+- dark baroness: level 64
+- dark servant: level 64
+- Erych Arbiter: level 64
+- erych guardian: level 64
+- erych patroller: level 64
+- glacial behemoths: level 64
+- glacial champion: level 64
+- icebound gargoyle: level 64
+
+- Imerzan: level 64
+- iron knight: level 64
+- night duke: level 64
+- night golem: level 64
+- Rag-Adah: level 64
+- Randarin the Relentless: level 64
+- Ruthra's bishop: level 64
+- Ruthra's mage: level 64
+- Ruthra's squire: level 64
+- snow brute: level 64
+- Spirit of Narciliisisin: level 64
+- torrential wind: level 64
+- Whirlwind: level 64
+- Wind Mephit: level 64
+- Ahriaana the Ultimate: level 66
+- Construct of Frost: level 69
+- Construct of Radiance: level 69
+- Construct of Shadows: level 69
+- Construct of Sorrows: level 69
+- Construct of Storms: level 69
+- Aeyinar: level 70
+- Astral Light: level 70
+- Enraged Aeyinar: level 70
+- quintessence of Veeshan: level 70
+- Veeshan's Bulwark: level 70
+- Veeshan's Talon: level 70
+
+## the Rathe Mountains level range on Classic
+Creatures in the Rathe Mountains on Classic are mostly level 7 to 57 (levels 1 to 75 in all), 436 kinds. "the Rathe Mountains: creatures and their levels" lists each.
+
+## the Rathe Mountains: creatures and their levels
+Creatures in the Rathe Mountains on Classic are mostly level 7 to 57 (levels 1 to 75 in all). Each creature and its level:
+
+- centipede: level 1 to 5
+- coffin: level 1
+- Craknek's Burial: level 1
+- crow: level 1 to 5
+- grave: level 1
+- large rat: level 1 to 3
+- magpie: level 1 to 2
+- mosquitos: level 1 to 6
+- rat: level 1
+- spiderling: level 1 to 3
+- young eagle: level 1 to 5
+- Asogwe Greth: level 2
+- drakeflies: level 2 to 3
+- muck bat: level 2 to 3
+- Pet Groomer: level 2 to 50
+- dragonflies: level 3 to 5
+- rook: level 3 to 4
+- bloodflies: level 4 to 6
+- diseased rat: level 4 to 6
+- large pike: level 4 to 6
+- python: level 4 to 6
+- spider: level 4 to 5
+- swamp bat: level 4 to 6
+- Kindred Spirit: level 5 to 8
+- large bat: level 5 to 6
+- lizardman outcast: level 5 to 7
+- pestilence rat: level 5
+- tainted rat: level 5 to 7
+- eagle: level 6 to 10
+- giant centipede: level 6 to 10
+- giant pike: level 6 to 8
+- large spider: level 6 to 11
+- lizardman caitiff: level 6 to 13
+- raven: level 6 to 10
+- roach: level 6 to 10
+- widow spiderling: level 6 to 10
+- giant bat: level 7 to 10
+- giant mosquito: level 7 to 10
+- giant rat: level 7 to 10
+- marrow bat: level 7 to 9
+- water moccasin: level 7 to 10
+- hobgoblin skulk: level 8 to 13
+- Farstone miner: level 10 to 12
+- giant spider: level 10 to 16
+- timber wolf cub: level 10 to 15
+- Undead Alchemist: level 10
+- alligator: level 11 to 15
+- black widow: level 11 to 15
+- cockroach: level 11 to 15
+- deadly centipede: level 11 to 15
+- giant beetle: level 11 to 15
+- lizardman dreg: level 11 to 15
+- lizardman neophyte: level 11 to 12
+- lowland basilisk: level 11 to 15
+- vampire bat: level 11 to 15
+- anaconda: level 12 to 24
+- Feral Spirit: level 12 to 33
+- Neskar the Deep: level 12
+- fat piranha: level 13
+- hobgoblin initiate: level 13
+- hobgoblin vandal: level 13 to 14
+- mischievous spirit: level 13
+- Ogre Magi: level 13
+- posionous kingsnake: level 13
+- dwarven drunkard: level 14
+- Head Foreman Wade: level 14
+- Gruk crab: level 15
+- jaguar: level 15 to 19
+- lizardman forager: level 15
+- lizardman sneak: level 15
+- orge thug: level 15 to 19
+- Risen Frada: level 15
+- wandering forager: level 15
+- basilisk: level 16 to 20
+- dire rat: level 16 to 19
+- filth bug: level 16 to 20
+- harvest beetle: level 16 to 20
+- infectious wasp: level 16 to 19
+- lizardman fanatic: level 16
+- necrapede: level 16
+- raging alligator: level 16 to 19
+- Tae Ew shaman: level 16 to 25
+- tarantula: level 16 to 19
+- timber wolf: level 16 to 20
+- Burdened Mog Thug: level 17
+
+- Cawtou aviak: level 17 to 20
+- Tae Ew soldier: level 17 to 25
+- Tae Ew warder: level 17 to 25
+- bonefish: level 18
+- electric eel: level 18
+- saw fish: level 18
+- Tae Ew weaponmaker: level 18
+- water wolf: level 18
+- Dwarf Thug: level 19 to 21
+- Largemouth Bottlefish: level 19
+- Ankextet Runner: level 20
+- Aviak Windstrider: level 20
+- Commander Thurim: level 20
+- dire wolf: level 20 to 25
+- dwarven thug: level 20
+- elder basilisk: level 20 to 25
+- Farstone worker: level 20
+- Fisherman Truggin: level 20
+- Fugi Bactor: level 20
+- Gamor: level 20
+- ghoul: level 20
+- Lokar: level 20
+- Lork: level 20
+- ogre thug: level 20
+- posioned commander: level 20
+- Sergeant Powboom: level 20
+- Sergeant Smegril: level 20
+- Waterboy: level 20
+- young grizzly bear: level 20 to 25
+- chaos rat: level 21 to 25
+- great spider: level 21 to 25
+- hobgoblin scout: level 21 to 25
+- large jaguar: level 21 to 24
+- mountain basilisk: level 21 to 25
+- plague wasp: level 21 to 24
+- reaper beetle: level 21 to 25
+- scythe beetle: level 21 to 24
+- slitnose alligator: level 21 to 24
+- Tae Ew commander: level 21 to 22
+- widowmaker: level 21 to 24
+- wisp: level 21 to 24
+- Cawtou windstrider: level 23 to 25
+- hobgoblin seer: level 23 to 24
+- young grizzly: level 23
+- Companion Spirit: level 24 to 47
+- soul escort: level 24 to 26
+- fungusman slave: level 25
+- ghastly kin: level 25 to 27
+- ankexfen scout: level 26
+- grizzly bear: level 26 to 30
+- heart spider: level 26 to 30
+- hobgoblin footman: level 26 to 30
+- hobgoblin mystic: level 26 to 28
+- hobgoblin worker: level 26 to 28
+- rabid timberwolf: level 26 to 30
+- rotbone: level 26 to 30
+- will o'wisp: level 26 to 30
+- Spectral Servant: level 27
+- frenzied boar: level 28
+- sapling: level 28
+- Trawn Nopsi: level 28
+- unresting knight: level 28
+- willowisp: level 28
+- Ankextet Boar: level 30
+- Ankextet caster: level 30 to 32
+- Ankextet noble: level 30 to 32
+- Ankextet soldier: level 30 to 32
+- Azzroth Tzk: level 30
+- Blackblood Trul: level 30
+- Kharatok of Cawtou: level 30
+- Sergeant Rivetbeak: level 30
+- Thodgar: level 30
+- Ankextet priest: level 31 to 32
+- Ankextet servant: level 31
+- animated ankexfen: level 33 to 34
+- ankexfen alchemist: level 33 to 34
+- ankexfen knight: level 33 to 34
+- ankexfen priest: level 33 to 34
+- ankexfen sacrificer: level 33 to 34
+- ankexfen soldier: level 33 to 34
+- hobgoblin centurion: level 33 to 35
+
+- hobgoblin oracle: level 33 to 35
+- hobgoblin warrior: level 33 to 35
+- animated guardian: level 34
+- Ankexfen Defender: level 34
+- Enraged Ankexfen: level 34
+- Vigilant Spirit: level 34
+- Blacksmith Dertreg: level 35
+- Blacksmith Nigel: level 35
+- Bouncer Baka: level 35
+- Bouncer Bilg: level 35
+- Bouncer Bombi: level 35
+- Bouncer Drep: level 35
+- Bouncer Erdui: level 35
+- Bouncer Ferdi: level 35
+- Bouncer Fork: level 35
+- Bouncer Freth: level 35
+- Bouncer Gomg: level 35
+- Bouncer Grak: level 35
+- Bouncer Gresha: level 35
+- Bouncer Igtha: level 35
+- Bouncer Juji: level 35
+- Bouncer Oglio: level 35
+- Bouncer Ogwald: level 35
+- Bouncer Opol: level 35
+- Bouncer Orga: level 35
+- Bouncer Sindi: level 35
+- Bouncer Squa: level 35
+- Bouncer Stera: level 35
+- Bouncer Terg: level 35
+- Bouncer Thad: level 35
+- Bouncer Trod: level 35
+- Bouncer Urgo: level 35
+- Bouncer Wogo: level 35
+- Bouncer Wrongway: level 35
+- Bouncer Yawg: level 35
+- Bouncer Zeni: level 35
+- Coach Rubgar: level 35 to 60
+- Impaler Cong: level 35
+- Impaler Defog: level 35
+- Impaler Goger: level 35
+- Impaler Grosh: level 35
+- Impaler Ijuk: level 35
+- Impaler Jurgur: level 35
+- Kefzahaz: level 35
+- Menkafex: level 35
+- Nazfexah: level 35
+- Necrophex: level 35
+- Waysender Granitewing: level 35
+- Waysender Hrumgar: level 35
+- Xexhariz: level 35
+- Yazerat: level 35
+- Zermex: level 35
+- Mummified Guardian: level 37
+- Atesh-Ah scout: level 40 to 42
+- Atesh-Ah spiritist: level 40 to 42
+- Atesh-Ah warrior: level 40 to 42
+- Bonlarg: level 40
+- Bordag: level 40
+- Bouncer Bonk: level 40
+- Bouncer Bosh: level 40
+- Bouncer Bozlum: level 40
+- Bouncer Glapma: level 40
+- Bouncer Gronk: level 40
+- Bouncer Klob: level 40
+- Bouncer Klunk: level 40
+- Bouncer Lork: level 40
+- Bouncer Mildrag: level 40
+- Bouncer Mooglan: level 40
+- Bouncer Pulp: level 40
+- Bouncer Razgul: level 40
+- Bouncer Ruksa: level 40
+- Bouncer Ryna: level 40
+- Bouncer Smush: level 40
+- Bouncer Spak: level 40
+- Bouncer Tigma: level 40
+- Bouncer Trurg: level 40
+- Bouncer Uglug: level 40
+- Bouncer Ungra: level 40
+- Bouncer Yesh: level 40
+- Clurg: level 40
+- cyclops: level 40 to 44
+- Doog Hardhide: level 40
+- Dooga: level 40
+- Fuga: level 40
+- Gnomish Intern: level 40
+- Grasten Bootstrutter: level 40
+- rabid great grizzly: level 40 to 45
+- Si Pwen Noora: level 40
+- Waca: level 40
+- Yonda Hardhide: level 40
+- Atesh-Ah fisher: level 41 to 42
+
+- Atesh-Ah ritualist: level 41 to 43
+- Cawtou corruptor: level 41 to 45
+- Cawtou spiritist: level 41
+- cyclops seer: level 41 to 45
+- electric basilisk: level 41 to 45
+- ironhorn rhinoceros: level 41 to 44
+- rabid great bear: level 41 to 46
+- Cawtou myrmidon: level 42 to 43
+- Cawtou archer: level 43 to 45
+- Frenzied Spirit: level 43
+- Atesh-Ah soldier: level 44 to 45
+- Assistant of Growth: level 45
+- Atesh-Ah embalmer: level 45
+- cyclops warder: level 45 to 46
+- Octoravager: level 45
+- cyclops elder: level 46
+- hobgoblin mercenary: level 46 to 50
+- malign wisp: level 46 to 50
+- revenant: level 46 to 50
+- toxic mist: level 46 to 50
+- firestorm basilisk: level 47 to 50
+- Battlewretched Ghoul: level 48
+- cyclops scout: level 48
+- frenzied protectors: level 48
+- tortured elemental: level 48 to 50
+- tortured guardian: level 48 to 50
+- Fallen Knight: level 49
+- Assistant Urtoe: level 50
+- Bertriza Porter: level 50
+- Blackblood Ursh: level 50
+- Door to Oggok Gate: level 50
+- Door to Urglunt's Wall: level 50
+- Elder Thorg: level 50
+- elder wererat: level 50 to 58
+- Envaric Orb: level 50
+- Equipment Dyer: level 50
+- Gatekeeper Kuggin: level 50
+- Gatekeeper Wavar: level 50
+- Grede: level 50
+- Greenblood Yurgat: level 50
+- Gunthak: level 50
+- Klug: level 50
+- Northeast Altar of Envar: level 50
+- Oligan: level 50
+- Provisioner Mogdunk: level 50
+- Qualga: level 50
+- Ragna: level 50
+- Rax: level 50
+- Shimmering Portal: level 50
+- Southwest Altar of Envar: level 50
+- Tactician Glognar: level 50
+- Warlord Brogar: level 50
+- Warrior Fergi: level 50
+- Warrior Olor: level 50
+- Warspine Champion: level 50
+- Weapon Enchanter: level 50
+- Zombie #22: level 50
+- ancient basilisk: level 51 to 55
+- death's head beetle: level 51 to 55
+- mithril gargoyle: level 51 to 61
+- mummified ogre: level 51 to 55
+- pyre ash elemental: level 51 to 55
+- skeletal giant: level 51 to 55
+- spectral slayer: level 51 to 55
+- tomb serpent: level 51 to 55
+- accursed zombie: level 52 to 55
+- Necrologist Xeptip: level 52
+- accursed maggot: level 53 to 55
+- accursed rat: level 53 to 55
+- anointed mummy: level 53 to 55
+- anointed skeleton: level 53 to 55
+- derelict mummy: level 53 to 62
+- derelict skeleton: level 53 to 62
+- Earth Elementalkin: level 53
+- Envaric skeleton: level 53 to 56
+- Envaric zombie: level 53 to 55
+- Fire Elementalkin: level 53
+- treant: level 53
+- Water Elementalkin: level 53
+
+- cyclops oracle: level 54 to 55
+- Dead Hills spider: level 54
+- derelict zombie: level 54 to 62
+- gargoyle servant: level 54
+- Jal Raeth Librarian: level 54
+- ancestor spirit: level 55
+- ancient drudge: level 55
+- ancient spirit: level 55
+- Chancellor's Servant: level 55
+- Earth Primeval Portal: level 55
+- Fendren the Forgotten: level 55
+- Fire Primeval Portal: level 55
+- Gorvak One-Eye: level 55
+- Jal'Raeth champion: level 55 to 57
+- Jal'Raeth channeler: level 55 to 57
+- Jal'Raeth commoner: level 55 to 57
+- Jal'Raeth knight: level 55 to 56
+- Jal'Raeth noble: level 55 to 57
+- Mausoleum Portal: level 55
+- Necrologist Zizclank: level 55
+- Portal down from Aereth: level 55
+- Portal down from Earth: level 55
+- Portal down from Fire: level 55
+- Portal down from Vetash: level 55
+- Portal to Archon Aereth: level 55
+- Portal to Archon Vetash: level 55
+- Primal Spirit: level 55
+- Servant of Vorin: level 55
+- tomb spirit: level 55
+- wandering wisp: level 55
+- Xalakharx: level 55 to 62
+- cyclops visionary: level 56
+- elder ratwere: level 56
+- Servant of Tal'Thir: level 56
+- Dresk the Lost: level 57
+- grave usher: level 57
+- Grundle: level 57
+- Jal Raeth Chancellor: level 57
+- Starn the Aimless: level 57
+- Tal'thex soldier: level 57
+- Tal'thex sorcerer: level 57
+- construct of earth: level 58 to 60
+- construct of fire: level 58 to 60
+- Construct of Vorin: level 58
+- mercurial construct: level 58 to 60
+- obsidian assassin: level 58
+- rainbow magic guardian: level 58
+- Rallosian Brawler: level 58
+- Rallosian Cleric: level 58
+- Rallosian Conjurer: level 58
+- spectral rallosian: level 58 to 60
+- Tal'thex knight: level 58
+- vicious wolfwere: level 58
+- Jal'Raeth Patriarch: level 59
+- Agent of Growth: level 60
+- Agent of War: level 60
+- Alexandraphex: level 60
+- ancient ratwere: level 60
+- ancient wererat: level 60
+- Arcanablade Zerin: level 60
+- earthen dryad: level 60
+- Fethranathos: level 60
+- granite guardian: level 60
+- Haunting Death: level 60
+- High Priest Vorin: level 60
+- Jal'Raeth Bishop: level 60
+- magma guardian: level 60
+- Master Landaar: level 60
+- Mercenary Recruitment: level 60
+- monarch of flame: level 60
+- monarch of stone: level 60
+- Overseer Durekar: level 60
+- portal guardian: level 60
+- Rallosian Portal: level 60
+- red derelict mummy: level 60
+- Red Swarming Death: level 60
+- Sektamoot: level 60
+- Spirit of Tellainain: level 60
+- Tal'Thir: level 60
+
+- terran caretaker: level 60 to 65
+- Tree of Life: level 60
+- Zombie #18: level 60
+- rallosian spectre: level 61
+- construct of arcane: level 62
+- monarch of arcane: level 62
+- Prophet of Envar: level 62
+- spectral warlord: level 62
+- Archon Aereth: level 63
+- Archon Seradesh: level 63
+- Archon Vetash: level 63
+- Minion of Sarek: level 63
+- rallosian warlord: level 64
+- Anvil of Sarek: level 65
+- Gigantic Skeletal: level 65
+- Earth Primeval: level 67
+- Fire Primeval: level 67
+- Sarek the Betrayer: level 67
+- dark portal: level 70
+- Priest of Rallos Zek: level 70
+- Rallosian Arbiter: level 75

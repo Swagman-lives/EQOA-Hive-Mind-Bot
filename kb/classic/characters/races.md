@@ -314,3 +314,243 @@ The Heirloom server adds playable races past the game's own, for players on the 
 
 ## Totemcaller class: what a Totemcaller is (Heirloom server)
 The Totemcaller is an extra class on the Heirloom server, for PC players. Totemcallers speak with the spirits of fire, water, earth and air, and plant totems that do their bidding: they burn foes, mend and quicken companions, and slow the enemy. A Totemcaller fights beside its totems, never with a pet. It plays as a Shaman does for gear and quests. Stat bonuses at creation: -10 STR, +10 STA, -5 DEX, +15 WIS, -10 INT. Races that can be one: Froglok, Hill Giant, Kerran, Goblin, Aviak, Lizardman, Kappa, Brownie, Bixie, Fairy, Gnoll, Orc, Kobold, Minotaur, Ratman, Satyr, Dryad, Skeleton, Fungusman, Gargoyle, Jal'Raeth, Wisp, Merfolk and 33.
+
+## Warrior class overview on Classic: role, archetype, stats, races, master classes and epic
+The Warrior on Classic is a tank class (the tank archetype). Its power comes from STA (primary) and STR (secondary), and its HP factor is 24 (max HP = (HP factor + STA / 11) x level). Class stat bonuses at creation: +10 STR, +15 STA, -5 WIS, -10 INT, -10 CHA.
+
+Races that can be a Warrior: Dark Elf, Gnome, Dwarf, Troll, Barbarian, Halfling, Ogre, Human (Freeport) and Human (Qeynos) (and Frogloks).
+
+It learns 70 spells and abilities by level; the Warrior spells file lists each with its level, power cost and effect ("Warrior spells by level").
+
+Warrior master classes (Master Class masteries, from level 55): Defender (Three times gnoll hordes broke through Qeynos gate. Three times the defenders of Qeynos threw them back.); Hero (The consummate warrior, a hero leads the charge into every battle.); Soldier (Soldiers are at the forefront of countless battles.).
+
+Every class can also take its race's master class: Berserker, Bonelord, Chosen, Deputy, Devoted, Dewdancer, Doomseeker, Glimmerwing, Grovewarden, Guktan Knight, Immortal, Juggernaut, Khajii, Labyrinth Lord, Mercenary, Packmaster, Plaguebringer, Quickling, Reveler, Riverkeeper, Sapper, Savage, Scaleguard, Scholar, Siren Royal, Sporecaller, Stoneguard, Tinker, Titan, Transcendent, Trapmaster, Warchief, Windcaller.
+
+Warrior epic abilities (level 60): Ascended Jakai's Invigorating Bellow, Ascended Jakai's Rallying Cry, Ascended Ozmo's Maternal Asperation, Ascended Ozmo's Unrelenting Ridicule, Ascended Pillar of Heroics, Ascended Punt, Ascended Warcry, Jakai's Invigorating Bellow, Jakai's Rallying Cry, Ozmo's Maternal Asperation, Ozmo's Unrelenting Ridicule, Punt.
+
+## Warrior master classes on Classic
+The Warrior master classes (Master Class masteries, from level 55): Defender (Three times gnoll hordes broke through Qeynos gate. Three times the defenders of Qeynos threw them back.); Hero (The consummate warrior, a hero leads the charge into every battle.); Soldier (Soldiers are at the forefront of countless battles.). Any class can also take its race's master class.
+
+## Ranger class overview on Classic: role, archetype, stats, races, master classes and epic
+The Ranger on Classic is a melee class (the melee archetype). Its power comes from DEX (primary) and AGI (secondary), and its HP factor is 16 (max HP = (HP factor + STA / 11) x level). Class stat bonuses at creation: +10 AGI, +15 DEX, -5 WIS, -10 INT, -10 CHA.
+
+Races that can be a Ranger: Elf and Human (Qeynos).
+
+It learns 72 spells and abilities by level; the Ranger spells file lists each with its level, power cost and effect ("Ranger spells by level").
+
+Ranger master classes (Master Class masteries, from level 55): Bravo (Agile and quick, bravos are deceptively ferocious in battle.); Forester (A ranger's ties to nature can give powers beyond the norm.); Hunter (Rangers' knowledge of the forest and uncanny accuracy make them the best hunters on Norrath.).
+
+Every class can also take its race's master class: Berserker, Bonelord, Chosen, Deputy, Devoted, Dewdancer, Doomseeker, Glimmerwing, Grovewarden, Guktan Knight, Immortal, Juggernaut, Khajii, Labyrinth Lord, Mercenary, Packmaster, Plaguebringer, Quickling, Reveler, Riverkeeper, Sapper, Savage, Scaleguard, Scholar, Siren Royal, Sporecaller, Stoneguard, Tinker, Titan, Transcendent, Trapmaster, Warchief, Windcaller.
+
+Ranger epic abilities (level 60): Ascended Eagle Eye, Ascended Gelledyn's Feral Imitation, Ascended Gelledyn's Perfect Vision, Ascended Glimmering Blades, Ascended Graal's Final Strike, Ascended Graal's Venomus Strike, Ascended Natureblade, Gelledyn's Feral Imitation, Gelledyn's Perfect Vision, Glimmering Blades, Graal's Final Strike, Graal's Venomus Strike.
+
+## Ranger master classes on Classic
+The Ranger master classes (Master Class masteries, from level 55): Bravo (Agile and quick, bravos are deceptively ferocious in battle.); Forester (A ranger's ties to nature can give powers beyond the norm.); Hunter (Rangers' knowledge of the forest and uncanny accuracy make them the best hunters on Norrath.). Any class can also take its race's master class.
+
+## Paladin class overview on Classic: role, archetype, stats, races, master classes and epic
+The Paladin on Classic is a tank class (the tank archetype). Its power comes from STA (primary) and STR (secondary), and its HP factor is 24 (max HP = (HP factor + STA / 11) x level). Class stat bonuses at creation: +10 STR, +15 STA, -5 WIS, -10 INT, -10 CHA.
+
+Races that can be a Paladin: Elf, Dwarf, Erudite and Human (Qeynos).
+
+It learns 74 spells and abilities by level; the Paladin spells file lists each with its level, power cost and effect ("Paladin spells by level").
+
+Paladin master classes (Master Class masteries, from level 55): Guardian (Guardians are renowned for their protective nature.); Soldier (Soldiers are at the forefront of countless battles.).
+
+Every class can also take its race's master class: Berserker, Bonelord, Chosen, Deputy, Devoted, Dewdancer, Doomseeker, Glimmerwing, Grovewarden, Guktan Knight, Immortal, Juggernaut, Khajii, Labyrinth Lord, Mercenary, Packmaster, Plaguebringer, Quickling, Reveler, Riverkeeper, Sapper, Savage, Scaleguard, Scholar, Siren Royal, Sporecaller, Stoneguard, Tinker, Titan, Transcendent, Trapmaster, Warchief, Windcaller.
+
+Paladin epic abilities (level 60): Ascended Blessed Bastion, Ascended Bulwark, Ascended Celestial Light, Ascended Ozmo's Careful Teasing, Ascended Ozmo's Infuriating Jeer, Ascended Talimus's Adamantine Barrier, Ascended Talimus's Diamond Barrier, Celestial Light, Ozmo's Careful Teasing, Ozmo's Infuriating Jeer, Talimus's Adamantine Barrier, Talimus's Diamond Barrier.
+
+## Paladin master classes on Classic
+The Paladin master classes (Master Class masteries, from level 55): Guardian (Guardians are renowned for their protective nature.); Soldier (Soldiers are at the forefront of countless battles.). Any class can also take its race's master class.
+
+## Shadow Knight class overview on Classic: role, archetype, stats, races, master classes and epic
+The Shadow Knight on Classic is a tank class (the tank archetype). Its power comes from STA (primary) and STR (secondary), and its HP factor is 24 (max HP = (HP factor + STA / 11) x level). Class stat bonuses at creation: +10 STR, +15 STA, -10 WIS, -5 INT, -10 CHA.
+
+Races that can be a Shadow Knight: Dark Elf, Troll, Erudite, Ogre and Human (Freeport) (and Frogloks).
+
+It learns 80 spells and abilities by level; the Shadow Knight spells file lists each with its level, power cost and effect ("Shadow Knight spells by level").
+
+Shadow Knight master classes (Master Class masteries, from level 55): Death Knight (Death Knights are feared for their cursed power over death.); Slayer (Slayer's excel at slaughter and mayhem.); Soldier (Soldiers are at the forefront of countless battles.).
+
+Every class can also take its race's master class: Berserker, Bonelord, Chosen, Deputy, Devoted, Dewdancer, Doomseeker, Glimmerwing, Grovewarden, Guktan Knight, Immortal, Juggernaut, Khajii, Labyrinth Lord, Mercenary, Packmaster, Plaguebringer, Quickling, Reveler, Riverkeeper, Sapper, Savage, Scaleguard, Scholar, Siren Royal, Sporecaller, Stoneguard, Tinker, Titan, Transcendent, Trapmaster, Warchief, Windcaller.
+
+Shadow Knight epic abilities (level 60): Ascended Bloodwraith, Ascended Cursed Tower, Ascended Doom Tower, Ascended Goading Ridicule, Ascended Infectious Aura, Ascended Ozmo's Echoing Mockery, Ascended Quil'Eyne's Cruel Embrace, Ascended Quil`Eyne's Unspeakable Hunger, Goading Ridicule, Ozmo's Echoing Mockery, Quil'Eyne's Cruel Embrace, Quil`Eyne's Unspeakable Hunger.
+
+## Shadow Knight master classes on Classic
+The Shadow Knight master classes (Master Class masteries, from level 55): Death Knight (Death Knights are feared for their cursed power over death.); Slayer (Slayer's excel at slaughter and mayhem.); Soldier (Soldiers are at the forefront of countless battles.). Any class can also take its race's master class.
+
+## Monk class overview on Classic: role, archetype, stats, races, master classes and epic
+The Monk on Classic is a melee class (the melee archetype). Its power comes from DEX (primary) and STA (secondary), and its HP factor is 16 (max HP = (HP factor + STA / 11) x level). Class stat bonuses at creation: +10 STA, +15 DEX, -5 WIS, -10 INT, -10 CHA.
+
+Races that can be a Monk: Human (Qeynos).
+
+It learns 69 spells and abilities by level; the Monk spells file lists each with its level, power cost and effect ("Monk spells by level").
+
+Monk master classes (Master Class masteries, from level 55): Bravo (Agile and quick, bravos are deceptively ferocious in battle.); Ninja (Ninja monks have developed their minds to such a degree they hold real ultimate power.); Sensei (Masters of their body, sensei monks are fierce in combat.).
+
+Every class can also take its race's master class: Berserker, Bonelord, Chosen, Deputy, Devoted, Dewdancer, Doomseeker, Glimmerwing, Grovewarden, Guktan Knight, Immortal, Juggernaut, Khajii, Labyrinth Lord, Mercenary, Packmaster, Plaguebringer, Quickling, Reveler, Riverkeeper, Sapper, Savage, Scaleguard, Scholar, Siren Royal, Sporecaller, Stoneguard, Tinker, Titan, Transcendent, Trapmaster, Warchief, Windcaller.
+
+Monk epic abilities (level 60): Ascended Diamond Stance, Ascended Masterful Strike, Ascended Melinis' Tranquil Stance, Ascended Melinus' Harmonius Thoughts, Ascended Penetrating Blow, Ascended Staggering Shot, Ascended Strike of the Serpent, Melinis' Tranquil Stance, Melinus' Harmonius Thoughts, Penetrating Blow, Staggering Shot, Strike of the Serpent.
+
+## Monk master classes on Classic
+The Monk master classes (Master Class masteries, from level 55): Bravo (Agile and quick, bravos are deceptively ferocious in battle.); Ninja (Ninja monks have developed their minds to such a degree they hold real ultimate power.); Sensei (Masters of their body, sensei monks are fierce in combat.). Any class can also take its race's master class.
+
+## Bard class overview on Classic: role, archetype, stats, races, master classes and epic
+The Bard on Classic is a melee class (the melee archetype). Its power comes from AGI (primary) and STA (secondary), and its HP factor is 16 (max HP = (HP factor + STA / 11) x level). Class stat bonuses at creation: -5 STR, +10 STA, +15 AGI, -10 WIS, -10 INT.
+
+Races that can be a Bard: Elf, Human (Freeport) and Human (Qeynos) (and Frogloks).
+
+It learns 82 spells and abilities by level; the Bard spells file lists each with its level, power cost and effect ("Bard spells by level").
+
+Bard master classes (Master Class masteries, from level 55): Bravo (Agile and quick, bravos are deceptively ferocious in battle.); Gypsy (Musical by nature, wandering gypsies are gracious hosts. Watch the purse strings though; they have a reputation for theft.); Minstrel (Bard master class.).
+
+Every class can also take its race's master class: Berserker, Bonelord, Chosen, Deputy, Devoted, Dewdancer, Doomseeker, Glimmerwing, Grovewarden, Guktan Knight, Immortal, Juggernaut, Khajii, Labyrinth Lord, Mercenary, Packmaster, Plaguebringer, Quickling, Reveler, Riverkeeper, Sapper, Savage, Scaleguard, Scholar, Siren Royal, Sporecaller, Stoneguard, Tinker, Titan, Transcendent, Trapmaster, Warchief, Windcaller.
+
+Bard epic abilities (level 60): Ascended Celedonicus' Grand Finale, Ascended Celedonicus' Inspiring Performance, Ascended Elegant Flurry, Ascended Pandemonium, Ascended Power Groove, Ascended Pulsing Flurry, Ascended Staccato Flurry, Celedonicus' Grand Finale, Celedonicus' Inspiring Performance, Pandemonium, Power Groove, Pulsing Flurry, Staccato Flurry.
+
+## Bard master classes on Classic
+The Bard master classes (Master Class masteries, from level 55): Bravo (Agile and quick, bravos are deceptively ferocious in battle.); Gypsy (Musical by nature, wandering gypsies are gracious hosts. Watch the purse strings though; they have a reputation for theft.); Minstrel (Bard master class.). Any class can also take its race's master class.
+
+## Rogue class overview on Classic: role, archetype, stats, races, master classes and epic
+The Rogue on Classic is a melee class (the melee archetype). Its power comes from DEX (primary) and AGI (secondary), and its HP factor is 16 (max HP = (HP factor + STA / 11) x level). Class stat bonuses at creation: +10 AGI, +15 DEX, -10 WIS, -10 INT, -5 CHA.
+
+Races that can be a Rogue: Elf, Dark Elf, Gnome, Dwarf, Barbarian, Halfling, Human (Freeport) and Human (Qeynos) (and Frogloks).
+
+It learns 73 spells and abilities by level; the Rogue spells file lists each with its level, power cost and effect ("Rogue spells by level").
+
+Rogue master classes (Master Class masteries, from level 55): Assassin (Masters of stealth and slaughter, assassins are widely feared for their killing prowess.); Bravo (Agile and quick, bravos are deceptively ferocious in battle.); Burglar (Quiet and unobtrusive burglars thrive in the alleyways and shadows.).
+
+Every class can also take its race's master class: Berserker, Bonelord, Chosen, Deputy, Devoted, Dewdancer, Doomseeker, Glimmerwing, Grovewarden, Guktan Knight, Immortal, Juggernaut, Khajii, Labyrinth Lord, Mercenary, Packmaster, Plaguebringer, Quickling, Reveler, Riverkeeper, Sapper, Savage, Scaleguard, Scholar, Siren Royal, Sporecaller, Stoneguard, Tinker, Titan, Transcendent, Trapmaster, Warchief, Windcaller.
+
+Rogue epic abilities (level 60): Ascended Escape, Ascended Mortal Wound, Ascended Rashiroz's Perfect Evasion, Ascended Rashiroz's Persistent Vanishing, Ascended Sothimus Artiteral Targetting, Ascended Sothimus Critical Wounding, Ascended Strategic Blow, Rashiroz's Perfect Evasion, Rashiroz's Persistent Vanishing, Sothimus Artiteral Targetting, Sothimus Critical Wounding, Strategic Blow.
+
+## Rogue master classes on Classic
+The Rogue master classes (Master Class masteries, from level 55): Assassin (Masters of stealth and slaughter, assassins are widely feared for their killing prowess.); Bravo (Agile and quick, bravos are deceptively ferocious in battle.); Burglar (Quiet and unobtrusive burglars thrive in the alleyways and shadows.). Any class can also take its race's master class.
+
+## Druid class overview on Classic: role, archetype, stats, races, master classes and epic
+The Druid on Classic is a priest class (the priest archetype). Its power comes from WIS (primary) and DEX (secondary), and its HP factor is 13 (max HP = (HP factor + STA / 11) x level). Class stat bonuses at creation: -10 STA, -10 AGI, +10 DEX, +15 WIS, -5 INT.
+
+Races that can be a Druid: Elf, Halfling and Human (Qeynos).
+
+It learns 112 spells and abilities by level; the Druid spells file lists each with its level, power cost and effect ("Druid spells by level").
+
+Druid master classes (Master Class masteries, from level 55): Diviner (Patient and wise, diviners are advisors to both nobility and common folk.); Storm Caller (A druid with outstanding control over natural elements.); Wilding (A druid that has become one with nature.).
+
+Every class can also take its race's master class: Berserker, Bonelord, Chosen, Deputy, Devoted, Dewdancer, Doomseeker, Glimmerwing, Grovewarden, Guktan Knight, Immortal, Juggernaut, Khajii, Labyrinth Lord, Mercenary, Packmaster, Plaguebringer, Quickling, Reveler, Riverkeeper, Sapper, Savage, Scaleguard, Scholar, Siren Royal, Sporecaller, Stoneguard, Tinker, Titan, Transcendent, Trapmaster, Warchief, Windcaller.
+
+Druid epic abilities (level 60): Ascended Calefaction, Ascended Flowering Health, Ascended Mai'adra's Steadfast Assistance, Ascended Mai'adra's Unrelenting Hope, Ascended Shield of 1000 Needles, Ascended Synder's Burning Hatred, Ascended Synder's Malevolent Mindset, Mai'adra's Steadfast Assistance, Mai'adra's Unrelenting Hope, Shield of 1000 Needles, Synder's Burning Hatred, Synder's Malevolent Mindset.
+
+## Druid master classes on Classic
+The Druid master classes (Master Class masteries, from level 55): Diviner (Patient and wise, diviners are advisors to both nobility and common folk.); Storm Caller (A druid with outstanding control over natural elements.); Wilding (A druid that has become one with nature.). Any class can also take its race's master class.
+
+## Shaman class overview on Classic: role, archetype, stats, races, master classes and epic
+The Shaman on Classic is a priest class (the priest archetype). Its power comes from WIS (primary) and STA (secondary), and its HP factor is 13 (max HP = (HP factor + STA / 11) x level). Class stat bonuses at creation: -10 STR, +10 STA, -5 DEX, +15 WIS, -10 INT.
+
+Races that can be a Shaman: Troll, Barbarian and Ogre.
+
+It learns 121 spells and abilities by level; the Shaman spells file lists each with its level, power cost and effect ("Shaman spells by level").
+
+Shaman master classes (Master Class masteries, from level 55): Diviner (Patient and wise, diviners are advisors to both nobility and common folk.); Elder (Shaman elders are reknowned for their leadership and wisdom.); Mystic (Shaman mystics hold power over the spirit world.).
+
+Every class can also take its race's master class: Berserker, Bonelord, Chosen, Deputy, Devoted, Dewdancer, Doomseeker, Glimmerwing, Grovewarden, Guktan Knight, Immortal, Juggernaut, Khajii, Labyrinth Lord, Mercenary, Packmaster, Plaguebringer, Quickling, Reveler, Riverkeeper, Sapper, Savage, Scaleguard, Scholar, Siren Royal, Sporecaller, Stoneguard, Tinker, Titan, Transcendent, Trapmaster, Warchief, Windcaller.
+
+Shaman epic abilities (level 60): Ascended Atrophic Wind, Ascended Debilitating Hex, Ascended Ethereal Healing, Ascended Sinister Cantrip, Ascended Spiritual Slayer, Ascended Yalgima's Fearsome Companion, Ascended Yalgima's Menacing Defender, Debilitating Hex, Ethereal Healing, Sinister Cantrip, Yalgima's Fearsome Companion, Yalgima's Menacing Defender.
+
+## Shaman master classes on Classic
+The Shaman master classes (Master Class masteries, from level 55): Diviner (Patient and wise, diviners are advisors to both nobility and common folk.); Elder (Shaman elders are reknowned for their leadership and wisdom.); Mystic (Shaman mystics hold power over the spirit world.). Any class can also take its race's master class.
+
+## Cleric class overview on Classic: role, archetype, stats, races, master classes and epic
+The Cleric on Classic is a priest class (the priest archetype). Its power comes from WIS (primary) and CHA (secondary), and its HP factor is 13 (max HP = (HP factor + STA / 11) x level). Class stat bonuses at creation: -5 AGI, -10 DEX, +15 WIS, -10 INT, +10 CHA.
+
+Races that can be a Cleric: Elf, Dark Elf, Gnome, Dwarf, Halfling, Erudite, Human (Freeport) and Human (Qeynos) (and Frogloks).
+
+It learns 108 spells and abilities by level; the Cleric spells file lists each with its level, power cost and effect ("Cleric spells by level").
+
+Cleric master classes (Master Class masteries, from level 55): Diviner (Patient and wise, diviners are advisors to both nobility and common folk.); Exorcist (Begone foul spirits. You cannot stand before the might of my god!); Faithful (The unyielding faith of a true believer is a mighty power.).
+
+Every class can also take its race's master class: Berserker, Bonelord, Chosen, Deputy, Devoted, Dewdancer, Doomseeker, Glimmerwing, Grovewarden, Guktan Knight, Immortal, Juggernaut, Khajii, Labyrinth Lord, Mercenary, Packmaster, Plaguebringer, Quickling, Reveler, Riverkeeper, Sapper, Savage, Scaleguard, Scholar, Siren Royal, Sporecaller, Stoneguard, Tinker, Titan, Transcendent, Trapmaster, Warchief, Windcaller.
+
+Cleric epic abilities (level 60): Abolish Death, Ascended Abolish Death, Ascended Mega's Clutch Ward, Ascended Mega's Mighty Carapace, Ascended Remedy, Ascended Ruddish's Inspiring Piety, Ascended Ruddish's Unassailable Faith, Ascended Ward of Blessings, Mega's Clutch Ward, Mega's Mighty Carapace, Ruddish's Inspiring Piety, Ruddish's Unassailable Faith, Ward of Blessings.
+
+## Cleric master classes on Classic
+The Cleric master classes (Master Class masteries, from level 55): Diviner (Patient and wise, diviners are advisors to both nobility and common folk.); Exorcist (Begone foul spirits. You cannot stand before the might of my god!); Faithful (The unyielding faith of a true believer is a mighty power.). Any class can also take its race's master class.
+
+## Magician class overview on Classic: role, archetype, stats, races, master classes and epic
+The Magician on Classic is a caster class (the caster archetype). Its power comes from INT (primary) and AGI (secondary), and its HP factor is 10 (max HP = (HP factor + STA / 11) x level). Class stat bonuses at creation: -10 STR, +10 AGI, -5 DEX, +15 INT, -10 CHA.
+
+Races that can be a Magician: Elf, Dark Elf, Gnome, Erudite, Human (Freeport) and Human (Qeynos) (and Frogloks).
+
+It learns 114 spells and abilities by level; the Magician spells file lists each with its level, power cost and effect ("Magician spells by level").
+
+Magician master classes (Master Class masteries, from level 55): Aeromancer (Aeromancers wield air elements with a masterful flair.); Geomancer (Geomancers are stolid masters of earth elements. They are often accompanied by a Badi elder.); Hydromancer (Hydromancers use their elemental mastery sparingly, conserving it for times of dire need. They are often accompanied by a Ghilan noble.); Pyromancer (Pyromancers wield fire elements with brazen abandon. They are often accompanied by an Efreeti lord. Summons a powerful fire elementalkin/elemental.); Sage (Intelligent and wise, sages are renowned for their knowledge of obscure arcana.).
+
+Every class can also take its race's master class: Berserker, Bonelord, Chosen, Deputy, Devoted, Dewdancer, Doomseeker, Glimmerwing, Grovewarden, Guktan Knight, Immortal, Juggernaut, Khajii, Labyrinth Lord, Mercenary, Packmaster, Plaguebringer, Quickling, Reveler, Riverkeeper, Sapper, Savage, Scaleguard, Scholar, Siren Royal, Sporecaller, Stoneguard, Tinker, Titan, Transcendent, Trapmaster, Warchief, Windcaller.
+
+Magician epic abilities (level 60): Ascended Elemental Mark, Ascended Fine Red Wine, Ascended Magi'Kot's Good Breeding, Ascended Magi`Kot's Sacrificial Breeding, Ascended Scoria Stone, Ascended Superior Mana Stone, Ascended Teledic's Chilling Breath, Fine Red Wine, MAG-Stone- Spell 1, Mage 49 Broken Epic, Mage 49 Specialized Epic, Magi'Kot's Good Breeding, Magi`Kot's Sacrificial Breeding, Superior Mana Stone, Teledic's Chilling Breath.
+
+## Magician master classes on Classic
+The Magician master classes (Master Class masteries, from level 55): Aeromancer (Aeromancers wield air elements with a masterful flair.); Geomancer (Geomancers are stolid masters of earth elements. They are often accompanied by a Badi elder.); Hydromancer (Hydromancers use their elemental mastery sparingly, conserving it for times of dire need. They are often accompanied by a Ghilan noble.); Pyromancer (Pyromancers wield fire elements with brazen abandon. They are often accompanied by an Efreeti lord. Summons a powerful fire elementalkin/elemental.); Sage (Intelligent and wise, sages are renowned for their knowledge of obscure arcana.). Any class can also take its race's master class.
+
+## Necromancer class overview on Classic: role, archetype, stats, races, master classes and epic
+The Necromancer on Classic is a caster class (the caster archetype). Its power comes from INT (primary) and STA (secondary), and its HP factor is 10 (max HP = (HP factor + STA / 11) x level). Class stat bonuses at creation: +10 STA, -10 AGI, -5 WIS, +15 INT, -10 CHA.
+
+Races that can be a Necromancer: Dark Elf, Gnome, Erudite, Ogre and Human (Freeport) (and Frogloks).
+
+It learns 107 spells and abilities by level; the Necromancer spells file lists each with its level, power cost and effect ("Necromancer spells by level").
+
+Necromancer master classes (Master Class masteries, from level 55): Defiler (Defilers have potent powers of poison and disease.); Lich (Liches hold fierce control over their undead minions.); Sage (Intelligent and wise, sages are renowned for their knowledge of obscure arcana.).
+
+Every class can also take its race's master class: Berserker, Bonelord, Chosen, Deputy, Devoted, Dewdancer, Doomseeker, Glimmerwing, Grovewarden, Guktan Knight, Immortal, Juggernaut, Khajii, Labyrinth Lord, Mercenary, Packmaster, Plaguebringer, Quickling, Reveler, Riverkeeper, Sapper, Savage, Scaleguard, Scholar, Siren Royal, Sporecaller, Stoneguard, Tinker, Titan, Transcendent, Trapmaster, Warchief, Windcaller.
+
+Necromancer epic abilities (level 60): Agonize Death, Ascended Agonize Death, Ascended Blood Vortex, Ascended Boldunder's Mountain Roots, Ascended Boldunder's Personal Mine, Ascended Calidux's Equitable Division, Ascended Calidux's Insatiable Appetite, Ascended Power Vortex, Boldunder's Mountain Roots, Boldunder's Personal Mine, Calidux's Equitable Division, Calidux's Insatiable Appetite.
+
+## Necromancer master classes on Classic
+The Necromancer master classes (Master Class masteries, from level 55): Defiler (Defilers have potent powers of poison and disease.); Lich (Liches hold fierce control over their undead minions.); Sage (Intelligent and wise, sages are renowned for their knowledge of obscure arcana.). Any class can also take its race's master class.
+
+## Enchanter class overview on Classic: role, archetype, stats, races, master classes and epic
+The Enchanter on Classic is a caster class (the caster archetype). Its power comes from INT (primary) and CHA (secondary), and its HP factor is 10 (max HP = (HP factor + STA / 11) x level). Class stat bonuses at creation: -10 STR, -10 STA, -5 WIS, +15 INT, +10 CHA.
+
+Races that can be a Enchanter: Elf, Dark Elf, Gnome, Erudite, Human (Freeport) and Human (Qeynos) (and Frogloks).
+
+It learns 118 spells and abilities by level; the Enchanter spells file lists each with its level, power cost and effect ("Enchanter spells by level").
+
+Enchanter master classes (Master Class masteries, from level 55): Animator (An enchanter wielding control over inanimate objects.); Sage (Intelligent and wise, sages are renowned for their knowledge of obscure arcana.); Spellbinder (An enchanter with a strong hold on mind-affecting magics.).
+
+Every class can also take its race's master class: Berserker, Bonelord, Chosen, Deputy, Devoted, Dewdancer, Doomseeker, Glimmerwing, Grovewarden, Guktan Knight, Immortal, Juggernaut, Khajii, Labyrinth Lord, Mercenary, Packmaster, Plaguebringer, Quickling, Reveler, Riverkeeper, Sapper, Savage, Scaleguard, Scholar, Siren Royal, Sporecaller, Stoneguard, Tinker, Titan, Transcendent, Trapmaster, Warchief, Windcaller.
+
+Enchanter epic abilities (level 60): Ahrianna's Blessed Boon, Ahrianna's Generous Gift, Ascended Ahrianna's Blessed Boon, Ascended Ahrianna's Generous Gift, Ascended Eldrich Rune, Ascended Infinite Mind, Ascended Jen'Tylis' Lust for Power, Ascended Jen'Tylis' Overarching Greed, Ascended Power Flux, Inifnite Mind, Jen'Tylis' Lust for Power, Jen'Tylis' Overarching Greed.
+
+## Enchanter master classes on Classic
+The Enchanter master classes (Master Class masteries, from level 55): Animator (An enchanter wielding control over inanimate objects.); Sage (Intelligent and wise, sages are renowned for their knowledge of obscure arcana.); Spellbinder (An enchanter with a strong hold on mind-affecting magics.). Any class can also take its race's master class.
+
+## Wizard class overview on Classic: role, archetype, stats, races, master classes and epic
+The Wizard on Classic is a caster class (the caster archetype). Its power comes from INT (primary) and DEX (secondary), and its HP factor is 10 (max HP = (HP factor + STA / 11) x level). Class stat bonuses at creation: -5 STA, +10 DEX, -10 WIS, +15 INT, -10 CHA.
+
+Races that can be a Wizard: Elf, Dark Elf, Gnome, Erudite, Human (Freeport) and Human (Qeynos) (and Frogloks).
+
+It learns 130 spells and abilities by level; the Wizard spells file lists each with its level, power cost and effect ("Wizard spells by level").
+
+Wizard master classes (Master Class masteries, from level 55): Channeler (Channelers have an affinity for magic, generating power at phenomenal rates.); Sage (Intelligent and wise, sages are renowned for their knowledge of obscure arcana.); Sorcerer (Sorcerers scorch the earth and sear the skies with their awesome power.).
+
+Every class can also take its race's master class: Berserker, Bonelord, Chosen, Deputy, Devoted, Dewdancer, Doomseeker, Glimmerwing, Grovewarden, Guktan Knight, Immortal, Juggernaut, Khajii, Labyrinth Lord, Mercenary, Packmaster, Plaguebringer, Quickling, Reveler, Riverkeeper, Sapper, Savage, Scaleguard, Scholar, Siren Royal, Sporecaller, Stoneguard, Tinker, Titan, Transcendent, Trapmaster, Warchief, Windcaller.
+
+Wizard epic abilities (level 60): Aktrana's Cerebral Fortress, Aktrana's Tower of Will, Ascended Aktrana's Cerebral Fortress, Ascended Aktrana's Tower of Will, Ascended Manaburn, Ascended Shocking Clash, Ascended Towering Mind, Ascended Vylinnuza's Frozen Destruction, Ascended Vylinnuza's Merciless Blizzard, Ascended Vylinnuza's Merciless Inferno, Ascended Vylinnuza's Merciless Undertow, Ascended Vylinnuza's Searing Destruction, Ascended Vylinnuza's Tidal Destruction, Manaburn, Vylinnuza's Frozen Destruction, Vylinnuza's Merciless Undertow, Vylinnuza's Searing Destruction, Vylinnuza's Tidal Destruction.
+
+## Wizard master classes on Classic
+The Wizard master classes (Master Class masteries, from level 55): Channeler (Channelers have an affinity for magic, generating power at phenomenal rates.); Sage (Intelligent and wise, sages are renowned for their knowledge of obscure arcana.); Sorcerer (Sorcerers scorch the earth and sear the skies with their awesome power.). Any class can also take its race's master class.
+
+## Alchemist class overview on Classic: role, archetype, stats, races, master classes and epic
+The Alchemist on Classic is a caster class (the caster archetype). Its power comes from INT (primary) and WIS (secondary), and its HP factor is 10 (max HP = (HP factor + STA / 11) x level). Class stat bonuses at creation: -10 STR, -5 AGI, +10 WIS, +15 INT, -10 CHA.
+
+Races that can be a Alchemist: Elf, Dark Elf, Gnome, Erudite, Human (Freeport) and Human (Qeynos) (and Frogloks).
+
+It learns 115 spells and abilities by level; the Alchemist spells file lists each with its level, power cost and effect ("Alchemist spells by level").
+
+Alchemist master classes (Master Class masteries, from level 55): Metabolist (Alchemist master class.); Sage (Intelligent and wise, sages are renowned for their knowledge of obscure arcana.); Transmuter (Transmuters possess the power of transformation.).
+
+Every class can also take its race's master class: Berserker, Bonelord, Chosen, Deputy, Devoted, Dewdancer, Doomseeker, Glimmerwing, Grovewarden, Guktan Knight, Immortal, Juggernaut, Khajii, Labyrinth Lord, Mercenary, Packmaster, Plaguebringer, Quickling, Reveler, Riverkeeper, Sapper, Savage, Scaleguard, Scholar, Siren Royal, Sporecaller, Stoneguard, Tinker, Titan, Transcendent, Trapmaster, Warchief, Windcaller.
+
+Alchemist epic abilities (level 60): ALC-Knack- Spell 2, Ascended Freeport Cocktail, Ascended Freezing Mixture, Ascended Inventor's Knack, Ascended Refreshing Concoction, Ascended Severupidus' Cocktail of Death, Ascended Severupidus' Cocktail of Torment, Ascended Visage, Refreshing Concoction, Severupidus' Cocktail of Death, Severupidus' Cocktail of Torment, Visage.
+
+## Alchemist master classes on Classic
+The Alchemist master classes (Master Class masteries, from level 55): Metabolist (Alchemist master class.); Sage (Intelligent and wise, sages are renowned for their knowledge of obscure arcana.); Transmuter (Transmuters possess the power of transformation.). Any class can also take its race's master class.

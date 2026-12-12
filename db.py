@@ -271,7 +271,7 @@ def expand_aliases(text):
 
 
 def _fts_query(text):
-    toks = [t for t in _words(text) if t not in STOP and len(t) > 1]
+    toks = [t for t in _words(text) if t not in STOP and (len(t) > 1 or t.isdigit())]
     terms = [f'"{t}"' for t in toks[:12]] + [f'"{t}"' for t in expand_aliases(text)[:8]]
     return " OR ".join(terms)
 
@@ -282,7 +282,7 @@ def search(query, server, compare=False, limit=6, live=0):
     m = _fts_query(query)
     if not m:
         return []
-    toks = [f'"{t}"' for t in _words(query) if t not in STOP and len(t) > 1][:12]
+    toks = [f'"{t}"' for t in _words(query) if t not in STOP and (len(t) > 1 or t.isdigit())][:12]
     want = limit * 2 if compare else limit
     rows = _search(" AND ".join(toks), server, compare, limit) if len(toks) > 1 else []
     if len(rows) < want:

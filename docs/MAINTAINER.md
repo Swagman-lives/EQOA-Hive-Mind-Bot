@@ -278,7 +278,8 @@ Rules that make it reliable:
 - **Sources** are only trusted if search actually showed them for this question. Anything else is ignored.
 
 **The prompt rules the model follows:**
-- Search before answering any game question, up to 3 times with different phrasings.
+- Search before answering any game question, up to 3 times with different phrasings. (Search drops stop words and
+  one-letter words, but keeps single digits, so "level 5" still searches the 5.)
 - Search in the KB's own words (class, race, stat, zone, item, quest and mechanic names), not filler like "good" or
   "best". Roles are slang: "tank" means the tank archetype, "healer" the priests, so it searches "HP factor archetype"
   to learn which classes those are, then searches their classes and stats.
