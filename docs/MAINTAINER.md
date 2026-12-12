@@ -249,7 +249,9 @@ question**. Typical cases:
 - Filtered to this game server plus shared entries. Compare mode searches everything.
 - Returns up to **6 entries** (12 in compare mode). Titles count 5× more than body text in ranking.
 - **Live-era fallback:** after those, it adds up to **2 live-era entries** (`LIVE_RESULTS`, 0 turns it off) from
-  `kb/live/`, and only ones that contain every word of the query, so stray matches stay out. They never take a slot
+  `kb/live/`: first those containing every word of the query, then, if that finds fewer, those holding at least half
+  its words (never fewer than two; a word counts when its first five letters appear, so "shut down" finds "shutdown"),
+  so stray matches stay out. They never take a slot
   from current entries, and compare mode leaves them out of its ranking too. They're tagged `[LIVE ERA]`. A few
   hundred extra tokens on searches that find one, about a tenth of a cent per ten such questions on Haiku.
 - Each result is tagged `[OFFICIAL]`, `[PATCH]`, `[COMMUNITY]` or `[LIVE ERA]`, plus `[MAY BE OUTDATED]` / `[DISPUTED]` /
@@ -1073,8 +1075,9 @@ header comment names its source and its license tag. The hand-written files besi
 `kb/classic/buff-stacking.md`, `kb/classic/stats-and-mods.md` and `kb/classic/lycanthropy.md` (were infection, cures,
 the five were lines, were forms and werehunters, written from the server's code), and `kb/sandstorm/about.md`, `kb/sandstorm/notes.md`
 and `kb/sandstorm/guides/`. `kb/live/` is built the same way from the live-era forum EQoA Quest, Lore, & More...
-(eqoa.forumotion.com, written up to 2012): every topic restated as facts in our own words, each file saying it's from
-the live game and unverified even then. `about.md` is what the bot says when asked what it knows about that server. eqoaclassic.com
+(eqoa.forumotion.com, written up to 2012): its quests, armory, ability and CM charts, formulas, trade skills and maps,
+restated as facts in our own words, each file saying it's from the live game and unverified even then. The forum's lore
+library isn't imported yet, and its posts about other games and consoles are left out. `about.md` is what the bot says when asked what it knows about that server. eqoaclassic.com
 tunes damage and resists privately, so the Classic stats entries give the public built-in formulas and say each time
 that the live server may tune them. After the game data changes, `git pull` and `/kb reload`.
 

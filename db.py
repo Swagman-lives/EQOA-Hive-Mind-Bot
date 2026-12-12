@@ -278,7 +278,7 @@ def _fts_query(text):
 
 def search(query, server, compare=False, limit=6, live=0):
     """Entries for this server plus shared ones (every server in compare mode), then up to `live` live-era entries
-    that contain every word of the query."""
+    that match the query's words (_live)."""
     m = _fts_query(query)
     if not m:
         return []
@@ -289,7 +289,24 @@ def search(query, server, compare=False, limit=6, live=0):
         seen = {r["id"] for r in rows}
         rows += [r for r in _search(m, server, compare, limit) if r["id"] not in seen][:want - len(rows)]
     if live and toks:
-        rows += q(_BASE + "AND c.server=? ORDER BY r LIMIT ?", (" AND ".join(toks), LIVE, live))
+        rows += _live(toks, live)
+    return rows
+
+
+def _live(toks, live):
+    """Live-era entries with every query word first; for fewer than `live` of those, ones holding at least half the
+    words (and at least two), a word counting when its first five letters appear, so "shut down" finds "shutdown"."""
+    rows = q(_BASE + "AND c.server=? ORDER BY r LIMIT ?", (" AND ".join(toks), LIVE, live))
+    if len(rows) >= live or len(toks) < 2:
+        return rows
+    need, seen = max(2, (len(toks) + 1) // 2), {r["id"] for r in rows}
+    for r in q(_BASE + "AND c.server=? ORDER BY r LIMIT 30", (" OR ".join(toks), LIVE)):
+        text = (r["title"] + " " + r["body"]).lower()
+        if r["id"] not in seen and sum(t.strip('"')[:5] in text for t in toks) >= need:
+            rows.append(r)
+            seen.add(r["id"])
+            if len(rows) >= live:
+                break
     return rows
 
 
