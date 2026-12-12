@@ -2247,22 +2247,35 @@ async def run_review(direct):
     return made, f"Reviewed {len(reqs)} batch(es) of items: {made} finding(s), posted to the log channel."
 
 
+def _batch_error(result):
+    err = getattr(getattr(result, "error", None), "error", None)
+    if err is not None:
+        return f"{getattr(err, 'type', 'error')}: {getattr(err, 'message', '')}".strip(": ")
+    return getattr(result, "type", "unknown")
+
+
 async def collect_review(row):
     batch = await claude.messages.batches.retrieve(row["batch_id"])
     if batch.processing_status != "ended":
         return False
     metas = json.loads(row["requests"])
     made = failed = 0
+    why = set()
     async for res in await claude.messages.batches.results(row["batch_id"]):
         i = int(res.custom_id[1:])
         if res.result.type != "succeeded" or i >= len(metas):
             failed += 1
+            reason = _batch_error(res.result)
+            why.add(reason)
+            log.warning("review batch %s request %s failed: %s", row["batch_id"], res.custom_id, reason)
             continue
         msg = res.result.message
         _track(0, msg.usage, REVIEW_PRICES, BATCH_DISCOUNT)
         made += review_findings(row["id"], metas[i], msg)
     db.set_review(row["id"], "partial" if failed else "done")
     await post_findings(row["id"])
+    if why:
+        await log_event("Review", "Failed request reason: " + "; ".join(sorted(why))[:1500])
     if row["kind"] == "kbcheck":
         if failed:
             db.set_meta("kb_checked", "")

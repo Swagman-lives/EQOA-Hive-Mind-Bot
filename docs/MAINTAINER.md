@@ -786,7 +786,7 @@ A private Discord with just you (and any co-owners). Set `MAINTAINER_GUILD_ID` t
 | **Title** | An author's title went up or down on a server (by Discord user ID, which you can paste into `/kb grant`) |
 | **Maintainer** | You force-promoted, rejected or merged something, removed a patch or cleared a flag |
 | **Patch** | You loaded patch notes (server, title, how many answers were flagged) |
-| **Review** | A nightly review finished (how many findings, and whether any requests failed) |
+| **Review** | A nightly review or KB check started or finished (how many findings, whether any requests failed, and the API's reason for each failure) |
 | **Flagged** | An official KB entry or patch note was rated wrong info or outdated |
 | **Queue paused** / **Queue resumed** | A Discord's queue paused or came back |
 | **Backup** / **Backup FAILED** | The daily backup |
